@@ -1,0 +1,44 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-01T23:39:00.152560+00:00",
+  "finished_at_utc": "2026-12-01T23:39:18.774186+00:00",
+  "total_duration_seconds": 18.623,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "fix-portfolio-heading-hierarchy",
+      "name": "Change the introductory H1 to H2 and verify layout, pagination, lightbox and menus",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 900,
+      "duration_seconds": 18.577,
+      "started_at_utc": "2026-12-01T23:39:00.196341+00:00",
+      "finished_at_utc": "2026-12-01T23:39:18.774186+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\fix-portfolio-heading-hierarchy\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/fix-portfolio-heading-hierarchy/workspace",
+      "stdout": "tasks/fix-portfolio-heading-hierarchy/stdout.log",
+      "stderr": "tasks/fix-portfolio-heading-hierarchy/stderr.log",
+      "artifacts": [
+        "tasks/fix-portfolio-heading-hierarchy/artifacts/portfolio-heading-fix-report.json",
+        "tasks/fix-portfolio-heading-hierarchy/artifacts/pre-change-backup/pages/our-works.php",
+        "tasks/fix-portfolio-heading-hierarchy/artifacts/pre-change-backup/assets/css/our-works.css"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

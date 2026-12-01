@@ -1,0 +1,59 @@
+PORTFOLIO_HEADING_FIX=SUCCESS
+{
+  "status": "success",
+  "site": "https://servis-remstroi.ru",
+  "database_modified": false,
+  "original_photos_modified": false,
+  "videos_touched": false,
+  "site_files_modified": true,
+  "updated_files": [
+    {
+      "path": "/pages/our-works.php",
+      "original_sha256": "999c30d4ded4bdbfbf4556e46625bc942096713d5ade5a90be7b4f6aafa6e7ec",
+      "new_sha256": "bc0a26e79f947050ac7bcde5776762a3cea71e4b39043ccaea4a913c0265ef26",
+      "bytes": 7866,
+      "change": "Changed the introductory section heading from H1 to H2; the page hero remains the only H1"
+    },
+    {
+      "path": "/assets/css/our-works.css",
+      "original_sha256": "ff73a0724ad72598b0bbaf10b0ed7cdda328009cd96df016e163a23bc4448b7f",
+      "new_sha256": "00e11a444e5171dbe3ce891382444800951f659e4c7f6f724fc98d7d1b8c9fb2",
+      "bytes": 6687,
+      "change": "Retargeted the matching introductory heading style from h1 to h2 without changing its declarations"
+    }
+  ],
+  "rollback_performed": false,
+  "backup": {
+    "type": "exact original copies in task artifact and persistent GitHub results branch",
+    "files": [
+      "pre-change-backup/pages/our-works.php",
+      "pre-change-backup/assets/css/our-works.css"
+    ]
+  },
+  "browser_smoke_test": {
+    "status": "success",
+    "portfolio_http_status": 200,
+    "h1_count": 1,
+    "h1_texts": [
+      "Наши работы"
+    ],
+    "h2_texts": [
+      "Всё для надёжного дома",
+      "Фотографии наших работ",
+      "Наши работы",
+      "Свяжитесь с нами",
+      "Оставьте заявку"
+    ],
+    "page1_photos": 30,
+    "page2_photos": 30,
+    "page10_photos": 15,
+    "lightbox_initial_count": "001 / 285",
+    "lightbox_after_next": "002 / 285",
+    "desktop_primary_nav_links": 1,
+    "services_dropdown_links": 1,
+    "footer_nav_links": 1,
+    "mobile_primary_nav_link_visible": true,
+    "mobile_horizontal_overflow": false,
+    "javascript_errors": []
+  }
+}
