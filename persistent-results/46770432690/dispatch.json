@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "9087a4df263554763bb20635da119b5a10f3b11f",
+  "run_id": "46770432690",
+  "manifests": [
+    {
+      "path": "inbox/publish-portfolio-navigation-20261202-0600.json",
+      "name": "Add the Our Works route to shared navigation with corrected byte/string verification",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 900,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}
