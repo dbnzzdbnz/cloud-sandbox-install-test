@@ -1,0 +1,40 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-01T23:53:52.385351+00:00",
+  "finished_at_utc": "2026-12-01T23:53:57.756579+00:00",
+  "total_duration_seconds": 5.372,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "inspect-review-layout",
+      "name": "Inspect current homepage testimonials and shared site templates",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 150,
+      "duration_seconds": 5.363,
+      "started_at_utc": "2026-12-01T23:53:52.393219+00:00",
+      "finished_at_utc": "2026-12-01T23:53:57.754545+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\inspect-review-layout\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/inspect-review-layout/workspace",
+      "stdout": "tasks/inspect-review-layout/stdout.log",
+      "stderr": "tasks/inspect-review-layout/stderr.log",
+      "artifacts": [],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

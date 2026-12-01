@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "983fa138f4f5353d3fa951c3e235dc1d6d17ada7",
+  "run_id": "46773971940",
+  "manifests": [
+    {
+      "path": "inbox/inspect_reviews_layout_20261202.json",
+      "name": "Read homepage reviews and shared navigation templates",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 180,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 0,
+  "finished": true
+}
