@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "name": "Read homepage reviews and shared navigation templates",
+  "workers": 1,
+  "timeout_seconds": 180,
+  "tasks": [
+    {
+      "id": "inspect-review-layout",
+      "name": "Inspect current homepage testimonials and shared site templates",
+      "timeout_seconds": 150,
+      "code": "import os, sys, re, json\nfrom pathlib import Path\nsys.path.insert(0, os.environ[\"CLOUD_SANDBOX_HELPERS\"])\nfrom site_handler import SiteFilesApiClient\nc = SiteFilesApiClient.from_environment()\n\ntargets = [\n    \"pages/home.php\",\n    \"includes/header.php\",\n    \"includes/footer.php\",\n    \"includes/page-hero.php\",\n    \"pages/our-works.php\",\n    \"nashi-raboty/index.php\",\n    \"assets/css/our-works.css\",\n    \"assets/js/our-works.js\",\n]\nout = {}\nfor path in targets:\n    try:\n        raw = c.read_bytes(path)\n        text = raw.decode(\"utf-8-sig\", errors=\"replace\")\n        lines = text.splitlines()\n        keywords = (\"отзыв\", \"review\", \"testimonial\", \"наши работы\", \"page-hero\", \"nav\", \"dropdown\", \"submenu\")\n        matches = [i for i, line in enumerate(lines) if any(k in line.lower() for k in keywords)]\n        ranges = []\n        for i in matches:\n            start, end = max(0, i-12), min(len(lines), i+28)\n            if ranges and start <= ranges[-1][1] + 3:\n                ranges[-1] = (ranges[-1][0], max(ranges[-1][1], end))\n            else:\n                ranges.append((start,end))\n        excerpts = []\n        for start,end in ranges[:12]:\n            excerpts.append({\"lines\": [start+1,end], \"text\": \"\\n\".join(f\"{n+1}: {lines[n]}\" for n in range(start,end))})\n        out[path] = {\"bytes\": len(raw), \"line_count\": len(lines), \"match_count\": len(matches), \"excerpts\": excerpts}\n    except Exception as e:\n        out[path] = {\"error\": type(e).__name__ + \": \" + str(e)}\nprint(json.dumps(out, ensure_ascii=False, indent=2))\n"
+    }
+  ]
+}
