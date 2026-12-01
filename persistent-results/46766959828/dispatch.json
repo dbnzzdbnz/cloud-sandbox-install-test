@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "ac89575bf51bb38149ad48ce340c521418bda6f3",
+  "run_id": "46766959828",
+  "manifests": [
+    {
+      "path": "inbox/diagnose-site-paths-20261202-0325.json",
+      "name": "Read-only diagnostic of allowed hosting paths and directory access",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 300,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 0,
+  "finished": true
+}

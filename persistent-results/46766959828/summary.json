@@ -1,0 +1,42 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-01T23:09:28.326783+00:00",
+  "finished_at_utc": "2026-12-01T23:09:37.711676+00:00",
+  "total_duration_seconds": 9.385,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "diagnose-site-paths",
+      "name": "Identify the path operation rejected by Site Handler",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 300,
+      "duration_seconds": 9.376,
+      "started_at_utc": "2026-12-01T23:09:28.334348+00:00",
+      "finished_at_utc": "2026-12-01T23:09:37.711676+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\diagnose-site-paths\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/diagnose-site-paths/workspace",
+      "stdout": "tasks/diagnose-site-paths/stdout.log",
+      "stderr": "tasks/diagnose-site-paths/stderr.log",
+      "artifacts": [
+        "tasks/diagnose-site-paths/artifacts/path-diagnostic.json"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

@@ -1,0 +1,340 @@
+{
+  "status": "success",
+  "paths": {
+    "nashi-raboty/index.php": {
+      "status": "error",
+      "exception_type": "SiteHandlerError",
+      "http_status": 400,
+      "error_code": "site_files_operation_rejected"
+    },
+    "pages/our-works.php": {
+      "status": "not_found",
+      "http_status": 404,
+      "error_code": "file_not_found"
+    },
+    "includes/our-works-gallery.php": {
+      "status": "not_found",
+      "http_status": 404,
+      "error_code": "file_not_found"
+    },
+    "assets/css/our-works.css": {
+      "status": "not_found",
+      "http_status": 404,
+      "error_code": "file_not_found"
+    },
+    "assets/js/our-works.js": {
+      "status": "error",
+      "exception_type": "SiteHandlerError",
+      "http_status": 400,
+      "error_code": "site_files_operation_rejected"
+    },
+    "assets/images/portfolio": {
+      "status": "not_found",
+      "http_status": 404,
+      "error_code": "file_not_found"
+    },
+    "assets/images/portfolio/our-works": {
+      "status": "error",
+      "exception_type": "SiteHandlerError",
+      "http_status": 400,
+      "error_code": "site_files_operation_rejected"
+    },
+    "assets/images/portfolio/our-works-import.zip": {
+      "status": "error",
+      "exception_type": "SiteHandlerError",
+      "http_status": 400,
+      "error_code": "site_files_operation_rejected"
+    }
+  },
+  "directories": {
+    "": {
+      "status": "success",
+      "total": 66,
+      "sample": [
+        {
+          "name": ".htaccess",
+          "type": "file"
+        },
+        {
+          "name": "001",
+          "type": "directory"
+        },
+        {
+          "name": "TZ-NAPOLNENIE-STRANITS.html",
+          "type": "file"
+        },
+        {
+          "name": "assets",
+          "type": "directory"
+        },
+        {
+          "name": "benefits-ornament.svg",
+          "type": "file"
+        },
+        {
+          "name": "benefits-quality.svg",
+          "type": "file"
+        },
+        {
+          "name": "cloud-agent",
+          "type": "directory"
+        },
+        {
+          "name": "config",
+          "type": "directory"
+        },
+        {
+          "name": "footer-atmosphere.svg",
+          "type": "file"
+        },
+        {
+          "name": "footer-pattern.svg",
+          "type": "file"
+        },
+        {
+          "name": "footer-wave.svg",
+          "type": "file"
+        },
+        {
+          "name": "hero-wave.svg",
+          "type": "file"
+        },
+        {
+          "name": "includes",
+          "type": "directory"
+        },
+        {
+          "name": "index.html",
+          "type": "file"
+        },
+        {
+          "name": "index.php",
+          "type": "file"
+        }
+      ]
+    },
+    "assets": {
+      "status": "success",
+      "total": 2,
+      "sample": [
+        {
+          "name": "css",
+          "type": "directory"
+        },
+        {
+          "name": "images",
+          "type": "directory"
+        }
+      ]
+    },
+    "assets/images": {
+      "status": "success",
+      "total": 11,
+      "sample": [
+        {
+          "name": "about",
+          "type": "directory"
+        },
+        {
+          "name": "branding",
+          "type": "directory"
+        },
+        {
+          "name": "cta",
+          "type": "directory"
+        },
+        {
+          "name": "decor",
+          "type": "directory"
+        },
+        {
+          "name": "footer",
+          "type": "directory"
+        },
+        {
+          "name": "fundament",
+          "type": "directory"
+        },
+        {
+          "name": "hero",
+          "type": "directory"
+        },
+        {
+          "name": "icons",
+          "type": "directory"
+        },
+        {
+          "name": "reviews",
+          "type": "directory"
+        },
+        {
+          "name": "services",
+          "type": "directory"
+        },
+        {
+          "name": "works",
+          "type": "directory"
+        }
+      ]
+    },
+    "assets/css": {
+      "status": "success",
+      "total": 1,
+      "sample": [
+        {
+          "name": "service-zalivka-fundamentov.css",
+          "type": "file"
+        }
+      ]
+    },
+    "assets/js": {
+      "status": "error",
+      "exception_type": "SiteHandlerError",
+      "http_status": 400,
+      "error_code": "site_files_operation_rejected"
+    },
+    "pages": {
+      "status": "success",
+      "total": 4,
+      "sample": [
+        {
+          "name": ".htaccess",
+          "type": "file"
+        },
+        {
+          "name": "home.php",
+          "type": "file"
+        },
+        {
+          "name": "service-placeholder.php",
+          "type": "file"
+        },
+        {
+          "name": "service-zalivka-fundamentov.php",
+          "type": "file"
+        }
+      ]
+    },
+    "includes": {
+      "status": "success",
+      "total": 8,
+      "sample": [
+        {
+          "name": ".htaccess",
+          "type": "file"
+        },
+        {
+          "name": "after-footer.php",
+          "type": "file"
+        },
+        {
+          "name": "bootstrap.php",
+          "type": "file"
+        },
+        {
+          "name": "footer.php",
+          "type": "file"
+        },
+        {
+          "name": "head.php",
+          "type": "file"
+        },
+        {
+          "name": "header.php",
+          "type": "file"
+        },
+        {
+          "name": "page-hero.php",
+          "type": "file"
+        },
+        {
+          "name": "service-catalog.php",
+          "type": "file"
+        }
+      ]
+    },
+    "001": {
+      "status": "success",
+      "total": 300,
+      "sample": [
+        {
+          "name": "WhatsApp Image 2026-12-01 at 17.43.48 (1).jpeg",
+          "type": "file"
+        },
+        {
+          "name": "WhatsApp Image 2026-12-01 at 17.43.48 (2).jpeg",
+          "type": "file"
+        },
+        {
+          "name": "WhatsApp Image 2026-12-01 at 17.43.48 (3).jpeg",
+          "type": "file"
+        },
+        {
+          "name": "WhatsApp Image 2026-12-01 at 17.43.48 (4).jpeg",
+          "type": "file"
+        },
+        {
+          "name": "WhatsApp Image 2026-12-01 at 17.43.48 (5).jpeg",
+          "type": "file"
+        },
+        {
+          "name": "WhatsApp Image 2026-12-01 at 17.43.48 (6).jpeg",
+          "type": "file"
+        },
+        {
+          "name": "WhatsApp Image 2026-12-01 at 17.43.48.jpeg",
+          "type": "file"
+        },
+        {
+          "name": "WhatsApp Image 2026-12-01 at 17.43.49.jpeg",
+          "type": "file"
+        },
+        {
+          "name": "WhatsApp Image 2026-12-01 at 17.46.09 (1).jpeg",
+          "type": "file"
+        },
+        {
+          "name": "WhatsApp Image 2026-12-01 at 17.46.09 (2).jpeg",
+          "type": "file"
+        },
+        {
+          "name": "WhatsApp Image 2026-12-01 at 17.46.09 (3).jpeg",
+          "type": "file"
+        },
+        {
+          "name": "WhatsApp Image 2026-12-01 at 17.46.09.jpeg",
+          "type": "file"
+        },
+        {
+          "name": "WhatsApp Image 2026-12-01 at 17.46.10 (1).jpeg",
+          "type": "file"
+        },
+        {
+          "name": "WhatsApp Image 2026-12-01 at 17.46.10 (2).jpeg",
+          "type": "file"
+        },
+        {
+          "name": "WhatsApp Image 2026-12-01 at 17.46.10 (3).jpeg",
+          "type": "file"
+        }
+      ]
+    }
+  },
+  "reads": {
+    "includes/header.php": {
+      "status": "success",
+      "bytes": 5214,
+      "has_main_link": true,
+      "has_footer_about": false
+    },
+    "includes/footer.php": {
+      "status": "success",
+      "bytes": 3994,
+      "has_main_link": false,
+      "has_footer_about": true
+    }
+  },
+  "credentials_emitted": false,
+  "site_files_modified": false,
+  "database_modified": false
+}
