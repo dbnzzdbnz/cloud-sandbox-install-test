@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "c1b03292b1fa67cb16a637eca92e8265012d70e1",
+  "run_id": "46768027300",
+  "manifests": [
+    {
+      "path": "inbox/check-portfolio-progress-20261202-0405.json",
+      "name": "Read-only progress check of portfolio deployment paths",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 300,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 0,
+  "finished": true
+}

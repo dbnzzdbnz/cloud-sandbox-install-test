@@ -1,0 +1,174 @@
+PORTFOLIO_PROGRESS_CHECK=SUCCESS
+{
+  "status": "success",
+  "paths": {
+    "assets/images/portfolio": {
+      "status": "not_found"
+    },
+    "assets/images/portfolio/our-works": {
+      "status": "error",
+      "http_status": 400,
+      "error_code": "site_files_operation_rejected"
+    },
+    "assets/images/portfolio/our-works/thumbs": {
+      "status": "error",
+      "http_status": 400,
+      "error_code": "site_files_operation_rejected"
+    },
+    "assets/images/portfolio/our-works/full": {
+      "status": "error",
+      "http_status": 400,
+      "error_code": "site_files_operation_rejected"
+    },
+    "nashi-raboty": {
+      "status": "not_found"
+    },
+    "pages/our-works.php": {
+      "status": "not_found"
+    },
+    "includes/our-works-gallery.php": {
+      "status": "not_found"
+    },
+    "assets/css/our-works.css": {
+      "status": "not_found"
+    },
+    "assets/js": {
+      "status": "not_found"
+    }
+  },
+  "directories": {
+    "assets/images": {
+      "status": "success",
+      "total": 11,
+      "sample": [
+        {
+          "name": "about",
+          "type": "directory"
+        },
+        {
+          "name": "branding",
+          "type": "directory"
+        },
+        {
+          "name": "cta",
+          "type": "directory"
+        },
+        {
+          "name": "decor",
+          "type": "directory"
+        },
+        {
+          "name": "footer",
+          "type": "directory"
+        },
+        {
+          "name": "fundament",
+          "type": "directory"
+        },
+        {
+          "name": "hero",
+          "type": "directory"
+        },
+        {
+          "name": "icons",
+          "type": "directory"
+        },
+        {
+          "name": "reviews",
+          "type": "directory"
+        },
+        {
+          "name": "services",
+          "type": "directory"
+        },
+        {
+          "name": "works",
+          "type": "directory"
+        }
+      ]
+    },
+    "assets/images/portfolio": {
+      "status": "error",
+      "http_status": 400,
+      "error_code": "site_files_operation_rejected"
+    },
+    "assets/images/portfolio/our-works": {
+      "status": "error",
+      "http_status": 400,
+      "error_code": "site_files_operation_rejected"
+    },
+    "pages": {
+      "status": "success",
+      "total": 4,
+      "sample": [
+        {
+          "name": ".htaccess",
+          "type": "file"
+        },
+        {
+          "name": "home.php",
+          "type": "file"
+        },
+        {
+          "name": "service-placeholder.php",
+          "type": "file"
+        },
+        {
+          "name": "service-zalivka-fundamentov.php",
+          "type": "file"
+        }
+      ]
+    },
+    "includes": {
+      "status": "success",
+      "total": 8,
+      "sample": [
+        {
+          "name": ".htaccess",
+          "type": "file"
+        },
+        {
+          "name": "after-footer.php",
+          "type": "file"
+        },
+        {
+          "name": "bootstrap.php",
+          "type": "file"
+        },
+        {
+          "name": "footer.php",
+          "type": "file"
+        },
+        {
+          "name": "head.php",
+          "type": "file"
+        },
+        {
+          "name": "header.php",
+          "type": "file"
+        },
+        {
+          "name": "page-hero.php",
+          "type": "file"
+        },
+        {
+          "name": "service-catalog.php",
+          "type": "file"
+        }
+      ]
+    },
+    "assets/css": {
+      "status": "success",
+      "total": 1,
+      "sample": [
+        {
+          "name": "service-zalivka-fundamentov.css",
+          "type": "file"
+        }
+      ]
+    }
+  },
+  "credentials_emitted": false,
+  "site_files_modified": false,
+  "database_modified": false
+}
