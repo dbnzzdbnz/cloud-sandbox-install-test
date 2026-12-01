@@ -1,0 +1,33 @@
+SITE_HANDLER_PREFLIGHT=SUCCESS
+SITE_ROOT_LISTING=COMPLETE
+{
+  "preflight": {
+    "status": "success",
+    "handler_version": "2.5.0",
+    "site_files_api_reachable": true,
+    "database": {
+      "configured": false,
+      "checked": false,
+      "connected": null,
+      "driver": null
+    },
+    "available_features": [
+      "backup_list_restore",
+      "inventory_snapshots",
+      "pagination",
+      "recursive_inventory",
+      "resumable_upload",
+      "sha256",
+      "zip_create",
+      "zip_list_test_extract"
+    ]
+  },
+  "document_root_relative_path": "",
+  "pages_fetched": 1,
+  "items_collected": 66,
+  "listing_complete": true,
+  "credentials_emitted": false,
+  "site_files_modified": false,
+  "database_modified": false,
+  "result_file": "site-root-inventory.json"
+}

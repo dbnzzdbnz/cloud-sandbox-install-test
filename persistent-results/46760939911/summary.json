@@ -1,0 +1,42 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-01T22:33:39.730154+00:00",
+  "finished_at_utc": "2026-12-01T22:33:43.438885+00:00",
+  "total_duration_seconds": 3.71,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "site-root-inventory",
+      "name": "Check Site Handler and list every visible root entry with pagination",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 3.699,
+      "started_at_utc": "2026-12-01T22:33:39.738498+00:00",
+      "finished_at_utc": "2026-12-01T22:33:43.438885+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\site-root-inventory\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/site-root-inventory/workspace",
+      "stdout": "tasks/site-root-inventory/stdout.log",
+      "stderr": "tasks/site-root-inventory/stderr.log",
+      "artifacts": [
+        "tasks/site-root-inventory/artifacts/site-root-inventory.json"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

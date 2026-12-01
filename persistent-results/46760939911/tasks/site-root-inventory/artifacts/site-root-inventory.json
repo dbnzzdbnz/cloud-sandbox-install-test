@@ -1,0 +1,439 @@
+{
+  "status": "success",
+  "operation": "read-only Site Handler preflight and document-root listing",
+  "credentials_emitted": false,
+  "site_files_modified": false,
+  "database_modified": false,
+  "preflight": {
+    "status": "success",
+    "handler_version": "2.5.0",
+    "site_files_api_reachable": true,
+    "database": {
+      "configured": false,
+      "checked": false,
+      "connected": null,
+      "driver": null
+    },
+    "available_features": [
+      "backup_list_restore",
+      "inventory_snapshots",
+      "pagination",
+      "recursive_inventory",
+      "resumable_upload",
+      "sha256",
+      "zip_create",
+      "zip_list_test_extract"
+    ]
+  },
+  "document_root": {
+    "relative_path": "",
+    "description": "Site Handler configured site/document root (absolute server path is not exposed by this API)",
+    "listing_scope": "immediate files and directories only; not recursive",
+    "pagination": {
+      "page_size": 1000,
+      "pages_fetched": 1,
+      "total_reported_by_handler": 66,
+      "items_collected": 66,
+      "complete": true
+    },
+    "api_visibility_note": "The Site Handler list API omits protected paths, symbolic links, and filesystem objects that are neither ordinary files nor directories.",
+    "items": [
+      {
+        "name": ".htaccess",
+        "path": ".htaccess",
+        "type": "file",
+        "size_bytes": 203
+      },
+      {
+        "name": "TZ-NAPOLNENIE-STRANITS.html",
+        "path": "TZ-NAPOLNENIE-STRANITS.html",
+        "type": "file",
+        "size_bytes": 61066
+      },
+      {
+        "name": "assets",
+        "path": "assets",
+        "type": "directory",
+        "size_bytes": null
+      },
+      {
+        "name": "benefits-ornament.svg",
+        "path": "benefits-ornament.svg",
+        "type": "file",
+        "size_bytes": 982
+      },
+      {
+        "name": "benefits-quality.svg",
+        "path": "benefits-quality.svg",
+        "type": "file",
+        "size_bytes": 2103
+      },
+      {
+        "name": "cloud-agent",
+        "path": "cloud-agent",
+        "type": "directory",
+        "size_bytes": null
+      },
+      {
+        "name": "config",
+        "path": "config",
+        "type": "directory",
+        "size_bytes": null
+      },
+      {
+        "name": "footer-atmosphere.svg",
+        "path": "footer-atmosphere.svg",
+        "type": "file",
+        "size_bytes": 2724
+      },
+      {
+        "name": "footer-pattern.svg",
+        "path": "footer-pattern.svg",
+        "type": "file",
+        "size_bytes": 460
+      },
+      {
+        "name": "footer-wave.svg",
+        "path": "footer-wave.svg",
+        "type": "file",
+        "size_bytes": 374
+      },
+      {
+        "name": "hero-wave.svg",
+        "path": "hero-wave.svg",
+        "type": "file",
+        "size_bytes": 438
+      },
+      {
+        "name": "includes",
+        "path": "includes",
+        "type": "directory",
+        "size_bytes": null
+      },
+      {
+        "name": "index.html",
+        "path": "index.html",
+        "type": "file",
+        "size_bytes": 219916
+      },
+      {
+        "name": "index.php",
+        "path": "index.php",
+        "type": "file",
+        "size_bytes": 405
+      },
+      {
+        "name": "pages",
+        "path": "pages",
+        "type": "directory",
+        "size_bytes": null
+      },
+      {
+        "name": "privacy",
+        "path": "privacy",
+        "type": "directory",
+        "size_bytes": null
+      },
+      {
+        "name": "service-exterior.png",
+        "path": "service-exterior.png",
+        "type": "file",
+        "size_bytes": 1433082
+      },
+      {
+        "name": "service-foundation.png",
+        "path": "service-foundation.png",
+        "type": "file",
+        "size_bytes": 1387590
+      },
+      {
+        "name": "service-interior.png",
+        "path": "service-interior.png",
+        "type": "file",
+        "size_bytes": 1345620
+      },
+      {
+        "name": "service-renovation.png",
+        "path": "service-renovation.png",
+        "type": "file",
+        "size_bytes": 1429956
+      },
+      {
+        "name": "service-roof.png",
+        "path": "service-roof.png",
+        "type": "file",
+        "size_bytes": 1289745
+      },
+      {
+        "name": "service-terrace.png",
+        "path": "service-terrace.png",
+        "type": "file",
+        "size_bytes": 1479760
+      },
+      {
+        "name": "servis-about-house-sunburst.jpg",
+        "path": "servis-about-house-sunburst.jpg",
+        "type": "file",
+        "size_bytes": 259256
+      },
+      {
+        "name": "servis-about-house.png",
+        "path": "servis-about-house.png",
+        "type": "file",
+        "size_bytes": 214055
+      },
+      {
+        "name": "servis-cta-house.png",
+        "path": "servis-cta-house.png",
+        "type": "file",
+        "size_bytes": 40095
+      },
+      {
+        "name": "servis-footer-wood-sunburst.jpg",
+        "path": "servis-footer-wood-sunburst.jpg",
+        "type": "file",
+        "size_bytes": 231527
+      },
+      {
+        "name": "servis-footer-wood.png",
+        "path": "servis-footer-wood.png",
+        "type": "file",
+        "size_bytes": 440103
+      },
+      {
+        "name": "servis-foundation.png",
+        "path": "servis-foundation.png",
+        "type": "file",
+        "size_bytes": 29021
+      },
+      {
+        "name": "servis-hero-house-hq.png",
+        "path": "servis-hero-house-hq.png",
+        "type": "file",
+        "size_bytes": 3415998
+      },
+      {
+        "name": "servis-hero-house.png",
+        "path": "servis-hero-house.png",
+        "type": "file",
+        "size_bytes": 3415998
+      },
+      {
+        "name": "servis-insulation.png",
+        "path": "servis-insulation.png",
+        "type": "file",
+        "size_bytes": 33259
+      },
+      {
+        "name": "servis-logo-6-transparent.png",
+        "path": "servis-logo-6-transparent.png",
+        "type": "file",
+        "size_bytes": 1252936
+      },
+      {
+        "name": "servis-logo-6.png",
+        "path": "servis-logo-6.png",
+        "type": "file",
+        "size_bytes": 1581220
+      },
+      {
+        "name": "servis-logs.png",
+        "path": "servis-logs.png",
+        "type": "file",
+        "size_bytes": 32489
+      },
+      {
+        "name": "servis-review-couple.png",
+        "path": "servis-review-couple.png",
+        "type": "file",
+        "size_bytes": 15753
+      },
+      {
+        "name": "servis-roof.png",
+        "path": "servis-roof.png",
+        "type": "file",
+        "size_bytes": 32920
+      },
+      {
+        "name": "servis-terrace.png",
+        "path": "servis-terrace.png",
+        "type": "file",
+        "size_bytes": 33856
+      },
+      {
+        "name": "social-max.svg",
+        "path": "social-max.svg",
+        "type": "file",
+        "size_bytes": 73787
+      },
+      {
+        "name": "social-whatsapp.svg",
+        "path": "social-whatsapp.svg",
+        "type": "file",
+        "size_bytes": 1181
+      },
+      {
+        "name": "spasibo",
+        "path": "spasibo",
+        "type": "directory",
+        "size_bytes": null
+      },
+      {
+        "name": "submit-application.php",
+        "path": "submit-application.php",
+        "type": "file",
+        "size_bytes": 11626
+      },
+      {
+        "name": "uslugi",
+        "path": "uslugi",
+        "type": "directory",
+        "size_bytes": null
+      },
+      {
+        "name": "works-01.webp",
+        "path": "works-01.webp",
+        "type": "file",
+        "size_bytes": 168258
+      },
+      {
+        "name": "works-02.jpg",
+        "path": "works-02.jpg",
+        "type": "file",
+        "size_bytes": 289712
+      },
+      {
+        "name": "works-03.jpg",
+        "path": "works-03.jpg",
+        "type": "file",
+        "size_bytes": 138662
+      },
+      {
+        "name": "works-04.jpg",
+        "path": "works-04.jpg",
+        "type": "file",
+        "size_bytes": 139698
+      },
+      {
+        "name": "works-05.jpg",
+        "path": "works-05.jpg",
+        "type": "file",
+        "size_bytes": 272420
+      },
+      {
+        "name": "works-06.jpg",
+        "path": "works-06.jpg",
+        "type": "file",
+        "size_bytes": 92149
+      },
+      {
+        "name": "works-07.jpg",
+        "path": "works-07.jpg",
+        "type": "file",
+        "size_bytes": 153568
+      },
+      {
+        "name": "works-08.jpg",
+        "path": "works-08.jpg",
+        "type": "file",
+        "size_bytes": 95401
+      },
+      {
+        "name": "works-09.jpg",
+        "path": "works-09.jpg",
+        "type": "file",
+        "size_bytes": 248124
+      },
+      {
+        "name": "works-10.png",
+        "path": "works-10.png",
+        "type": "file",
+        "size_bytes": 673695
+      },
+      {
+        "name": "works-11.jpg",
+        "path": "works-11.jpg",
+        "type": "file",
+        "size_bytes": 342337
+      },
+      {
+        "name": "works-12.jpg",
+        "path": "works-12.jpg",
+        "type": "file",
+        "size_bytes": 193390
+      },
+      {
+        "name": "works-13.jpg",
+        "path": "works-13.jpg",
+        "type": "file",
+        "size_bytes": 237408
+      },
+      {
+        "name": "works-14.jpg",
+        "path": "works-14.jpg",
+        "type": "file",
+        "size_bytes": 60234
+      },
+      {
+        "name": "works-15.jpg",
+        "path": "works-15.jpg",
+        "type": "file",
+        "size_bytes": 313206
+      },
+      {
+        "name": "works-16.jpg",
+        "path": "works-16.jpg",
+        "type": "file",
+        "size_bytes": 232481
+      },
+      {
+        "name": "works-17.jpg",
+        "path": "works-17.jpg",
+        "type": "file",
+        "size_bytes": 297930
+      },
+      {
+        "name": "works-18.png",
+        "path": "works-18.png",
+        "type": "file",
+        "size_bytes": 297331
+      },
+      {
+        "name": "works-19.jpg",
+        "path": "works-19.jpg",
+        "type": "file",
+        "size_bytes": 1111904
+      },
+      {
+        "name": "works-20.jpg",
+        "path": "works-20.jpg",
+        "type": "file",
+        "size_bytes": 1075402
+      },
+      {
+        "name": "works-gallery-sources.json",
+        "path": "works-gallery-sources.json",
+        "type": "file",
+        "size_bytes": 14526
+      },
+      {
+        "name": "Варианты логотипов Servis-Remstroi.png",
+        "path": "Варианты логотипов Servis-Remstroi.png",
+        "type": "file",
+        "size_bytes": 1422100
+      },
+      {
+        "name": "ДревДом_ уют и надежность деревянного дома.png",
+        "path": "ДревДом_ уют и надежность деревянного дома.png",
+        "type": "file",
+        "size_bytes": 2647621
+      },
+      {
+        "name": "Снимки экрана",
+        "path": "Снимки экрана",
+        "type": "directory",
+        "size_bytes": null
+      }
+    ]
+  }
+}
