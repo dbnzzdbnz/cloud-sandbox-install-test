@@ -1,0 +1,53 @@
+PORTFOLIO_NAVIGATION_DEPLOYMENT=SUCCESS
+{
+  "status": "success",
+  "site": "https://servis-remstroi.ru",
+  "database_modified": false,
+  "videos_touched": false,
+  "original_photos_modified": false,
+  "site_files_modified": true,
+  "updated_files": [
+    {
+      "path": "/includes/header.php",
+      "original_sha256": "a8b14e9eca191ae4bdbbdddb042b4a86769201f4a57634438759557cbfefc87c",
+      "new_sha256": "0b749781c482831715d55d287185ab9dd77105d61ae508a96d762028286bc7e4",
+      "bytes": 5331,
+      "changes": [
+        "Changed the main Our Works menu item from #about to /nashi-raboty/",
+        "Added an Our Works link to the services dropdown footer while retaining the contacts CTA"
+      ]
+    },
+    {
+      "path": "/includes/footer.php",
+      "original_sha256": "51769f71bd155af5666b2c9d2bea22fcdeed4c83516e67453c31d2584d8addca",
+      "new_sha256": "eb7428df023d27a9d52c0fa1c160b92b047c0c8a4fdeb6c75160ffa24e3719c8",
+      "bytes": 4004,
+      "changes": [
+        "Changed the footer navigation item from About Company to Our Works"
+      ]
+    }
+  ],
+  "rollback_performed": false,
+  "backup": {
+    "type": "exact original copies in task artifact and persistent GitHub results branch",
+    "files": [
+      "pre-change-backup/includes-header.php",
+      "pre-change-backup/includes-footer.php"
+    ]
+  },
+  "browser_smoke_test": {
+    "status": "success",
+    "homepage_http_status": 200,
+    "mobile_homepage_http_status": 200,
+    "desktop_primary_nav_links": 1,
+    "desktop_services_dropdown_links": 1,
+    "desktop_footer_nav_links": 1,
+    "header_link_navigation": "https://servis-remstroi.ru/nashi-raboty/",
+    "portfolio_cards_after_navigation": 30,
+    "mobile_primary_nav_link_visible_after_toggle": true,
+    "mobile_services_dropdown_links": 1,
+    "mobile_footer_nav_links": 1,
+    "mobile_horizontal_overflow": false,
+    "javascript_errors": []
+  }
+}
