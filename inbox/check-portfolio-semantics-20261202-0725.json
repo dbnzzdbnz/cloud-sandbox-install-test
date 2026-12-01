@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "name": "Final read-only semantic and route check of the published portfolio page",
+  "workers": 1,
+  "timeout_seconds": 300,
+  "tasks": [
+    {
+      "id": "check-portfolio-semantics",
+      "name": "Check page headings, metadata, route and all global menu links",
+      "code": "from __future__ import annotations\nimport json, os, sys\nfrom pathlib import Path\nsys.path.insert(0, os.environ[\"CLOUD_SANDBOX_HELPERS\"])\nfrom site_handler import SiteFilesApiClient\nfrom playwright.sync_api import sync_playwright\n\nSITE=\"https://servis-remstroi.ru\"\napi=SiteFilesApiClient.from_environment()\nhero_source=api.read_bytes(\"includes/page-hero.php\").decode(\"utf-8\")\nchrome=Path(os.environ.get(\"ProgramFiles\",r\"C:\\Program Files\"))/\"Google\"/\"Chrome\"/\"Application\"/\"chrome.exe\"\nif not chrome.exists(): chrome=Path(os.environ.get(\"ProgramFiles(x86)\",r\"C:\\Program Files (x86)\"))/\"Google\"/\"Chrome\"/\"Application\"/\"chrome.exe\"\nlaunch={\"headless\":True,\"args\":[\"--no-sandbox\",\"--disable-dev-shm-usage\"]}\nif chrome.exists(): launch[\"executable_path\"]=str(chrome)\nwith sync_playwright() as p:\n    browser=p.chromium.launch(**launch)\n    page=browser.new_page(viewport={\"width\":1440,\"height\":1000})\n    response=page.goto(SITE+\"/nashi-raboty/\",wait_until=\"domcontentloaded\",timeout=90000)\n    if response is None or response.status!=200: raise RuntimeError(\"Portfolio did not return HTTP 200.\")\n    result={\n      \"http_status\":response.status,\n      \"h1_count\":page.locator(\"h1\").count(),\n      \"h1_texts\":page.locator(\"h1\").all_text_contents(),\n      \"h2_count\":page.locator(\"h2\").count(),\n      \"h2_texts\":page.locator(\"h2\").all_text_contents(),\n      \"title\":page.title(),\n      \"description\":page.locator('meta[name=\"description\"]').get_attribute(\"content\"),\n      \"page1_photos\":page.locator(\".ow-card\").count(),\n      \"primary_nav_link\":page.locator('#primary-nav > a[href=\"/nashi-raboty/\"]').count(),\n      \"services_dropdown_link\":page.locator(\".mega-menu-works-link\").count(),\n      \"footer_nav_link\":page.locator('.footer-nav a[href=\"/nashi-raboty/\"]').count(),\n      \"site_files_modified\":False,\n      \"database_modified\":False,\n    }\n    browser.close()\nresult[\"page_hero_source\"]=hero_source\nout=Path(os.environ[\"CLOUD_TASK_ARTIFACTS\"])\nout.mkdir(parents=True,exist_ok=True)\n(out/\"portfolio-semantic-final-check.json\").write_text(json.dumps(result,ensure_ascii=False,indent=2),encoding=\"utf-8\")\nprint(\"PORTFOLIO_SEMANTIC_CHECK=SUCCESS\")\nprint(json.dumps(result,ensure_ascii=False,indent=2))\n",
+      "timeout_seconds": 300,
+      "max_retries": 0
+    }
+  ]
+}
