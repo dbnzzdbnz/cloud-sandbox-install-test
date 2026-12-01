@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "name": "Inspect precise nav CSS/JS and review cards",
+  "workers": 1,
+  "timeout_seconds": 180,
+  "tasks": [
+    {
+      "id": "inspect-nav-review-details",
+      "name": "Extract navigation behavior and source review card structure",
+      "timeout_seconds": 150,
+      "code": "import os,sys,re,json,shutil\nsys.path.insert(0,os.environ[\"CLOUD_SANDBOX_HELPERS\"])\nfrom site_handler import SiteFilesApiClient\nc=SiteFilesApiClient.from_environment()\nout={}\nfor p in [\"includes/head.php\",\"includes/after-footer.php\",\"includes/header.php\",\"includes/footer.php\",\"pages/home.php\"]:\n raw=c.read_bytes(p); lines=raw.decode(\"utf-8-sig\",errors=\"replace\").splitlines()\n terms=(\"nav-services\",\"mega-menu\",\"mobile-menu-toggle\",\"primary-nav\",\"nav a\",\"review-card\",\"reviews-modal-card\",\"review-service-slide\",\"data-reviews-open\")\n found=[i for i,l in enumerate(lines) if any(t in l.lower() for t in terms)]\n ranges=[]\n for i in found:\n  a=max(0,i-3); b=min(len(lines),i+9)\n  if ranges and a<=ranges[-1][1]+2:ranges[-1]=(ranges[-1][0],max(ranges[-1][1],b))\n  else:ranges.append((a,b))\n snippets=[]\n for a,b in ranges[:40]:\n  snippets.append({\"start\":a+1,\"end\":b,\"text\":\"\\n\".join(f\"{j+1}: {lines[j]}\" for j in range(a,b))})\n out[p]={\"bytes\":len(raw),\"line_count\":len(lines),\"snippets\":snippets}\nprint(json.dumps(out,ensure_ascii=False,indent=2))\n"
+    }
+  ]
+}
