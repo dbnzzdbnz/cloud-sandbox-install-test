@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "name": "Read exact navigation runtime and reviews markup and CSS ranges",
+  "workers": 1,
+  "timeout_seconds": 180,
+  "tasks": [
+    {
+      "id": "inspect-site-nav-exact-ranges",
+      "name": "Read exact shared nav runtime and current testimonial page code",
+      "timeout_seconds": 150,
+      "code": "import os,sys,json\nsys.path.insert(0,os.environ[\"CLOUD_SANDBOX_HELPERS\"])\nfrom site_handler import SiteFilesApiClient\nc=SiteFilesApiClient.from_environment()\nout={}\nranges={\"includes/after-footer.php\":[(1,150)],\"includes/head.php\":[(510,790),(1160,1360),(3500,3860)],\"pages/home.php\":[(387,661)]}\nfor p,rr in ranges.items():\n l=c.read_bytes(p).decode(\"utf-8-sig\",errors=\"replace\").splitlines()\n out[p]=[]\n for a,b in rr:\n  out[p].append({\"range\":[a,min(b,len(l))],\"text\":\"\\n\".join(f\"{i}: {l[i-1]}\" for i in range(a,min(b,len(l))+1))})\nprint(json.dumps(out,ensure_ascii=False,indent=2))\n"
+    }
+  ]
+}
