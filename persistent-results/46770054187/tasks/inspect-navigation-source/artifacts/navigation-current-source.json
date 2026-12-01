@@ -1,0 +1,58 @@
+{
+  "includes/header.php": {
+    "bytes": 5214,
+    "sha256": "a8b14e9eca191ae4bdbbdddb042b4a86769201f4a57634438759557cbfefc87c",
+    "matches": [
+      {
+        "line": 16,
+        "text": "<button class=\"mobile-menu-toggle\" type=\"button\" aria-label=\"Открыть меню\" aria-controls=\"primary-nav\" aria-expanded=\"false\">"
+      },
+      {
+        "line": 43,
+        "text": "<nav class=\"nav\" id=\"primary-nav\" aria-label=\"Основная навигация\">"
+      },
+      {
+        "line": 97,
+        "text": "      <div class=\"mega-menu-foot\"><span>Не нашли нужную работу?</span><a href=\"#contacts\">Расскажите, что требуется сделать <b aria-hidden=\"true\">→</b></a></div>"
+      },
+      {
+        "line": 142,
+        "text": "  <a href=\"#about\">Наши работы</a>"
+      },
+      {
+        "line": 160,
+        "text": "  <a href=\"#contacts\">Контакты</a>"
+      },
+      {
+        "line": 169,
+        "text": "</nav>"
+      }
+    ]
+  },
+  "includes/footer.php": {
+    "bytes": 3994,
+    "sha256": "51769f71bd155af5666b2c9d2bea22fcdeed4c83516e67453c31d2584d8addca",
+    "matches": [
+      {
+        "line": 31,
+        "text": "      <div class=\"footer-column\"><span class=\"footer-heading\">НАВИГАЦИЯ</span><nav class=\"footer-nav\" aria-label=\"Навигация в подвале\">"
+      },
+      {
+        "line": 32,
+        "text": "        <a href=\"/uslugi/\">Услуги</a><a href=\"#advantages\">Преимущества</a><a href=\"#process\">Этапы работы</a><a href=\"#about\">О компании</a><a href=\"#reviews\">Отзывы</a><a href=\"#contacts\">Контакты</a>"
+      },
+      {
+        "line": 33,
+        "text": "      </nav></div>"
+      },
+      {
+        "line": 36,
+        "text": "      <div class=\"footer-column\"><span class=\"footer-heading\">НАШИ УСЛУГИ</span><nav class=\"footer-service-links\" aria-label=\"Направления работ\">"
+      },
+      {
+        "line": 40,
+        "text": "      </nav></div>"
+      }
+    ]
+  }
+}

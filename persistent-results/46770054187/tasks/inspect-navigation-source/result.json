@@ -1,0 +1,24 @@
+{
+  "id": "inspect-navigation-source",
+  "name": "Inspect exact menu markup and current file hashes",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 300,
+  "duration_seconds": 1.668,
+  "started_at_utc": "2026-12-01T23:28:36.124024+00:00",
+  "finished_at_utc": "2026-12-01T23:28:37.791692+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\inspect-navigation-source\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/inspect-navigation-source/workspace",
+  "stdout": "tasks/inspect-navigation-source/stdout.log",
+  "stderr": "tasks/inspect-navigation-source/stderr.log",
+  "artifacts": [
+    "tasks/inspect-navigation-source/artifacts/navigation-current-source.json"
+  ],
+  "error": null
+}
