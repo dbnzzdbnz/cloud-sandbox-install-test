@@ -1,0 +1,44 @@
+{
+  "status": "failed",
+  "started_at_utc": "2026-12-01T23:33:20.153134+00:00",
+  "finished_at_utc": "2026-12-01T23:34:12.940064+00:00",
+  "total_duration_seconds": 52.786,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 0,
+    "failed": 1,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "publish-portfolio-navigation",
+      "name": "Safely update shared navigation and verify all portfolio menu links",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": 1,
+      "timed_out": false,
+      "timeout_seconds": 900,
+      "duration_seconds": 52.773,
+      "started_at_utc": "2026-12-01T23:33:20.163508+00:00",
+      "finished_at_utc": "2026-12-01T23:34:12.938050+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\publish-portfolio-navigation\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/publish-portfolio-navigation/workspace",
+      "stdout": "tasks/publish-portfolio-navigation/stdout.log",
+      "stderr": "tasks/publish-portfolio-navigation/stderr.log",
+      "artifacts": [
+        "tasks/publish-portfolio-navigation/artifacts/navigation-deployment-report.json",
+        "tasks/publish-portfolio-navigation/artifacts/pre-change-backup/includes-footer.php",
+        "tasks/publish-portfolio-navigation/artifacts/pre-change-backup/includes-header.php"
+      ],
+      "error": "Task process exited with code 1.",
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

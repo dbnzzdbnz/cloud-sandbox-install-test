@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "37cbd6af96cb6c02627fe01c6e749fdb054d038b",
+  "run_id": "46770770832",
+  "manifests": [
+    {
+      "path": "inbox/publish-portfolio-navigation-20261202-0630.json",
+      "name": "Publish Our Works links in all shared menus with strict primary-nav click selector",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 900,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}

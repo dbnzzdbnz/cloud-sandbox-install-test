@@ -1,0 +1,39 @@
+PORTFOLIO_NAVIGATION_DEPLOYMENT=FAILED
+{
+  "status": "failed",
+  "site": "https://servis-remstroi.ru",
+  "database_modified": false,
+  "videos_touched": false,
+  "original_photos_modified": false,
+  "site_files_modified": true,
+  "updated_files": [
+    {
+      "path": "/includes/header.php",
+      "original_sha256": "a8b14e9eca191ae4bdbbdddb042b4a86769201f4a57634438759557cbfefc87c",
+      "new_sha256": "0b749781c482831715d55d287185ab9dd77105d61ae508a96d762028286bc7e4",
+      "bytes": 5331,
+      "changes": [
+        "Changed the main Our Works menu item from #about to /nashi-raboty/",
+        "Added an Our Works link to the services dropdown footer while retaining the contacts CTA"
+      ]
+    },
+    {
+      "path": "/includes/footer.php",
+      "original_sha256": "51769f71bd155af5666b2c9d2bea22fcdeed4c83516e67453c31d2584d8addca",
+      "new_sha256": "eb7428df023d27a9d52c0fa1c160b92b047c0c8a4fdeb6c75160ffa24e3719c8",
+      "bytes": 4004,
+      "changes": [
+        "Changed the footer navigation item from About Company to Our Works"
+      ]
+    }
+  ],
+  "rollback_performed": true,
+  "backup": {
+    "type": "exact original copies in task artifact and persistent GitHub results branch",
+    "files": [
+      "pre-change-backup/includes-header.php",
+      "pre-change-backup/includes-footer.php"
+    ]
+  },
+  "error": "Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"#primary-nav > a[href=\\\"/nashi-raboty/\\\"]\")\n    - locator resolved to <a href=\"/nashi-raboty/\">Наши работы</a>\n  - attempting click action\n    2 × waiting for element to be visible, enabled and stable\n      - element is not stable\n    - retrying click action\n    - waiting 20ms\n    - waiting for element to be visible, enabled and stable\n    - element is not stable\n  2 × retrying click action\n      - waiting 100ms\n      - waiting for element to be visible, enabled and stable\n      - element is visible, enabled and stable\n      - scrolling into view if needed\n      - done scrolling\n      - element is outside of the viewport\n  54 × retrying click action\n       - waiting 500ms\n       - waiting for element to be visible, enabled and stable\n       - element is visible, enabled and stable\n       - scrolling into view if needed\n       - done scrolling\n       - element is outside of the viewport\n  - retrying click action\n    - waiting 500ms\n"
+}
