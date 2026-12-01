@@ -1,0 +1,24 @@
+{
+  "id": "verify-live-portfolio",
+  "name": "Verify full-size WebP loading, desktop/mobile pagination and lightbox navigation",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 600,
+  "duration_seconds": 12.869,
+  "started_at_utc": "2026-12-01T23:27:24.549770+00:00",
+  "finished_at_utc": "2026-12-01T23:27:37.418980+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\verify-live-portfolio\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/verify-live-portfolio/workspace",
+  "stdout": "tasks/verify-live-portfolio/stdout.log",
+  "stderr": "tasks/verify-live-portfolio/stderr.log",
+  "artifacts": [
+    "tasks/verify-live-portfolio/artifacts/portfolio-browser-smoke-test.json"
+  ],
+  "error": null
+}

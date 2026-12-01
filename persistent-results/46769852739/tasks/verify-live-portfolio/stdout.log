@@ -1,0 +1,216 @@
+PORTFOLIO_BROWSER_DIAGNOSTIC=SUCCESS
+{
+  "status": "success",
+  "database_modified": false,
+  "site_files_modified": false,
+  "photos_modified": false,
+  "videos_touched": false,
+  "page_http_status": 200,
+  "page1_photos": 30,
+  "page2_photos": 30,
+  "page10_photos": 15,
+  "page10_range": "Показаны фотографии 271–285 из 285. На каждой странице — до 30 фотографий.",
+  "lightbox_first_source": "/assets/images/portfolio/our-works/full/photo-001.webp",
+  "lightbox_first_dimensions": {
+    "width": 960,
+    "height": 1280,
+    "complete": true
+  },
+  "lightbox_initial_count": "001 / 285",
+  "after_next_arrow": "002 / 285",
+  "after_keyboard": "003 / 285",
+  "after_drag": "004 / 285",
+  "mobile_page_photos": 30,
+  "mobile_horizontal_overflow": false,
+  "mobile_gallery_links": 5,
+  "webp_response_sample": [
+    {
+      "url": "https://servis-remstroi.ru/assets/images/portfolio/our-works/thumbs/photo-001.webp",
+      "status": 200
+    },
+    {
+      "url": "https://servis-remstroi.ru/assets/images/portfolio/our-works/thumbs/photo-002.webp",
+      "status": 200
+    },
+    {
+      "url": "https://servis-remstroi.ru/assets/images/portfolio/our-works/thumbs/photo-003.webp",
+      "status": 200
+    },
+    {
+      "url": "https://servis-remstroi.ru/assets/images/portfolio/our-works/thumbs/photo-004.webp",
+      "status": 200
+    },
+    {
+      "url": "https://servis-remstroi.ru/assets/images/portfolio/our-works/thumbs/photo-005.webp",
+      "status": 200
+    },
+    {
+      "url": "https://servis-remstroi.ru/assets/images/portfolio/our-works/thumbs/photo-006.webp",
+      "status": 200
+    },
+    {
+      "url": "https://servis-remstroi.ru/assets/images/portfolio/our-works/thumbs/photo-007.webp",
+      "status": 200
+    },
+    {
+      "url": "https://servis-remstroi.ru/assets/images/portfolio/our-works/thumbs/photo-008.webp",
+      "status": 200
+    },
+    {
+      "url": "https://servis-remstroi.ru/assets/images/portfolio/our-works/thumbs/photo-009.webp",
+      "status": 200
+    },
+    {
+      "url": "https://servis-remstroi.ru/assets/images/portfolio/our-works/thumbs/photo-010.webp",
+      "status": 200
+    },
+    {
+      "url": "https://servis-remstroi.ru/assets/images/portfolio/our-works/thumbs/photo-011.webp",
+      "status": 200
+    },
+    {
+      "url": "https://servis-remstroi.ru/assets/images/portfolio/our-works/thumbs/photo-012.webp",
+      "status": 200
+    },
+    {
+      "url": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-001.webp",
+      "status": 200
+    },
+    {
+      "url": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-002.webp",
+      "status": 200
+    },
+    {
+      "url": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-285.webp",
+      "status": 200
+    },
+    {
+      "url": "https://servis-remstroi.ru/assets/images/portfolio/our-works/thumbs/photo-013.webp",
+      "status": 200
+    },
+    {
+      "url": "https://servis-remstroi.ru/assets/images/portfolio/our-works/thumbs/photo-014.webp",
+      "status": 200
+    },
+    {
+      "url": "https://servis-remstroi.ru/assets/images/portfolio/our-works/thumbs/photo-015.webp",
+      "status": 200
+    },
+    {
+      "url": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-003.webp",
+      "status": 200
+    },
+    {
+      "url": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-004.webp",
+      "status": 200
+    },
+    {
+      "url": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-005.webp",
+      "status": 200
+    },
+    {
+      "url": "https://servis-remstroi.ru/assets/images/portfolio/our-works/thumbs/photo-031.webp",
+      "status": 200
+    },
+    {
+      "url": "https://servis-remstroi.ru/assets/images/portfolio/our-works/thumbs/photo-032.webp",
+      "status": 200
+    },
+    {
+      "url": "https://servis-remstroi.ru/assets/images/portfolio/our-works/thumbs/photo-033.webp",
+      "status": 200
+    },
+    {
+      "url": "https://servis-remstroi.ru/assets/images/portfolio/our-works/thumbs/photo-034.webp",
+      "status": 200
+    },
+    {
+      "url": "https://servis-remstroi.ru/assets/images/portfolio/our-works/thumbs/photo-035.webp",
+      "status": 200
+    },
+    {
+      "url": "https://servis-remstroi.ru/assets/images/portfolio/our-works/thumbs/photo-036.webp",
+      "status": 200
+    },
+    {
+      "url": "https://servis-remstroi.ru/assets/images/portfolio/our-works/thumbs/photo-037.webp",
+      "status": 200
+    },
+    {
+      "url": "https://servis-remstroi.ru/assets/images/portfolio/our-works/thumbs/photo-038.webp",
+      "status": 200
+    },
+    {
+      "url": "https://servis-remstroi.ru/assets/images/portfolio/our-works/thumbs/photo-271.webp",
+      "status": 200
+    }
+  ],
+  "webp_response_failures": [],
+  "failed_requests": [
+    {
+      "url": "https://servis-remstroi.ru/assets/images/portfolio/our-works/thumbs/photo-039.webp",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://servis-remstroi.ru/assets/images/portfolio/our-works/thumbs/photo-040.webp",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://servis-remstroi.ru/assets/images/portfolio/our-works/thumbs/photo-041.webp",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://servis-remstroi.ru/assets/images/portfolio/our-works/thumbs/photo-042.webp",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://servis-remstroi.ru/assets/images/portfolio/our-works/thumbs/photo-043.webp",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://servis-remstroi.ru/assets/images/portfolio/our-works/thumbs/photo-044.webp",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://servis-remstroi.ru/assets/images/portfolio/our-works/thumbs/photo-045.webp",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://servis-remstroi.ru/assets/images/portfolio/our-works/thumbs/photo-046.webp",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://servis-remstroi.ru/assets/images/portfolio/our-works/thumbs/photo-047.webp",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://servis-remstroi.ru/assets/images/portfolio/our-works/thumbs/photo-048.webp",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://servis-remstroi.ru/assets/images/portfolio/our-works/thumbs/photo-049.webp",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://servis-remstroi.ru/assets/images/portfolio/our-works/thumbs/photo-050.webp",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://servis-remstroi.ru/assets/images/portfolio/our-works/thumbs/photo-051.webp",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://servis-remstroi.ru/assets/images/portfolio/our-works/thumbs/photo-052.webp",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://servis-remstroi.ru/assets/images/portfolio/our-works/thumbs/photo-053.webp",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://servis-remstroi.ru/assets/images/portfolio/our-works/thumbs/photo-054.webp",
+      "failure": "net::ERR_ABORTED"
+    }
+  ],
+  "javascript_errors": []
+}

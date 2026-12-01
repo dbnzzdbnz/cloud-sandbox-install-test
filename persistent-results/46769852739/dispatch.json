@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "facb6c36d46f4c4d43a171732bc1fc357212b9ae",
+  "run_id": "46769852739",
+  "manifests": [
+    {
+      "path": "inbox/verify-live-portfolio-20261202-0510.json",
+      "name": "Read-only browser verification of deployed portfolio and WebP lightbox (explicit Chrome path)",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 600,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 0,
+  "finished": true
+}

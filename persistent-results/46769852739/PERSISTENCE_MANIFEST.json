@@ -1,0 +1,60 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/cloud-sandbox-install-test",
+  "run_id": "46769852739",
+  "run_attempt": 1,
+  "source_commit": "facb6c36d46f4c4d43a171732bc1fc357212b9ae",
+  "results_branch": "sandbox-results/run-46769852739-attempt-1",
+  "published_at_utc": "2026-12-01T23:27:39.079946+00:00",
+  "persisted_file_count": 8,
+  "persisted_bytes": 25225,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 540,
+      "sha256": "cf0bc6b0b73eda9062c8382fb0b9cf2586589b2b318c176d0a7fad4dc9d1a980"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 1432,
+      "sha256": "e229ec8f0b598eee8fc7e0c3a1cf331e8e7ddffdd2d777881a93042ea187c89b"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 772,
+      "sha256": "becc55b46f2787d7040ebc195f2ebeda6c4e0219f56d0b65529c54a96a0087a1"
+    },
+    {
+      "path": "tasks/verify-live-portfolio/artifacts/portfolio-browser-smoke-test.json",
+      "size_bytes": 7448,
+      "sha256": "2cac09af8c06865b5fa390f71c0fd724cc7c76529421bcaf3f68f1960cc62c0f"
+    },
+    {
+      "path": "tasks/verify-live-portfolio/result.json",
+      "size_bytes": 928,
+      "sha256": "7b2cfe847a1760214512bd942e17a32f5ef28ff84fef9fea35182a5ddc54c103"
+    },
+    {
+      "path": "tasks/verify-live-portfolio/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/verify-live-portfolio/stdout.log",
+      "size_bytes": 7488,
+      "sha256": "b4dd17fa6db8ef83ae6e3bec7cb8134b7a37aa2d14fc526aa6663f48b962c1a0"
+    },
+    {
+      "path": "tasks/verify-live-portfolio/workspace/_cloud_task.py",
+      "size_bytes": 6617,
+      "sha256": "fe334d82754939e50a1e83e1fc1d95515cd87f95f382298a7c75fa745100cdab"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-46769852739"
+}
