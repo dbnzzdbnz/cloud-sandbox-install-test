@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "name": "Read-only inventory of source videos and current review page structure",
+  "workers": 1,
+  "timeout_seconds": 180,
+  "tasks": [
+    {
+      "id": "inspect-video-review-sources",
+      "name": "Inspect /001 media and homepage review source files",
+      "timeout_seconds": 150,
+      "code": "import json, os, sys\nfrom pathlib import Path\n\nsys.path.insert(0, os.environ[\"CLOUD_SANDBOX_HELPERS\"])\nfrom site_handler import SiteFilesApiClient, SiteFileNotFoundError\n\nclient = SiteFilesApiClient.from_environment()\nroot = client.list_dir(\"\", limit=200)\ntry:\n    folder = client.list_dir(\"001\", limit=500)\n    inventory = client.walk_all(\"001\", limit=500, max_depth=4, max_entries=5000)\nexcept SiteFileNotFoundError:\n    folder = {\"error\": \"001 folder not found\"}\n    inventory = []\n\ntry:\n    site_tree = client.walk_all(\"\", limit=500, max_depth=4, max_entries=15000)\nexcept Exception as exc:\n    site_tree = []\n    tree_error = type(exc).__name__ + \": \" + str(exc)\nelse:\n    tree_error = None\n\nvideos = [\n    {\"path\": item.get(\"path\"), \"size\": item.get(\"size\"), \"modified\": item.get(\"modified\")}\n    for item in inventory\n    if str(item.get(\"path\", \"\")).lower().endswith((\".mp4\", \".mov\", \".webm\", \".m4v\"))\n]\nphp_files = sorted(\n    item.get(\"path\", \"\")\n    for item in site_tree\n    if str(item.get(\"path\", \"\")).lower().endswith(\".php\")\n)\nrelevant = [\n    p for p in php_files\n    if any(token in p.lower() for token in (\"index.php\", \"home\", \"header\", \"footer\", \"review\", \"otzy\", \"page-hero\"))\n]\nprint(json.dumps({\n    \"status\": \"ok\",\n    \"root_entries\": [{\"name\": x.get(\"name\"), \"type\": x.get(\"type\"), \"size\": x.get(\"size\")} for x in root.get(\"items\", [])],\n    \"source_001_entries\": [{\"name\": x.get(\"name\"), \"type\": x.get(\"type\"), \"size\": x.get(\"size\")} for x in folder.get(\"items\", [])],\n    \"source_video_count\": len(videos),\n    \"source_videos\": videos,\n    \"php_file_count_depth4\": len(php_files),\n    \"relevant_php_paths\": relevant[:200],\n    \"tree_error\": tree_error\n}, ensure_ascii=False, indent=2))\n"
+    }
+  ]
+}
