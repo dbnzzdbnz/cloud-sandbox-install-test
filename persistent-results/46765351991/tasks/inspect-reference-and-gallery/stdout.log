@@ -1,0 +1,33 @@
+PAGE_AND_GALLERY_INSPECTION=SUCCESS
+{
+  "status": "success",
+  "page_directory": "uslugi/fundamentnye-raboty/zalivka-fundamentov",
+  "page_directory_entries": [
+    {
+      "name": "index.php",
+      "path": "uslugi/fundamentnye-raboty/zalivka-fundamentov/index.php",
+      "type": "file",
+      "size_bytes": 268
+    }
+  ],
+  "page_source_paths": [
+    "uslugi/fundamentnye-raboty/zalivka-fundamentov/index.php"
+  ],
+  "gallery_inventory_summary": {
+    "recursive_listing_complete": true,
+    "total_visible_entries": 300,
+    "directories": 0,
+    "files": 300,
+    "image_count": 285,
+    "video_count": 14,
+    "image_bytes_total": 74390300,
+    "extensions": {
+      ".ini": 1,
+      ".jpeg": 285,
+      ".mp4": 14
+    }
+  },
+  "credentials_emitted": false,
+  "site_files_modified": false,
+  "database_modified": false
+}

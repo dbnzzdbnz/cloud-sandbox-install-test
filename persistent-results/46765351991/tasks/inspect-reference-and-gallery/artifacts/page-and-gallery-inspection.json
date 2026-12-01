@@ -1,0 +1,1469 @@
+{
+  "status": "success",
+  "requested_page": "/uslugi/fundamentnye-raboty/zalivka-fundamentov/",
+  "gallery_source_directory": "/001/",
+  "page_directory": "uslugi/fundamentnye-raboty/zalivka-fundamentov",
+  "page_directory_entries": [
+    {
+      "name": "index.php",
+      "path": "uslugi/fundamentnye-raboty/zalivka-fundamentov/index.php",
+      "type": "file",
+      "size_bytes": 268
+    }
+  ],
+  "page_source_candidates": [
+    {
+      "path": "uslugi/fundamentnye-raboty/zalivka-fundamentov/index.php",
+      "size_bytes": 268,
+      "readable": true,
+      "source_excerpt": "<?php\ndeclare(strict_types=1);\nrequire_once dirname(__DIR__, 3) . '/includes/bootstrap.php';\n$servicePageType = 'service';\n$serviceCategorySlug = 'fundamentnye-raboty';\n$serviceSlug = 'zalivka-fundamentov';\nrequire APP_ROOT . '/pages/service-zalivka-fundamentov.php';\n",
+      "source_truncated": false
+    }
+  ],
+  "gallery_inventory": {
+    "recursive_listing_complete": true,
+    "total_visible_entries": 300,
+    "directories": 0,
+    "files": 300,
+    "image_count": 285,
+    "video_count": 14,
+    "image_bytes_total": 74390300,
+    "extensions": {
+      ".ini": 1,
+      ".jpeg": 285,
+      ".mp4": 14
+    },
+    "images": [
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 17.43.48 (1).jpeg",
+        "size_bytes": 282690,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 17.43.48 (2).jpeg",
+        "size_bytes": 272793,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 17.43.48 (3).jpeg",
+        "size_bytes": 263429,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 17.43.48 (4).jpeg",
+        "size_bytes": 289915,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 17.43.48 (5).jpeg",
+        "size_bytes": 324324,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 17.43.48 (6).jpeg",
+        "size_bytes": 284222,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 17.43.48.jpeg",
+        "size_bytes": 288958,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 17.43.49.jpeg",
+        "size_bytes": 353349,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 17.46.09 (1).jpeg",
+        "size_bytes": 207174,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 17.46.09 (2).jpeg",
+        "size_bytes": 154405,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 17.46.09 (3).jpeg",
+        "size_bytes": 177418,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 17.46.09.jpeg",
+        "size_bytes": 252896,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 17.46.10 (1).jpeg",
+        "size_bytes": 186004,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 17.46.10 (2).jpeg",
+        "size_bytes": 265324,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 17.46.10 (3).jpeg",
+        "size_bytes": 185197,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 17.46.10 (4).jpeg",
+        "size_bytes": 189707,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 17.46.10.jpeg",
+        "size_bytes": 231564,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 17.49.16 (1).jpeg",
+        "size_bytes": 311526,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 17.49.16 (2).jpeg",
+        "size_bytes": 339061,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 17.49.16.jpeg",
+        "size_bytes": 380389,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 17.49.17 (1).jpeg",
+        "size_bytes": 346762,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 17.49.17 (2).jpeg",
+        "size_bytes": 302617,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 17.49.17 (3).jpeg",
+        "size_bytes": 384556,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 17.49.17 (4).jpeg",
+        "size_bytes": 290172,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 17.49.17.jpeg",
+        "size_bytes": 227640,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 17.49.18 (1).jpeg",
+        "size_bytes": 256981,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 17.49.18.jpeg",
+        "size_bytes": 225030,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 17.49.24.jpeg",
+        "size_bytes": 82232,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 17.49.25 (1).jpeg",
+        "size_bytes": 106549,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 17.49.25 (2).jpeg",
+        "size_bytes": 152188,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 17.49.25 (3).jpeg",
+        "size_bytes": 120344,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 17.49.25 (4).jpeg",
+        "size_bytes": 103401,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 17.49.25 (5).jpeg",
+        "size_bytes": 144576,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 17.49.25.jpeg",
+        "size_bytes": 93016,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 17.49.26 (1).jpeg",
+        "size_bytes": 121032,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 17.49.26 (2).jpeg",
+        "size_bytes": 112403,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 17.49.26 (3).jpeg",
+        "size_bytes": 192477,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 17.49.26.jpeg",
+        "size_bytes": 124580,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 17.51.54 (1).jpeg",
+        "size_bytes": 285070,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 17.51.54 (2).jpeg",
+        "size_bytes": 290571,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 17.51.54 (3).jpeg",
+        "size_bytes": 285317,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 17.51.54.jpeg",
+        "size_bytes": 261003,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 17.51.55 (1).jpeg",
+        "size_bytes": 67702,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 17.51.55 (2).jpeg",
+        "size_bytes": 87962,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 17.51.55 (3).jpeg",
+        "size_bytes": 178458,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 17.51.55.jpeg",
+        "size_bytes": 261713,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 17.54.13 (1).jpeg",
+        "size_bytes": 190677,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 17.54.13.jpeg",
+        "size_bytes": 115069,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 17.54.14 (1).jpeg",
+        "size_bytes": 169254,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 17.54.14 (2).jpeg",
+        "size_bytes": 106125,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 17.54.14 (3).jpeg",
+        "size_bytes": 295708,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 17.54.14 (4).jpeg",
+        "size_bytes": 173559,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 17.54.14.jpeg",
+        "size_bytes": 242875,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 17.55.39 (1).jpeg",
+        "size_bytes": 417783,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 17.55.39 (2).jpeg",
+        "size_bytes": 208940,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 17.55.39 (3).jpeg",
+        "size_bytes": 215653,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 17.55.39 (4).jpeg",
+        "size_bytes": 155957,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 17.55.39 (5).jpeg",
+        "size_bytes": 240599,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 17.55.39 (6).jpeg",
+        "size_bytes": 221324,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 17.55.39.jpeg",
+        "size_bytes": 650625,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 17.55.40 (1).jpeg",
+        "size_bytes": 227373,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 17.55.40.jpeg",
+        "size_bytes": 180490,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 17.59.31 (1).jpeg",
+        "size_bytes": 533605,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 17.59.31 (2).jpeg",
+        "size_bytes": 377192,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 17.59.31 (3).jpeg",
+        "size_bytes": 354020,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 17.59.31.jpeg",
+        "size_bytes": 544853,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 17.59.32 (1).jpeg",
+        "size_bytes": 267672,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 17.59.32 (2).jpeg",
+        "size_bytes": 235633,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 17.59.32 (3).jpeg",
+        "size_bytes": 319017,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 17.59.32.jpeg",
+        "size_bytes": 520549,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 18.04.20 (1).jpeg",
+        "size_bytes": 140687,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 18.04.20 (2).jpeg",
+        "size_bytes": 321611,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 18.04.20.jpeg",
+        "size_bytes": 260243,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 18.05.05 (1).jpeg",
+        "size_bytes": 227270,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 18.05.05.jpeg",
+        "size_bytes": 262431,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 18.05.06 (1).jpeg",
+        "size_bytes": 353542,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 18.05.06 (2).jpeg",
+        "size_bytes": 228561,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 18.05.06.jpeg",
+        "size_bytes": 140483,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 18.06.36 (1).jpeg",
+        "size_bytes": 539684,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 18.06.36 (2).jpeg",
+        "size_bytes": 480591,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 18.06.36.jpeg",
+        "size_bytes": 503347,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 18.06.37.jpeg",
+        "size_bytes": 496832,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 18.06.38 (1).jpeg",
+        "size_bytes": 465065,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 18.06.38.jpeg",
+        "size_bytes": 466420,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 18.07.43 (1).jpeg",
+        "size_bytes": 497619,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 18.07.43.jpeg",
+        "size_bytes": 469019,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 18.09.21 (1).jpeg",
+        "size_bytes": 422690,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 18.09.21.jpeg",
+        "size_bytes": 437669,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 18.09.22 (1).jpeg",
+        "size_bytes": 271269,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 18.09.22 (2).jpeg",
+        "size_bytes": 299666,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 18.09.22 (3).jpeg",
+        "size_bytes": 313414,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 18.09.22 (4).jpeg",
+        "size_bytes": 365869,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 18.09.22.jpeg",
+        "size_bytes": 231089,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 18.10.55 (1).jpeg",
+        "size_bytes": 344217,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 18.10.55.jpeg",
+        "size_bytes": 324549,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 18.10.56.jpeg",
+        "size_bytes": 191229,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 18.23.49 (1).jpeg",
+        "size_bytes": 239302,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 18.23.49 (2).jpeg",
+        "size_bytes": 105555,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 18.23.49 (3).jpeg",
+        "size_bytes": 108995,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 18.23.49 (4).jpeg",
+        "size_bytes": 276901,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 18.23.49.jpeg",
+        "size_bytes": 295873,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 18.23.50.jpeg",
+        "size_bytes": 187738,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 18.40.01 (1).jpeg",
+        "size_bytes": 147063,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 18.40.01.jpeg",
+        "size_bytes": 76654,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 18.40.02 (1).jpeg",
+        "size_bytes": 293253,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 18.40.02 (2).jpeg",
+        "size_bytes": 405229,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 18.40.02 (3).jpeg",
+        "size_bytes": 160798,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 18.40.02 (4).jpeg",
+        "size_bytes": 360373,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 18.40.02.jpeg",
+        "size_bytes": 479032,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 18.40.03 (1).jpeg",
+        "size_bytes": 144172,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 18.40.03 (2).jpeg",
+        "size_bytes": 196845,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 18.40.03 (3).jpeg",
+        "size_bytes": 204695,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 18.40.03 (4).jpeg",
+        "size_bytes": 332186,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 18.40.03 (5).jpeg",
+        "size_bytes": 280034,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 18.40.03.jpeg",
+        "size_bytes": 278354,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 18.40.04 (1).jpeg",
+        "size_bytes": 135690,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 18.40.04.jpeg",
+        "size_bytes": 154419,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 18.49.39 (1).jpeg",
+        "size_bytes": 417876,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 18.49.39 (2).jpeg",
+        "size_bytes": 476239,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 18.49.39 (3).jpeg",
+        "size_bytes": 221946,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 18.49.39 (4).jpeg",
+        "size_bytes": 169322,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 18.49.39.jpeg",
+        "size_bytes": 507175,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 18.49.40 (1).jpeg",
+        "size_bytes": 283103,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 18.49.40 (2).jpeg",
+        "size_bytes": 189015,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 18.49.40 (3).jpeg",
+        "size_bytes": 123266,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 18.49.40 (4).jpeg",
+        "size_bytes": 322977,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 18.49.40.jpeg",
+        "size_bytes": 233833,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 18.49.41.jpeg",
+        "size_bytes": 339315,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 18.52.00 (1).jpeg",
+        "size_bytes": 187578,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 18.52.00 (2).jpeg",
+        "size_bytes": 269507,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 18.52.00 (3).jpeg",
+        "size_bytes": 155989,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 18.52.00 (4).jpeg",
+        "size_bytes": 264523,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 18.52.00.jpeg",
+        "size_bytes": 268410,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 18.52.01 (1).jpeg",
+        "size_bytes": 290253,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 18.52.01 (2).jpeg",
+        "size_bytes": 241519,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 18.52.01 (3).jpeg",
+        "size_bytes": 308011,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 18.52.01 (4).jpeg",
+        "size_bytes": 242887,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 18.52.01.jpeg",
+        "size_bytes": 199737,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 18.52.02 (1).jpeg",
+        "size_bytes": 219206,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 18.52.02 (2).jpeg",
+        "size_bytes": 188890,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 18.52.02.jpeg",
+        "size_bytes": 163058,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 18.53.42.jpeg",
+        "size_bytes": 60053,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 18.53.43.jpeg",
+        "size_bytes": 93230,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 19.00.51 (1).jpeg",
+        "size_bytes": 400519,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 19.00.51.jpeg",
+        "size_bytes": 241239,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 19.00.52 (1).jpeg",
+        "size_bytes": 436607,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 19.00.52 (2).jpeg",
+        "size_bytes": 496645,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 19.00.52 (3).jpeg",
+        "size_bytes": 273802,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 19.00.52 (4).jpeg",
+        "size_bytes": 181938,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 19.00.52.jpeg",
+        "size_bytes": 390675,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 19.00.53 (1).jpeg",
+        "size_bytes": 409359,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 19.00.53.jpeg",
+        "size_bytes": 416221,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 19.06.01 (1).jpeg",
+        "size_bytes": 418070,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 19.06.01.jpeg",
+        "size_bytes": 383322,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 19.06.04.jpeg",
+        "size_bytes": 384694,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 19.06.05 (1).jpeg",
+        "size_bytes": 495596,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 19.06.05 (2).jpeg",
+        "size_bytes": 477025,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 19.06.05.jpeg",
+        "size_bytes": 381783,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 19.06.06.jpeg",
+        "size_bytes": 589592,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 19.08.39.jpeg",
+        "size_bytes": 472515,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 19.08.40 (1).jpeg",
+        "size_bytes": 529324,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 19.08.40.jpeg",
+        "size_bytes": 630102,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 19.08.41 (1).jpeg",
+        "size_bytes": 476641,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 19.08.41 (2).jpeg",
+        "size_bytes": 438539,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 19.08.41.jpeg",
+        "size_bytes": 562361,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 19.12.42 (1).jpeg",
+        "size_bytes": 212778,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 19.12.42 (2).jpeg",
+        "size_bytes": 222673,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 19.12.42 (3).jpeg",
+        "size_bytes": 214658,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 19.12.42.jpeg",
+        "size_bytes": 211808,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 19.34.53 (1).jpeg",
+        "size_bytes": 303525,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 19.34.53.jpeg",
+        "size_bytes": 126554,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 19.34.54 (1).jpeg",
+        "size_bytes": 137994,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 19.34.54.jpeg",
+        "size_bytes": 331722,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 19.47.17.jpeg",
+        "size_bytes": 227822,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 19.47.18 (1).jpeg",
+        "size_bytes": 256426,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 19.47.18 (2).jpeg",
+        "size_bytes": 171630,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 19.47.18 (3).jpeg",
+        "size_bytes": 189245,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 19.47.18 (4).jpeg",
+        "size_bytes": 204691,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 19.47.18.jpeg",
+        "size_bytes": 172277,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 19.59.57 (1).jpeg",
+        "size_bytes": 187144,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 19.59.57 (2).jpeg",
+        "size_bytes": 292140,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 19.59.57 (3).jpeg",
+        "size_bytes": 264033,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 19.59.57.jpeg",
+        "size_bytes": 344221,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 19.59.58 (1).jpeg",
+        "size_bytes": 263635,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 19.59.58 (2).jpeg",
+        "size_bytes": 373693,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 19.59.58 (3).jpeg",
+        "size_bytes": 287052,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 19.59.58 (4).jpeg",
+        "size_bytes": 262788,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 19.59.58.jpeg",
+        "size_bytes": 252339,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 20.08.57 (1).jpeg",
+        "size_bytes": 261561,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 20.08.57.jpeg",
+        "size_bytes": 341395,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 20.08.58 (1).jpeg",
+        "size_bytes": 372832,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 20.08.58.jpeg",
+        "size_bytes": 300500,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 20.42.40.jpeg",
+        "size_bytes": 335192,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 20.49.05.jpeg",
+        "size_bytes": 289892,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 20.49.06 (1).jpeg",
+        "size_bytes": 188644,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 20.49.06.jpeg",
+        "size_bytes": 134968,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 20.49.07 (1).jpeg",
+        "size_bytes": 362178,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 20.49.07.jpeg",
+        "size_bytes": 389185,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 20.49.08 (1).jpeg",
+        "size_bytes": 284176,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 20.49.08 (2).jpeg",
+        "size_bytes": 243386,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 20.49.08.jpeg",
+        "size_bytes": 262250,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 20.51.55 (1).jpeg",
+        "size_bytes": 252712,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 20.51.55 (2).jpeg",
+        "size_bytes": 259005,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 20.51.55 (3).jpeg",
+        "size_bytes": 223948,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 20.51.55 (4).jpeg",
+        "size_bytes": 225409,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 20.51.55.jpeg",
+        "size_bytes": 277069,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 20.51.56 (1).jpeg",
+        "size_bytes": 235269,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 20.51.56.jpeg",
+        "size_bytes": 242926,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 20.51.57 (1).jpeg",
+        "size_bytes": 189811,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 20.51.57 (2).jpeg",
+        "size_bytes": 212204,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 20.51.57 (3).jpeg",
+        "size_bytes": 140571,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 20.51.57 (4).jpeg",
+        "size_bytes": 166309,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 20.51.57.jpeg",
+        "size_bytes": 228264,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 20.51.58 (1).jpeg",
+        "size_bytes": 141420,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 20.51.58.jpeg",
+        "size_bytes": 173167,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 21.28.21 (1).jpeg",
+        "size_bytes": 195321,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 21.28.21.jpeg",
+        "size_bytes": 202668,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 21.28.22.jpeg",
+        "size_bytes": 202721,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 21.28.23 (1).jpeg",
+        "size_bytes": 161569,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 21.28.23 (2).jpeg",
+        "size_bytes": 211456,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 21.28.23.jpeg",
+        "size_bytes": 186181,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 21.28.24 (1).jpeg",
+        "size_bytes": 192380,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 21.28.24.jpeg",
+        "size_bytes": 88795,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 21.28.25 (1).jpeg",
+        "size_bytes": 166894,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 21.28.25.jpeg",
+        "size_bytes": 183722,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 21.28.26.jpeg",
+        "size_bytes": 188973,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 21.31.47.jpeg",
+        "size_bytes": 229645,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 21.31.48.jpeg",
+        "size_bytes": 161934,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 21.31.50 (1).jpeg",
+        "size_bytes": 212362,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 21.31.50 (2).jpeg",
+        "size_bytes": 220921,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 21.31.50.jpeg",
+        "size_bytes": 189460,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 21.31.51 (1).jpeg",
+        "size_bytes": 262893,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 21.31.51.jpeg",
+        "size_bytes": 311270,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 21.31.52 (1).jpeg",
+        "size_bytes": 199239,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 21.31.52.jpeg",
+        "size_bytes": 222697,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 22.10.50.jpeg",
+        "size_bytes": 280054,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 22.10.51 (1).jpeg",
+        "size_bytes": 141990,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 22.10.51.jpeg",
+        "size_bytes": 214946,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 22.10.52 (1).jpeg",
+        "size_bytes": 193905,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 22.10.52 (2).jpeg",
+        "size_bytes": 228892,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 22.10.52.jpeg",
+        "size_bytes": 227353,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 22.10.53 (1).jpeg",
+        "size_bytes": 78961,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 22.10.53 (2).jpeg",
+        "size_bytes": 158683,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 22.10.53.jpeg",
+        "size_bytes": 239377,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 22.10.54.jpeg",
+        "size_bytes": 192681,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 22.13.16 (1).jpeg",
+        "size_bytes": 181708,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 22.13.16.jpeg",
+        "size_bytes": 173857,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 22.16.09.jpeg",
+        "size_bytes": 356195,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 22.16.10 (1).jpeg",
+        "size_bytes": 242916,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 22.16.10 (2).jpeg",
+        "size_bytes": 207759,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 22.16.10 (3).jpeg",
+        "size_bytes": 239449,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 22.16.10 (4).jpeg",
+        "size_bytes": 257409,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 22.16.10.jpeg",
+        "size_bytes": 198769,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 22.16.11 (1).jpeg",
+        "size_bytes": 371710,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 22.16.11 (2).jpeg",
+        "size_bytes": 354729,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 22.16.11 (3).jpeg",
+        "size_bytes": 380888,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 22.16.11 (4).jpeg",
+        "size_bytes": 340789,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 22.16.11.jpeg",
+        "size_bytes": 232123,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 22.16.12.jpeg",
+        "size_bytes": 292874,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 22.19.46 (1).jpeg",
+        "size_bytes": 335965,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 22.19.46 (2).jpeg",
+        "size_bytes": 414745,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 22.19.46.jpeg",
+        "size_bytes": 321798,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 22.19.47 (1).jpeg",
+        "size_bytes": 399548,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 22.19.47 (2).jpeg",
+        "size_bytes": 382139,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 22.19.47.jpeg",
+        "size_bytes": 538953,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 22.22.20 (1).jpeg",
+        "size_bytes": 112775,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 22.22.20.jpeg",
+        "size_bytes": 138201,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 22.22.21 (1).jpeg",
+        "size_bytes": 141994,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 22.22.21 (2).jpeg",
+        "size_bytes": 120463,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 22.22.21.jpeg",
+        "size_bytes": 152685,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 22.22.22 (1).jpeg",
+        "size_bytes": 126557,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 22.22.22.jpeg",
+        "size_bytes": 101803,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 22.25.15 (1).jpeg",
+        "size_bytes": 197705,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 22.25.15.jpeg",
+        "size_bytes": 219109,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 22.28.02 (1).jpeg",
+        "size_bytes": 128390,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 22.28.02 (2).jpeg",
+        "size_bytes": 144876,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 22.28.02.jpeg",
+        "size_bytes": 111985,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 22.28.05.jpeg",
+        "size_bytes": 205709,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 22.28.06 (1).jpeg",
+        "size_bytes": 140096,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 22.28.06.jpeg",
+        "size_bytes": 123908,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 22.28.07 (1).jpeg",
+        "size_bytes": 104581,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 22.28.07 (2).jpeg",
+        "size_bytes": 100851,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 22.28.07 (3).jpeg",
+        "size_bytes": 241244,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 22.28.07.jpeg",
+        "size_bytes": 92751,
+        "extension": ".jpeg"
+      },
+      {
+        "path": "001/WhatsApp Image 2026-12-01 at 22.28.08.jpeg",
+        "size_bytes": 116297,
+        "extension": ".jpeg"
+      }
+    ]
+  },
+  "credentials_emitted": false,
+  "site_files_modified": false,
+  "database_modified": false,
+  "page_directory_total": 1,
+  "htaccess_excerpt": "# Main entry point. Physical PHP files and directories keep their normal Apache handling.\n# No rewrite rules here: /cloud-agent/updater.php remains a direct endpoint.\nDirectoryIndex index.php index.html\n"
+}
