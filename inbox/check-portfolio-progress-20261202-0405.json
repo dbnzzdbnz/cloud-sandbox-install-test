@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "name": "Read-only progress check of portfolio deployment paths",
+  "workers": 1,
+  "timeout_seconds": 300,
+  "tasks": [
+    {
+      "id": "check-portfolio-progress",
+      "name": "Check which portfolio folders and page files exist while deployment runs",
+      "code": "from __future__ import annotations\nimport json, os, sys\nfrom pathlib import Path\nsys.path.insert(0, os.environ[\"CLOUD_SANDBOX_HELPERS\"])\nfrom site_handler import SiteFilesApiClient, SiteFileNotFoundError\napi = SiteFilesApiClient.from_environment()\nresult = {\"status\":\"success\",\"paths\":{},\"directories\":{},\"credentials_emitted\":False,\"site_files_modified\":False,\"database_modified\":False}\ndef stat(path):\n    try:\n        v=api.stat(path)\n        return {\"status\":\"exists\",\"type\":v.get(\"type\"),\"size_bytes\":v.get(\"size\")}\n    except SiteFileNotFoundError:\n        return {\"status\":\"not_found\"}\n    except Exception as e:\n        return {\"status\":\"error\",\"http_status\":getattr(e,\"http_status\",None),\"error_code\":getattr(e,\"error_code\",None)}\ndef listing(path):\n    try:\n        v=api.list_dir(path,limit=1000,cursor=0)\n        return {\"status\":\"success\",\"total\":v.get(\"total\"),\"sample\":[{\"name\":x.get(\"name\"),\"type\":x.get(\"type\")} for x in v.get(\"items\",[])[:20]]}\n    except Exception as e:\n        return {\"status\":\"error\",\"http_status\":getattr(e,\"http_status\",None),\"error_code\":getattr(e,\"error_code\",None)}\nfor path in [\"assets/images/portfolio\",\"assets/images/portfolio/our-works\",\"assets/images/portfolio/our-works/thumbs\",\"assets/images/portfolio/our-works/full\",\"nashi-raboty\",\"pages/our-works.php\",\"includes/our-works-gallery.php\",\"assets/css/our-works.css\",\"assets/js\"]:\n    result[\"paths\"][path]=stat(path)\nfor path in [\"assets/images\",\"assets/images/portfolio\",\"assets/images/portfolio/our-works\",\"pages\",\"includes\",\"assets/css\"]:\n    result[\"directories\"][path]=listing(path)\nout=Path(os.environ[\"CLOUD_TASK_ARTIFACTS\"])\nout.mkdir(parents=True,exist_ok=True)\n(out/\"portfolio-deployment-progress.json\").write_text(json.dumps(result,ensure_ascii=False,indent=2),encoding=\"utf-8\")\nprint(\"PORTFOLIO_PROGRESS_CHECK=SUCCESS\")\nprint(json.dumps(result,ensure_ascii=False,indent=2))\n",
+      "timeout_seconds": 300,
+      "max_retries": 0
+    }
+  ]
+}
