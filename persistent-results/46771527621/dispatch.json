@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "e424f899980dcf749a5dadd11f77cf902cc6df3b",
+  "run_id": "46771527621",
+  "manifests": [
+    {
+      "path": "inbox/check-portfolio-semantics-20261202-0725.json",
+      "name": "Final read-only semantic and route check of the published portfolio page",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 300,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 0,
+  "finished": true
+}

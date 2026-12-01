@@ -1,0 +1,24 @@
+{
+  "id": "check-portfolio-semantics",
+  "name": "Check page headings, metadata, route and all global menu links",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 300,
+  "duration_seconds": 10.2,
+  "started_at_utc": "2026-12-01T23:37:49.713789+00:00",
+  "finished_at_utc": "2026-12-01T23:37:59.913713+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\check-portfolio-semantics\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/check-portfolio-semantics/workspace",
+  "stdout": "tasks/check-portfolio-semantics/stdout.log",
+  "stderr": "tasks/check-portfolio-semantics/stderr.log",
+  "artifacts": [
+    "tasks/check-portfolio-semantics/artifacts/portfolio-semantic-final-check.json"
+  ],
+  "error": null
+}
