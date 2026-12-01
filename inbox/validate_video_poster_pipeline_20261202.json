@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "name": "Validate real MP4 frame extraction and WebP poster generation",
+  "workers": 1,
+  "timeout_seconds": 300,
+  "tasks": [
+    {
+      "id": "validate-video-poster-pipeline",
+      "name": "Extract a real frame from source MP4 and encode WebP",
+      "timeout_seconds": 260,
+      "code": "import os,sys,subprocess,tempfile,json\nfrom pathlib import Path\nfrom io import BytesIO\nsys.path.insert(0,os.environ[\"CLOUD_SANDBOX_HELPERS\"])\nfrom site_handler import SiteFilesApiClient\nc=SiteFilesApiClient.from_environment()\nsrc=\"001/WhatsApp Video 2026-12-01 at 17.43.53.mp4\"\nraw=c.read_bytes(src)\nwith tempfile.TemporaryDirectory() as td:\n    video=Path(td)/\"sample.mp4\"; video.write_bytes(raw)\n    subprocess.run([sys.executable,\"-m\",\"pip\",\"install\",\"--disable-pip-version-check\",\"imageio-ffmpeg\",\"pillow\"],check=True,capture_output=True,text=True)\n    import imageio_ffmpeg\n    from PIL import Image\n    ff=imageio_ffmpeg.get_ffmpeg_exe()\n    cmd=[ff,\"-hide_banner\",\"-loglevel\",\"error\",\"-ss\",\"1.2\",\"-i\",str(video),\"-frames:v\",\"1\",\"-vf\",\"scale=960:960:force_original_aspect_ratio=decrease\",\"-f\",\"image2pipe\",\"-vcodec\",\"png\",\"pipe:1\"]\n    p=subprocess.run(cmd,capture_output=True)\n    if p.returncode or not p.stdout:\n        raise RuntimeError(\"Frame extraction failed: \"+p.stderr.decode(\"utf-8\",\"replace\")[-2000:])\n    im=Image.open(BytesIO(p.stdout)).convert(\"RGB\")\n    out=Path(os.environ[\"CLOUD_TASK_ARTIFACTS\"])/\"sample-video-poster.webp\"\n    im.save(out,format=\"WEBP\",quality=80,method=6)\n    print(json.dumps({\"source_bytes\":len(raw),\"ffmpeg\":ff,\"poster_width\":im.width,\"poster_height\":im.height,\"poster_bytes\":out.stat().st_size,\"poster_path\":str(out),\"status\":\"ok\"},ensure_ascii=False,indent=2))\n"
+    }
+  ]
+}
