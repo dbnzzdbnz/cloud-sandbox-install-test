@@ -1,0 +1,40 @@
+{
+  "status": "failed",
+  "started_at_utc": "2026-12-01T23:26:34.501583+00:00",
+  "finished_at_utc": "2026-12-01T23:26:35.217003+00:00",
+  "total_duration_seconds": 0.716,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 0,
+    "failed": 1,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "verify-live-portfolio",
+      "name": "Verify full-size WebP loading, desktop/mobile pagination and lightbox navigation",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": 1,
+      "timed_out": false,
+      "timeout_seconds": 600,
+      "duration_seconds": 0.707,
+      "started_at_utc": "2026-12-01T23:26:34.509653+00:00",
+      "finished_at_utc": "2026-12-01T23:26:35.217003+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\verify-live-portfolio\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/verify-live-portfolio/workspace",
+      "stdout": "tasks/verify-live-portfolio/stdout.log",
+      "stderr": "tasks/verify-live-portfolio/stderr.log",
+      "artifacts": [],
+      "error": "Task process exited with code 1.",
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
