@@ -1,0 +1,24 @@
+{
+  "id": "diagnose-nav-visibility",
+  "name": "Measure header nav visibility and responsive breakpoints at common viewport widths",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 300,
+  "duration_seconds": 16.51,
+  "started_at_utc": "2026-12-01T23:35:04.198147+00:00",
+  "finished_at_utc": "2026-12-01T23:35:20.709671+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\diagnose-nav-visibility\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/diagnose-nav-visibility/workspace",
+  "stdout": "tasks/diagnose-nav-visibility/stdout.log",
+  "stderr": "tasks/diagnose-nav-visibility/stderr.log",
+  "artifacts": [
+    "tasks/diagnose-nav-visibility/artifacts/navigation-responsive-diagnostic.json"
+  ],
+  "error": null
+}
