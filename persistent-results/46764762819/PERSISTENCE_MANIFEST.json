@@ -1,0 +1,60 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/cloud-sandbox-install-test",
+  "run_id": "46764762819",
+  "run_attempt": 1,
+  "source_commit": "0f313328562f6e2d9e3ff39b626165f79be9666a",
+  "results_branch": "sandbox-results/run-46764762819-attempt-1",
+  "published_at_utc": "2026-12-01T22:56:02.198857+00:00",
+  "persisted_file_count": 8,
+  "persisted_bytes": 6937,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 495,
+      "sha256": "cff46c499dc4192592b7e1f1f6031ac37e19291dcfba3a80a84892240618c379"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 1357,
+      "sha256": "aec146e7bb0b978c2aa5307231508aa3765b5f95a4c3cb9caa5c03b37f9340d3"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 703,
+      "sha256": "e32dbeb523d8ffde9d86b5e4b3f5c841b90f6c37198494c1d64285360b0a36c3"
+    },
+    {
+      "path": "tasks/find-folder-001/artifacts/folder-001-search.json",
+      "size_bytes": 366,
+      "sha256": "460a98641e604b5f0c0d82627ecb8978857112c41d3b9262956bae2849f20291"
+    },
+    {
+      "path": "tasks/find-folder-001/result.json",
+      "size_bytes": 854,
+      "sha256": "ef7d4fa1cd5f4557b2b29a9ec4f962f8981f1db7f9c77e82f01cc4f159e85430"
+    },
+    {
+      "path": "tasks/find-folder-001/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/find-folder-001/stdout.log",
+      "size_bytes": 406,
+      "sha256": "d7f8afdd997e9b9c3d4538d0e0818092a339925a2789d340e596f5d33b83de94"
+    },
+    {
+      "path": "tasks/find-folder-001/workspace/_cloud_task.py",
+      "size_bytes": 2756,
+      "sha256": "e130ddadc2cc9ef4f801a7da6546ad676dbaecba332d29aae860c8933abd3ad6"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-46764762819"
+}

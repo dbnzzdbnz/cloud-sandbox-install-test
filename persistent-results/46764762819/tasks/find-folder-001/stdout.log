@@ -1,0 +1,16 @@
+SITE_FOLDER_001_SEARCH=FOUND_AT_ROOT
+{
+  "status": "found_at_root",
+  "requested_path": "/001",
+  "root_path": "",
+  "root_match": {
+    "path": "/001",
+    "type": "directory",
+    "size_bytes": null
+  },
+  "other_matches": [],
+  "search_scope": "root and recursive visible directory entries",
+  "credentials_emitted": false,
+  "site_files_modified": false,
+  "database_modified": false
+}
