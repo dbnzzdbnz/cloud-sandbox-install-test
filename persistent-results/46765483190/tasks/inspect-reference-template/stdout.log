@@ -1,0 +1,182 @@
+REFERENCE_TEMPLATE_INSPECTION=SUCCESS
+{
+  "status": "success",
+  "directories": {
+    "pages": [
+      {
+        "name": ".htaccess",
+        "path": "pages/.htaccess",
+        "type": "file",
+        "size_bytes": 131
+      },
+      {
+        "name": "home.php",
+        "path": "pages/home.php",
+        "type": "file",
+        "size_bytes": 50620
+      },
+      {
+        "name": "service-placeholder.php",
+        "path": "pages/service-placeholder.php",
+        "type": "file",
+        "size_bytes": 7182
+      },
+      {
+        "name": "service-zalivka-fundamentov.php",
+        "path": "pages/service-zalivka-fundamentov.php",
+        "type": "file",
+        "size_bytes": 60615
+      }
+    ],
+    "includes": [
+      {
+        "name": ".htaccess",
+        "path": "includes/.htaccess",
+        "type": "file",
+        "size_bytes": 131
+      },
+      {
+        "name": "after-footer.php",
+        "path": "includes/after-footer.php",
+        "type": "file",
+        "size_bytes": 44293
+      },
+      {
+        "name": "bootstrap.php",
+        "path": "includes/bootstrap.php",
+        "type": "file",
+        "size_bytes": 172
+      },
+      {
+        "name": "footer.php",
+        "path": "includes/footer.php",
+        "type": "file",
+        "size_bytes": 3994
+      },
+      {
+        "name": "head.php",
+        "path": "includes/head.php",
+        "type": "file",
+        "size_bytes": 118046
+      },
+      {
+        "name": "header.php",
+        "path": "includes/header.php",
+        "type": "file",
+        "size_bytes": 5214
+      },
+      {
+        "name": "page-hero.php",
+        "path": "includes/page-hero.php",
+        "type": "file",
+        "size_bytes": 3794
+      },
+      {
+        "name": "service-catalog.php",
+        "path": "includes/service-catalog.php",
+        "type": "file",
+        "size_bytes": 6906
+      }
+    ],
+    "assets": [
+      {
+        "name": "css",
+        "path": "assets/css",
+        "type": "directory",
+        "size_bytes": null
+      },
+      {
+        "name": "images",
+        "path": "assets/images",
+        "type": "directory",
+        "size_bytes": null
+      }
+    ],
+    "assets/css": [
+      {
+        "name": "service-zalivka-fundamentov.css",
+        "path": "assets/css/service-zalivka-fundamentov.css",
+        "type": "file",
+        "size_bytes": 40225
+      }
+    ],
+    "assets/js": [],
+    "uslugi": [
+      {
+        "name": "fundamentnye-raboty",
+        "path": "uslugi/fundamentnye-raboty",
+        "type": "directory",
+        "size_bytes": null
+      },
+      {
+        "name": "index.php",
+        "path": "uslugi/index.php",
+        "type": "file",
+        "size_bytes": 220
+      },
+      {
+        "name": "krovelnye-raboty",
+        "path": "uslugi/krovelnye-raboty",
+        "type": "directory",
+        "size_bytes": null
+      },
+      {
+        "name": "naruzhnaya-otdelka",
+        "path": "uslugi/naruzhnaya-otdelka",
+        "type": "directory",
+        "size_bytes": null
+      },
+      {
+        "name": "pristroiki-i-dop-raboty",
+        "path": "uslugi/pristroiki-i-dop-raboty",
+        "type": "directory",
+        "size_bytes": null
+      },
+      {
+        "name": "remont-i-rekonstrukciya",
+        "path": "uslugi/remont-i-rekonstrukciya",
+        "type": "directory",
+        "size_bytes": null
+      },
+      {
+        "name": "vnutrennyaya-otdelka",
+        "path": "uslugi/vnutrennyaya-otdelka",
+        "type": "directory",
+        "size_bytes": null
+      }
+    ]
+  },
+  "files": {
+    "pages/service-zalivka-fundamentov.php": {
+      "size_bytes": 60615,
+      "truncated": true,
+      "content_excerpt": "<?php\ndeclare(strict_types=1);\n\n$pageMetaTitle = 'Заливка фундаментов в Москве и области — Servis-Remstroi';\n$pageMetaDescription = 'Заливка ленточных и монолитных фундаментов: подготовка основания, опалубка, армирование, бетонирование и уход за бетоном. Бесплатный выезд и замер.';\n$pageStylesheet = '/assets/css/service-zalivka-fundamentov.css';\n$pageHeroTitle = 'Заливка фундаментов';\n$pageHeroBreadcrumbs = [\n    ['label' => 'Услуги', 'url' => '/uslugi/'],\n    ['label' => 'Фундаментные работы', 'url' => '/uslugi/fundamentnye-raboty/'],\n];\n$e = static function ($value): string {\n    return htmlspecialchars((string) $value, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8');\n};\n$requestPath = parse_url((string) ($_SERVER['REQUEST_URI'] ?? '/'), PHP_URL_PATH);\n$pageCurrentPath = is_string($requestPath) && $requestPath !== '' ? $requestPath : '/';\n$icon = static function (string $name): string {\n    $icons = [\n        'ruler' => '<svg viewBox=\"0 0 48 48\" fill=\"none\" aria-hidden=\"true\"><path d=\"M8 34 34 8l7 7-26 26-7-7Z\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><path d=\"m27 15 6 6M21 21l4 4M15 27l6 6M33 9l6 6\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><path d=\"M8 34 5 43l9-3\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>',\n        'house' => '<svg viewBox=\"0 0 48 48\" fill=\"none\" aria-hidden=\"true\"><path d=\"m5 22 19-16 19 16M10 19v23h28V19M19 42V28h10v14\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M5 42h38\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/></svg>',\n        'layers' => '<svg viewBox=\"0 0 48 48\" fill=\"none\" aria-hidden=\"true\"><path d=\"m5 17 19-10 19 10-19 10L5 17Z\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><path d=\"m8 25 16 9 16-9M8 33l16 9 16-9\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>',\n        'shield' => '<svg viewBox=\"0 0 48 48\" fill=\"none\" aria-hidden=\"true\"><path d=\"M24 5 40 11v11c0 10-6.7 16.7-16 21-9.3-4.3-16-11-16-21V11L24 5Z\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><path d=\"m16 24 5 5 11-12\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>',\n        'clipboard' => '<svg viewBox=\"0 0 48 48\" fill=\"none\" aria-hidden=\"true\"><rect x=\"9\" y=\"9\" width=\"30\" height=\"34\" rx=\"4\" stroke=\"currentColor\" stroke-width=\"2.2\"/><path d=\"M18 9V7a3 3 0 0 1 3-3h6a3 3 0 0 1 3 3v2M16 20h16M16 28h16M16 36h10\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/></svg>',\n        'shovel' => '<svg viewBox=\"0 0 48 48\" fill=\"none\" aria-hidden=\"true\"><path d=\"m28 8 12 12M25 11 12 24a6 6 0 0 0 0 9l3 3a6 6 0 0 0 9 0l13-13M7 41l9-9\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"m24 7 5-5 5 5-5 5\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/></svg>',\n        'grid' => '<svg viewBox=\"0 0 48 48\" fill=\"none\" aria-hidden=\"true\"><rect x=\"6\" y=\"6\" width=\"36\" height=\"36\" rx=\"2\" stroke=\"currentColor\" stroke-width=\"2.2\"/><path d=\"M18 6v36M30 6v36M6 18h36M6 30h36\" stroke=\"currentColor\" stroke-width=\"2.2\"/></svg>',\n        'truck' => '<svg viewBox=\"0 0 48 48\" fill=\"none\" aria-hidden=\"true\"><path d=\"M5 12h24v23H5zM29 20h8l6 7v8H29z\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><circle cx=\"14\" cy=\"37\" r=\"4\" fill=\"#fff9e8\" stroke=\"currentColor\" stroke-width=\"2.2\"/><circle cx=\"36\" cy=\"37\" r=\"4\" fill=\"#fff9e8\" stroke=\"currentColor\" stroke-width=\"2.2\"/><path d=\"M34 20v7h9\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/></svg>',\n        'drop' => '<svg viewBox=\"0 0 48 48\" fill=\"none\" aria-hidden=\"true\"><path d=\"M24 5s-13 15-13 24a13 13 0 0 0 26 0C37 20 24 5 24 5Z\" stroke=\"currentColor\" stroke-width=\"2.2\"/><path d=\"M17 29a7 7 0 0 0 7 7\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/></svg>',\n        'calendar' => '<svg"
+    },
+    "includes/bootstrap.php": {
+      "size_bytes": 172,
+      "truncated": false,
+      "content_excerpt": "<?php\ndeclare(strict_types=1);\n\n/** Общая точка инициализации сайта. */\nif (!defined('APP_ROOT')) {\n    define('APP_ROOT', dirname(__DIR__));\n}\n"
+    },
+    "pages/header.php": {
+      "available": false,
+      "content_excerpt": ""
+    },
+    "pages/footer.php": {
+      "available": false,
+      "content_excerpt": ""
+    },
+    "includes/header.php": {
+      "size_bytes": 5214,
+      "truncated": false,
+      "content_excerpt": "<?php\n$navigationServiceCatalog = require APP_ROOT . '/includes/service-catalog.php';\n$navigationEscape = static function ($value): string {\n    return htmlspecialchars((string) $value, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8');\n};\n?>\n<header class=\"site-header\"><div class=\"wrap header-inner\"><a class=\"brand\" href=\"#top\" aria-label=\"Servis-Remstroi — главная\"><img src=\"assets/images/branding/servis-logo-6-transparent.png\" alt=\"Servis-Remstroi — ремонт и строительство от фундамента до кровли\"></a>\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n<button class=\"mobile-menu-toggle\" type=\"button\" aria-label=\"Открыть меню\" aria-controls=\"primary-nav\" aria-expanded=\"false\">\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n  <span class=\"mobile-menu-lines\" aria-hidden=\"true\"><i></i><i></i><i></i></span><span class=\"mobile-menu-label\">Меню</span>\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n</button>\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n<nav class=\"nav\" id=\"primary-nav\" aria-label=\"Основная навигация\">\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n  <div class=\"nav-services\">\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n    <button class=\"nav-services-toggle\" type=\"button\" aria-expanded=\"false\" aria-controls=\"services-mega\"><span class=\"nav-services-hamburger\" aria-hidden=\"true\"><i></i><i></i><i></i></span><span class=\"nav-services-label\">Услуги</span></button>\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n    <div class=\"mega-menu\" id=\"services-mega\" hidden>\n      <div class=\"mega-menu-head\">\n        <div>\n          <span class=\"mega-eyebrow\">НАПРАВЛЕНИЯ РАБОТ</span>\n          <h2>Всё для надёжного дома</h2>\n          <p>Шесть основных направлений — от устройства фундамента до завершающей отделки.</p>\n        </div>\n        <a class=\"mega-menu-cta\" href=\"/uslugi/\">Все услуги <span aria-hidden=\"true\">→</span></a>\n      </div>\n      <div class=\"mega-grid\">\n        <?php foreach ($navigationServiceCatalog as $navigationCategory): ?>\n          <details class=\"mega-card\">\n            <summary>\n              <img class=\"mega-icon\" src=\"<?= $navigationEscape($navigationCategory['image']) ?>\" alt=\"\" loading=\"lazy\" decoding=\"async\">\n              <span class=\"mega-card-heading\">\n                <strong><a href=\"/uslugi/<?= $navigationEscape($navigationCategory['slug']) ?>/\"><?= $navigationEscape($navigationCategory['title']) ?></a></strong>\n                <small><?= $navigationEscape($navigationCategory['description']) ?></small>\n              </span>\n            </summary>\n            <div class=\"mega-links\">\n              <?php foreach ($navigationCategory['services'] as $navigationService): ?>\n                <a href=\"/uslugi/<?= $navigationEscape($navigationCategory['slug']) ?>/<?= $navigationEscape($navigationService['slug']) ?>/\" data-service=\"<?= $navigationEscape($navigationService['title']) ?>\"><?= $navigationEscape($navigationService['title']) ?></a>\n              <?php endforeach; ?>\n            </div>\n          </details>\n        <?php endforeach; ?>\n      </div>\n      <div class=\"mega-menu-foot\"><span>Не нашли нужную работу?</span><a href=\"#contacts\">Расскажите, что требуется сделать <b aria-hidden=\"true\">→</b></a></div>\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n    </div>\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n  </div>\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n  <a href=\"#advantages\">Преимущества</a>\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n  <a href=\"#process\">Этапы</a>\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n  <a href=\"#about\">Наши работы</a>\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n  <a href=\"#reviews\">Отзывы</a>\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n  <a href=\"#contacts\">Контакты</a>\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n</nav>\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n<div class=\"header-contact\">\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n  <button class=\"header-contact-trigger\" type=\"button\" data-open-contacts aria-haspopup=\"dialog\" aria-controls=\"contact-drawer\" aria-expanded=\"false\">\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n    <span class=\"header-phone-symbol\" aria-hidden=\"true\">\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n      <svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M5.2 3.8h3.1l1.5 4.1-2 1.8a15 15 0 0 0 6.5 6.5l1.8-2 4.1 1.5v3.1c0 1-.8 1.8-1.8 1.8A15.4 15.4 0 0 1 3.4 5.6c0-1 .8-1.8 1.8-1.8Z\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n    </span>\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n    <s"
+    },
+    "includes/footer.php": {
+      "size_bytes": 3994,
+      "truncated": false,
+      "content_excerpt": "<?php\n$footerServiceCatalog = require APP_ROOT . '/includes/service-catalog.php';\n$footerEscape = static function ($value): string {\n    return htmlspecialchars((string) $value, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8');\n};\n?>\n<footer class=\"site-footer\">\r\n\r\n\r\n  <div class=\"wrap footer-wrap\">\r\n\r\n\r\n    <div class=\"footer-layout\">\r\n\r\n\r\n      <div class=\"footer-brand-block\">\r\n\r\n\r\n        <a class=\"footer-brand-link\" href=\"#top\" aria-label=\"Servis-Remstroi — наверх\"><img class=\"footer-logo\" src=\"assets/images/branding/servis-logo-6-transparent.png\" alt=\"Servis-Remstroi\"></a>\r\n\r\n\r\n        <p>Ремонтируем, обновляем и строим деревянные дома — с вниманием к деталям, уважением к материалу и заботой о будущем вашего дома.</p>\r\n\r\n\r\n        <div class=\"footer-area\"><svg viewBox=\"0 0 24 24\" fill=\"none\" aria-hidden=\"true\"><path d=\"M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z\" stroke=\"currentColor\" stroke-width=\"1.8\"/><circle cx=\"12\" cy=\"10\" r=\"2.5\" stroke=\"currentColor\" stroke-width=\"1.8\"/></svg><span>МОСКВА И МОСКОВСКАЯ ОБЛАСТЬ</span></div>\r\n\r\n\r\n      </div>\r\n\r\n\r\n      <div class=\"footer-column\"><span class=\"footer-heading\">НАВИГАЦИЯ</span><nav class=\"footer-nav\" aria-label=\"Навигация в подвале\">\n        <a href=\"/uslugi/\">Услуги</a><a href=\"#advantages\">Преимущества</a><a href=\"#process\">Этапы работы</a><a href=\"#about\">О компании</a><a href=\"#reviews\">Отзывы</a><a href=\"#contacts\">Контакты</a>\n      </nav></div>\r\n\r\n\r\n      <div class=\"footer-column\"><span class=\"footer-heading\">НАШИ УСЛУГИ</span><nav class=\"footer-service-links\" aria-label=\"Направления работ\">\n        <?php foreach ($footerServiceCatalog as $footerCategory): ?>\n          <a href=\"/uslugi/<?= $footerEscape($footerCategory['slug']) ?>/\"><?= $footerEscape($footerCategory['title']) ?></a>\n        <?php endforeach; ?>\n      </nav></div>\r\n\r\n\r\n      <div class=\"footer-column footer-contact-column\"><span class=\"footer-heading\">СВЯЖИТЕСЬ С НАМИ</span>\r\n\r\n\r\n        <a class=\"footer-phone\" href=\"tel:+79152925564\"><svg viewBox=\"0 0 24 24\" fill=\"none\" aria-hidden=\"true\"><path d=\"M5.2 3.8h3.1l1.5 4.1-2 1.8a15 15 0 0 0 6.5 6.5l1.8-2 4.1 1.5v3.1c0 1-.8 1.8-1.8 1.8A15.4 15.4 0 0 1 3.4 5.6c0-1 .8-1.8 1.8-1.8Z\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>8 (915) 292-55-64</a>\r\n\r\n\r\n        <a class=\"footer-email\" href=\"mailto:alex_stroy2015@mail.ru\">alex_stroy2015@mail.ru</a>\r\n\r\n\r\n        <div class=\"footer-hours\"><span>ВРЕМЯ ДЛЯ ЗВОНКОВ</span><strong>Ежедневно · с 9:00 до 21:00</strong></div>\r\n\r\n\r\n        <div class=\"footer-socials\" aria-label=\"Мессенджеры\"><a href=\"https://wa.me/79152925564\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Написать в WhatsApp\"><img src=\"assets/images/icons/social-whatsapp.svg\" alt=\"\" width=\"24\" height=\"24\"></a><a href=\"https://max.ru/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Открыть MAX\"><img src=\"assets/images/icons/social-max.svg\" alt=\"\" width=\"24\" height=\"24\"></a></div>\r\n\r\n\r\n      </div>\r\n\r\n\r\n    </div>\r\n\r\n\r\n    <div class=\"footer-project-strip\"><div><span>ЕСТЬ ЗАДАЧА ДЛЯ ВАШЕГО ДОМА?</span><strong>Давайте обсудим ваш проект</strong><small>Подскажем решение и сориентируем по следующим шагам</small></div><button type=\"button\" data-open-callback class=\"footer-project-button\">Обсудить проект <b aria-hidden=\"true\">→</b></button></div>\r\n\r\n\r\n    <div class=\"footer-bottom-line\"><span>© 2026 Servis-Remstroi. Все права защищены.</span><span class=\"footer-slogan\">Создаём уют. Сохраняем традиции.</span></div>\r\n\r\n\r\n  </div>\r\n\r\n\r\n</footer>"
+    }
+  },
+  "credentials_emitted": false,
+  "site_files_modified": false,
+  "database_modified": false
+}
