@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "name": "Read-only diagnostic of allowed hosting paths and directory access",
+  "workers": 1,
+  "timeout_seconds": 300,
+  "tasks": [
+    {
+      "id": "diagnose-site-paths",
+      "name": "Identify the path operation rejected by Site Handler",
+      "code": "from __future__ import annotations\nimport json, os, sys\nfrom pathlib import Path\nsys.path.insert(0, os.environ[\"CLOUD_SANDBOX_HELPERS\"])\nfrom site_handler import SiteFilesApiClient, SiteHandlerError, SiteFileNotFoundError\napi = SiteFilesApiClient.from_environment()\nresult = {\"status\":\"success\",\"paths\":{},\"directories\":{},\"reads\":{},\"credentials_emitted\":False,\"site_files_modified\":False,\"database_modified\":False}\ndef err(e):\n    return {\"status\":\"error\",\"exception_type\":type(e).__name__,\"http_status\":getattr(e,\"http_status\",None),\"error_code\":getattr(e,\"error_code\",None)}\npaths=[\n\"nashi-raboty/index.php\",\n\"pages/our-works.php\",\n\"includes/our-works-gallery.php\",\n\"assets/css/our-works.css\",\n\"assets/js/our-works.js\",\n\"assets/images/portfolio\",\n\"assets/images/portfolio/our-works\",\n\"assets/images/portfolio/our-works-import.zip\",\n]\nfor path in paths:\n    try:\n        v=api.stat(path)\n        result[\"paths\"][path]={\"status\":\"exists\",\"type\":v.get(\"type\"),\"size\":v.get(\"size\")}\n    except SiteFileNotFoundError as e:\n        result[\"paths\"][path]={\"status\":\"not_found\",\"http_status\":e.http_status,\"error_code\":e.error_code}\n    except Exception as e:\n        result[\"paths\"][path]=err(e)\nfor path in [\"\",\"assets\",\"assets/images\",\"assets/css\",\"assets/js\",\"pages\",\"includes\",\"001\"]:\n    try:\n        v=api.list_dir(path,limit=500,cursor=0)\n        result[\"directories\"][path]={\"status\":\"success\",\"total\":v.get(\"total\"),\"sample\":[{\"name\":x.get(\"name\"),\"type\":x.get(\"type\")} for x in v.get(\"items\",[])[:15]]}\n    except Exception as e:\n        result[\"directories\"][path]=err(e)\nfor path in [\"includes/header.php\",\"includes/footer.php\"]:\n    try:\n        raw=api.read_bytes(path)\n        text=raw.decode(\"utf-8\")\n        result[\"reads\"][path]={\"status\":\"success\",\"bytes\":len(raw),\"has_main_link\":'<a href=\"#about\">Наши работы</a>' in text,\"has_footer_about\":'<a href=\"#about\">О компании</a>' in text}\n    except Exception as e:\n        result[\"reads\"][path]=err(e)\nout=Path(os.environ[\"CLOUD_TASK_ARTIFACTS\"])\nout.mkdir(parents=True,exist_ok=True)\n(out/\"path-diagnostic.json\").write_text(json.dumps(result,ensure_ascii=False,indent=2),encoding=\"utf-8\")\nprint(\"SITE_PATH_DIAGNOSTIC=SUCCESS\")\nprint(json.dumps(result,ensure_ascii=False,indent=2))\n",
+      "timeout_seconds": 300,
+      "max_retries": 0
+    }
+  ]
+}
