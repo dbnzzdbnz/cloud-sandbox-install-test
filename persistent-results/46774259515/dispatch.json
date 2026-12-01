@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "ec71cc49a93a51b14413b8fee34e0944c189f4ea",
+  "run_id": "46774259515",
+  "manifests": [
+    {
+      "path": "inbox/inspect_nav_review_details_20261202.json",
+      "name": "Inspect precise nav CSS/JS and review cards",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 180,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 0,
+  "finished": true
+}
