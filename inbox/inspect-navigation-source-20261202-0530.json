@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "name": "Read-only inspection of shared navigation source before menu change",
+  "workers": 1,
+  "timeout_seconds": 300,
+  "tasks": [
+    {
+      "id": "inspect-navigation-source",
+      "name": "Inspect exact menu markup and current file hashes",
+      "code": "from __future__ import annotations\nimport json, os, sys\nfrom pathlib import Path\nsys.path.insert(0, os.environ[\"CLOUD_SANDBOX_HELPERS\"])\nfrom site_handler import SiteFilesApiClient\napi=SiteFilesApiClient.from_environment()\nresult={}\nfor path in [\"includes/header.php\",\"includes/footer.php\"]:\n    raw=api.read_bytes(path)\n    text=raw.decode(\"utf-8\")\n    lines=text.splitlines()\n    hits=[]\n    for i,line in enumerate(lines):\n        if any(term in line for term in [\"#about\",\"#contacts\",\"<nav\",\"</nav>\",\"mega-menu-foot\",\"footer-nav\",\"primary-nav\",\"Наши работы\",\"О компании\"]):\n            hits.append({\"line\":i+1,\"text\":line})\n    result[path]={\"bytes\":len(raw),\"sha256\":__import__(\"hashlib\").sha256(raw).hexdigest(),\"matches\":hits}\nout=Path(os.environ[\"CLOUD_TASK_ARTIFACTS\"])\nout.mkdir(parents=True,exist_ok=True)\n(out/\"navigation-current-source.json\").write_text(json.dumps(result,ensure_ascii=False,indent=2),encoding=\"utf-8\")\nprint(\"NAVIGATION_SOURCE_INSPECTION=SUCCESS\")\nprint(json.dumps(result,ensure_ascii=False,indent=2))\n",
+      "timeout_seconds": 300,
+      "max_retries": 0
+    }
+  ]
+}
