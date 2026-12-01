@@ -1,0 +1,42 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-01T23:01:34.016941+00:00",
+  "finished_at_utc": "2026-12-01T23:01:39.790695+00:00",
+  "total_duration_seconds": 5.775,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "inspect-gallery-navigation",
+      "name": "Inspect gallery behavior, reference CSS and menus",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 900,
+      "duration_seconds": 5.765,
+      "started_at_utc": "2026-12-01T23:01:34.025258+00:00",
+      "finished_at_utc": "2026-12-01T23:01:39.790695+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\inspect-gallery-navigation\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/inspect-gallery-navigation/workspace",
+      "stdout": "tasks/inspect-gallery-navigation/stdout.log",
+      "stderr": "tasks/inspect-gallery-navigation/stderr.log",
+      "artifacts": [
+        "tasks/inspect-gallery-navigation/artifacts/page-gallery-navigation-patterns.json"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
