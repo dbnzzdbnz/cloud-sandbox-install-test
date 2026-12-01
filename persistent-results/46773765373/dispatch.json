@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "9c0e1d1473593d15efee65504b1a56f84b467776",
+  "run_id": "46773765373",
+  "manifests": [
+    {
+      "path": "inbox/inspect_video_review_sources_20261202.json",
+      "name": "Read-only inventory of source videos and current review page structure",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 180,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 0,
+  "finished": true
+}

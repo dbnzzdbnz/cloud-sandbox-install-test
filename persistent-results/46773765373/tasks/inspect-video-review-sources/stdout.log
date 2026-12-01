@@ -1,0 +1,1982 @@
+{
+  "status": "ok",
+  "root_entries": [
+    {
+      "name": ".htaccess",
+      "type": "file",
+      "size": 203
+    },
+    {
+      "name": "001",
+      "type": "directory",
+      "size": null
+    },
+    {
+      "name": "TZ-NAPOLNENIE-STRANITS.html",
+      "type": "file",
+      "size": 61066
+    },
+    {
+      "name": "assets",
+      "type": "directory",
+      "size": null
+    },
+    {
+      "name": "benefits-ornament.svg",
+      "type": "file",
+      "size": 982
+    },
+    {
+      "name": "benefits-quality.svg",
+      "type": "file",
+      "size": 2103
+    },
+    {
+      "name": "cloud-agent",
+      "type": "directory",
+      "size": null
+    },
+    {
+      "name": "config",
+      "type": "directory",
+      "size": null
+    },
+    {
+      "name": "footer-atmosphere.svg",
+      "type": "file",
+      "size": 2724
+    },
+    {
+      "name": "footer-pattern.svg",
+      "type": "file",
+      "size": 460
+    },
+    {
+      "name": "footer-wave.svg",
+      "type": "file",
+      "size": 374
+    },
+    {
+      "name": "hero-wave.svg",
+      "type": "file",
+      "size": 438
+    },
+    {
+      "name": "includes",
+      "type": "directory",
+      "size": null
+    },
+    {
+      "name": "index.html",
+      "type": "file",
+      "size": 219916
+    },
+    {
+      "name": "index.php",
+      "type": "file",
+      "size": 405
+    },
+    {
+      "name": "nashi-raboty",
+      "type": "directory",
+      "size": null
+    },
+    {
+      "name": "pages",
+      "type": "directory",
+      "size": null
+    },
+    {
+      "name": "privacy",
+      "type": "directory",
+      "size": null
+    },
+    {
+      "name": "service-exterior.png",
+      "type": "file",
+      "size": 1433082
+    },
+    {
+      "name": "service-foundation.png",
+      "type": "file",
+      "size": 1387590
+    },
+    {
+      "name": "service-interior.png",
+      "type": "file",
+      "size": 1345620
+    },
+    {
+      "name": "service-renovation.png",
+      "type": "file",
+      "size": 1429956
+    },
+    {
+      "name": "service-roof.png",
+      "type": "file",
+      "size": 1289745
+    },
+    {
+      "name": "service-terrace.png",
+      "type": "file",
+      "size": 1479760
+    },
+    {
+      "name": "servis-about-house-sunburst.jpg",
+      "type": "file",
+      "size": 259256
+    },
+    {
+      "name": "servis-about-house.png",
+      "type": "file",
+      "size": 214055
+    },
+    {
+      "name": "servis-cta-house.png",
+      "type": "file",
+      "size": 40095
+    },
+    {
+      "name": "servis-footer-wood-sunburst.jpg",
+      "type": "file",
+      "size": 231527
+    },
+    {
+      "name": "servis-footer-wood.png",
+      "type": "file",
+      "size": 440103
+    },
+    {
+      "name": "servis-foundation.png",
+      "type": "file",
+      "size": 29021
+    },
+    {
+      "name": "servis-hero-house-hq.png",
+      "type": "file",
+      "size": 3415998
+    },
+    {
+      "name": "servis-hero-house.png",
+      "type": "file",
+      "size": 3415998
+    },
+    {
+      "name": "servis-insulation.png",
+      "type": "file",
+      "size": 33259
+    },
+    {
+      "name": "servis-logo-6-transparent.png",
+      "type": "file",
+      "size": 1252936
+    },
+    {
+      "name": "servis-logo-6.png",
+      "type": "file",
+      "size": 1581220
+    },
+    {
+      "name": "servis-logs.png",
+      "type": "file",
+      "size": 32489
+    },
+    {
+      "name": "servis-review-couple.png",
+      "type": "file",
+      "size": 15753
+    },
+    {
+      "name": "servis-roof.png",
+      "type": "file",
+      "size": 32920
+    },
+    {
+      "name": "servis-terrace.png",
+      "type": "file",
+      "size": 33856
+    },
+    {
+      "name": "social-max.svg",
+      "type": "file",
+      "size": 73787
+    },
+    {
+      "name": "social-whatsapp.svg",
+      "type": "file",
+      "size": 1181
+    },
+    {
+      "name": "spasibo",
+      "type": "directory",
+      "size": null
+    },
+    {
+      "name": "submit-application.php",
+      "type": "file",
+      "size": 11626
+    },
+    {
+      "name": "uslugi",
+      "type": "directory",
+      "size": null
+    },
+    {
+      "name": "works-01.webp",
+      "type": "file",
+      "size": 168258
+    },
+    {
+      "name": "works-02.jpg",
+      "type": "file",
+      "size": 289712
+    },
+    {
+      "name": "works-03.jpg",
+      "type": "file",
+      "size": 138662
+    },
+    {
+      "name": "works-04.jpg",
+      "type": "file",
+      "size": 139698
+    },
+    {
+      "name": "works-05.jpg",
+      "type": "file",
+      "size": 272420
+    },
+    {
+      "name": "works-06.jpg",
+      "type": "file",
+      "size": 92149
+    },
+    {
+      "name": "works-07.jpg",
+      "type": "file",
+      "size": 153568
+    },
+    {
+      "name": "works-08.jpg",
+      "type": "file",
+      "size": 95401
+    },
+    {
+      "name": "works-09.jpg",
+      "type": "file",
+      "size": 248124
+    },
+    {
+      "name": "works-10.png",
+      "type": "file",
+      "size": 673695
+    },
+    {
+      "name": "works-11.jpg",
+      "type": "file",
+      "size": 342337
+    },
+    {
+      "name": "works-12.jpg",
+      "type": "file",
+      "size": 193390
+    },
+    {
+      "name": "works-13.jpg",
+      "type": "file",
+      "size": 237408
+    },
+    {
+      "name": "works-14.jpg",
+      "type": "file",
+      "size": 60234
+    },
+    {
+      "name": "works-15.jpg",
+      "type": "file",
+      "size": 313206
+    },
+    {
+      "name": "works-16.jpg",
+      "type": "file",
+      "size": 232481
+    },
+    {
+      "name": "works-17.jpg",
+      "type": "file",
+      "size": 297930
+    },
+    {
+      "name": "works-18.png",
+      "type": "file",
+      "size": 297331
+    },
+    {
+      "name": "works-19.jpg",
+      "type": "file",
+      "size": 1111904
+    },
+    {
+      "name": "works-20.jpg",
+      "type": "file",
+      "size": 1075402
+    },
+    {
+      "name": "works-gallery-sources.json",
+      "type": "file",
+      "size": 14526
+    },
+    {
+      "name": "Варианты логотипов Servis-Remstroi.png",
+      "type": "file",
+      "size": 1422100
+    },
+    {
+      "name": "ДревДом_ уют и надежность деревянного дома.png",
+      "type": "file",
+      "size": 2647621
+    }
+  ],
+  "source_001_entries": [
+    {
+      "name": "WhatsApp Image 2026-12-01 at 17.43.48 (1).jpeg",
+      "type": "file",
+      "size": 282690
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 17.43.48 (2).jpeg",
+      "type": "file",
+      "size": 272793
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 17.43.48 (3).jpeg",
+      "type": "file",
+      "size": 263429
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 17.43.48 (4).jpeg",
+      "type": "file",
+      "size": 289915
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 17.43.48 (5).jpeg",
+      "type": "file",
+      "size": 324324
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 17.43.48 (6).jpeg",
+      "type": "file",
+      "size": 284222
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 17.43.48.jpeg",
+      "type": "file",
+      "size": 288958
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 17.43.49.jpeg",
+      "type": "file",
+      "size": 353349
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 17.46.09 (1).jpeg",
+      "type": "file",
+      "size": 207174
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 17.46.09 (2).jpeg",
+      "type": "file",
+      "size": 154405
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 17.46.09 (3).jpeg",
+      "type": "file",
+      "size": 177418
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 17.46.09.jpeg",
+      "type": "file",
+      "size": 252896
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 17.46.10 (1).jpeg",
+      "type": "file",
+      "size": 186004
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 17.46.10 (2).jpeg",
+      "type": "file",
+      "size": 265324
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 17.46.10 (3).jpeg",
+      "type": "file",
+      "size": 185197
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 17.46.10 (4).jpeg",
+      "type": "file",
+      "size": 189707
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 17.46.10.jpeg",
+      "type": "file",
+      "size": 231564
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 17.49.16 (1).jpeg",
+      "type": "file",
+      "size": 311526
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 17.49.16 (2).jpeg",
+      "type": "file",
+      "size": 339061
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 17.49.16.jpeg",
+      "type": "file",
+      "size": 380389
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 17.49.17 (1).jpeg",
+      "type": "file",
+      "size": 346762
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 17.49.17 (2).jpeg",
+      "type": "file",
+      "size": 302617
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 17.49.17 (3).jpeg",
+      "type": "file",
+      "size": 384556
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 17.49.17 (4).jpeg",
+      "type": "file",
+      "size": 290172
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 17.49.17.jpeg",
+      "type": "file",
+      "size": 227640
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 17.49.18 (1).jpeg",
+      "type": "file",
+      "size": 256981
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 17.49.18.jpeg",
+      "type": "file",
+      "size": 225030
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 17.49.24.jpeg",
+      "type": "file",
+      "size": 82232
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 17.49.25 (1).jpeg",
+      "type": "file",
+      "size": 106549
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 17.49.25 (2).jpeg",
+      "type": "file",
+      "size": 152188
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 17.49.25 (3).jpeg",
+      "type": "file",
+      "size": 120344
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 17.49.25 (4).jpeg",
+      "type": "file",
+      "size": 103401
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 17.49.25 (5).jpeg",
+      "type": "file",
+      "size": 144576
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 17.49.25.jpeg",
+      "type": "file",
+      "size": 93016
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 17.49.26 (1).jpeg",
+      "type": "file",
+      "size": 121032
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 17.49.26 (2).jpeg",
+      "type": "file",
+      "size": 112403
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 17.49.26 (3).jpeg",
+      "type": "file",
+      "size": 192477
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 17.49.26.jpeg",
+      "type": "file",
+      "size": 124580
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 17.51.54 (1).jpeg",
+      "type": "file",
+      "size": 285070
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 17.51.54 (2).jpeg",
+      "type": "file",
+      "size": 290571
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 17.51.54 (3).jpeg",
+      "type": "file",
+      "size": 285317
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 17.51.54.jpeg",
+      "type": "file",
+      "size": 261003
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 17.51.55 (1).jpeg",
+      "type": "file",
+      "size": 67702
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 17.51.55 (2).jpeg",
+      "type": "file",
+      "size": 87962
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 17.51.55 (3).jpeg",
+      "type": "file",
+      "size": 178458
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 17.51.55.jpeg",
+      "type": "file",
+      "size": 261713
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 17.54.13 (1).jpeg",
+      "type": "file",
+      "size": 190677
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 17.54.13.jpeg",
+      "type": "file",
+      "size": 115069
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 17.54.14 (1).jpeg",
+      "type": "file",
+      "size": 169254
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 17.54.14 (2).jpeg",
+      "type": "file",
+      "size": 106125
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 17.54.14 (3).jpeg",
+      "type": "file",
+      "size": 295708
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 17.54.14 (4).jpeg",
+      "type": "file",
+      "size": 173559
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 17.54.14.jpeg",
+      "type": "file",
+      "size": 242875
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 17.55.39 (1).jpeg",
+      "type": "file",
+      "size": 417783
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 17.55.39 (2).jpeg",
+      "type": "file",
+      "size": 208940
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 17.55.39 (3).jpeg",
+      "type": "file",
+      "size": 215653
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 17.55.39 (4).jpeg",
+      "type": "file",
+      "size": 155957
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 17.55.39 (5).jpeg",
+      "type": "file",
+      "size": 240599
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 17.55.39 (6).jpeg",
+      "type": "file",
+      "size": 221324
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 17.55.39.jpeg",
+      "type": "file",
+      "size": 650625
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 17.55.40 (1).jpeg",
+      "type": "file",
+      "size": 227373
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 17.55.40.jpeg",
+      "type": "file",
+      "size": 180490
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 17.59.31 (1).jpeg",
+      "type": "file",
+      "size": 533605
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 17.59.31 (2).jpeg",
+      "type": "file",
+      "size": 377192
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 17.59.31 (3).jpeg",
+      "type": "file",
+      "size": 354020
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 17.59.31.jpeg",
+      "type": "file",
+      "size": 544853
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 17.59.32 (1).jpeg",
+      "type": "file",
+      "size": 267672
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 17.59.32 (2).jpeg",
+      "type": "file",
+      "size": 235633
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 17.59.32 (3).jpeg",
+      "type": "file",
+      "size": 319017
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 17.59.32.jpeg",
+      "type": "file",
+      "size": 520549
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 18.04.20 (1).jpeg",
+      "type": "file",
+      "size": 140687
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 18.04.20 (2).jpeg",
+      "type": "file",
+      "size": 321611
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 18.04.20.jpeg",
+      "type": "file",
+      "size": 260243
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 18.05.05 (1).jpeg",
+      "type": "file",
+      "size": 227270
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 18.05.05.jpeg",
+      "type": "file",
+      "size": 262431
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 18.05.06 (1).jpeg",
+      "type": "file",
+      "size": 353542
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 18.05.06 (2).jpeg",
+      "type": "file",
+      "size": 228561
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 18.05.06.jpeg",
+      "type": "file",
+      "size": 140483
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 18.06.36 (1).jpeg",
+      "type": "file",
+      "size": 539684
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 18.06.36 (2).jpeg",
+      "type": "file",
+      "size": 480591
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 18.06.36.jpeg",
+      "type": "file",
+      "size": 503347
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 18.06.37.jpeg",
+      "type": "file",
+      "size": 496832
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 18.06.38 (1).jpeg",
+      "type": "file",
+      "size": 465065
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 18.06.38.jpeg",
+      "type": "file",
+      "size": 466420
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 18.07.43 (1).jpeg",
+      "type": "file",
+      "size": 497619
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 18.07.43.jpeg",
+      "type": "file",
+      "size": 469019
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 18.09.21 (1).jpeg",
+      "type": "file",
+      "size": 422690
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 18.09.21.jpeg",
+      "type": "file",
+      "size": 437669
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 18.09.22 (1).jpeg",
+      "type": "file",
+      "size": 271269
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 18.09.22 (2).jpeg",
+      "type": "file",
+      "size": 299666
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 18.09.22 (3).jpeg",
+      "type": "file",
+      "size": 313414
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 18.09.22 (4).jpeg",
+      "type": "file",
+      "size": 365869
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 18.09.22.jpeg",
+      "type": "file",
+      "size": 231089
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 18.10.55 (1).jpeg",
+      "type": "file",
+      "size": 344217
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 18.10.55.jpeg",
+      "type": "file",
+      "size": 324549
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 18.10.56.jpeg",
+      "type": "file",
+      "size": 191229
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 18.23.49 (1).jpeg",
+      "type": "file",
+      "size": 239302
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 18.23.49 (2).jpeg",
+      "type": "file",
+      "size": 105555
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 18.23.49 (3).jpeg",
+      "type": "file",
+      "size": 108995
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 18.23.49 (4).jpeg",
+      "type": "file",
+      "size": 276901
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 18.23.49.jpeg",
+      "type": "file",
+      "size": 295873
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 18.23.50.jpeg",
+      "type": "file",
+      "size": 187738
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 18.40.01 (1).jpeg",
+      "type": "file",
+      "size": 147063
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 18.40.01.jpeg",
+      "type": "file",
+      "size": 76654
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 18.40.02 (1).jpeg",
+      "type": "file",
+      "size": 293253
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 18.40.02 (2).jpeg",
+      "type": "file",
+      "size": 405229
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 18.40.02 (3).jpeg",
+      "type": "file",
+      "size": 160798
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 18.40.02 (4).jpeg",
+      "type": "file",
+      "size": 360373
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 18.40.02.jpeg",
+      "type": "file",
+      "size": 479032
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 18.40.03 (1).jpeg",
+      "type": "file",
+      "size": 144172
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 18.40.03 (2).jpeg",
+      "type": "file",
+      "size": 196845
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 18.40.03 (3).jpeg",
+      "type": "file",
+      "size": 204695
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 18.40.03 (4).jpeg",
+      "type": "file",
+      "size": 332186
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 18.40.03 (5).jpeg",
+      "type": "file",
+      "size": 280034
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 18.40.03.jpeg",
+      "type": "file",
+      "size": 278354
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 18.40.04 (1).jpeg",
+      "type": "file",
+      "size": 135690
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 18.40.04.jpeg",
+      "type": "file",
+      "size": 154419
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 18.49.39 (1).jpeg",
+      "type": "file",
+      "size": 417876
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 18.49.39 (2).jpeg",
+      "type": "file",
+      "size": 476239
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 18.49.39 (3).jpeg",
+      "type": "file",
+      "size": 221946
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 18.49.39 (4).jpeg",
+      "type": "file",
+      "size": 169322
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 18.49.39.jpeg",
+      "type": "file",
+      "size": 507175
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 18.49.40 (1).jpeg",
+      "type": "file",
+      "size": 283103
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 18.49.40 (2).jpeg",
+      "type": "file",
+      "size": 189015
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 18.49.40 (3).jpeg",
+      "type": "file",
+      "size": 123266
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 18.49.40 (4).jpeg",
+      "type": "file",
+      "size": 322977
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 18.49.40.jpeg",
+      "type": "file",
+      "size": 233833
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 18.49.41.jpeg",
+      "type": "file",
+      "size": 339315
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 18.52.00 (1).jpeg",
+      "type": "file",
+      "size": 187578
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 18.52.00 (2).jpeg",
+      "type": "file",
+      "size": 269507
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 18.52.00 (3).jpeg",
+      "type": "file",
+      "size": 155989
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 18.52.00 (4).jpeg",
+      "type": "file",
+      "size": 264523
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 18.52.00.jpeg",
+      "type": "file",
+      "size": 268410
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 18.52.01 (1).jpeg",
+      "type": "file",
+      "size": 290253
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 18.52.01 (2).jpeg",
+      "type": "file",
+      "size": 241519
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 18.52.01 (3).jpeg",
+      "type": "file",
+      "size": 308011
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 18.52.01 (4).jpeg",
+      "type": "file",
+      "size": 242887
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 18.52.01.jpeg",
+      "type": "file",
+      "size": 199737
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 18.52.02 (1).jpeg",
+      "type": "file",
+      "size": 219206
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 18.52.02 (2).jpeg",
+      "type": "file",
+      "size": 188890
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 18.52.02.jpeg",
+      "type": "file",
+      "size": 163058
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 18.53.42.jpeg",
+      "type": "file",
+      "size": 60053
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 18.53.43.jpeg",
+      "type": "file",
+      "size": 93230
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 19.00.51 (1).jpeg",
+      "type": "file",
+      "size": 400519
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 19.00.51.jpeg",
+      "type": "file",
+      "size": 241239
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 19.00.52 (1).jpeg",
+      "type": "file",
+      "size": 436607
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 19.00.52 (2).jpeg",
+      "type": "file",
+      "size": 496645
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 19.00.52 (3).jpeg",
+      "type": "file",
+      "size": 273802
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 19.00.52 (4).jpeg",
+      "type": "file",
+      "size": 181938
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 19.00.52.jpeg",
+      "type": "file",
+      "size": 390675
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 19.00.53 (1).jpeg",
+      "type": "file",
+      "size": 409359
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 19.00.53.jpeg",
+      "type": "file",
+      "size": 416221
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 19.06.01 (1).jpeg",
+      "type": "file",
+      "size": 418070
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 19.06.01.jpeg",
+      "type": "file",
+      "size": 383322
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 19.06.04.jpeg",
+      "type": "file",
+      "size": 384694
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 19.06.05 (1).jpeg",
+      "type": "file",
+      "size": 495596
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 19.06.05 (2).jpeg",
+      "type": "file",
+      "size": 477025
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 19.06.05.jpeg",
+      "type": "file",
+      "size": 381783
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 19.06.06.jpeg",
+      "type": "file",
+      "size": 589592
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 19.08.39.jpeg",
+      "type": "file",
+      "size": 472515
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 19.08.40 (1).jpeg",
+      "type": "file",
+      "size": 529324
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 19.08.40.jpeg",
+      "type": "file",
+      "size": 630102
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 19.08.41 (1).jpeg",
+      "type": "file",
+      "size": 476641
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 19.08.41 (2).jpeg",
+      "type": "file",
+      "size": 438539
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 19.08.41.jpeg",
+      "type": "file",
+      "size": 562361
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 19.12.42 (1).jpeg",
+      "type": "file",
+      "size": 212778
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 19.12.42 (2).jpeg",
+      "type": "file",
+      "size": 222673
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 19.12.42 (3).jpeg",
+      "type": "file",
+      "size": 214658
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 19.12.42.jpeg",
+      "type": "file",
+      "size": 211808
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 19.34.53 (1).jpeg",
+      "type": "file",
+      "size": 303525
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 19.34.53.jpeg",
+      "type": "file",
+      "size": 126554
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 19.34.54 (1).jpeg",
+      "type": "file",
+      "size": 137994
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 19.34.54.jpeg",
+      "type": "file",
+      "size": 331722
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 19.47.17.jpeg",
+      "type": "file",
+      "size": 227822
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 19.47.18 (1).jpeg",
+      "type": "file",
+      "size": 256426
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 19.47.18 (2).jpeg",
+      "type": "file",
+      "size": 171630
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 19.47.18 (3).jpeg",
+      "type": "file",
+      "size": 189245
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 19.47.18 (4).jpeg",
+      "type": "file",
+      "size": 204691
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 19.47.18.jpeg",
+      "type": "file",
+      "size": 172277
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 19.59.57 (1).jpeg",
+      "type": "file",
+      "size": 187144
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 19.59.57 (2).jpeg",
+      "type": "file",
+      "size": 292140
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 19.59.57 (3).jpeg",
+      "type": "file",
+      "size": 264033
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 19.59.57.jpeg",
+      "type": "file",
+      "size": 344221
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 19.59.58 (1).jpeg",
+      "type": "file",
+      "size": 263635
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 19.59.58 (2).jpeg",
+      "type": "file",
+      "size": 373693
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 19.59.58 (3).jpeg",
+      "type": "file",
+      "size": 287052
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 19.59.58 (4).jpeg",
+      "type": "file",
+      "size": 262788
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 19.59.58.jpeg",
+      "type": "file",
+      "size": 252339
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 20.08.57 (1).jpeg",
+      "type": "file",
+      "size": 261561
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 20.08.57.jpeg",
+      "type": "file",
+      "size": 341395
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 20.08.58 (1).jpeg",
+      "type": "file",
+      "size": 372832
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 20.08.58.jpeg",
+      "type": "file",
+      "size": 300500
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 20.42.40.jpeg",
+      "type": "file",
+      "size": 335192
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 20.49.05.jpeg",
+      "type": "file",
+      "size": 289892
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 20.49.06 (1).jpeg",
+      "type": "file",
+      "size": 188644
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 20.49.06.jpeg",
+      "type": "file",
+      "size": 134968
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 20.49.07 (1).jpeg",
+      "type": "file",
+      "size": 362178
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 20.49.07.jpeg",
+      "type": "file",
+      "size": 389185
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 20.49.08 (1).jpeg",
+      "type": "file",
+      "size": 284176
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 20.49.08 (2).jpeg",
+      "type": "file",
+      "size": 243386
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 20.49.08.jpeg",
+      "type": "file",
+      "size": 262250
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 20.51.55 (1).jpeg",
+      "type": "file",
+      "size": 252712
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 20.51.55 (2).jpeg",
+      "type": "file",
+      "size": 259005
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 20.51.55 (3).jpeg",
+      "type": "file",
+      "size": 223948
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 20.51.55 (4).jpeg",
+      "type": "file",
+      "size": 225409
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 20.51.55.jpeg",
+      "type": "file",
+      "size": 277069
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 20.51.56 (1).jpeg",
+      "type": "file",
+      "size": 235269
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 20.51.56.jpeg",
+      "type": "file",
+      "size": 242926
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 20.51.57 (1).jpeg",
+      "type": "file",
+      "size": 189811
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 20.51.57 (2).jpeg",
+      "type": "file",
+      "size": 212204
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 20.51.57 (3).jpeg",
+      "type": "file",
+      "size": 140571
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 20.51.57 (4).jpeg",
+      "type": "file",
+      "size": 166309
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 20.51.57.jpeg",
+      "type": "file",
+      "size": 228264
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 20.51.58 (1).jpeg",
+      "type": "file",
+      "size": 141420
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 20.51.58.jpeg",
+      "type": "file",
+      "size": 173167
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 21.28.21 (1).jpeg",
+      "type": "file",
+      "size": 195321
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 21.28.21.jpeg",
+      "type": "file",
+      "size": 202668
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 21.28.22.jpeg",
+      "type": "file",
+      "size": 202721
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 21.28.23 (1).jpeg",
+      "type": "file",
+      "size": 161569
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 21.28.23 (2).jpeg",
+      "type": "file",
+      "size": 211456
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 21.28.23.jpeg",
+      "type": "file",
+      "size": 186181
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 21.28.24 (1).jpeg",
+      "type": "file",
+      "size": 192380
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 21.28.24.jpeg",
+      "type": "file",
+      "size": 88795
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 21.28.25 (1).jpeg",
+      "type": "file",
+      "size": 166894
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 21.28.25.jpeg",
+      "type": "file",
+      "size": 183722
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 21.28.26.jpeg",
+      "type": "file",
+      "size": 188973
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 21.31.47.jpeg",
+      "type": "file",
+      "size": 229645
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 21.31.48.jpeg",
+      "type": "file",
+      "size": 161934
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 21.31.50 (1).jpeg",
+      "type": "file",
+      "size": 212362
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 21.31.50 (2).jpeg",
+      "type": "file",
+      "size": 220921
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 21.31.50.jpeg",
+      "type": "file",
+      "size": 189460
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 21.31.51 (1).jpeg",
+      "type": "file",
+      "size": 262893
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 21.31.51.jpeg",
+      "type": "file",
+      "size": 311270
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 21.31.52 (1).jpeg",
+      "type": "file",
+      "size": 199239
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 21.31.52.jpeg",
+      "type": "file",
+      "size": 222697
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 22.10.50.jpeg",
+      "type": "file",
+      "size": 280054
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 22.10.51 (1).jpeg",
+      "type": "file",
+      "size": 141990
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 22.10.51.jpeg",
+      "type": "file",
+      "size": 214946
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 22.10.52 (1).jpeg",
+      "type": "file",
+      "size": 193905
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 22.10.52 (2).jpeg",
+      "type": "file",
+      "size": 228892
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 22.10.52.jpeg",
+      "type": "file",
+      "size": 227353
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 22.10.53 (1).jpeg",
+      "type": "file",
+      "size": 78961
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 22.10.53 (2).jpeg",
+      "type": "file",
+      "size": 158683
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 22.10.53.jpeg",
+      "type": "file",
+      "size": 239377
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 22.10.54.jpeg",
+      "type": "file",
+      "size": 192681
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 22.13.16 (1).jpeg",
+      "type": "file",
+      "size": 181708
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 22.13.16.jpeg",
+      "type": "file",
+      "size": 173857
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 22.16.09.jpeg",
+      "type": "file",
+      "size": 356195
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 22.16.10 (1).jpeg",
+      "type": "file",
+      "size": 242916
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 22.16.10 (2).jpeg",
+      "type": "file",
+      "size": 207759
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 22.16.10 (3).jpeg",
+      "type": "file",
+      "size": 239449
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 22.16.10 (4).jpeg",
+      "type": "file",
+      "size": 257409
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 22.16.10.jpeg",
+      "type": "file",
+      "size": 198769
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 22.16.11 (1).jpeg",
+      "type": "file",
+      "size": 371710
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 22.16.11 (2).jpeg",
+      "type": "file",
+      "size": 354729
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 22.16.11 (3).jpeg",
+      "type": "file",
+      "size": 380888
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 22.16.11 (4).jpeg",
+      "type": "file",
+      "size": 340789
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 22.16.11.jpeg",
+      "type": "file",
+      "size": 232123
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 22.16.12.jpeg",
+      "type": "file",
+      "size": 292874
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 22.19.46 (1).jpeg",
+      "type": "file",
+      "size": 335965
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 22.19.46 (2).jpeg",
+      "type": "file",
+      "size": 414745
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 22.19.46.jpeg",
+      "type": "file",
+      "size": 321798
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 22.19.47 (1).jpeg",
+      "type": "file",
+      "size": 399548
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 22.19.47 (2).jpeg",
+      "type": "file",
+      "size": 382139
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 22.19.47.jpeg",
+      "type": "file",
+      "size": 538953
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 22.22.20 (1).jpeg",
+      "type": "file",
+      "size": 112775
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 22.22.20.jpeg",
+      "type": "file",
+      "size": 138201
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 22.22.21 (1).jpeg",
+      "type": "file",
+      "size": 141994
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 22.22.21 (2).jpeg",
+      "type": "file",
+      "size": 120463
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 22.22.21.jpeg",
+      "type": "file",
+      "size": 152685
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 22.22.22 (1).jpeg",
+      "type": "file",
+      "size": 126557
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 22.22.22.jpeg",
+      "type": "file",
+      "size": 101803
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 22.25.15 (1).jpeg",
+      "type": "file",
+      "size": 197705
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 22.25.15.jpeg",
+      "type": "file",
+      "size": 219109
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 22.28.02 (1).jpeg",
+      "type": "file",
+      "size": 128390
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 22.28.02 (2).jpeg",
+      "type": "file",
+      "size": 144876
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 22.28.02.jpeg",
+      "type": "file",
+      "size": 111985
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 22.28.05.jpeg",
+      "type": "file",
+      "size": 205709
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 22.28.06 (1).jpeg",
+      "type": "file",
+      "size": 140096
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 22.28.06.jpeg",
+      "type": "file",
+      "size": 123908
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 22.28.07 (1).jpeg",
+      "type": "file",
+      "size": 104581
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 22.28.07 (2).jpeg",
+      "type": "file",
+      "size": 100851
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 22.28.07 (3).jpeg",
+      "type": "file",
+      "size": 241244
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 22.28.07.jpeg",
+      "type": "file",
+      "size": 92751
+    },
+    {
+      "name": "WhatsApp Image 2026-12-01 at 22.28.08.jpeg",
+      "type": "file",
+      "size": 116297
+    },
+    {
+      "name": "WhatsApp Video 2026-12-01 at 17.43.53.mp4",
+      "type": "file",
+      "size": 8449834
+    },
+    {
+      "name": "WhatsApp Video 2026-12-01 at 17.46.16.mp4",
+      "type": "file",
+      "size": 11291226
+    },
+    {
+      "name": "WhatsApp Video 2026-12-01 at 17.49.29.mp4",
+      "type": "file",
+      "size": 7597751
+    },
+    {
+      "name": "WhatsApp Video 2026-12-01 at 18.05.12.mp4",
+      "type": "file",
+      "size": 10045403
+    },
+    {
+      "name": "WhatsApp Video 2026-12-01 at 18.07.49.mp4",
+      "type": "file",
+      "size": 10780142
+    },
+    {
+      "name": "WhatsApp Video 2026-12-01 at 18.11.00.mp4",
+      "type": "file",
+      "size": 8865106
+    },
+    {
+      "name": "WhatsApp Video 2026-12-01 at 18.13.08.mp4",
+      "type": "file",
+      "size": 9150910
+    },
+    {
+      "name": "WhatsApp Video 2026-12-01 at 18.13.13.mp4",
+      "type": "file",
+      "size": 9268975
+    },
+    {
+      "name": "WhatsApp Video 2026-12-01 at 18.13.19.mp4",
+      "type": "file",
+      "size": 11731901
+    },
+    {
+      "name": "WhatsApp Video 2026-12-01 at 19.09.15.mp4",
+      "type": "file",
+      "size": 25760241
+    },
+    {
+      "name": "WhatsApp Video 2026-12-01 at 19.34.52.mp4",
+      "type": "file",
+      "size": 3343144
+    },
+    {
+      "name": "WhatsApp Video 2026-12-01 at 20.00.02.mp4",
+      "type": "file",
+      "size": 6705455
+    },
+    {
+      "name": "WhatsApp Video 2026-12-01 at 20.00.28.mp4",
+      "type": "file",
+      "size": 25367095
+    },
+    {
+      "name": "WhatsApp Video 2026-12-01 at 20.49.04.mp4",
+      "type": "file",
+      "size": 6357879
+    },
+    {
+      "name": "desktop.ini",
+      "type": "file",
+      "size": 98
+    }
+  ],
+  "source_video_count": 14,
+  "source_videos": [
+    {
+      "path": "001/WhatsApp Video 2026-12-01 at 17.43.53.mp4",
+      "size": 8449834,
+      "modified": 1796155877
+    },
+    {
+      "path": "001/WhatsApp Video 2026-12-01 at 17.46.16.mp4",
+      "size": 11291226,
+      "modified": 1796155878
+    },
+    {
+      "path": "001/WhatsApp Video 2026-12-01 at 17.49.29.mp4",
+      "size": 7597751,
+      "modified": 1796155880
+    },
+    {
+      "path": "001/WhatsApp Video 2026-12-01 at 18.05.12.mp4",
+      "size": 10045403,
+      "modified": 1796155881
+    },
+    {
+      "path": "001/WhatsApp Video 2026-12-01 at 18.07.49.mp4",
+      "size": 10780142,
+      "modified": 1796155883
+    },
+    {
+      "path": "001/WhatsApp Video 2026-12-01 at 18.11.00.mp4",
+      "size": 8865106,
+      "modified": 1796155885
+    },
+    {
+      "path": "001/WhatsApp Video 2026-12-01 at 18.13.08.mp4",
+      "size": 9150910,
+      "modified": 1796155886
+    },
+    {
+      "path": "001/WhatsApp Video 2026-12-01 at 18.13.13.mp4",
+      "size": 9268975,
+      "modified": 1796155888
+    },
+    {
+      "path": "001/WhatsApp Video 2026-12-01 at 18.13.19.mp4",
+      "size": 11731901,
+      "modified": 1796155890
+    },
+    {
+      "path": "001/WhatsApp Video 2026-12-01 at 19.09.15.mp4",
+      "size": 25760241,
+      "modified": 1796155893
+    },
+    {
+      "path": "001/WhatsApp Video 2026-12-01 at 19.34.52.mp4",
+      "size": 3343144,
+      "modified": 1796155894
+    },
+    {
+      "path": "001/WhatsApp Video 2026-12-01 at 20.00.02.mp4",
+      "size": 6705455,
+      "modified": 1796155895
+    },
+    {
+      "path": "001/WhatsApp Video 2026-12-01 at 20.00.28.mp4",
+      "size": 25367095,
+      "modified": 1796155898
+    },
+    {
+      "path": "001/WhatsApp Video 2026-12-01 at 20.49.04.mp4",
+      "size": 6357879,
+      "modified": 1796155900
+    }
+  ],
+  "php_file_count_depth4": 72,
+  "relevant_php_paths": [
+    "includes/after-footer.php",
+    "includes/footer.php",
+    "includes/header.php",
+    "includes/page-hero.php",
+    "index.php",
+    "nashi-raboty/index.php",
+    "pages/home.php",
+    "privacy/index.php",
+    "spasibo/index.php",
+    "uslugi/fundamentnye-raboty/gidroizolyatsiya-fundamenta/index.php",
+    "uslugi/fundamentnye-raboty/index.php",
+    "uslugi/fundamentnye-raboty/lentochnye-fundamenty/index.php",
+    "uslugi/fundamentnye-raboty/monolitnye-osnovaniya/index.php",
+    "uslugi/fundamentnye-raboty/otmostka-vokrug-doma/index.php",
+    "uslugi/fundamentnye-raboty/remont-staryh-fundamentov/index.php",
+    "uslugi/fundamentnye-raboty/usilenie-i-ukreplenie/index.php",
+    "uslugi/fundamentnye-raboty/uteplenie-tsokolya/index.php",
+    "uslugi/fundamentnye-raboty/zalivka-fundamentov/index.php",
+    "uslugi/index.php",
+    "uslugi/krovelnye-raboty/index.php",
+    "uslugi/krovelnye-raboty/metallocherepitsa-i-profnastil/index.php",
+    "uslugi/krovelnye-raboty/montazh-krovli-s-nulya/index.php",
+    "uslugi/krovelnye-raboty/montazh-myagkoy-krovli/index.php",
+    "uslugi/krovelnye-raboty/polnaya-zamena-krovli/index.php",
+    "uslugi/krovelnye-raboty/remont-protechek/index.php",
+    "uslugi/krovelnye-raboty/remont-stropilnoy-sistemy/index.php",
+    "uslugi/krovelnye-raboty/uteplenie-i-gidroizolyatsiya-kryshi/index.php",
+    "uslugi/krovelnye-raboty/vodostoki-i-krovelnye-elementy/index.php",
+    "uslugi/naruzhnaya-otdelka/index.php",
+    "uslugi/naruzhnaya-otdelka/kompleksnaya-otdelka-fasada/index.php",
+    "uslugi/naruzhnaya-otdelka/obnovlenie-vneshnego-vida-doma/index.php",
+    "uslugi/naruzhnaya-otdelka/obshivka-saydingom/index.php",
+    "uslugi/naruzhnaya-otdelka/otdelka-blok-hausom-i-derevom/index.php",
+    "uslugi/naruzhnaya-otdelka/otdelka-tsokolya/index.php",
+    "uslugi/naruzhnaya-otdelka/pokraska-i-zaschita-dereva/index.php",
+    "uslugi/naruzhnaya-otdelka/remont-i-vosstanovlenie-fasada/index.php",
+    "uslugi/naruzhnaya-otdelka/uteplenie-fasada/index.php",
+    "uslugi/pristroiki-i-dop-raboty/betonnye-raboty/index.php",
+    "uslugi/pristroiki-i-dop-raboty/index.php",
+    "uslugi/pristroiki-i-dop-raboty/naruzhnye-lestnitsy/index.php",
+    "uslugi/pristroiki-i-dop-raboty/navesy/index.php",
+    "uslugi/pristroiki-i-dop-raboty/podgotovka-osnovaniya/index.php",
+    "uslugi/pristroiki-i-dop-raboty/remont-kryltsa-i-vhodnoy-gruppy/index.php",
+    "uslugi/pristroiki-i-dop-raboty/stroitelstvo-pristroek/index.php",
+    "uslugi/pristroiki-i-dop-raboty/terrasy-i-verandy/index.php",
+    "uslugi/remont-i-rekonstrukciya/index.php",
+    "uslugi/remont-i-rekonstrukciya/kapitalnyy-remont/index.php",
+    "uslugi/remont-i-rekonstrukciya/kompleksnyy-remont-domov/index.php",
+    "uslugi/remont-i-rekonstrukciya/rekonstruktsiya-zdaniy/index.php",
+    "uslugi/remont-i-rekonstrukciya/remont-derevyannyh-domov/index.php",
+    "uslugi/remont-i-rekonstrukciya/remont-otdelnyh-pomescheniy/index.php",
+    "uslugi/remont-i-rekonstrukciya/remont-pristroek/index.php",
+    "uslugi/remont-i-rekonstrukciya/vosstanovlenie-konstruktsiy/index.php",
+    "uslugi/remont-i-rekonstrukciya/zamena-povrezhdyonnyh-elementov/index.php",
+    "uslugi/vnutrennyaya-otdelka/chernovaya-i-chistovaya-otdelka/index.php",
+    "uslugi/vnutrennyaya-otdelka/index.php",
+    "uslugi/vnutrennyaya-otdelka/montazh-gipsokartona/index.php",
+    "uslugi/vnutrennyaya-otdelka/otdelka-panelyami-i-derevom/index.php",
+    "uslugi/vnutrennyaya-otdelka/otdelka-potolkov/index.php",
+    "uslugi/vnutrennyaya-otdelka/pokraska-sten-i-potolkov/index.php",
+    "uslugi/vnutrennyaya-otdelka/shtukaturka-i-shpaklyovka/index.php",
+    "uslugi/vnutrennyaya-otdelka/ukladka-laminata-i-napolnyh-pokrytiy/index.php",
+    "uslugi/vnutrennyaya-otdelka/ukladka-plitki/index.php"
+  ],
+  "tree_error": null
+}
