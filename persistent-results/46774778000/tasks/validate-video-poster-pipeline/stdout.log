@@ -1,0 +1,9 @@
+{
+  "source_bytes": 8449834,
+  "ffmpeg": "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\Lib\\site-packages\\imageio_ffmpeg\\binaries\\ffmpeg-win-x86_64-v9.0.2.exe",
+  "poster_width": 540,
+  "poster_height": 960,
+  "poster_bytes": 82700,
+  "poster_path": "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\validate-video-poster-pipeline\\artifacts\\sample-video-poster.webp",
+  "status": "ok"
+}

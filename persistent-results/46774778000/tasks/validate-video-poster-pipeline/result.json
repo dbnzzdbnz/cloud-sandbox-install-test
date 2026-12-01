@@ -1,0 +1,24 @@
+{
+  "id": "validate-video-poster-pipeline",
+  "name": "Extract a real frame from source MP4 and encode WebP",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 260,
+  "duration_seconds": 20.309,
+  "started_at_utc": "2026-12-01T23:59:16.456561+00:00",
+  "finished_at_utc": "2026-12-01T23:59:36.764847+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\validate-video-poster-pipeline\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/validate-video-poster-pipeline/workspace",
+  "stdout": "tasks/validate-video-poster-pipeline/stdout.log",
+  "stderr": "tasks/validate-video-poster-pipeline/stderr.log",
+  "artifacts": [
+    "tasks/validate-video-poster-pipeline/artifacts/sample-video-poster.webp"
+  ],
+  "error": null
+}

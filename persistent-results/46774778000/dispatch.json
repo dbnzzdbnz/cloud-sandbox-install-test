@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "86a45e827412d3074a817ece2f3da3efe56c5077",
+  "run_id": "46774778000",
+  "manifests": [
+    {
+      "path": "inbox/validate_video_poster_pipeline_20261202.json",
+      "name": "Validate real MP4 frame extraction and WebP poster generation",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 300,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 0,
+  "finished": true
+}
