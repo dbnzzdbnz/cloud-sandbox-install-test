@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "3b77e44f0d79c2edc94acdd588fb583147aeeef4",
+  "run_id": "46770607011",
+  "manifests": [
+    {
+      "path": "inbox/publish-portfolio-navigation-20261202-0615.json",
+      "name": "Add the Our Works route to shared navigation with accurate menu selectors",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 900,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}
