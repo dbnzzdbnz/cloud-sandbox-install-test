@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "name": "Inspect review styles, header navigation and video tooling",
+  "workers": 1,
+  "timeout_seconds": 180,
+  "tasks": [
+    {
+      "id": "inspect-review-styles-and-video-tools",
+      "name": "Inspect exact menu and page styles plus ffmpeg availability",
+      "timeout_seconds": 150,
+      "code": "import os, sys, re, json, shutil\nsys.path.insert(0, os.environ[\"CLOUD_SANDBOX_HELPERS\"])\nfrom site_handler import SiteFilesApiClient\nc=SiteFilesApiClient.from_environment()\ntargets=[\"includes/header.php\",\"includes/head.php\",\"pages/home.php\",\"index.php\",\"nashi-raboty/index.php\",\"assets/css/our-works.css\",\"assets/js/our-works.js\"]\nout={}\nfor p in targets:\n    try:\n        raw=c.read_bytes(p); txt=raw.decode(\"utf-8-sig\",errors=\"replace\"); ls=txt.splitlines()\n        if p==\"includes/header.php\":\n            out[p]={\"lines\":\"\\n\".join(f\"{i+1}: {ls[i]}\" for i in range(0,min(190,len(ls))))}\n        elif p==\"pages/home.php\":\n            keywords=(\"reviews-panel\",\"review-card\",\"reviews-modal\",\"review-carousel\",\"reviews-cta\",\"<style\",\"</style>\",\"stylesheet\")\n            matches=[i for i,l in enumerate(ls) if any(k in l.lower() for k in keywords)]\n            excerpts=[]\n            for i in matches:\n                a=max(0,i-5); b=min(len(ls),i+14)\n                excerpts.append({\"line\":i+1,\"text\":\"\\n\".join(f\"{j+1}: {ls[j]}\" for j in range(a,b))})\n            out[p]={\"bytes\":len(raw),\"line_count\":len(ls),\"style_or_review_matches\":excerpts[:40]}\n        elif p==\"includes/head.php\":\n            out[p]={\"bytes\":len(raw),\"lines\":\"\\n\".join(f\"{i+1}: {ls[i]}\" for i in range(min(140,len(ls))))}\n        else:\n            out[p]={\"bytes\":len(raw),\"text\":txt[:5000]}\n    except Exception as e: out[p]={\"error\":type(e).__name__+\": \"+str(e)}\nout[\"tools\"]={\"ffmpeg\":shutil.which(\"ffmpeg\"),\"ffprobe\":shutil.which(\"ffprobe\")}\nprint(json.dumps(out,ensure_ascii=False,indent=2))\n"
+    }
+  ]
+}
