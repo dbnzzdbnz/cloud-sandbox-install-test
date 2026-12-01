@@ -1,0 +1,40 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-01T23:57:53.471109+00:00",
+  "finished_at_utc": "2026-12-01T23:57:56.061258+00:00",
+  "total_duration_seconds": 2.592,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "inspect-site-nav-exact-ranges",
+      "name": "Read exact shared nav runtime and current testimonial page code",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 150,
+      "duration_seconds": 2.582,
+      "started_at_utc": "2026-12-01T23:57:53.479195+00:00",
+      "finished_at_utc": "2026-12-01T23:57:56.061258+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\inspect-site-nav-exact-ranges\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/inspect-site-nav-exact-ranges/workspace",
+      "stdout": "tasks/inspect-site-nav-exact-ranges/stdout.log",
+      "stderr": "tasks/inspect-site-nav-exact-ranges/stderr.log",
+      "artifacts": [],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

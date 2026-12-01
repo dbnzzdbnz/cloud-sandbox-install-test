@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "6d504d4a685552df4d18dc6bb9919223dc06c12c",
+  "run_id": "46774480664",
+  "manifests": [
+    {
+      "path": "inbox/inspect_nav_exact_ranges_20261202.json",
+      "name": "Read exact navigation runtime and reviews markup and CSS ranges",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 180,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 0,
+  "finished": true
+}
