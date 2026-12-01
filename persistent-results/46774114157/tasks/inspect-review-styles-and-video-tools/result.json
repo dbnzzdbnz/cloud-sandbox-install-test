@@ -1,0 +1,22 @@
+{
+  "id": "inspect-review-styles-and-video-tools",
+  "name": "Inspect exact menu and page styles plus ffmpeg availability",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 150,
+  "duration_seconds": 4.93,
+  "started_at_utc": "2026-12-01T23:54:47.598881+00:00",
+  "finished_at_utc": "2026-12-01T23:54:52.529342+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\inspect-review-styles-and-video-tools\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/inspect-review-styles-and-video-tools/workspace",
+  "stdout": "tasks/inspect-review-styles-and-video-tools/stdout.log",
+  "stderr": "tasks/inspect-review-styles-and-video-tools/stderr.log",
+  "artifacts": [],
+  "error": null
+}
