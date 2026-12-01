@@ -1,0 +1,23 @@
+OUR_WORKS_GALLERY_DEPLOYMENT=FAILED
+{
+  "status": "failed",
+  "site": "https://servis-remstroi.ru",
+  "operation": "create paginated portfolio gallery and convert photographs to WebP",
+  "source_directory": "/001/",
+  "destination_directory": "/assets/images/portfolio/our-works/",
+  "page_url": "https://servis-remstroi.ru/nashi-raboty/",
+  "page_size": 30,
+  "credentials_emitted": false,
+  "site_files_modified": false,
+  "database_modified": false,
+  "videos_touched": false,
+  "original_photos_modified": false,
+  "phases": {
+    "handler": {
+      "status": "success",
+      "api_reachable": true,
+      "handler_version": "2.5.0"
+    }
+  },
+  "error": "Файловая операция отклонена. Проверьте путь, права доступа и защиту секретных файлов."
+}
