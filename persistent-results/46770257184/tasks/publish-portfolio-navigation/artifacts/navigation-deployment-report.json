@@ -1,0 +1,11 @@
+{
+  "status": "failed",
+  "site": "https://servis-remstroi.ru",
+  "database_modified": false,
+  "videos_touched": false,
+  "original_photos_modified": false,
+  "site_files_modified": false,
+  "updated_files": [],
+  "rollback_performed": true,
+  "error": "must be str, not bytes"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "publish-portfolio-navigation",
+  "name": "Safely update shared navigation and verify all portfolio menu links",
+  "attempt": 1,
+  "status": "failed",
+  "exit_code": 1,
+  "timed_out": false,
+  "timeout_seconds": 900,
+  "duration_seconds": 14.252,
+  "started_at_utc": "2026-12-01T23:29:50.692942+00:00",
+  "finished_at_utc": "2026-12-01T23:30:04.945592+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\publish-portfolio-navigation\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/publish-portfolio-navigation/workspace",
+  "stdout": "tasks/publish-portfolio-navigation/stdout.log",
+  "stderr": "tasks/publish-portfolio-navigation/stderr.log",
+  "artifacts": [
+    "tasks/publish-portfolio-navigation/artifacts/navigation-deployment-report.json",
+    "tasks/publish-portfolio-navigation/artifacts/pre-change-backup/includes-footer.php",
+    "tasks/publish-portfolio-navigation/artifacts/pre-change-backup/includes-header.php"
+  ],
+  "error": "Task process exited with code 1."
+}

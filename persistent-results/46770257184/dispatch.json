@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "d8e2857cfd4218d36ea7b51bc27999e565e00597",
+  "run_id": "46770257184",
+  "manifests": [
+    {
+      "path": "inbox/publish-portfolio-navigation-20261202-0545.json",
+      "name": "Add the Our Works route to desktop, mobile, services dropdown and footer navigation",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 900,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}
