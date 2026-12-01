@@ -1,0 +1,82 @@
+{
+  "status": "published",
+  "execution_status": "failed",
+  "execute_step_outcome": "failure",
+  "repository": "dbnzzdbnz/cloud-sandbox-install-test",
+  "run_id": "46767186742",
+  "run_attempt": 1,
+  "source_commit": "1119f5e3f867e858ecec03f41fbe941d5ab7f0bb",
+  "results_branch": "sandbox-results/run-46767186742-attempt-1",
+  "published_at_utc": "2026-12-01T23:23:37.346711+00:00",
+  "persisted_file_count": 11,
+  "persisted_bytes": 189497,
+  "artifact_only_file_count": 1,
+  "artifact_only_files": [
+    {
+      "path": "tasks/deploy-our-works-gallery/workspace/our-works-webp-assets.zip",
+      "size_bytes": 80854912,
+      "sha256": "2072256441e1da30cc6dcdbce82c14ac951d31dd6ac6f487b0bb565bb5e11810",
+      "reason": "single_file_exceeds_45_mib"
+    }
+  ],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 538,
+      "sha256": "25aff7424e242ecd4efe4bcae01fb40852af3b58916641b99694855fb14438b1"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 1733,
+      "sha256": "39358532bf902ec30a9a7eaf08b85c5121f6d786acb5c2176a0fbe73872bf9e9"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 1050,
+      "sha256": "30934c9c39b6310c5de544ac316e4f3c8dd2fb3d69b02acc0c3248be660a4cdc"
+    },
+    {
+      "path": "tasks/deploy-our-works-gallery/artifacts/conversion-manifest.json",
+      "size_bytes": 120681,
+      "sha256": "665eb7f8365a90b768b813d19896bb04b9c302301834ddbb1fda2796026c2e2a"
+    },
+    {
+      "path": "tasks/deploy-our-works-gallery/artifacts/deployment-report.json",
+      "size_bytes": 4460,
+      "sha256": "5d33307961cc3f1a08ec9ba4574637d4b262cab536bfe3c8112c9d615273d604"
+    },
+    {
+      "path": "tasks/deploy-our-works-gallery/artifacts/pre-change-backup/includes-footer.php",
+      "size_bytes": 3994,
+      "sha256": "51769f71bd155af5666b2c9d2bea22fcdeed4c83516e67453c31d2584d8addca"
+    },
+    {
+      "path": "tasks/deploy-our-works-gallery/artifacts/pre-change-backup/includes-header.php",
+      "size_bytes": 5214,
+      "sha256": "a8b14e9eca191ae4bdbbdddb042b4a86769201f4a57634438759557cbfefc87c"
+    },
+    {
+      "path": "tasks/deploy-our-works-gallery/result.json",
+      "size_bytes": 1217,
+      "sha256": "aa2b88dab9aacda41c73ce4e4baab1177a1e426cc4b2e130a88db7cb65fcc774"
+    },
+    {
+      "path": "tasks/deploy-our-works-gallery/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/deploy-our-works-gallery/stdout.log",
+      "size_bytes": 4499,
+      "sha256": "c36d669e2d94cc51c1a6de7653e3744b343c8ba0e787e3125f39e7030458fd45"
+    },
+    {
+      "path": "tasks/deploy-our-works-gallery/workspace/_cloud_task.py",
+      "size_bytes": 46111,
+      "sha256": "3fa5945c73a4f1dcf376b13ef226b43016fb8162d6476d4fc5b3e0c6850c5f26"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-46767186742"
+}

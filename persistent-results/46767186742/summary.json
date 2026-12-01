@@ -1,0 +1,45 @@
+{
+  "status": "failed",
+  "started_at_utc": "2026-12-01T23:10:53.359986+00:00",
+  "finished_at_utc": "2026-12-01T23:23:32.353665+00:00",
+  "total_duration_seconds": 758.996,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 0,
+    "failed": 1,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "deploy-our-works-gallery",
+      "name": "Convert photographs, publish paginated gallery, test lightbox and update navigation",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": 1,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 758.984,
+      "started_at_utc": "2026-12-01T23:10:53.368358+00:00",
+      "finished_at_utc": "2026-12-01T23:23:32.351643+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\deploy-our-works-gallery\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/deploy-our-works-gallery/workspace",
+      "stdout": "tasks/deploy-our-works-gallery/stdout.log",
+      "stderr": "tasks/deploy-our-works-gallery/stderr.log",
+      "artifacts": [
+        "tasks/deploy-our-works-gallery/artifacts/conversion-manifest.json",
+        "tasks/deploy-our-works-gallery/artifacts/deployment-report.json",
+        "tasks/deploy-our-works-gallery/artifacts/pre-change-backup/includes-footer.php",
+        "tasks/deploy-our-works-gallery/artifacts/pre-change-backup/includes-header.php"
+      ],
+      "error": "Task process exited with code 1.",
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+OUR_WORKS_GALLERY_DEPLOYMENT=FAILED
+{
+  "status": "failed",
+  "site": "https://servis-remstroi.ru",
+  "operation": "create paginated portfolio gallery and convert photographs to WebP",
+  "source_directory": "/001/",
+  "destination_directory": "/assets/images/portfolio/our-works/",
+  "page_url": "https://servis-remstroi.ru/nashi-raboty/",
+  "page_size": 30,
+  "credentials_emitted": false,
+  "site_files_modified": true,
+  "database_modified": false,
+  "videos_touched": false,
+  "original_photos_modified": false,
+  "phases": {
+    "handler": {
+      "status": "success",
+      "api_reachable": true,
+      "handler_version": "2.5.0"
+    },
+    "conversion": {
+      "status": "success"
+    },
+    "asset_directory": {
+      "status": "created",
+      "path": "/assets/images/portfolio/our-works/"
+    },
+    "asset_upload": {
+      "status": "success",
+      "files": 570,
+      "temporary_zip_removed": true
+    },
+    "page_files": {
+      "status": "success",
+      "count": 5
+    }
+  },
+  "backup": {
+    "type": "exact copies in the completed GitHub Actions artifact and persistent results branch",
+    "files": [
+      "pre-change-backup/includes-header.php",
+      "pre-change-backup/includes-footer.php"
+    ]
+  },
+  "source_inventory": {
+    "visible_entries": 300,
+    "photos": 285,
+    "videos_counted_only": 14,
+    "other_files_ignored": 1
+  },
+  "conversion": {
+    "status": "staged",
+    "source_photos": 285,
+    "webp_files": 570,
+    "variants": {
+      "thumbs": 285,
+      "full": 285
+    },
+    "source_bytes": 74390300,
+    "webp_bytes": 80788770,
+    "bytes_saved": 0,
+    "full_max_dimension": 1920,
+    "thumbnail_max_dimension": 640,
+    "format": "WebP",
+    "full_quality": 84,
+    "thumbnail_quality": 76,
+    "exif_metadata_stripped": true,
+    "uploaded_and_extracted_files": 570,
+    "webp_sample_checks": [
+      "assets/images/portfolio/our-works/full/photo-001.webp",
+      "assets/images/portfolio/our-works/full/photo-002.webp",
+      "assets/images/portfolio/our-works/full/photo-030.webp",
+      "assets/images/portfolio/our-works/full/photo-150.webp",
+      "assets/images/portfolio/our-works/full/photo-285.webp"
+    ]
+  },
+  "new_page_files": [
+    {
+      "path": "/includes/our-works-gallery.php",
+      "bytes": 72723,
+      "sha256": "82a8164d3c2101bc7c317af5f36cc876c72df6f1f4fae8b5aa8fa897af6f2189",
+      "server_result": {
+        "path": "includes/our-works-gallery.php",
+        "operation": "write",
+        "bytes": 72723,
+        "sha256": "82a8164d3c2101bc7c317af5f36cc876c72df6f1f4fae8b5aa8fa897af6f2189",
+        "backup": null
+      }
+    },
+    {
+      "path": "/pages/our-works.php",
+      "bytes": 7866,
+      "sha256": "999c30d4ded4bdbfbf4556e46625bc942096713d5ade5a90be7b4f6aafa6e7ec",
+      "server_result": {
+        "path": "pages/our-works.php",
+        "operation": "write",
+        "bytes": 7866,
+        "sha256": "999c30d4ded4bdbfbf4556e46625bc942096713d5ade5a90be7b4f6aafa6e7ec",
+        "backup": null
+      }
+    },
+    {
+      "path": "/assets/css/our-works.css",
+      "bytes": 6687,
+      "sha256": "ff73a0724ad72598b0bbaf10b0ed7cdda328009cd96df016e163a23bc4448b7f",
+      "server_result": {
+        "path": "assets/css/our-works.css",
+        "operation": "write",
+        "bytes": 6687,
+        "sha256": "ff73a0724ad72598b0bbaf10b0ed7cdda328009cd96df016e163a23bc4448b7f",
+        "backup": null
+      }
+    },
+    {
+      "path": "/assets/js/our-works.js",
+      "bytes": 3969,
+      "sha256": "e2e49bbb867d38e4d06fb4cfb14ea8f44d248350a0a2014408d029672d16fad7",
+      "server_result": {
+        "path": "assets/js/our-works.js",
+        "operation": "write",
+        "bytes": 3969,
+        "sha256": "e2e49bbb867d38e4d06fb4cfb14ea8f44d248350a0a2014408d029672d16fad7",
+        "backup": null
+      }
+    },
+    {
+      "path": "/nashi-raboty/index.php",
+      "bytes": 134,
+      "sha256": "064c2763cfb500c63edde420b4610854c40c8de1d8be1e0b5a83013f169c92bc",
+      "server_result": {
+        "path": "nashi-raboty/index.php",
+        "operation": "write",
+        "bytes": 134,
+        "sha256": "064c2763cfb500c63edde420b4610854c40c8de1d8be1e0b5a83013f169c92bc",
+        "backup": null
+      }
+    }
+  ],
+  "browser_smoke_test": {
+    "status": "failed",
+    "error": "The enlarged WebP image failed to load."
+  },
+  "error": "The enlarged WebP image failed to load."
+}
