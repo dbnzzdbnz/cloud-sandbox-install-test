@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "84d1c010230548d8e4a9d845612b6788d5f8bf9c",
+  "run_id": "46888042080",
+  "manifests": [
+    {
+      "path": "inbox/publish-interior-service-pages-20261202b.json",
+      "name": "Publish interior service pages with corrected related links",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 1800,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}
