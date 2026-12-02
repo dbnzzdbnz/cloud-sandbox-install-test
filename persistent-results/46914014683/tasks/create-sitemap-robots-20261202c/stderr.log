@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "D:\a\cloud-sandbox-install-test\cloud-sandbox-install-test\cloud-sandbox-output\tasks\create-sitemap-robots-20261202c\workspace\_cloud_task.py", line 33, in <module>
+    assert home.count(EXPECTED_REVIEW) == 1, "The homepage text review is no longer present exactly once."
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: The homepage text review is no longer present exactly once.

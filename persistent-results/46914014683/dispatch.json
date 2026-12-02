@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "0714b06b9abd854d102cb2142d6226444e9b52f8",
+  "run_id": "46914014683",
+  "manifests": [
+    {
+      "path": "inbox/contacts-reviews-sitemap-robots-20261202c.json",
+      "name": "Finish Contacts and Reviews SEO: verify and safely add sitemap.xml and robots.txt",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 900,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}
