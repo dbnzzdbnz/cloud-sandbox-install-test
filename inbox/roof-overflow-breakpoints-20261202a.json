@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "name": "Inspect intermediate responsive breakpoints in roofing service pages",
+  "workers": 1,
+  "timeout_seconds": 900,
+  "tasks": [
+    {
+      "id": "roof-overflow-breakpoints",
+      "name": "Find exact elements extending beyond viewport between 1200px and desktop widths",
+      "timeout_seconds": 840,
+      "code": "from pathlib import Path\nimport os,sys,json\nfrom playwright.sync_api import sync_playwright\nsys.path.insert(0,os.environ[\"CLOUD_SANDBOX_HELPERS\"])\nfrom site_handler import SiteFilesApiClient\napi=SiteFilesApiClient.from_environment()\nart=Path(os.environ[\"CLOUD_TASK_ARTIFACTS\"]);art.mkdir(parents=True,exist_ok=True)\nurls=[\"https://servis-remstroi.ru/uslugi/krovelnye-raboty/montazh-krovli-s-nulya/\",\"https://servis-remstroi.ru/uslugi/krovelnye-raboty/polnaya-zamena-krovli/\",\"https://servis-remstroi.ru/uslugi/krovelnye-raboty/metallocherepitsa-i-profnastil/\"]\nviewports=[1440,1280,1200,1180,1100,1024,1000,980,900,820,768,620,430,390,360]\nout={\"pages\":[]}\nwith sync_playwright() as p:\n b=p.chromium.launch(headless=True,channel=\"chrome\")\n page=b.new_page(viewport={\"width\":1200,\"height\":1000})\n for url in urls:\n  page.goto(url,wait_until=\"domcontentloaded\",timeout=60000)\n  page.wait_for_selector(\"main.sf-page\",timeout=20000)\n  pr={\"url\":url,\"widths\":[]}\n  for w in viewports:\n   page.set_viewport_size({\"width\":w,\"height\":950})\n   page.wait_for_timeout(70)\n   v=page.evaluate(\"\"\"() => {\n    const vw=document.documentElement.clientWidth, sw=document.documentElement.scrollWidth;\n    const items=[...document.querySelectorAll('body *')].map(e=>{\n      const r=e.getBoundingClientRect(),s=getComputedStyle(e);\n      return {tag:e.tagName,id:e.id,cls:typeof e.className==='string'?e.className:'',left:Math.round(r.left),right:Math.round(r.right),width:Math.round(r.width),scrollWidth:e.scrollWidth,clientWidth:e.clientWidth,position:s.position,overflowX:s.overflowX};\n    }).filter(x=>x.width>0 && (x.right>vw+1 || x.left< -2 || (x.scrollWidth>x.clientWidth+2 && x.overflowX==='visible')));\n    items.sort((a,b)=>Math.max(b.right-vw,0)-Math.max(a.right-vw,0));\n    return {vw,sw,delta:sw-vw,culprits:items.slice(0,18)};\n   }\"\"\")\n   pr[\"widths\"].append(v)\n   if v[\"delta\"]>1:\n    page.screenshot(path=str(art/f\"overflow-{w}-{len(out['pages'])}.png\"),full_page=False)\n  out[\"pages\"].append(pr)\n b.close()\n(art/\"roof-overflow-breakpoints.json\").write_text(json.dumps(out,ensure_ascii=False,indent=2),encoding=\"utf-8\")\nfor q in out[\"pages\"]:\n print(q[\"url\"])\n for v in q[\"widths\"]:\n  if v[\"delta\"]>1: print(json.dumps(v,ensure_ascii=False))\n"
+    }
+  ]
+}
