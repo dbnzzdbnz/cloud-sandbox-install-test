@@ -1,0 +1,17 @@
+{
+  "status": "success",
+  "pages_tested": 46,
+  "failed_pages": [],
+  "gallery_interaction": {
+    "opened": true,
+    "expected_src": "/assets/images/portfolio/our-works/full/photo-068.webp",
+    "actual_src": "/assets/images/portfolio/our-works/full/photo-068.webp",
+    "naturalWidth": 1205,
+    "title": "Металлическое покрытие",
+    "matches_gallery_item": true,
+    "closed": true
+  },
+  "unique_local_images": 44,
+  "missing_files": [],
+  "browser_errors": []
+}

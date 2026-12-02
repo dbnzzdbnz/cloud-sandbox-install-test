@@ -1,0 +1,395 @@
+{
+  "status": "success",
+  "routes_tested": 46,
+  "pages": [
+    {
+      "url": "https://servis-remstroi.ru/uslugi/fundamentnye-raboty/lentochnye-fundamenty/",
+      "http": 200,
+      "intentional_lightbox_placeholders": [],
+      "invalid_empty_sources": [],
+      "broken_visible_images": [],
+      "valid": true
+    },
+    {
+      "url": "https://servis-remstroi.ru/uslugi/fundamentnye-raboty/monolitnye-osnovaniya/",
+      "http": 200,
+      "intentional_lightbox_placeholders": [],
+      "invalid_empty_sources": [],
+      "broken_visible_images": [],
+      "valid": true
+    },
+    {
+      "url": "https://servis-remstroi.ru/uslugi/fundamentnye-raboty/remont-staryh-fundamentov/",
+      "http": 200,
+      "intentional_lightbox_placeholders": [],
+      "invalid_empty_sources": [],
+      "broken_visible_images": [],
+      "valid": true
+    },
+    {
+      "url": "https://servis-remstroi.ru/uslugi/fundamentnye-raboty/usilenie-i-ukreplenie/",
+      "http": 200,
+      "intentional_lightbox_placeholders": [],
+      "invalid_empty_sources": [],
+      "broken_visible_images": [],
+      "valid": true
+    },
+    {
+      "url": "https://servis-remstroi.ru/uslugi/fundamentnye-raboty/gidroizolyatsiya-fundamenta/",
+      "http": 200,
+      "intentional_lightbox_placeholders": [],
+      "invalid_empty_sources": [],
+      "broken_visible_images": [],
+      "valid": true
+    },
+    {
+      "url": "https://servis-remstroi.ru/uslugi/fundamentnye-raboty/uteplenie-tsokolya/",
+      "http": 200,
+      "intentional_lightbox_placeholders": [],
+      "invalid_empty_sources": [],
+      "broken_visible_images": [],
+      "valid": true
+    },
+    {
+      "url": "https://servis-remstroi.ru/uslugi/fundamentnye-raboty/otmostka-vokrug-doma/",
+      "http": 200,
+      "intentional_lightbox_placeholders": [],
+      "invalid_empty_sources": [],
+      "broken_visible_images": [],
+      "valid": true
+    },
+    {
+      "url": "https://servis-remstroi.ru/uslugi/krovelnye-raboty/montazh-krovli-s-nulya/",
+      "http": 200,
+      "intentional_lightbox_placeholders": [],
+      "invalid_empty_sources": [],
+      "broken_visible_images": [],
+      "valid": true
+    },
+    {
+      "url": "https://servis-remstroi.ru/uslugi/krovelnye-raboty/polnaya-zamena-krovli/",
+      "http": 200,
+      "intentional_lightbox_placeholders": [],
+      "invalid_empty_sources": [],
+      "broken_visible_images": [],
+      "valid": true
+    },
+    {
+      "url": "https://servis-remstroi.ru/uslugi/krovelnye-raboty/remont-protechek/",
+      "http": 200,
+      "intentional_lightbox_placeholders": [
+        {
+          "i": 8,
+          "src": "",
+          "loading": "auto",
+          "alt": "",
+          "inDialog": true,
+          "dialogOpen": false
+        }
+      ],
+      "invalid_empty_sources": [],
+      "broken_visible_images": [],
+      "valid": true
+    },
+    {
+      "url": "https://servis-remstroi.ru/uslugi/krovelnye-raboty/metallocherepitsa-i-profnastil/",
+      "http": 200,
+      "intentional_lightbox_placeholders": [],
+      "invalid_empty_sources": [],
+      "broken_visible_images": [],
+      "valid": true
+    },
+    {
+      "url": "https://servis-remstroi.ru/uslugi/krovelnye-raboty/montazh-myagkoy-krovli/",
+      "http": 200,
+      "intentional_lightbox_placeholders": [],
+      "invalid_empty_sources": [],
+      "broken_visible_images": [],
+      "valid": true
+    },
+    {
+      "url": "https://servis-remstroi.ru/uslugi/krovelnye-raboty/remont-stropilnoy-sistemy/",
+      "http": 200,
+      "intentional_lightbox_placeholders": [],
+      "invalid_empty_sources": [],
+      "broken_visible_images": [],
+      "valid": true
+    },
+    {
+      "url": "https://servis-remstroi.ru/uslugi/krovelnye-raboty/uteplenie-i-gidroizolyatsiya-kryshi/",
+      "http": 200,
+      "intentional_lightbox_placeholders": [],
+      "invalid_empty_sources": [],
+      "broken_visible_images": [],
+      "valid": true
+    },
+    {
+      "url": "https://servis-remstroi.ru/uslugi/krovelnye-raboty/vodostoki-i-krovelnye-elementy/",
+      "http": 200,
+      "intentional_lightbox_placeholders": [],
+      "invalid_empty_sources": [],
+      "broken_visible_images": [],
+      "valid": true
+    },
+    {
+      "url": "https://servis-remstroi.ru/uslugi/naruzhnaya-otdelka/kompleksnaya-otdelka-fasada/",
+      "http": 200,
+      "intentional_lightbox_placeholders": [],
+      "invalid_empty_sources": [],
+      "broken_visible_images": [],
+      "valid": true
+    },
+    {
+      "url": "https://servis-remstroi.ru/uslugi/naruzhnaya-otdelka/obshivka-saydingom/",
+      "http": 200,
+      "intentional_lightbox_placeholders": [],
+      "invalid_empty_sources": [],
+      "broken_visible_images": [],
+      "valid": true
+    },
+    {
+      "url": "https://servis-remstroi.ru/uslugi/naruzhnaya-otdelka/otdelka-blok-hausom-i-derevom/",
+      "http": 200,
+      "intentional_lightbox_placeholders": [],
+      "invalid_empty_sources": [],
+      "broken_visible_images": [],
+      "valid": true
+    },
+    {
+      "url": "https://servis-remstroi.ru/uslugi/naruzhnaya-otdelka/uteplenie-fasada/",
+      "http": 200,
+      "intentional_lightbox_placeholders": [],
+      "invalid_empty_sources": [],
+      "broken_visible_images": [],
+      "valid": true
+    },
+    {
+      "url": "https://servis-remstroi.ru/uslugi/naruzhnaya-otdelka/remont-i-vosstanovlenie-fasada/",
+      "http": 200,
+      "intentional_lightbox_placeholders": [],
+      "invalid_empty_sources": [],
+      "broken_visible_images": [],
+      "valid": true
+    },
+    {
+      "url": "https://servis-remstroi.ru/uslugi/naruzhnaya-otdelka/otdelka-tsokolya/",
+      "http": 200,
+      "intentional_lightbox_placeholders": [],
+      "invalid_empty_sources": [],
+      "broken_visible_images": [],
+      "valid": true
+    },
+    {
+      "url": "https://servis-remstroi.ru/uslugi/naruzhnaya-otdelka/pokraska-i-zaschita-dereva/",
+      "http": 200,
+      "intentional_lightbox_placeholders": [],
+      "invalid_empty_sources": [],
+      "broken_visible_images": [],
+      "valid": true
+    },
+    {
+      "url": "https://servis-remstroi.ru/uslugi/naruzhnaya-otdelka/obnovlenie-vneshnego-vida-doma/",
+      "http": 200,
+      "intentional_lightbox_placeholders": [],
+      "invalid_empty_sources": [],
+      "broken_visible_images": [],
+      "valid": true
+    },
+    {
+      "url": "https://servis-remstroi.ru/uslugi/vnutrennyaya-otdelka/chernovaya-i-chistovaya-otdelka/",
+      "http": 200,
+      "intentional_lightbox_placeholders": [],
+      "invalid_empty_sources": [],
+      "broken_visible_images": [],
+      "valid": true
+    },
+    {
+      "url": "https://servis-remstroi.ru/uslugi/vnutrennyaya-otdelka/shtukaturka-i-shpaklyovka/",
+      "http": 200,
+      "intentional_lightbox_placeholders": [],
+      "invalid_empty_sources": [],
+      "broken_visible_images": [],
+      "valid": true
+    },
+    {
+      "url": "https://servis-remstroi.ru/uslugi/vnutrennyaya-otdelka/montazh-gipsokartona/",
+      "http": 200,
+      "intentional_lightbox_placeholders": [],
+      "invalid_empty_sources": [],
+      "broken_visible_images": [],
+      "valid": true
+    },
+    {
+      "url": "https://servis-remstroi.ru/uslugi/vnutrennyaya-otdelka/pokraska-sten-i-potolkov/",
+      "http": 200,
+      "intentional_lightbox_placeholders": [],
+      "invalid_empty_sources": [],
+      "broken_visible_images": [],
+      "valid": true
+    },
+    {
+      "url": "https://servis-remstroi.ru/uslugi/vnutrennyaya-otdelka/otdelka-potolkov/",
+      "http": 200,
+      "intentional_lightbox_placeholders": [],
+      "invalid_empty_sources": [],
+      "broken_visible_images": [],
+      "valid": true
+    },
+    {
+      "url": "https://servis-remstroi.ru/uslugi/vnutrennyaya-otdelka/ukladka-laminata-i-napolnyh-pokrytiy/",
+      "http": 200,
+      "intentional_lightbox_placeholders": [],
+      "invalid_empty_sources": [],
+      "broken_visible_images": [],
+      "valid": true
+    },
+    {
+      "url": "https://servis-remstroi.ru/uslugi/vnutrennyaya-otdelka/ukladka-plitki/",
+      "http": 200,
+      "intentional_lightbox_placeholders": [],
+      "invalid_empty_sources": [],
+      "broken_visible_images": [],
+      "valid": true
+    },
+    {
+      "url": "https://servis-remstroi.ru/uslugi/vnutrennyaya-otdelka/otdelka-panelyami-i-derevom/",
+      "http": 200,
+      "intentional_lightbox_placeholders": [],
+      "invalid_empty_sources": [],
+      "broken_visible_images": [],
+      "valid": true
+    },
+    {
+      "url": "https://servis-remstroi.ru/uslugi/remont-i-rekonstrukciya/kompleksnyy-remont-domov/",
+      "http": 200,
+      "intentional_lightbox_placeholders": [],
+      "invalid_empty_sources": [],
+      "broken_visible_images": [],
+      "valid": true
+    },
+    {
+      "url": "https://servis-remstroi.ru/uslugi/remont-i-rekonstrukciya/kapitalnyy-remont/",
+      "http": 200,
+      "intentional_lightbox_placeholders": [],
+      "invalid_empty_sources": [],
+      "broken_visible_images": [],
+      "valid": true
+    },
+    {
+      "url": "https://servis-remstroi.ru/uslugi/remont-i-rekonstrukciya/remont-derevyannyh-domov/",
+      "http": 200,
+      "intentional_lightbox_placeholders": [],
+      "invalid_empty_sources": [],
+      "broken_visible_images": [],
+      "valid": true
+    },
+    {
+      "url": "https://servis-remstroi.ru/uslugi/remont-i-rekonstrukciya/rekonstruktsiya-zdaniy/",
+      "http": 200,
+      "intentional_lightbox_placeholders": [],
+      "invalid_empty_sources": [],
+      "broken_visible_images": [],
+      "valid": true
+    },
+    {
+      "url": "https://servis-remstroi.ru/uslugi/remont-i-rekonstrukciya/vosstanovlenie-konstruktsiy/",
+      "http": 200,
+      "intentional_lightbox_placeholders": [],
+      "invalid_empty_sources": [],
+      "broken_visible_images": [],
+      "valid": true
+    },
+    {
+      "url": "https://servis-remstroi.ru/uslugi/remont-i-rekonstrukciya/zamena-povrezhdyonnyh-elementov/",
+      "http": 200,
+      "intentional_lightbox_placeholders": [],
+      "invalid_empty_sources": [],
+      "broken_visible_images": [],
+      "valid": true
+    },
+    {
+      "url": "https://servis-remstroi.ru/uslugi/remont-i-rekonstrukciya/remont-pristroek/",
+      "http": 200,
+      "intentional_lightbox_placeholders": [],
+      "invalid_empty_sources": [],
+      "broken_visible_images": [],
+      "valid": true
+    },
+    {
+      "url": "https://servis-remstroi.ru/uslugi/remont-i-rekonstrukciya/remont-otdelnyh-pomescheniy/",
+      "http": 200,
+      "intentional_lightbox_placeholders": [],
+      "invalid_empty_sources": [],
+      "broken_visible_images": [],
+      "valid": true
+    },
+    {
+      "url": "https://servis-remstroi.ru/uslugi/pristroiki-i-dop-raboty/stroitelstvo-pristroek/",
+      "http": 200,
+      "intentional_lightbox_placeholders": [],
+      "invalid_empty_sources": [],
+      "broken_visible_images": [],
+      "valid": true
+    },
+    {
+      "url": "https://servis-remstroi.ru/uslugi/pristroiki-i-dop-raboty/terrasy-i-verandy/",
+      "http": 200,
+      "intentional_lightbox_placeholders": [],
+      "invalid_empty_sources": [],
+      "broken_visible_images": [],
+      "valid": true
+    },
+    {
+      "url": "https://servis-remstroi.ru/uslugi/pristroiki-i-dop-raboty/remont-kryltsa-i-vhodnoy-gruppy/",
+      "http": 200,
+      "intentional_lightbox_placeholders": [],
+      "invalid_empty_sources": [],
+      "broken_visible_images": [],
+      "valid": true
+    },
+    {
+      "url": "https://servis-remstroi.ru/uslugi/pristroiki-i-dop-raboty/navesy/",
+      "http": 200,
+      "intentional_lightbox_placeholders": [],
+      "invalid_empty_sources": [],
+      "broken_visible_images": [],
+      "valid": true
+    },
+    {
+      "url": "https://servis-remstroi.ru/uslugi/pristroiki-i-dop-raboty/naruzhnye-lestnitsy/",
+      "http": 200,
+      "intentional_lightbox_placeholders": [],
+      "invalid_empty_sources": [],
+      "broken_visible_images": [],
+      "valid": true
+    },
+    {
+      "url": "https://servis-remstroi.ru/uslugi/pristroiki-i-dop-raboty/betonnye-raboty/",
+      "http": 200,
+      "intentional_lightbox_placeholders": [],
+      "invalid_empty_sources": [],
+      "broken_visible_images": [],
+      "valid": true
+    },
+    {
+      "url": "https://servis-remstroi.ru/uslugi/pristroiki-i-dop-raboty/podgotovka-osnovaniya/",
+      "http": 200,
+      "intentional_lightbox_placeholders": [],
+      "invalid_empty_sources": [],
+      "broken_visible_images": [],
+      "valid": true
+    }
+  ],
+  "gallery_interaction": {
+    "opened": true,
+    "expected_src": "/assets/images/portfolio/our-works/full/photo-068.webp",
+    "actual_src": "/assets/images/portfolio/our-works/full/photo-068.webp",
+    "naturalWidth": 1205,
+    "title": "Металлическое покрытие",
+    "matches_gallery_item": true,
+    "closed": true
+  },
+  "browser_errors": [],
+  "missing_files": [],
+  "invalid_pages": []
+}

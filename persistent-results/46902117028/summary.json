@@ -1,0 +1,42 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-02T14:24:28.146762+00:00",
+  "finished_at_utc": "2026-12-02T14:25:30.278609+00:00",
+  "total_duration_seconds": 62.134,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "corrected-image-and-gallery-qa",
+      "name": "Audit 46 target service pages excluding the intentionally unchanged foundation reference page, ignore unloaded modal placeholders, test lightbox open/close",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1100,
+      "duration_seconds": 62.122,
+      "started_at_utc": "2026-12-02T14:24:28.156131+00:00",
+      "finished_at_utc": "2026-12-02T14:25:30.276840+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\corrected-image-and-gallery-qa\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/corrected-image-and-gallery-qa/workspace",
+      "stdout": "tasks/corrected-image-and-gallery-qa/stdout.log",
+      "stderr": "tasks/corrected-image-and-gallery-qa/stderr.log",
+      "artifacts": [
+        "tasks/corrected-image-and-gallery-qa/artifacts/corrected-image-and-gallery-qa.json"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
