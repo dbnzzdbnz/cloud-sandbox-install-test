@@ -1,0 +1,80 @@
+{
+  "status": "published",
+  "execution_status": "failed",
+  "execute_step_outcome": "failure",
+  "repository": "dbnzzdbnz/cloud-sandbox-install-test",
+  "run_id": "46776073857",
+  "run_attempt": 1,
+  "source_commit": "b9ea777ea1a2ecf2d361c098b44ce78a9b15e734",
+  "results_branch": "sandbox-results/run-46776073857-attempt-1",
+  "published_at_utc": "2026-12-02T00:08:24.669462+00:00",
+  "persisted_file_count": 12,
+  "persisted_bytes": 9821210,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 493,
+      "sha256": "4cab0ea156e062b258c4e9da0ed753830a39ed5984ce8f043e97bbc1a158ff40"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 1892,
+      "sha256": "3757961bd4efb5967a9b24241bdae25bf58ee57991c7b843bbcd1fa8b8b43a61"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 1190,
+      "sha256": "85be7bb7c42d4f3757e46d234bedd908531a89ef1a0d5bc63a1b2042cd60abec"
+    },
+    {
+      "path": "tasks/qa-reviews-and-video-testimonials/artifacts/browser-qa-report.json",
+      "size_bytes": 2293,
+      "sha256": "0fbf2d2b22e6096cdf67fe3ca0d0bf81382d25e3ca841f0870195aa5cb83242e"
+    },
+    {
+      "path": "tasks/qa-reviews-and-video-testimonials/artifacts/reviews-dropdown-desktop.png",
+      "size_bytes": 1859754,
+      "sha256": "dbad4c813ca752aba3ffc68542b79c9fbe0413a41ffb336a82a20acf9ef3bf7a"
+    },
+    {
+      "path": "tasks/qa-reviews-and-video-testimonials/artifacts/reviews-dropdown-mobile.png",
+      "size_bytes": 248853,
+      "sha256": "876dd53d65b90a103cc9da9ea531e52d773a1960d0e72b07db9f6f19b09534da"
+    },
+    {
+      "path": "tasks/qa-reviews-and-video-testimonials/artifacts/reviews-page-desktop.png",
+      "size_bytes": 2696544,
+      "sha256": "9a218f1862eec980ea661089d86c22e2f5109091c2c6411ac443f6257ac223eb"
+    },
+    {
+      "path": "tasks/qa-reviews-and-video-testimonials/artifacts/video-reviews-page-desktop.png",
+      "size_bytes": 4995895,
+      "sha256": "ab86c17034b9bec59e52f3a02eb158b588b2f3c93a5120ed32913ee33b0a46f7"
+    },
+    {
+      "path": "tasks/qa-reviews-and-video-testimonials/result.json",
+      "size_bytes": 1373,
+      "sha256": "ff774953c2d34e8544262fad15971db88cfe540c0839bdc657fa3896694da59e"
+    },
+    {
+      "path": "tasks/qa-reviews-and-video-testimonials/stderr.log",
+      "size_bytes": 366,
+      "sha256": "e858279e8f1933667a376a203f5873e70f835cf82559e706d4370328c1226066"
+    },
+    {
+      "path": "tasks/qa-reviews-and-video-testimonials/stdout.log",
+      "size_bytes": 2295,
+      "sha256": "ace1725cc46cd0a660ce485de2607a50b6bb9198065937b6cad523b9a3398c45"
+    },
+    {
+      "path": "tasks/qa-reviews-and-video-testimonials/workspace/_cloud_task.py",
+      "size_bytes": 10262,
+      "sha256": "6a154a5850adf084c75373a32ee3ec1d01dc2bfbe543836673155beb7e616d4d"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-46776073857"
+}

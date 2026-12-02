@@ -1,0 +1,46 @@
+{
+  "status": "failed",
+  "started_at_utc": "2026-12-02T00:07:54.098450+00:00",
+  "finished_at_utc": "2026-12-02T00:08:23.008850+00:00",
+  "total_duration_seconds": 28.912,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 0,
+    "failed": 1,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "qa-reviews-and-video-testimonials",
+      "name": "Verify desktop/mobile dropdown, new pages, all 14 posters and play/close teardown behavior",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": 1,
+      "timed_out": false,
+      "timeout_seconds": 270,
+      "duration_seconds": 28.901,
+      "started_at_utc": "2026-12-02T00:07:54.106515+00:00",
+      "finished_at_utc": "2026-12-02T00:08:23.006821+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\qa-reviews-and-video-testimonials\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/qa-reviews-and-video-testimonials/workspace",
+      "stdout": "tasks/qa-reviews-and-video-testimonials/stdout.log",
+      "stderr": "tasks/qa-reviews-and-video-testimonials/stderr.log",
+      "artifacts": [
+        "tasks/qa-reviews-and-video-testimonials/artifacts/browser-qa-report.json",
+        "tasks/qa-reviews-and-video-testimonials/artifacts/reviews-dropdown-desktop.png",
+        "tasks/qa-reviews-and-video-testimonials/artifacts/reviews-dropdown-mobile.png",
+        "tasks/qa-reviews-and-video-testimonials/artifacts/reviews-page-desktop.png",
+        "tasks/qa-reviews-and-video-testimonials/artifacts/video-reviews-page-desktop.png"
+      ],
+      "error": "Task process exited with code 1.",
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
