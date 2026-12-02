@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "name": "Current read-only Site Handler preflight for servis-remstroi.ru",
+  "workers": 1,
+  "timeout_seconds": 240,
+  "tasks": [
+    {
+      "id": "site-handler-preflight",
+      "name": "Verify key domain, handler reachability and read-only MySQL connectivity status",
+      "timeout_seconds": 210,
+      "max_retries": 0,
+      "code": "from __future__ import annotations\n\nimport json\nimport os\nimport runpy\nimport sys\nfrom pathlib import Path\n\nsys.path.insert(0, os.environ['CLOUD_SANDBOX_HELPERS'])\nfrom site_handler import domain_from_api_key\n\nexpected_domain = 'servis-remstroi.ru'\napi_key = os.environ.get('SITE_HANDLER_API_KEY', '')\nif not api_key.strip():\n    raise RuntimeError('SITE_HANDLER_API_KEY is not configured.')\n\n# Validate the key hostname before making any request with that credential.\nif domain_from_api_key(api_key) != expected_domain:\n    raise RuntimeError('SITE_HANDLER_API_KEY is not assigned to the requested domain.')\n\n# Run the repository's standard read-only preflight (no writes, DDL or DML).\nrunpy.run_path('sandbox/tasks/site_handler_preflight.py', run_name='__main__')\n\nreport_path = Path(os.environ['CLOUD_TASK_ARTIFACTS']) / 'site-handler-preflight.json'\nreport = json.loads(report_path.read_text(encoding='utf-8'))\nreport['expected_domain'] = expected_domain\nreport['key_domain_matches_expected'] = True\nreport_path.write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding='utf-8')\nprint('SITE_HANDLER_PREFLIGHT_DOMAIN_CHECK=SUCCESS')"
+    }
+  ]
+}
