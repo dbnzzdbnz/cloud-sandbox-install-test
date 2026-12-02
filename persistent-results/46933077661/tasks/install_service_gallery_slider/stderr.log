@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "D:\a\cloud-sandbox-install-test\cloud-sandbox-install-test\cloud-sandbox-output\tasks\install_service_gallery_slider\workspace\_cloud_task.py", line 48, in <module>
+    section = balanced_section(home, section_start)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\a\cloud-sandbox-install-test\cloud-sandbox-install-test\cloud-sandbox-output\tasks\install_service_gallery_slider\workspace\_cloud_task.py", line 31, in balanced_section
+    raise RuntimeError("Could not extract the complete homepage works gallery section.")
+RuntimeError: Could not extract the complete homepage works gallery section.

@@ -1,0 +1,40 @@
+{
+  "status": "failed",
+  "started_at_utc": "2026-12-02T17:23:41.821043+00:00",
+  "finished_at_utc": "2026-12-02T17:23:46.047660+00:00",
+  "total_duration_seconds": 4.225,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 0,
+    "failed": 1,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "install_service_gallery_slider",
+      "name": "Create one PHP gallery module, connect it via shared footer, and verify service pages",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": 1,
+      "timed_out": false,
+      "timeout_seconds": 1450,
+      "duration_seconds": 4.215,
+      "started_at_utc": "2026-12-02T17:23:41.831154+00:00",
+      "finished_at_utc": "2026-12-02T17:23:46.045644+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\install_service_gallery_slider\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/install_service_gallery_slider/workspace",
+      "stdout": "tasks/install_service_gallery_slider/stdout.log",
+      "stderr": "tasks/install_service_gallery_slider/stderr.log",
+      "artifacts": [],
+      "error": "Task process exited with code 1.",
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
