@@ -1,0 +1,42 @@
+{
+  "status": "failed",
+  "started_at_utc": "2026-12-02T11:48:57.829991+00:00",
+  "finished_at_utc": "2026-12-02T11:49:34.985138+00:00",
+  "total_duration_seconds": 37.156,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 0,
+    "failed": 1,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "inspect-siding",
+      "name": "Inspect siding service route, reference implementation, shared form, live layout and portfolio assets",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": 1,
+      "timed_out": false,
+      "timeout_seconds": 540,
+      "duration_seconds": 37.144,
+      "started_at_utc": "2026-12-02T11:48:57.840421+00:00",
+      "finished_at_utc": "2026-12-02T11:49:34.983107+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\inspect-siding\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/inspect-siding/workspace",
+      "stdout": "tasks/inspect-siding/stdout.log",
+      "stderr": "tasks/inspect-siding/stderr.log",
+      "artifacts": [
+        "tasks/inspect-siding/artifacts/siding-before-desktop.png"
+      ],
+      "error": "Task process exited with code 1.",
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
