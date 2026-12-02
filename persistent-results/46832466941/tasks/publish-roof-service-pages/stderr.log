@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "D:\a\cloud-sandbox-install-test\cloud-sandbox-install-test\cloud-sandbox-output\tasks\publish-roof-service-pages\workspace\_cloud_task.py", line 34, in <module>
+    assert all(x in roof_data for x in item["related"])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

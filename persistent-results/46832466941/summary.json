@@ -1,0 +1,40 @@
+{
+  "status": "failed",
+  "started_at_utc": "2026-12-02T07:25:30.081817+00:00",
+  "finished_at_utc": "2026-12-02T07:25:30.236714+00:00",
+  "total_duration_seconds": 0.154,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 0,
+    "failed": 1,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "publish-roof-service-pages",
+      "name": "Deploy seven roofing service pages with unique content, route wrappers, shared design and browser checks",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": 1,
+      "timed_out": false,
+      "timeout_seconds": 1700,
+      "duration_seconds": 0.142,
+      "started_at_utc": "2026-12-02T07:25:30.091676+00:00",
+      "finished_at_utc": "2026-12-02T07:25:30.235066+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\publish-roof-service-pages\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/publish-roof-service-pages/workspace",
+      "stdout": "tasks/publish-roof-service-pages/stdout.log",
+      "stderr": "tasks/publish-roof-service-pages/stderr.log",
+      "artifacts": [],
+      "error": "Task process exited with code 1.",
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "8ad966084ef3263b4346241f261a86215c69c0be",
+  "run_id": "46832466941",
+  "manifests": [
+    {
+      "path": "inbox/publish-roof-service-pages-20261202a.json",
+      "name": "Publish seven unique roofing service pages and run responsive browser QA",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 1800,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}
