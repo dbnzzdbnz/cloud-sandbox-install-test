@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "name": "Generate visual contact sheets of company gallery thumbnails",
+  "workers": 1,
+  "timeout_seconds": 900,
+  "tasks": [
+    {
+      "id": "gallery-visuals",
+      "name": "Read gallery thumbnails visually and generate labeled contact sheets for thematic selection",
+      "timeout_seconds": 840,
+      "max_retries": 0,
+      "code": "from __future__ import annotations\nimport json, os, sys, hashlib, io\nfrom pathlib import Path\nsys.path.insert(0, os.environ['CLOUD_SANDBOX_HELPERS'])\nfrom site_handler import SiteFilesApiClient\nfrom PIL import Image, ImageOps, ImageDraw, ImageFont\napi=SiteFilesApiClient.from_environment()\nout=Path(os.environ['CLOUD_TASK_ARTIFACTS']); out.mkdir(parents=True,exist_ok=True)\nthumbs=api.walk_all('assets/images/portfolio/our-works/thumbs',limit=500,max_depth=2,max_entries=10000,include_hidden=False)\nimages=[x for x in thumbs if x.get('type')=='file' and str(x.get('path','')).lower().endswith(('.jpg','.jpeg','.png','.webp','.avif'))]\nimages.sort(key=lambda x:x.get('path',''))\nper_sheet=36; cols=6; cell_w=200; cell_h=170; font=ImageFont.load_default(); rows_data=[]; errors=[]\nfor sheet_index,start in enumerate(range(0,len(images),per_sheet),start=1):\n  chosen=images[start:start+per_sheet]\n  sheet=Image.new('RGB',(cols*cell_w,6*cell_h),(248,248,242))\n  draw=ImageDraw.Draw(sheet)\n  for j,item in enumerate(chosen):\n    pth=item['path']\n    try:\n      raw=api.read_bytes(pth)\n      im=Image.open(io.BytesIO(raw)).convert('RGB')\n      iw,ih=im.size\n      im.thumbnail((cell_w-12,cell_h-33))\n      x=(j%cols)*cell_w+(cell_w-im.width)//2; y=(j//cols)*cell_h+4\n      sheet.paste(im,(x,y))\n      draw.text(((j%cols)*cell_w+6,(j//cols)*cell_h+cell_h-24),Path(pth).name,fill=(25,35,20),font=font)\n      rows_data.append({'path':pth,'size':len(raw),'width':iw,'height':ih})\n    except Exception as e:\n      draw.text(((j%cols)*cell_w+6,(j//cols)*cell_h+12),'READ ERROR',fill=(180,0,0),font=font)\n      errors.append({'path':pth,'error':str(e)[:250]})\n  name=f'gallery-contact-sheet-{sheet_index:02d}.jpg'\n  sheet.save(out/name,'JPEG',quality=78,optimize=True)\ninventory={'thumbnail_count':len(images),'read_count':len(rows_data),'errors':errors,'images':rows_data,'contact_sheets':[p.name for p in sorted(out.glob('gallery-contact-sheet-*.jpg'))],'credentials_emitted':False,'site_files_modified':False,'database_modified':False}\n(out/'gallery-visual-inventory.json').write_text(json.dumps(inventory,ensure_ascii=False,indent=2),encoding='utf-8')\nprint(json.dumps({'thumbnail_count':len(images),'read_count':len(rows_data),'errors':len(errors),'contact_sheets':inventory['contact_sheets'],'sample':rows_data[:20],'site_files_modified':False,'database_modified':False},ensure_ascii=False))"
+    }
+  ]
+}
