@@ -1,0 +1,45 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-02T00:02:58.917349+00:00",
+  "finished_at_utc": "2026-12-02T00:06:50.130123+00:00",
+  "total_duration_seconds": 231.213,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "publish-reviews-and-video-gallery",
+      "name": "Publish reviews pages, dropdown navigation, 14 MP4 videos and extracted WebP posters",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 840,
+      "duration_seconds": 231.201,
+      "started_at_utc": "2026-12-02T00:02:58.925416+00:00",
+      "finished_at_utc": "2026-12-02T00:06:50.128610+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\publish-reviews-and-video-gallery\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/publish-reviews-and-video-gallery/workspace",
+      "stdout": "tasks/publish-reviews-and-video-gallery/stdout.log",
+      "stderr": "tasks/publish-reviews-and-video-gallery/stderr.log",
+      "artifacts": [
+        "tasks/publish-reviews-and-video-gallery/artifacts/deployment-report.json",
+        "tasks/publish-reviews-and-video-gallery/artifacts/pre-change-backup/includes__footer.php",
+        "tasks/publish-reviews-and-video-gallery/artifacts/pre-change-backup/includes__head.php",
+        "tasks/publish-reviews-and-video-gallery/artifacts/pre-change-backup/includes__header.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

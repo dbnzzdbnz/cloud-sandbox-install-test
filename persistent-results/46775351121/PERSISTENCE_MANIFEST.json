@@ -1,0 +1,145 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/cloud-sandbox-install-test",
+  "run_id": "46775351121",
+  "run_attempt": 1,
+  "source_commit": "971744c31a89dd4387ec1f6639139a722c26612e",
+  "results_branch": "sandbox-results/run-46775351121-attempt-1",
+  "published_at_utc": "2026-12-02T00:06:51.670986+00:00",
+  "persisted_file_count": 25,
+  "persisted_bytes": 893689,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 524,
+      "sha256": "eb606e664070d000376d18a23839e6c2ff4e485ea67be3112df2415e51fd83ff"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 1800,
+      "sha256": "3b5db4bf8619793026602a8c0ebb72a314b6f0935f30fab0e118e19c608a43bf"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 1095,
+      "sha256": "38b2eebfcb3f557018554efbf0abc394daa7974664dcedbc157de8b89bfffcd6"
+    },
+    {
+      "path": "tasks/publish-reviews-and-video-gallery/artifacts/deployment-report.json",
+      "size_bytes": 6113,
+      "sha256": "585b626913107e12ca75c614c4c6cb2f3214c91fe765e64470bc5e38d3714dbd"
+    },
+    {
+      "path": "tasks/publish-reviews-and-video-gallery/artifacts/pre-change-backup/includes__footer.php",
+      "size_bytes": 4004,
+      "sha256": "eb7428df023d27a9d52c0fa1c160b92b047c0c8a4fdeb6c75160ffa24e3719c8"
+    },
+    {
+      "path": "tasks/publish-reviews-and-video-gallery/artifacts/pre-change-backup/includes__head.php",
+      "size_bytes": 118046,
+      "sha256": "d2b8b37abb483e22b39ceed1162bf2bd53158121927f4d79ac60268a569ea85d"
+    },
+    {
+      "path": "tasks/publish-reviews-and-video-gallery/artifacts/pre-change-backup/includes__header.php",
+      "size_bytes": 5331,
+      "sha256": "0b749781c482831715d55d287185ab9dd77105d61ae508a96d762028286bc7e4"
+    },
+    {
+      "path": "tasks/publish-reviews-and-video-gallery/result.json",
+      "size_bytes": 1283,
+      "sha256": "72e297e18e9a56e7994589166de4f7ced8c570305facba5f26a7916939b9504c"
+    },
+    {
+      "path": "tasks/publish-reviews-and-video-gallery/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/publish-reviews-and-video-gallery/stdout.log",
+      "size_bytes": 6115,
+      "sha256": "097a9209014d2a09d5527b3054e9cb186557c5daa621f6343be46b981f3a8b0b"
+    },
+    {
+      "path": "tasks/publish-reviews-and-video-gallery/workspace/_cloud_task.py",
+      "size_bytes": 47504,
+      "sha256": "d2bc7a954de5bc2340a7469b434f64b9c1d6ab8e3415d43bc0625d5c17e69e61"
+    },
+    {
+      "path": "tasks/publish-reviews-and-video-gallery/workspace/video-posters/video-001.webp",
+      "size_bytes": 82700,
+      "sha256": "218cbd98550c4cf848595556eea02e702408004d364a2e1ba946fc85fe5c4232"
+    },
+    {
+      "path": "tasks/publish-reviews-and-video-gallery/workspace/video-posters/video-002.webp",
+      "size_bytes": 45580,
+      "sha256": "7cf6f597b41660b44e79e66e227bf55ff442f12e49305ff2f15a5b471143ae02"
+    },
+    {
+      "path": "tasks/publish-reviews-and-video-gallery/workspace/video-posters/video-003.webp",
+      "size_bytes": 19174,
+      "sha256": "8e0a23a6a38b4b4cc83898ddd65724da04d92edc092a3cb78ac1a19862250590"
+    },
+    {
+      "path": "tasks/publish-reviews-and-video-gallery/workspace/video-posters/video-004.webp",
+      "size_bytes": 48066,
+      "sha256": "fc2d8205189279e283ab1e69f0959cb5873dab6eddf627472ea22c4e0cfe1018"
+    },
+    {
+      "path": "tasks/publish-reviews-and-video-gallery/workspace/video-posters/video-005.webp",
+      "size_bytes": 112472,
+      "sha256": "61c187c2a637a7dcc56489fed7b3e4bfc681e5215a076b9f4ccc275cb48140b9"
+    },
+    {
+      "path": "tasks/publish-reviews-and-video-gallery/workspace/video-posters/video-006.webp",
+      "size_bytes": 27250,
+      "sha256": "11ef05745ec1448c311a9d86e9e6a9176e6fc77fc1d3ef269245a4d0eef4ba4d"
+    },
+    {
+      "path": "tasks/publish-reviews-and-video-gallery/workspace/video-posters/video-007.webp",
+      "size_bytes": 21622,
+      "sha256": "0eb4bba43ea7a6a74e4f14ecc19493d0550c26b11e12398fce958463595f7aa6"
+    },
+    {
+      "path": "tasks/publish-reviews-and-video-gallery/workspace/video-posters/video-008.webp",
+      "size_bytes": 31742,
+      "sha256": "bf9bf23adbd8f88c0c6a3c71397b2ce658ebafdbfe99fa43b75b3ec5cffd1375"
+    },
+    {
+      "path": "tasks/publish-reviews-and-video-gallery/workspace/video-posters/video-009.webp",
+      "size_bytes": 13922,
+      "sha256": "cbd8f999a88340910d4fbc337c97cf2c69ccdf3c3e77a4af14e80cdf10ca17d7"
+    },
+    {
+      "path": "tasks/publish-reviews-and-video-gallery/workspace/video-posters/video-010.webp",
+      "size_bytes": 114566,
+      "sha256": "986c6f788b20e042558a265fae72dee6e5b1eb3be21e2ce1ac1e6958672e7cb4"
+    },
+    {
+      "path": "tasks/publish-reviews-and-video-gallery/workspace/video-posters/video-011.webp",
+      "size_bytes": 58170,
+      "sha256": "f7dcb1bacf79032374355be92a5bed545eb5f6abdc2158e4601a51410fcc2701"
+    },
+    {
+      "path": "tasks/publish-reviews-and-video-gallery/workspace/video-posters/video-012.webp",
+      "size_bytes": 81960,
+      "sha256": "5cee58f439756d5df9e5bb0d97d6ed2ce554a9626112bde71df53c347838a13d"
+    },
+    {
+      "path": "tasks/publish-reviews-and-video-gallery/workspace/video-posters/video-013.webp",
+      "size_bytes": 24274,
+      "sha256": "e38bbbd8cf3a1d2c911fd4aaeef7ddc87225c0dd77adef7346cf1706a6af4140"
+    },
+    {
+      "path": "tasks/publish-reviews-and-video-gallery/workspace/video-posters/video-014.webp",
+      "size_bytes": 20376,
+      "sha256": "fe10ebc2fc3de93bfb1c3aefdcfd93826e0e12149d2509f11b3183341fbb2153"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-46775351121"
+}

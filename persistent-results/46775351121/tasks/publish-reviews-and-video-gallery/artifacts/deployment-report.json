@@ -1,0 +1,252 @@
+{
+  "status": "success",
+  "video_count": 14,
+  "poster_count": 14,
+  "copied_video_bytes": 154715062,
+  "poster_total_bytes": 701874,
+  "poster_format": "WebP",
+  "poster_frame_source": "Actual source MP4 frame extracted at 1.2 seconds (fallback 0.25 seconds if needed)",
+  "poster_dimensions": [
+    {
+      "name": "video-001.webp",
+      "width": 540,
+      "height": 960
+    },
+    {
+      "name": "video-002.webp",
+      "width": 540,
+      "height": 960
+    },
+    {
+      "name": "video-003.webp",
+      "width": 535,
+      "height": 960
+    },
+    {
+      "name": "video-004.webp",
+      "width": 540,
+      "height": 960
+    },
+    {
+      "name": "video-005.webp",
+      "width": 540,
+      "height": 960
+    },
+    {
+      "name": "video-006.webp",
+      "width": 535,
+      "height": 960
+    },
+    {
+      "name": "video-007.webp",
+      "width": 525,
+      "height": 960
+    },
+    {
+      "name": "video-008.webp",
+      "width": 525,
+      "height": 960
+    },
+    {
+      "name": "video-009.webp",
+      "width": 525,
+      "height": 960
+    },
+    {
+      "name": "video-010.webp",
+      "width": 540,
+      "height": 960
+    },
+    {
+      "name": "video-011.webp",
+      "width": 535,
+      "height": 960
+    },
+    {
+      "name": "video-012.webp",
+      "width": 540,
+      "height": 960
+    },
+    {
+      "name": "video-013.webp",
+      "width": 535,
+      "height": 960
+    },
+    {
+      "name": "video-014.webp",
+      "width": 702,
+      "height": 960
+    }
+  ],
+  "source_files_preserved": true,
+  "checks": {
+    "videos": [
+      {
+        "path": "assets/videos/testimonials/video-001.mp4",
+        "size": 8449834
+      },
+      {
+        "path": "assets/videos/testimonials/video-002.mp4",
+        "size": 11291226
+      },
+      {
+        "path": "assets/videos/testimonials/video-003.mp4",
+        "size": 7597751
+      },
+      {
+        "path": "assets/videos/testimonials/video-004.mp4",
+        "size": 10045403
+      },
+      {
+        "path": "assets/videos/testimonials/video-005.mp4",
+        "size": 10780142
+      },
+      {
+        "path": "assets/videos/testimonials/video-006.mp4",
+        "size": 8865106
+      },
+      {
+        "path": "assets/videos/testimonials/video-007.mp4",
+        "size": 9150910
+      },
+      {
+        "path": "assets/videos/testimonials/video-008.mp4",
+        "size": 9268975
+      },
+      {
+        "path": "assets/videos/testimonials/video-009.mp4",
+        "size": 11731901
+      },
+      {
+        "path": "assets/videos/testimonials/video-010.mp4",
+        "size": 25760241
+      },
+      {
+        "path": "assets/videos/testimonials/video-011.mp4",
+        "size": 3343144
+      },
+      {
+        "path": "assets/videos/testimonials/video-012.mp4",
+        "size": 6705455
+      },
+      {
+        "path": "assets/videos/testimonials/video-013.mp4",
+        "size": 25367095
+      },
+      {
+        "path": "assets/videos/testimonials/video-014.mp4",
+        "size": 6357879
+      }
+    ],
+    "posters": [
+      {
+        "path": "assets/images/video-testimonials/posters/video-001.webp",
+        "size": 82700
+      },
+      {
+        "path": "assets/images/video-testimonials/posters/video-002.webp",
+        "size": 45580
+      },
+      {
+        "path": "assets/images/video-testimonials/posters/video-003.webp",
+        "size": 19174
+      },
+      {
+        "path": "assets/images/video-testimonials/posters/video-004.webp",
+        "size": 48066
+      },
+      {
+        "path": "assets/images/video-testimonials/posters/video-005.webp",
+        "size": 112472
+      },
+      {
+        "path": "assets/images/video-testimonials/posters/video-006.webp",
+        "size": 27250
+      },
+      {
+        "path": "assets/images/video-testimonials/posters/video-007.webp",
+        "size": 21622
+      },
+      {
+        "path": "assets/images/video-testimonials/posters/video-008.webp",
+        "size": 31742
+      },
+      {
+        "path": "assets/images/video-testimonials/posters/video-009.webp",
+        "size": 13922
+      },
+      {
+        "path": "assets/images/video-testimonials/posters/video-010.webp",
+        "size": 114566
+      },
+      {
+        "path": "assets/images/video-testimonials/posters/video-011.webp",
+        "size": 58170
+      },
+      {
+        "path": "assets/images/video-testimonials/posters/video-012.webp",
+        "size": 81960
+      },
+      {
+        "path": "assets/images/video-testimonials/posters/video-013.webp",
+        "size": 24274
+      },
+      {
+        "path": "assets/images/video-testimonials/posters/video-014.webp",
+        "size": 20376
+      }
+    ],
+    "pages": {
+      "otzyvy/index.php": {
+        "exists": true,
+        "bytes": 132
+      },
+      "video-otzyvy/index.php": {
+        "exists": true,
+        "bytes": 143
+      },
+      "pages/reviews.php": {
+        "exists": true,
+        "bytes": 6092
+      },
+      "pages/video-testimonials.php": {
+        "exists": true,
+        "bytes": 5507
+      }
+    },
+    "menu": {
+      "includes/header.php": {
+        "bytes": 5856
+      },
+      "includes/footer.php": {
+        "bytes": 4055
+      },
+      "includes/head.php": {
+        "bytes": 118112
+      }
+    }
+  },
+  "created_files": [
+    "includes/reviews-content.php",
+    "includes/video-testimonials.php",
+    "pages/reviews.php",
+    "pages/video-testimonials.php",
+    "otzyvy/index.php",
+    "video-otzyvy/index.php",
+    "assets/css/reviews.css",
+    "assets/css/video-testimonials.css",
+    "assets/css/reviews-navigation.css",
+    "assets/js/reviews-navigation.js",
+    "assets/js/video-testimonials.js"
+  ],
+  "modified_existing_files": [
+    "includes/header.php",
+    "includes/footer.php",
+    "includes/head.php"
+  ],
+  "backup_files": [
+    "pre-change-backup/includes__footer.php",
+    "pre-change-backup/includes__head.php",
+    "pre-change-backup/includes__header.php"
+  ]
+}
