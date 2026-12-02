@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "name": "Read-only source snapshots of common templates and service styles",
+  "workers": 1,
+  "timeout_seconds": 300,
+  "tasks": [
+    {
+      "id": "site-source-snapshots-for-fixes-20261202a",
+      "name": "Read common form scripts and all relevant category/service CSS for safe patch design",
+      "code": "import os,sys,json,hashlib\nfrom pathlib import Path\nsys.path.insert(0,os.environ[\"CLOUD_SANDBOX_HELPERS\"])\nfrom site_handler import SiteFilesApiClient\napi=SiteFilesApiClient.from_environment()\nout=Path(os.environ[\"CLOUD_TASK_ARTIFACTS\"]); out.mkdir(parents=True,exist_ok=True)\npaths=[\n\"includes/head.php\",\"includes/after-footer.php\",\"includes/header.php\",\"includes/footer.php\",\n\"pages/contacts.php\",\"pages/services-index-rich.php\",\"pages/service-category-rich.php\",\"pages/service-category-rich-data.php\",\"pages/service-placeholder.php\",\"pages/service-zalivka-fundamentov.php\",\n\"assets/css/contacts.css\",\"assets/css/service-directory-rich.css\",\n\"assets/css/service-foundation-pages-v2.css\",\"assets/css/service-exterior-pages-v2.css\",\"assets/css/service-interior-pages-v2.css\",\"assets/css/service-repair-pages-v2.css\",\"assets/css/service-extra-pages-v2.css\",\n\"assets/css/service-zalivka-fundamentov.css\",\"assets/css/service-obshivka-saydingom.css\",\"assets/css/service-remont-protechek.css\",\n\"assets/js/service-obshivka-saydingom.js\",\"assets/js/service-remont-protechek.js\"\n]\nreport={\"status\":\"success\",\"read_only\":True,\"database_modified\":False,\"site_files_modified\":False,\"credentials_emitted\":False,\"files\":{}}\nfor path in paths:\n    try:\n        raw=api.read_bytes(path)\n        text=raw.decode(\"utf-8-sig\",errors=\"replace\")\n        report[\"files\"][path]={\"bytes\":len(raw),\"sha256\":hashlib.sha256(raw).hexdigest(),\"content\":text}\n    except Exception as exc:\n        report[\"files\"][path]={\"error_type\":type(exc).__name__,\"message\":str(exc)[:300]}\n(out/\"site-source-snapshots.json\").write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding=\"utf-8\")\nprint(\"SITE_SOURCE_SNAPSHOTS=SUCCESS\")\nprint(json.dumps({k:({\"bytes\":v.get(\"bytes\"),\"sha256\":v.get(\"sha256\"),\"error\":v.get(\"error_type\")} if isinstance(v,dict) else v) for k,v in report[\"files\"].items()},ensure_ascii=False,indent=2))\n",
+      "timeout_seconds": 300
+    }
+  ]
+}
