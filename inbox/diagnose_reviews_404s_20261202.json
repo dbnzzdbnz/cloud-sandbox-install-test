@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "name": "Diagnose 404 network resources on updated pages",
+  "workers": 1,
+  "timeout_seconds": 200,
+  "tasks": [
+    {
+      "id": "diagnose-updated-site-404s",
+      "name": "Identify exact URLs and resource types returning 404 on home, reviews, video reviews and portfolio",
+      "timeout_seconds": 170,
+      "code": "import os,sys,shutil,json\nfrom pathlib import Path\nfrom playwright.sync_api import sync_playwright\nbase=\"https://servis-remstroi.ru\"\nchrome=shutil.which(\"chrome\") or shutil.which(\"chrome.exe\")\nif not chrome:\n    for pth in [r\"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\",r\"C:\\Program Files (x86)\\Google\\Chrome\\Application\\chrome.exe\"]:\n        if Path(pth).exists(): chrome=pth; break\nif not chrome: raise RuntimeError(\"Chrome not found\")\nreport={\"paths\":{},\"all_404\":[],\"request_failures\":[],\"page_errors\":[]}\nwith sync_playwright() as p:\n    browser=p.chromium.launch(headless=True,executable_path=chrome)\n    page=browser.new_page(viewport={\"width\":1440,\"height\":900})\n    current={\"path\":\"/\"}\n    page.on(\"response\",lambda r: report[\"all_404\"].append({\"page\":current[\"path\"],\"status\":r.status,\"url\":r.url,\"type\":r.request.resource_type}) if r.status>=400 else None)\n    page.on(\"requestfailed\",lambda req: report[\"request_failures\"].append({\"page\":current[\"path\"],\"url\":req.url,\"failure\":req.failure}))\n    page.on(\"pageerror\",lambda e: report[\"page_errors\"].append({\"page\":current[\"path\"],\"error\":str(e)}))\n    for path in [\"/\",\"/otzyvy/\",\"/video-otzyvy/\",\"/nashi-raboty/\"]:\n        current[\"path\"]=path\n        response=page.goto(base+path,wait_until=\"networkidle\",timeout=60000)\n        page.wait_for_timeout(600)\n        report[\"paths\"][path]={\"http\":response.status if response else None,\"title\":page.title(),\"stylesheets\":page.locator('link[rel=\"stylesheet\"]').evaluate_all(\"(xs)=>xs.map(x=>({href:x.href,sheet:!!x.sheet}))\")}\n        if path==\"/video-otzyvy/\":\n            imgs=page.locator(\".vt-card-visual img\").evaluate_all(\"(xs)=>xs.map(x=>({src:x.src,complete:x.complete,width:x.naturalWidth}))\")\n            report[\"paths\"][path][\"poster_count\"]=len(imgs)\n            report[\"paths\"][path][\"posters_loaded\"]=sum(1 for x in imgs if x[\"width\"]>0)\n    browser.close()\nreport[\"status\"]=\"success\" if not report[\"page_errors\"] else \"failed\"\nprint(json.dumps(report,ensure_ascii=False,indent=2))\n"
+    }
+  ]
+}
