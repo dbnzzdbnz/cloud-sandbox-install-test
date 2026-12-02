@@ -1,0 +1,65 @@
+[
+  {
+    "path": "includes/head.php",
+    "size": 118391,
+    "sha256": "3620c8701a5e88835565cbd8d398879758e15d23a81509fdd0e6e934dcd5d716",
+    "artifact": "includes__head.php.txt"
+  },
+  {
+    "path": "includes/page-hero.php",
+    "size": 3794,
+    "sha256": "4536061cf6b5425607272db3a1dab411bdc5e0893662d8ec3881f8e23e762164",
+    "artifact": "includes__page-hero.php.txt"
+  },
+  {
+    "path": "includes/header.php",
+    "size": 5856,
+    "sha256": "8bbdca2dbf17535fd1a8313c5d89ba399e342ece491bcbafe968269e4cb98428",
+    "artifact": "includes__header.php.txt"
+  },
+  {
+    "path": "includes/footer.php",
+    "size": 4055,
+    "sha256": "a67975d5ac94bc167e63de62d618021b2a1733b425165a5bc33549c9ed42ee0d",
+    "artifact": "includes__footer.php.txt"
+  },
+  {
+    "path": "includes/after-footer.php",
+    "size": 44293,
+    "sha256": "bbeb23d3475a2cd1f0ef5a180df54833f0194c7a5523c6e200f18e3c44aedf75",
+    "artifact": "includes__after-footer.php.txt"
+  },
+  {
+    "path": "assets/css/style.css",
+    "error": "Запрошенный файл или путь не найден."
+  },
+  {
+    "path": "assets/css/main.css",
+    "error": "Запрошенный файл или путь не найден."
+  },
+  {
+    "path": "assets/css/site.css",
+    "error": "Запрошенный файл или путь не найден."
+  },
+  {
+    "path": "assets/css/global.css",
+    "error": "Запрошенный файл или путь не найден."
+  },
+  {
+    "path": "assets/css",
+    "files": [
+      "assets/css/our-works.css",
+      "assets/css/reviews-navigation.css",
+      "assets/css/reviews.css",
+      "assets/css/service-exterior-pages-v2.css",
+      "assets/css/service-extra-pages-v2.css",
+      "assets/css/service-foundation-pages-v2.css",
+      "assets/css/service-interior-pages-v2.css",
+      "assets/css/service-obshivka-saydingom.css",
+      "assets/css/service-remont-protechek.css",
+      "assets/css/service-repair-pages-v2.css",
+      "assets/css/service-zalivka-fundamentov.css",
+      "assets/css/video-testimonials.css"
+    ]
+  }
+]

@@ -1,0 +1,95 @@
+<?php
+/**
+ * Компактная внутренняя hero-шапка Servis-Remstroi.
+ *
+ * Перед подключением задайте:
+ *   $pageHeroTitle = 'Фундаментные работы';
+ *   $pageHeroBreadcrumbs = [
+ *       ['label' => 'Услуги', 'url' => '/uslugi/'],
+ *   ];
+ *
+ * Последний элемент хлебных крошек (текущая страница) добавляется автоматически.
+ * Подключение: require APP_ROOT . '/includes/page-hero.php';
+ */
+$pageHeroTitle = isset($pageHeroTitle) && is_scalar($pageHeroTitle)
+    ? trim((string) $pageHeroTitle)
+    : '';
+
+if ($pageHeroTitle === '') {
+    return;
+}
+
+$pageHeroBreadcrumbs = isset($pageHeroBreadcrumbs) && is_array($pageHeroBreadcrumbs)
+    ? $pageHeroBreadcrumbs
+    : [];
+
+$pageHeroEscape = static function ($value): string {
+    return htmlspecialchars((string) $value, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8');
+};
+?>
+<section class="page-hero" aria-labelledby="page-hero-title">
+  <div class="wrap page-hero-wrap">
+    <nav class="page-hero-breadcrumbs" aria-label="Хлебные крошки">
+      <ol>
+        <li><a href="/">Главная</a></li>
+        <?php foreach ($pageHeroBreadcrumbs as $pageHeroCrumb): ?>
+          <?php
+          if (is_scalar($pageHeroCrumb)) {
+              $pageHeroCrumb = ['label' => (string) $pageHeroCrumb];
+          }
+          if (!is_array($pageHeroCrumb)) {
+              continue;
+          }
+          $pageHeroCrumbLabel = isset($pageHeroCrumb['label']) && is_scalar($pageHeroCrumb['label'])
+              ? trim((string) $pageHeroCrumb['label'])
+              : '';
+          $pageHeroCrumbUrl = isset($pageHeroCrumb['url']) && is_scalar($pageHeroCrumb['url'])
+              ? trim((string) $pageHeroCrumb['url'])
+              : '';
+          if ($pageHeroCrumbLabel === '') {
+              continue;
+          }
+          $pageHeroCrumbIsLink = $pageHeroCrumbUrl !== ''
+              && preg_match('~^(?:/|https?://)~i', $pageHeroCrumbUrl) === 1;
+          ?>
+          <li>
+            <?php if ($pageHeroCrumbIsLink): ?>
+              <a href="<?= $pageHeroEscape($pageHeroCrumbUrl) ?>"><?= $pageHeroEscape($pageHeroCrumbLabel) ?></a>
+            <?php else: ?>
+              <span><?= $pageHeroEscape($pageHeroCrumbLabel) ?></span>
+            <?php endif; ?>
+          </li>
+        <?php endforeach; ?>
+        <li aria-current="page"><span><?= $pageHeroEscape($pageHeroTitle) ?></span></li>
+      </ol>
+    </nav>
+
+    <div class="page-hero-content">
+      <h1 id="page-hero-title"><?= $pageHeroEscape($pageHeroTitle) ?></h1>
+
+      <div class="page-hero-actions">
+        <button class="btn page-hero-consult" type="button" data-open-callback>
+          Получить консультацию
+          <span aria-hidden="true">→</span>
+        </button>
+
+        <div class="page-hero-free-visit">
+          <span class="page-hero-free-icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48" focusable="false">
+              <path d="M24 42s-12-9.2-12-20a12 12 0 1 1 24 0c0 10.8-12 20-12 20Z" fill="#eaf4de" stroke="#356a13" stroke-width="2.3"/>
+              <circle cx="24" cy="21" r="4.3" fill="none" stroke="#356a13" stroke-width="2.2"/>
+              <g transform="translate(27 28) rotate(-35)">
+                <rect width="16" height="8" rx="1.8" fill="#ffd400" stroke="#245c12" stroke-width="1.3"/>
+                <path d="M4 0v3.5M8 0v2.5M12 0v3.5" stroke="#245c12" stroke-width="1.1"/>
+              </g>
+            </svg>
+          </span>
+          <span class="page-hero-free-text">
+            <strong>Бесплатный выезд</strong>
+            <small>и замер</small>
+          </span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

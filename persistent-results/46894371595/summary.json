@@ -1,0 +1,47 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-02T13:43:01.396197+00:00",
+  "finished_at_utc": "2026-12-02T13:43:08.691051+00:00",
+  "total_duration_seconds": 7.295,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "inspect-shared-layout",
+      "name": "Read-only inspection of shared head, page hero and existing CSS files",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 240,
+      "duration_seconds": 7.284,
+      "started_at_utc": "2026-12-02T13:43:01.405290+00:00",
+      "finished_at_utc": "2026-12-02T13:43:08.689020+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\inspect-shared-layout\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/inspect-shared-layout/workspace",
+      "stdout": "tasks/inspect-shared-layout/stdout.log",
+      "stderr": "tasks/inspect-shared-layout/stderr.log",
+      "artifacts": [
+        "tasks/inspect-shared-layout/artifacts/includes__after-footer.php.txt",
+        "tasks/inspect-shared-layout/artifacts/includes__footer.php.txt",
+        "tasks/inspect-shared-layout/artifacts/includes__head.php.txt",
+        "tasks/inspect-shared-layout/artifacts/includes__header.php.txt",
+        "tasks/inspect-shared-layout/artifacts/includes__page-hero.php.txt",
+        "tasks/inspect-shared-layout/artifacts/shared-layout-and-styles.json"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

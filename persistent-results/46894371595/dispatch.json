@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "34846db50e0d2ce7525d496a5de65fedcd68f859",
+  "run_id": "46894371595",
+  "manifests": [
+    {
+      "path": "inbox/inspect-shared-layout-for-categories-20261202a.json",
+      "name": "Inspect shared head and page hero metadata slots for dedicated directory templates",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 300,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 0,
+  "finished": true
+}
