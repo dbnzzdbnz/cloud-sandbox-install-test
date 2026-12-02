@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "name": "Safely verify application endpoint validation with synchronous Playwright API",
+  "workers": 1,
+  "timeout_seconds": 300,
+  "tasks": [
+    {
+      "id": "safe-endpoint-validation",
+      "name": "Check POST-only method and invalid-field 422 response using sync Playwright, without sending a valid lead",
+      "timeout_seconds": 240,
+      "max_retries": 0,
+      "code": "import os,sys,json\nfrom pathlib import Path\nsys.path.insert(0,os.environ['CLOUD_SANDBOX_HELPERS'])\nfrom playwright.sync_api import sync_playwright\nout=Path(os.environ['CLOUD_TASK_ARTIFACTS']);out.mkdir(parents=True,exist_ok=True)\nbase='https://servis-remstroi.ru'\nresult={'status':'running','get':None,'invalid_post':None,'real_lead_sent':False}\nwith sync_playwright() as p:\n browser=p.chromium.launch(channel='chrome',headless=True)\n context=browser.new_context()\n page=context.new_page()\n page.goto(base+'/uslugi/naruzhnaya-otdelka/obshivka-saydingom/',wait_until='domcontentloaded',timeout=25000)\n getres=page.request.get(base+'/submit-application.php',timeout=20000)\n getbody=getres.text()[:1200]\n result['get']={'status':getres.status,'allow':getres.headers.get('allow'),'message_excerpt':getbody[:500]}\n # Deliberately invalid: required fields are empty. This must return before the mail() branch.\n postres=page.request.post(base+'/submit-application.php',form={'form_type':'service','service_category':'naruzhnaya-otdelka','service_slug':'obshivka-saydingom','name':'','phone':'','agreement':'','details':''},timeout=20000)\n postbody=postres.text()[:1800]\n result['invalid_post']={'status':postres.status,'message_excerpt':postbody[:700],'contains_validation_message':('Укажите имя' in postbody or 'Проверьте заполнение формы' in postbody),'contains_mail_delivery_failure':('Почтовый сервис временно не принял сообщение' in postbody)}\n browser.close()\nresult['status']='success' if result['get']['status']==405 and result['invalid_post']['status']==422 and result['invalid_post']['contains_validation_message'] and not result['invalid_post']['contains_mail_delivery_failure'] else 'failed'\nresult['real_lead_sent']=False\n(out/'safe-endpoint-validation.json').write_text(json.dumps(result,ensure_ascii=False,indent=2),encoding='utf-8')\nprint(json.dumps(result,ensure_ascii=False,indent=2))\nif result['status']!='success':raise RuntimeError('Endpoint method or validation check unexpected; no valid form submission was sent.')"
+    }
+  ]
+}
