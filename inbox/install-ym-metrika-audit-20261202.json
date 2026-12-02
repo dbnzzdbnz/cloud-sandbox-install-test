@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "name": "Audit site templates before installing Yandex.Metrika counter 114836291",
+  "workers": 1,
+  "timeout_seconds": 300,
+  "tasks": [
+    {
+      "id": "audit_metrika",
+      "name": "Inventory common templates and existing analytics snippets",
+      "timeout_seconds": 280,
+      "code": "import os, sys, json\nfrom pathlib import Path\nsys.path.insert(0, os.environ[\"CLOUD_SANDBOX_HELPERS\"])\nfrom site_handler import SiteFilesApiClient\n\napi = SiteFilesApiClient.from_environment()\nping = api.ping()\nitems = api.walk_all(\"\", limit=500, max_depth=12, max_entries=30000, include_hidden=False)\ndef getpath(item):\n    for key in (\"path\", \"relative_path\", \"name\"):\n        value = item.get(key) if isinstance(item, dict) else None\n        if isinstance(value, str):\n            return value\n    return \"\"\npaths = sorted({getpath(item) for item in items if getpath(item)})\ninteresting = [p for p in paths if any(token in p.lower() for token in (\"head\", \"footer\", \"header\", \"template\", \"include\", \"metrika\", \"counter\"))]\nphp_paths = [p for p in paths if p.lower().endswith((\".php\", \".phtml\", \".inc\"))]\nreport = {\n    \"ping\": ping,\n    \"inventory_count\": len(items),\n    \"interesting_paths\": interesting[:500],\n    \"php_paths\": php_paths[:1000],\n    \"all_paths\": paths[:3000],\n}\nout = Path(os.environ[\"CLOUD_TASK_ARTIFACTS\"])\nout.mkdir(parents=True, exist_ok=True)\n(out / \"site_inventory.json\").write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding=\"utf-8\")\nprint(json.dumps({\"inventory_count\": len(items), \"interesting_paths\": interesting[:200], \"php_paths\": php_paths[:200]}, ensure_ascii=False, indent=2))\n"
+    }
+  ]
+}
