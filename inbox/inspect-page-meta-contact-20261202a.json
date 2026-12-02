@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "name": "Inspect shared metadata and reusable contact/review page templates",
+  "workers": 1,
+  "timeout_seconds": 480,
+  "tasks": [
+    {
+      "id": "inspect-page-meta-patterns",
+      "name": "Inspect canonical metadata support and page-specific CSS conventions",
+      "code": "from __future__ import annotations\nimport os,sys,re,json\nsys.path.insert(0,os.environ[\"CLOUD_SANDBOX_HELPERS\"])\nfrom site_handler import SiteFilesApiClient\napi=SiteFilesApiClient.from_environment()\ntargets=[\"includes/head.php\",\"pages/services-index-rich.php\",\"pages/service-obshivka-saydingom.php\",\"pages/video-testimonials.php\",\"includes/reviews-content.php\",\"assets/css/reviews.css\",\"includes/bootstrap.php\"]\nout={}\nfor path in targets:\n    try:\n        text=api.read_bytes(path).decode(\"utf-8-sig\",errors=\"replace\")\n        lines=text.splitlines()\n        patterns=[\"canonical\",\"pageCanonical\",\"pageStylesheet\",\"pageCss\",\"stylesheet\",\"reviews.css\",\"video-testimonials.css\",\"</head>\",\"<head\"]\n        matches=[]\n        for i,line in enumerate(lines):\n            if any(p.lower() in line.lower() for p in patterns):\n                a=max(0,i-2); b=min(len(lines),i+4)\n                matches.append({\"line\":i+1,\"text\":\"\\n\".join(f\"{j+1}: {lines[j]}\" for j in range(a,b))})\n        out[path]={\"bytes\":len(text.encode(\"utf-8\")),\"line_count\":len(lines),\"matches\":matches[:80],\"start\":\"\\n\".join(lines[:45]) if path in [\"pages/services-index-rich.php\",\"pages/service-obshivka-saydingom.php\",\"pages/video-testimonials.php\",\"includes/bootstrap.php\"] else None}\n    except Exception as e:\n        out[path]={\"error\":type(e).__name__+\": \"+str(e)}\n(art:=__import__(\"pathlib\").Path(os.environ[\"CLOUD_TASK_ARTIFACTS\"])).mkdir(parents=True,exist_ok=True)\n(art/\"contact-review-template-inspection.json\").write_text(json.dumps(out,ensure_ascii=False,indent=2),encoding=\"utf-8\")\nprint(json.dumps(out,ensure_ascii=False,indent=2))\n",
+      "timeout_seconds": 420,
+      "max_retries": 0
+    }
+  ]
+}
