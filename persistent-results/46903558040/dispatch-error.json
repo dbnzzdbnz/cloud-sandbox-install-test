@@ -1,0 +1,7 @@
+{
+  "status": "failed",
+  "error_type": "ValueError",
+  "error": "Task safe-endpoint-validation contains invalid inline Python: 'await' outside function (<task:safe-endpoint-validation>, line 14)",
+  "source_commit": "8a3281b49a420c0ea74f16524d3fae8e490d656e",
+  "run_id": "46903558040"
+}
