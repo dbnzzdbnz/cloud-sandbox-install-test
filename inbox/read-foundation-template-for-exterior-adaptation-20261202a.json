@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "name": "Read existing foundation service template and CSS for reuse in remaining categories",
+  "workers": 1,
+  "timeout_seconds": 300,
+  "tasks": [
+    {
+      "id": "read-template",
+      "name": "Read-only inspection of reusable service page template files",
+      "timeout_seconds": 240,
+      "max_retries": 0,
+      "code": "import os,sys,json\nfrom pathlib import Path\nsys.path.insert(0,os.environ['CLOUD_SANDBOX_HELPERS'])\nfrom site_handler import SiteFilesApiClient\napi=SiteFilesApiClient.from_environment()\nout=Path(os.environ['CLOUD_TASK_ARTIFACTS']); out.mkdir(parents=True,exist_ok=True)\npaths=['uslugi/fundamentnye-raboty/foundation-service-template.php','uslugi/fundamentnye-raboty/foundation-services-data.php','assets/css/service-foundation-pages-v2.css','assets/js/foundation-service-form-validation.js','includes/service-category.php','pages/service-category.php']\nreport=[]\nfor path in paths:\n  try:\n    raw=api.read_bytes(path)\n    dest=out/(path.replace('/','__')+'.txt')\n    dest.write_bytes(raw)\n    report.append({'path':path,'size':len(raw),'sha256':api.hash(path).get('sha256'),'artifact':dest.name})\n  except Exception as e: report.append({'path':path,'error':str(e)[:300]})\n(out/'source-inventory.json').write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding='utf-8')\nprint(json.dumps(report,ensure_ascii=False,indent=2))"
+    }
+  ]
+}
