@@ -1,0 +1,1999 @@
+{
+  "root_listing": {
+    "path": "",
+    "items": [
+      {
+        "name": ".htaccess",
+        "path": ".htaccess",
+        "type": "file",
+        "size": 203,
+        "modified": 1796135174
+      },
+      {
+        "name": "001",
+        "path": "001",
+        "type": "directory",
+        "size": null,
+        "modified": 1796155899
+      },
+      {
+        "name": "TZ-NAPOLNENIE-STRANITS.html",
+        "path": "TZ-NAPOLNENIE-STRANITS.html",
+        "type": "file",
+        "size": 61066,
+        "modified": 1796157374
+      },
+      {
+        "name": "assets",
+        "path": "assets",
+        "type": "directory",
+        "size": null,
+        "modified": 1796169781
+      },
+      {
+        "name": "benefits-ornament.svg",
+        "path": "benefits-ornament.svg",
+        "type": "file",
+        "size": 982,
+        "modified": 1796074651
+      },
+      {
+        "name": "benefits-quality.svg",
+        "path": "benefits-quality.svg",
+        "type": "file",
+        "size": 2103,
+        "modified": 1796074651
+      },
+      {
+        "name": "cloud-agent",
+        "path": "cloud-agent",
+        "type": "directory",
+        "size": null,
+        "modified": 1796038640
+      },
+      {
+        "name": "config",
+        "path": "config",
+        "type": "directory",
+        "size": null,
+        "modified": 1796039480
+      },
+      {
+        "name": "favicon.ico",
+        "path": "favicon.ico",
+        "type": "file",
+        "size": 9384,
+        "modified": 1796170460
+      },
+      {
+        "name": "footer-atmosphere.svg",
+        "path": "footer-atmosphere.svg",
+        "type": "file",
+        "size": 2724,
+        "modified": 1796114075
+      },
+      {
+        "name": "footer-pattern.svg",
+        "path": "footer-pattern.svg",
+        "type": "file",
+        "size": 460,
+        "modified": 1796075863
+      },
+      {
+        "name": "footer-wave.svg",
+        "path": "footer-wave.svg",
+        "type": "file",
+        "size": 374,
+        "modified": 1796075862
+      },
+      {
+        "name": "hero-wave.svg",
+        "path": "hero-wave.svg",
+        "type": "file",
+        "size": 438,
+        "modified": 1796072657
+      },
+      {
+        "name": "includes",
+        "path": "includes",
+        "type": "directory",
+        "size": null,
+        "modified": 1796232289
+      },
+      {
+        "name": "index.html",
+        "path": "index.html",
+        "type": "file",
+        "size": 219916,
+        "modified": 1796135164
+      },
+      {
+        "name": "index.php",
+        "path": "index.php",
+        "type": "file",
+        "size": 405,
+        "modified": 1796135173
+      },
+      {
+        "name": "kontakty",
+        "path": "kontakty",
+        "type": "directory",
+        "size": null,
+        "modified": 1796223221
+      },
+      {
+        "name": "nashi-raboty",
+        "path": "nashi-raboty",
+        "type": "directory",
+        "size": null,
+        "modified": 1796167402
+      },
+      {
+        "name": "otzyvy",
+        "path": "otzyvy",
+        "type": "directory",
+        "size": null,
+        "modified": 1796169991
+      },
+      {
+        "name": "pages",
+        "path": "pages",
+        "type": "directory",
+        "size": null,
+        "modified": 1796223221
+      },
+      {
+        "name": "privacy",
+        "path": "privacy",
+        "type": "directory",
+        "size": null,
+        "modified": 1796148569
+      },
+      {
+        "name": "robots.txt",
+        "path": "robots.txt",
+        "type": "file",
+        "size": 76,
+        "modified": 1796225745
+      },
+      {
+        "name": "service-exterior.png",
+        "path": "service-exterior.png",
+        "type": "file",
+        "size": 1433082,
+        "modified": 1796062473
+      },
+      {
+        "name": "service-foundation.png",
+        "path": "service-foundation.png",
+        "type": "file",
+        "size": 1387590,
+        "modified": 1796062230
+      },
+      {
+        "name": "service-interior.png",
+        "path": "service-interior.png",
+        "type": "file",
+        "size": 1345620,
+        "modified": 1796062531
+      },
+      {
+        "name": "service-renovation.png",
+        "path": "service-renovation.png",
+        "type": "file",
+        "size": 1429956,
+        "modified": 1796062617
+      },
+      {
+        "name": "service-roof.png",
+        "path": "service-roof.png",
+        "type": "file",
+        "size": 1289745,
+        "modified": 1796062340
+      },
+      {
+        "name": "service-terrace.png",
+        "path": "service-terrace.png",
+        "type": "file",
+        "size": 1479760,
+        "modified": 1796062680
+      },
+      {
+        "name": "servis-about-house-sunburst.jpg",
+        "path": "servis-about-house-sunburst.jpg",
+        "type": "file",
+        "size": 259256,
+        "modified": 1796109962
+      },
+      {
+        "name": "servis-about-house.png",
+        "path": "servis-about-house.png",
+        "type": "file",
+        "size": 214055,
+        "modified": 1796043432
+      },
+      {
+        "name": "servis-cta-house.png",
+        "path": "servis-cta-house.png",
+        "type": "file",
+        "size": 40095,
+        "modified": 1796043443
+      },
+      {
+        "name": "servis-footer-wood-sunburst.jpg",
+        "path": "servis-footer-wood-sunburst.jpg",
+        "type": "file",
+        "size": 231527,
+        "modified": 1796112547
+      },
+      {
+        "name": "servis-footer-wood.png",
+        "path": "servis-footer-wood.png",
+        "type": "file",
+        "size": 440103,
+        "modified": 1796043450
+      },
+      {
+        "name": "servis-foundation.png",
+        "path": "servis-foundation.png",
+        "type": "file",
+        "size": 29021,
+        "modified": 1796043399
+      },
+      {
+        "name": "servis-hero-house-hq.png",
+        "path": "servis-hero-house-hq.png",
+        "type": "file",
+        "size": 3415998,
+        "modified": 1796050306
+      },
+      {
+        "name": "servis-hero-house.png",
+        "path": "servis-hero-house.png",
+        "type": "file",
+        "size": 3415998,
+        "modified": 1796051672
+      },
+      {
+        "name": "servis-insulation.png",
+        "path": "servis-insulation.png",
+        "type": "file",
+        "size": 33259,
+        "modified": 1796043412
+      },
+      {
+        "name": "servis-logo-6-transparent.png",
+        "path": "servis-logo-6-transparent.png",
+        "type": "file",
+        "size": 1252936,
+        "modified": 1796050801
+      },
+      {
+        "name": "servis-logo-6.png",
+        "path": "servis-logo-6.png",
+        "type": "file",
+        "size": 1581220,
+        "modified": 1796051916
+      },
+      {
+        "name": "servis-logs.png",
+        "path": "servis-logs.png",
+        "type": "file",
+        "size": 32489,
+        "modified": 1796043408
+      },
+      {
+        "name": "servis-review-couple.png",
+        "path": "servis-review-couple.png",
+        "type": "file",
+        "size": 15753,
+        "modified": 1796043437
+      },
+      {
+        "name": "servis-roof.png",
+        "path": "servis-roof.png",
+        "type": "file",
+        "size": 32920,
+        "modified": 1796043421
+      },
+      {
+        "name": "servis-terrace.png",
+        "path": "servis-terrace.png",
+        "type": "file",
+        "size": 33856,
+        "modified": 1796043426
+      },
+      {
+        "name": "sitemap.xml",
+        "path": "sitemap.xml",
+        "type": "file",
+        "size": 5701,
+        "modified": 1796225743
+      },
+      {
+        "name": "social-max.svg",
+        "path": "social-max.svg",
+        "type": "file",
+        "size": 73787,
+        "modified": 1796072657
+      },
+      {
+        "name": "social-whatsapp.svg",
+        "path": "social-whatsapp.svg",
+        "type": "file",
+        "size": 1181,
+        "modified": 1796067800
+      },
+      {
+        "name": "spasibo",
+        "path": "spasibo",
+        "type": "directory",
+        "size": null,
+        "modified": 1796148567
+      },
+      {
+        "name": "submit-application.php",
+        "path": "submit-application.php",
+        "type": "file",
+        "size": 12813,
+        "modified": 1796171987
+      },
+      {
+        "name": "uslugi",
+        "path": "uslugi",
+        "type": "directory",
+        "size": null,
+        "modified": 1796219894
+      },
+      {
+        "name": "video-otzyvy",
+        "path": "video-otzyvy",
+        "type": "directory",
+        "size": null,
+        "modified": 1796169991
+      },
+      {
+        "name": "works-01.webp",
+        "path": "works-01.webp",
+        "type": "file",
+        "size": 168258,
+        "modified": 1796126233
+      },
+      {
+        "name": "works-02.jpg",
+        "path": "works-02.jpg",
+        "type": "file",
+        "size": 289712,
+        "modified": 1796126233
+      },
+      {
+        "name": "works-03.jpg",
+        "path": "works-03.jpg",
+        "type": "file",
+        "size": 138662,
+        "modified": 1796126234
+      },
+      {
+        "name": "works-04.jpg",
+        "path": "works-04.jpg",
+        "type": "file",
+        "size": 139698,
+        "modified": 1796126234
+      },
+      {
+        "name": "works-05.jpg",
+        "path": "works-05.jpg",
+        "type": "file",
+        "size": 272420,
+        "modified": 1796126235
+      },
+      {
+        "name": "works-06.jpg",
+        "path": "works-06.jpg",
+        "type": "file",
+        "size": 92149,
+        "modified": 1796126236
+      },
+      {
+        "name": "works-07.jpg",
+        "path": "works-07.jpg",
+        "type": "file",
+        "size": 153568,
+        "modified": 1796126236
+      },
+      {
+        "name": "works-08.jpg",
+        "path": "works-08.jpg",
+        "type": "file",
+        "size": 95401,
+        "modified": 1796126237
+      },
+      {
+        "name": "works-09.jpg",
+        "path": "works-09.jpg",
+        "type": "file",
+        "size": 248124,
+        "modified": 1796126237
+      },
+      {
+        "name": "works-10.png",
+        "path": "works-10.png",
+        "type": "file",
+        "size": 673695,
+        "modified": 1796126238
+      },
+      {
+        "name": "works-11.jpg",
+        "path": "works-11.jpg",
+        "type": "file",
+        "size": 342337,
+        "modified": 1796126239
+      },
+      {
+        "name": "works-12.jpg",
+        "path": "works-12.jpg",
+        "type": "file",
+        "size": 193390,
+        "modified": 1796126239
+      },
+      {
+        "name": "works-13.jpg",
+        "path": "works-13.jpg",
+        "type": "file",
+        "size": 237408,
+        "modified": 1796126240
+      },
+      {
+        "name": "works-14.jpg",
+        "path": "works-14.jpg",
+        "type": "file",
+        "size": 60234,
+        "modified": 1796126241
+      },
+      {
+        "name": "works-15.jpg",
+        "path": "works-15.jpg",
+        "type": "file",
+        "size": 313206,
+        "modified": 1796126241
+      },
+      {
+        "name": "works-16.jpg",
+        "path": "works-16.jpg",
+        "type": "file",
+        "size": 232481,
+        "modified": 1796126242
+      },
+      {
+        "name": "works-17.jpg",
+        "path": "works-17.jpg",
+        "type": "file",
+        "size": 297930,
+        "modified": 1796126243
+      },
+      {
+        "name": "works-18.png",
+        "path": "works-18.png",
+        "type": "file",
+        "size": 297331,
+        "modified": 1796126243
+      },
+      {
+        "name": "works-19.jpg",
+        "path": "works-19.jpg",
+        "type": "file",
+        "size": 1111904,
+        "modified": 1796126244
+      },
+      {
+        "name": "works-20.jpg",
+        "path": "works-20.jpg",
+        "type": "file",
+        "size": 1075402,
+        "modified": 1796126245
+      },
+      {
+        "name": "works-gallery-sources.json",
+        "path": "works-gallery-sources.json",
+        "type": "file",
+        "size": 14526,
+        "modified": 1796135660
+      },
+      {
+        "name": "Варианты логотипов Servis-Remstroi.png",
+        "path": "Варианты логотипов Servis-Remstroi.png",
+        "type": "file",
+        "size": 1422100,
+        "modified": 1796038711
+      },
+      {
+        "name": "ДревДом_ уют и надежность деревянного дома.png",
+        "path": "ДревДом_ уют и надежность деревянного дома.png",
+        "type": "file",
+        "size": 2647621,
+        "modified": 1796038715
+      }
+    ],
+    "count": 73,
+    "total": 73,
+    "limit": 500,
+    "cursor": 0,
+    "next_cursor": null,
+    "has_more": false
+  },
+  "path_count": 1229,
+  "php_path_count": 98,
+  "php_paths": [
+    "cloud-agent/updater.php",
+    "includes/after-footer.php",
+    "includes/bootstrap.php",
+    "includes/footer.php",
+    "includes/head.php",
+    "includes/header.php",
+    "includes/our-works-gallery.php",
+    "includes/page-hero.php",
+    "includes/reviews-content.php",
+    "includes/service-catalog.php",
+    "includes/service-gallery-slider.php",
+    "includes/video-testimonials.php",
+    "index.php",
+    "kontakty/index.php",
+    "nashi-raboty/index.php",
+    "otzyvy/index.php",
+    "pages/contacts.php",
+    "pages/home.php",
+    "pages/our-works.php",
+    "pages/reviews.php",
+    "pages/service-category-rich-data.php",
+    "pages/service-category-rich.php",
+    "pages/service-obshivka-saydingom.php",
+    "pages/service-placeholder.php",
+    "pages/service-remont-protechek.php",
+    "pages/service-zalivka-fundamentov.php",
+    "pages/services-index-rich.php",
+    "pages/video-testimonials.php",
+    "privacy/index.php",
+    "spasibo/index.php",
+    "submit-application.php",
+    "uslugi/fundamentnye-raboty/foundation-service-template.php",
+    "uslugi/fundamentnye-raboty/foundation-services-data.php",
+    "uslugi/fundamentnye-raboty/gidroizolyatsiya-fundamenta/index.php",
+    "uslugi/fundamentnye-raboty/index.php",
+    "uslugi/fundamentnye-raboty/lentochnye-fundamenty/index.php",
+    "uslugi/fundamentnye-raboty/monolitnye-osnovaniya/index.php",
+    "uslugi/fundamentnye-raboty/otmostka-vokrug-doma/index.php",
+    "uslugi/fundamentnye-raboty/remont-staryh-fundamentov/index.php",
+    "uslugi/fundamentnye-raboty/usilenie-i-ukreplenie/index.php",
+    "uslugi/fundamentnye-raboty/uteplenie-tsokolya/index.php",
+    "uslugi/fundamentnye-raboty/zalivka-fundamentov/index.php",
+    "uslugi/index.php",
+    "uslugi/krovelnye-raboty/index.php",
+    "uslugi/krovelnye-raboty/metallocherepitsa-i-profnastil/index.php",
+    "uslugi/krovelnye-raboty/montazh-krovli-s-nulya/index.php",
+    "uslugi/krovelnye-raboty/montazh-myagkoy-krovli/index.php",
+    "uslugi/krovelnye-raboty/polnaya-zamena-krovli/index.php",
+    "uslugi/krovelnye-raboty/remont-protechek/index.php",
+    "uslugi/krovelnye-raboty/remont-stropilnoy-sistemy/index.php",
+    "uslugi/krovelnye-raboty/roof-service-template.php",
+    "uslugi/krovelnye-raboty/roof-services-data.php",
+    "uslugi/krovelnye-raboty/uteplenie-i-gidroizolyatsiya-kryshi/index.php",
+    "uslugi/krovelnye-raboty/vodostoki-i-krovelnye-elementy/index.php",
+    "uslugi/naruzhnaya-otdelka/exterior-service-template.php",
+    "uslugi/naruzhnaya-otdelka/exterior-services-data.php",
+    "uslugi/naruzhnaya-otdelka/index.php",
+    "uslugi/naruzhnaya-otdelka/kompleksnaya-otdelka-fasada/index.php",
+    "uslugi/naruzhnaya-otdelka/obnovlenie-vneshnego-vida-doma/index.php",
+    "uslugi/naruzhnaya-otdelka/obshivka-saydingom/index.php",
+    "uslugi/naruzhnaya-otdelka/otdelka-blok-hausom-i-derevom/index.php",
+    "uslugi/naruzhnaya-otdelka/otdelka-tsokolya/index.php",
+    "uslugi/naruzhnaya-otdelka/pokraska-i-zaschita-dereva/index.php",
+    "uslugi/naruzhnaya-otdelka/remont-i-vosstanovlenie-fasada/index.php",
+    "uslugi/naruzhnaya-otdelka/uteplenie-fasada/index.php",
+    "uslugi/pristroiki-i-dop-raboty/betonnye-raboty/index.php",
+    "uslugi/pristroiki-i-dop-raboty/extra-service-template.php",
+    "uslugi/pristroiki-i-dop-raboty/extra-services-data.php",
+    "uslugi/pristroiki-i-dop-raboty/index.php",
+    "uslugi/pristroiki-i-dop-raboty/naruzhnye-lestnitsy/index.php",
+    "uslugi/pristroiki-i-dop-raboty/navesy/index.php",
+    "uslugi/pristroiki-i-dop-raboty/podgotovka-osnovaniya/index.php",
+    "uslugi/pristroiki-i-dop-raboty/remont-kryltsa-i-vhodnoy-gruppy/index.php",
+    "uslugi/pristroiki-i-dop-raboty/stroitelstvo-pristroek/index.php",
+    "uslugi/pristroiki-i-dop-raboty/terrasy-i-verandy/index.php",
+    "uslugi/remont-i-rekonstrukciya/index.php",
+    "uslugi/remont-i-rekonstrukciya/kapitalnyy-remont/index.php",
+    "uslugi/remont-i-rekonstrukciya/kompleksnyy-remont-domov/index.php",
+    "uslugi/remont-i-rekonstrukciya/rekonstruktsiya-zdaniy/index.php",
+    "uslugi/remont-i-rekonstrukciya/remont-derevyannyh-domov/index.php",
+    "uslugi/remont-i-rekonstrukciya/remont-otdelnyh-pomescheniy/index.php",
+    "uslugi/remont-i-rekonstrukciya/remont-pristroek/index.php",
+    "uslugi/remont-i-rekonstrukciya/repair-service-template.php",
+    "uslugi/remont-i-rekonstrukciya/repair-services-data.php",
+    "uslugi/remont-i-rekonstrukciya/vosstanovlenie-konstruktsiy/index.php",
+    "uslugi/remont-i-rekonstrukciya/zamena-povrezhdyonnyh-elementov/index.php",
+    "uslugi/vnutrennyaya-otdelka/chernovaya-i-chistovaya-otdelka/index.php",
+    "uslugi/vnutrennyaya-otdelka/index.php",
+    "uslugi/vnutrennyaya-otdelka/interior-service-template.php",
+    "uslugi/vnutrennyaya-otdelka/interior-services-data.php",
+    "uslugi/vnutrennyaya-otdelka/montazh-gipsokartona/index.php",
+    "uslugi/vnutrennyaya-otdelka/otdelka-panelyami-i-derevom/index.php",
+    "uslugi/vnutrennyaya-otdelka/otdelka-potolkov/index.php",
+    "uslugi/vnutrennyaya-otdelka/pokraska-sten-i-potolkov/index.php",
+    "uslugi/vnutrennyaya-otdelka/shtukaturka-i-shpaklyovka/index.php",
+    "uslugi/vnutrennyaya-otdelka/ukladka-laminata-i-napolnyh-pokrytiy/index.php",
+    "uslugi/vnutrennyaya-otdelka/ukladka-plitki/index.php",
+    "video-otzyvy/index.php"
+  ],
+  "candidate_assets": [
+    "TZ-NAPOLNENIE-STRANITS.html",
+    "assets/js/our-works.js",
+    "assets/js/reviews-navigation.js",
+    "assets/js/service-obshivka-saydingom.js",
+    "assets/js/service-remont-protechek.js",
+    "assets/js/video-testimonials.js",
+    "index.html"
+  ],
+  "source_meta": {
+    "includes/after-footer.php": {
+      "bytes": 48526,
+      "sha256": "de0b3322550070bc742104122d7d7821fdabcd2f9871b7cb5a783dd67159f822",
+      "mail_keyword_hits": 89
+    },
+    "includes/footer.php": {
+      "bytes": 4291,
+      "sha256": "698bb5f4d6fcbddcc030f20efa977d8952b32b5122d779a3f16728a4917bce92",
+      "mail_keyword_hits": 5
+    },
+    "includes/head.php": {
+      "bytes": 120575,
+      "sha256": "5ded7ade50afe53edbc11acae8eca38c81cbc44b91f6abd5fa75c402ccc89282",
+      "mail_keyword_hits": 194
+    },
+    "includes/header.php": {
+      "bytes": 6359,
+      "sha256": "b7a842332bcb05f6417cfd446049d2d17ddec9347f57cdc8982924bc605bf8e9",
+      "mail_keyword_hits": 4
+    },
+    "index.php": {
+      "bytes": 405,
+      "sha256": "142a59eab856c77da4b4407ae29631ee59dda7727603fcdcf564199205b1c73a",
+      "mail_keyword_hits": 0
+    },
+    "pages/contacts.php": {
+      "bytes": 6015,
+      "sha256": "577ab56263fe341efeb10608fdfc16be4548cd5a9423dc3bef4d658b00f66f8a",
+      "mail_keyword_hits": 16
+    },
+    "submit-application.php": {
+      "bytes": 12813,
+      "sha256": "a349cb3fac50299b5904397cef4cd89d2bd290d32f6ae02e01a28c01cb5215ee",
+      "mail_keyword_hits": 19
+    }
+  },
+  "source_hits": {
+    "includes/after-footer.php": [
+      {
+        "line": 496,
+        "text": "<!-- CONTACT_EXPERIENCE_V2 -->"
+      },
+      {
+        "line": 505,
+        "text": "<button class=\"drawer-backdrop\" type=\"button\" data-close-contacts aria-label=\"Закрыть панель контактов\" hidden></button>"
+      },
+      {
+        "line": 514,
+        "text": "<aside class=\"contact-drawer\" id=\"contact-drawer\" role=\"dialog\" aria-modal=\"true\" aria-label=\"Контакты Servis-Remstroi\" aria-hidden=\"true\">"
+      },
+      {
+        "line": 541,
+        "text": "<button class=\"drawer-close\" type=\"button\" data-close-contacts aria-label=\"Закрыть контакты\">×</button>"
+      },
+      {
+        "line": 613,
+        "text": "<div class=\"drawer-contact-list\">"
+      },
+      {
+        "line": 622,
+        "text": "<a class=\"drawer-contact-row\" href=\"mailto:alex_stroy2015@mail.ru\"><span class=\"drawer-row-icon\" aria-hidden=\"true\">✉</span><span><small>Электронная почта</small><strong>alex_stroy2015@mail.ru</strong></span></a>"
+      },
+      {
+        "line": 631,
+        "text": "<a class=\"drawer-contact-row\" href=\"tel:+79152925564\"><span class=\"drawer-row-icon\" aria-hidden=\"true\">☎</span><span><small>Позвонить</small><strong>8 (915) 292-55-64</strong></span></a>"
+      },
+      {
+        "line": 712,
+        "text": "<button class=\"drawer-callback\" type=\"button\" data-open-callback>Заказать обратный звонок <span aria-hidden=\"true\">→</span></button>"
+      },
+      {
+        "line": 757,
+        "text": "<div class=\"callback-overlay\" id=\"callback-modal\" hidden aria-hidden=\"true\">"
+      },
+      {
+        "line": 766,
+        "text": "<section class=\"callback-dialog\" role=\"dialog\" aria-modal=\"true\" aria-labelledby=\"callback-title\">"
+      },
+      {
+        "line": 775,
+        "text": "<div class=\"callback-visual\">"
+      },
+      {
+        "line": 793,
+        "text": "<div class=\"callback-visual-caption\"><span>ОТ ФУНДАМЕНТА ДО КРОВЛИ</span><strong>Ваш дом —<br>наша забота</strong><small>Москва и Московская область</small></div>"
+      },
+      {
+        "line": 811,
+        "text": "<div class=\"callback-content\">"
+      },
+      {
+        "line": 820,
+        "text": "<button class=\"callback-close\" type=\"button\" data-close-callback aria-label=\"Закрыть форму\">×</button>"
+      },
+      {
+        "line": 829,
+        "text": "<span class=\"callback-eyebrow\">ОБРАТНЫЙ ЗВОНОК</span>"
+      },
+      {
+        "line": 838,
+        "text": "<h2 id=\"callback-title\">Оставьте заявку</h2>"
+      },
+      {
+        "line": 847,
+        "text": "<p class=\"callback-intro\">Укажите имя, телефон и направление работ — мы получим заявку по электронной почте и свяжемся с вами.</p>"
+      },
+      {
+        "line": 856,
+        "text": "<form id=\"callback-form\" action=\"/submit-application.php\" method=\"post\" accept-charset=\"UTF-8\">"
+      },
+      {
+        "line": 857,
+        "text": "<input type=\"hidden\" name=\"form_type\" value=\"callback\">"
+      },
+      {
+        "line": 867,
+        "text": "<label class=\"callback-field\"><span>Ваше имя</span><input name=\"name\" type=\"text\" autocomplete=\"name\" placeholder=\"Как к вам обращаться\" required maxlength=\"80\"></label>"
+      },
+      {
+        "line": 876,
+        "text": "<label class=\"callback-field\"><span>Номер телефона</span><input name=\"phone\" type=\"tel\" inputmode=\"tel\" autocomplete=\"tel\" placeholder=\"+7 (___) ___-__-__\" data-phone-mask required></label>"
+      },
+      {
+        "line": 885,
+        "text": "<label class=\"callback-field\"><span>Какая работа требуется?</span>"
+      },
+      {
+        "line": 984,
+        "text": "<label class=\"callback-consent\"><input type=\"checkbox\" name=\"agreement\" value=\"1\" required><span>Даю согласие на обработку персональных данных по <a href=\"/privacy/\" target=\"_blank\" rel=\"noopener\">Политике обработки персональных данных</a></span></label>"
+      },
+      {
+        "line": 993,
+        "text": "<button class=\"callback-submit\" type=\"submit\">Отправить заявку <span aria-hidden=\"true\">→</span></button>"
+      },
+      {
+        "line": 1002,
+        "text": "<p class=\"callback-note\">Заявка будет отправлена на электронную почту. После успешной отправки вы увидите страницу подтверждения.</p>"
+      },
+      {
+        "line": 1011,
+        "text": "<a class=\"callback-email\" href=\"mailto:alex_stroy2015@mail.ru\">Или напишите на alex_stroy2015@mail.ru</a>"
+      },
+      {
+        "line": 1020,
+        "text": "<p class=\"callback-status\" id=\"callback-status\" role=\"status\" aria-live=\"polite\"></p>"
+      },
+      {
+        "line": 1029,
+        "text": "</form>"
+      },
+      {
+        "line": 1083,
+        "text": "<button class=\"floating-action floating-phone\" type=\"button\" data-open-contacts aria-label=\"Открыть контакты\">"
+      },
+      {
+        "line": 1164,
+        "text": "/* CONTACT_EXPERIENCE_V2 */"
+      },
+      {
+        "line": 1191,
+        "text": "const drawer=document.getElementById('contact-drawer');"
+      },
+      {
+        "line": 1209,
+        "text": "const modal=document.getElementById('callback-modal');"
+      },
+      {
+        "line": 1218,
+        "text": "const form=document.getElementById('callback-form');"
+      },
+      {
+        "line": 1236,
+        "text": "const phoneButtons=[...document.querySelectorAll('[data-open-contacts]')];"
+      },
+      {
+        "line": 1362,
+        "text": "const close=drawer.querySelector('[data-close-contacts]');"
+      },
+      {
+        "line": 1533,
+        "text": "const select=form&&form.querySelector('[name=\"service\"]');"
+      },
+      {
+        "line": 1578,
+        "text": "const first=form&&form.querySelector('input[name=\"name\"]');"
+      },
+      {
+        "line": 1686,
+        "text": "document.querySelectorAll('[data-close-contacts]').forEach(button=>button.addEventListener('click',closeDrawer));"
+      },
+      {
+        "line": 1695,
+        "text": "document.querySelectorAll('[data-open-callback]').forEach(button=>button.addEventListener('click',function(event){"
+      },
+      {
+        "line": 1740,
+        "text": "document.querySelectorAll('[data-close-callback]').forEach(button=>button.addEventListener('click',closeModal));"
+      },
+      {
+        "line": 1785,
+        "text": "const select=form&&form.querySelector('[name=\"service\"]');"
+      },
+      {
+        "line": 2073,
+        "text": "window.requestAnimationFrame(function(){onScroll();scrollQueued=false;});"
+      },
+      {
+        "line": 2262,
+        "text": "const phoneInput=form&&form.querySelector('[data-phone-mask]');"
+      },
+      {
+        "line": 2289,
+        "text": "const formatted=phoneMask(phoneInput.value);"
+      },
+      {
+        "line": 2298,
+        "text": "phoneInput.value=formatted;"
+      },
+      {
+        "line": 2379,
+        "text": "if(form){"
+      },
+      {
+        "line": 2380,
+        "text": "form.addEventListener('submit',function(event){"
+      },
+      {
+        "line": 2381,
+        "text": "if(!form.reportValidity()){event.preventDefault();return;}"
+      },
+      {
+        "line": 2382,
+        "text": "const phoneInput=form.querySelector('input[name=\"phone\"]');"
+      },
+      {
+        "line": 2391,
+        "text": "const submit=form.querySelector('button[type=\"submit\"]');"
+      },
+      {
+        "line": 2393,
+        "text": "const status=document.getElementById('callback-status');"
+      },
+      {
+        "line": 2394,
+        "text": "if(status)status.textContent='Отправляем заявку…';"
+      },
+      {
+        "line": 2441,
+        "text": "track.style.transition='transform .48s cubic-bezier(.22,.75,.22,1)';"
+      },
+      {
+        "line": 2442,
+        "text": "track.style.transform='translate3d('+(-index*100)+'%,0,0)';"
+      },
+      {
+        "line": 2464,
+        "text": "track.style.transform='translate3d(calc('+(-index*100)+'% + '+deltaX+'px),0,0)';"
+      },
+      {
+        "line": 2539,
+        "text": "track.addEventListener('scroll',()=>requestAnimationFrame(update),{passive:true});"
+      },
+      {
+        "line": 2546,
+        "text": "drag={id:e.pointerId,x:e.clientX,y:e.clientY,scroll:track.scrollLeft,lastX:e.clientX,lastT:performance.now(),v:0,active:false};"
+      },
+      {
+        "line": 2559,
+        "text": "const now=performance.now(),elapsed=Math.max(1,now-drag.lastT);"
+      },
+      {
+        "line": 2602,
+        "text": "if(animate&&image){image.style.transition='none';image.style.opacity='0';image.style.transform='translateX('+(dir>0?22:-22)+'px)';}"
+      },
+      {
+        "line": 2607,
+        "text": "if(animate&&image)requestAnimationFrame(()=>{image.style.transition='transform .28s ease,opacity .2s ease';image.style.opacity='1';image.style.transform='translateX(0)';});"
+      },
+      {
+        "line": 2608,
+        "text": "else if(image){image.style.transition='';image.style.opacity='1';image.style.transform='translateX(0)';}"
+      },
+      {
+        "line": 2646,
+        "text": "if(swipe.active){if(e.cancelable)e.preventDefault();swipe.dx=dx;image.style.transform='translateX('+dx+'px)';}"
+      },
+      {
+        "line": 2652,
+        "text": "else if(image){image.style.transition='transform .24s ease';image.style.transform='translateX(0)';}"
+      },
+      {
+        "line": 2700,
+        "text": "track.addEventListener('scroll',()=>requestAnimationFrame(update),{passive:true});"
+      },
+      {
+        "line": 2707,
+        "text": "drag={id:e.pointerId,x:e.clientX,y:e.clientY,scroll:track.scrollLeft,lastX:e.clientX,lastT:performance.now(),v:0,active:false};"
+      },
+      {
+        "line": 2720,
+        "text": "const now=performance.now(),elapsed=Math.max(1,now-drag.lastT);"
+      },
+      {
+        "line": 2763,
+        "text": "if(animate&&image){image.style.transition='none';image.style.opacity='0';image.style.transform='translateX('+(dir>0?22:-22)+'px)';}"
+      },
+      {
+        "line": 2768,
+        "text": "if(animate&&image)requestAnimationFrame(()=>{image.style.transition='transform .28s ease,opacity .2s ease';image.style.opacity='1';image.style.transform='translateX(0)';});"
+      },
+      {
+        "line": 2769,
+        "text": "else if(image){image.style.transition='';image.style.opacity='1';image.style.transform='translateX(0)';}"
+      },
+      {
+        "line": 2807,
+        "text": "if(swipe.active){if(e.cancelable)e.preventDefault();swipe.dx=dx;image.style.transform='translateX('+dx+'px)';}"
+      },
+      {
+        "line": 2813,
+        "text": "else if(image){image.style.transition='transform .24s ease';image.style.transform='translateX(0)';}"
+      },
+      {
+        "line": 2860,
+        "text": "/* Shared Russian phone formatter for all site forms."
+      },
+      {
+        "line": 2861,
+        "text": "The existing callback drawer input [data-phone-mask] keeps its"
+      },
+      {
+        "line": 2883,
+        "text": "function formatRussianPhone(value) {"
+      },
+      {
+        "line": 2906,
+        "text": "function formatInput(input) {"
+      },
+      {
+        "line": 2923,
+        "text": "formatter adds the Russian country digit. An initial 8 is replaced"
+      },
+      {
+        "line": 2926,
+        "text": "var formatted = formatRussianPhone(current);"
+      },
+      {
+        "line": 2927,
+        "text": "if (!formatted || formatted === current) return;"
+      },
+      {
+        "line": 2929,
+        "text": "input.value = formatted;"
+      },
+      {
+        "line": 2938,
+        "text": "var nextCaret = formatted.length;"
+      },
+      {
+        "line": 2940,
+        "text": "for (var i = 0; i < formatted.length; i++) {"
+      },
+      {
+        "line": 2941,
+        "text": "if (/\\d/.test(formatted.charAt(i))) seenDigits++;"
+      },
+      {
+        "line": 2958,
+        "text": "formatInput(root);"
+      },
+      {
+        "line": 2964,
+        "text": "formatInput(fields[i]);"
+      },
+      {
+        "line": 2969,
+        "text": "/* Delegated events cover every current and future form, including forms"
+      },
+      {
+        "line": 2972,
+        "text": "formatInput(event.target);"
+      },
+      {
+        "line": 2976,
+        "text": "formatInput(event.target);"
+      },
+      {
+        "line": 2980,
+        "text": "formatInput(event.target);"
+      },
+      {
+        "line": 2983,
+        "text": "/* Apply the same format to prefilled/autofilled fields on initial load. */"
+      }
+    ],
+    "includes/footer.php": [
+      {
+        "line": 2,
+        "text": "$footerRequestPath = parse_url($_SERVER['REQUEST_URI'] ?? '/', PHP_URL_PATH);"
+      },
+      {
+        "line": 3,
+        "text": "if (is_string($footerRequestPath) && preg_match('~^/uslugi(?:/|$)~', $footerRequestPath)) {"
+      },
+      {
+        "line": 48,
+        "text": "<div class=\"footer-column footer-contact-column\"><span class=\"footer-heading\">СВЯЖИТЕСЬ С НАМИ</span>"
+      },
+      {
+        "line": 54,
+        "text": "<a class=\"footer-email\" href=\"mailto:alex_stroy2015@mail.ru\">alex_stroy2015@mail.ru</a>"
+      },
+      {
+        "line": 69,
+        "text": "<div class=\"footer-project-strip\"><div><span>ЕСТЬ ЗАДАЧА ДЛЯ ВАШЕГО ДОМА?</span><strong>Давайте обсудим ваш проект</strong><small>Подскажем решение и сориентируем по следующим шагам</small></div><button type=\"button\" data-open-callback class=\"footer-project-button\">Обсудить проект <b aria-hidden=\"true\">→</b></button></div>"
+      }
+    ],
+    "includes/head.php": [
+      {
+        "line": 20,
+        "text": "*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);font-family:Manrope,Arial,sans-serif;background:#fff9e8}a{color:inherit;text-decoration:none}img{display:block;max-width:100%}.wrap{width:min(100%,var(--max));margin:0 auto;padding-inline:clamp(22px,4vw,76px)}.script{font-family:Caveat,cursive;font-weight:700}.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border:0;border-radius:999px;padding:15px 28px;background:linear-gradient(110deg,"
+      },
+      {
+        "line": 29,
+        "text": "@media(max-width:1200px){.header-inner{gap:16px}.brand{width:190px}.nav{gap:12px;font-size:13.44px}.header-contact .round-action{display:none}.benefits:after{display:none}.benefit-grid{max-width:none}.hero{min-height:610px}.hero-copy{max-width:500px}}"
+      },
+      {
+        "line": 38,
+        "text": "@media(max-width:800px){.header-inner{min-height:82px;flex-wrap:wrap;justify-content:space-between}.brand{width:170px}.nav{order:3;width:100%;overflow:auto;padding:8px 0 12px;white-space:nowrap}.header-contact{margin-left:0;font-size:14.56px}.header-contact .phone small{display:none}.hero{padding-top:140px;min-height:650px;background-position:58% center}.hero:before{background:linear-gradient(90deg,#fff9e9ed 0%,#fff9e9b8 55%,#fff9e955)}.hero-copy{padding-top:20px;padding-bottom:180px;max-width:4"
+      },
+      {
+        "line": 191,
+        "text": ".nav-services-chevron{display:inline-block;color:#5a8618;font-size:18px;line-height:1;transition:transform .22s ease}"
+      },
+      {
+        "line": 200,
+        "text": ".nav-services-toggle[aria-expanded=\"true\"] .nav-services-chevron{transform:rotate(180deg)}"
+      },
+      {
+        "line": 227,
+        "text": ".mobile-menu-lines i{display:block;height:2px;width:17px;background:#285b10;border-radius:3px;transition:transform .2s ease,opacity .2s ease}"
+      },
+      {
+        "line": 236,
+        "text": ".mobile-menu-toggle[aria-expanded=\"true\"] .mobile-menu-lines i:first-child{transform:translateY(6px) rotate(45deg)}"
+      },
+      {
+        "line": 254,
+        "text": ".mobile-menu-toggle[aria-expanded=\"true\"] .mobile-menu-lines i:last-child{transform:translateY(-6px) rotate(-45deg)}"
+      },
+      {
+        "line": 272,
+        "text": ".mega-menu{position:fixed;z-index:18;top:124px;left:50%;transform:translateX(-50%);width:min(1360px,calc(100vw - 52px));max-height:calc(100vh - 148px);overflow:auto;padding:25px;background:rgba(255,250,235,.98);border:1px solid rgba(255,255,255,.96);border-radius:28px;box-shadow:0 24px 70px rgba(25,49,10,.23),inset 0 1px 0 #fff;backdrop-filter:blur(24px) saturate(155%);-webkit-backdrop-filter:blur(24px) saturate(155%);color:#2d321e}"
+      },
+      {
+        "line": 344,
+        "text": ".mega-card{min-width:0;background:rgba(255,255,255,.82);border:1px solid rgba(54,85,31,.12);border-radius:17px;overflow:hidden;transition:border-color .18s ease,box-shadow .18s ease,transform .18s ease}"
+      },
+      {
+        "line": 353,
+        "text": ".mega-card:hover{border-color:rgba(94,147,29,.42);box-shadow:0 8px 22px rgba(54,85,31,.08);transform:translateY(-1px)}"
+      },
+      {
+        "line": 434,
+        "text": ".mega-plus{display:grid;place-items:center;width:16px;height:16px;border:1px solid #d5dfbf;border-radius:50%;color:#638b2c;font-size:14.56px;line-height:1;transition:transform .18s ease,background .18s ease}"
+      },
+      {
+        "line": 443,
+        "text": ".mega-card[open] .mega-plus{transform:rotate(45deg);background:#eff6dd}"
+      },
+      {
+        "line": 461,
+        "text": ".mega-links a{position:relative;display:block;min-width:0;padding:5px 0 5px 12px;color:#5e604d;font-size:11.76px;line-height:1.35;font-weight:650;transition:color .15s ease,transform .15s ease}"
+      },
+      {
+        "line": 479,
+        "text": ".mega-links a:hover{color:#39730c;transform:translateX(2px)}"
+      },
+      {
+        "line": 614,
+        "text": ".mega-menu{position:static;transform:none;width:100%;max-height:none;overflow:visible;margin-top:10px;padding:10px;background:rgba(255,255,255,.72);border:1px solid rgba(58,91,31,.1);border-radius:17px;box-shadow:none;backdrop-filter:none;-webkit-backdrop-filter:none}"
+      },
+      {
+        "line": 668,
+        "text": ".mega-card{border-radius:13px;transform:none!important;box-shadow:none!important}"
+      },
+      {
+        "line": 758,
+        "text": ".header-contact{margin-left:auto;gap:0}"
+      },
+      {
+        "line": 767,
+        "text": ".header-contact .phone{font-size:clamp(11.2px,1.512vw,14.56px)}"
+      },
+      {
+        "line": 776,
+        "text": ".header-contact .phone small{display:none}"
+      },
+      {
+        "line": 785,
+        "text": ".header-contact .round-action{display:none}"
+      },
+      {
+        "line": 830,
+        "text": ".header-contact .phone{font-size:clamp(11.2px,3.024vw,13.44px)}"
+      },
+      {
+        "line": 893,
+        "text": ".header-contact .phone{font-size:11.2px}"
+      },
+      {
+        "line": 974,
+        "text": ".service{min-width:0;padding:0 10px;transition:transform .24s ease}"
+      },
+      {
+        "line": 983,
+        "text": ".service:hover{transform:translateY(-4px)}"
+      },
+      {
+        "line": 1136,
+        "text": ".mega-card summary::after{display:block;content:\"⌄\";justify-self:end;color:#668b36;font-size:19px;line-height:1;transition:transform .2s ease}"
+      },
+      {
+        "line": 1145,
+        "text": ".mega-card[open] summary::after{transform:rotate(180deg)}"
+      },
+      {
+        "line": 1190,
+        "text": ".nav-services-toggle{position:relative;isolation:isolate;overflow:hidden;display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:12px 18px;border:1px solid #e8c018;border-radius:999px;background:linear-gradient(112deg,#ffe96d 0%,#ffd21a 58%,#ffbf00 100%);color:#26480f;font-size:15.12px;font-weight:900;box-shadow:0 7px 18px rgba(141,112,0,.2),inset 0 1px 0 rgba(255,255,255,.88);transition:transform .2s ease,box-shadow .2s ease}"
+      },
+      {
+        "line": 1199,
+        "text": ".nav-services-toggle:hover{color:#1f3f0b;transform:translateY(-2px);box-shadow:0 11px 24px rgba(141,112,0,.28)}"
+      },
+      {
+        "line": 1217,
+        "text": ".nav-services-hamburger i{display:block;width:18px;height:2.5px;border-radius:3px;background:#1f3217;transition:transform .2s ease,opacity .2s ease}"
+      },
+      {
+        "line": 1226,
+        "text": ".nav-services-toggle[aria-expanded=\"true\"] .nav-services-hamburger i:first-child{transform:translateY(6.5px) rotate(45deg)}"
+      },
+      {
+        "line": 1244,
+        "text": ".nav-services-toggle[aria-expanded=\"true\"] .nav-services-hamburger i:last-child{transform:translateY(-6.5px) rotate(-45deg)}"
+      },
+      {
+        "line": 1262,
+        "text": ".nav-services-toggle::after{content:\"\";position:absolute;z-index:0;top:-60%;left:-90%;width:46%;height:230%;transform:skewX(-23deg);background:linear-gradient(90deg,transparent,rgba(255,255,255,.78),transparent);pointer-events:none}"
+      },
+      {
+        "line": 1280,
+        "text": ".nav>a{position:relative;isolation:isolate;overflow:hidden;display:inline-flex;align-items:center;justify-content:center;min-height:41px;padding:9px 13px;border:1px solid rgba(47,91,19,.18);border-radius:999px;background:rgba(255,255,255,.7);color:#29441d;font-size:13.44px;font-weight:850;white-space:nowrap;box-shadow:0 4px 12px rgba(35,65,18,.09),inset 0 1px 0 rgba(255,255,255,.9);transition:transform .2s ease,background .2s ease,border-color .2s ease,box-shadow .2s ease}"
+      },
+      {
+        "line": 1289,
+        "text": ".nav>a:hover{color:#2e6a10;transform:translateY(-2px);background:#fff;border-color:rgba(91,143,32,.42);box-shadow:0 8px 18px rgba(35,65,18,.14)}"
+      },
+      {
+        "line": 1298,
+        "text": ".nav>a::after{content:\"\";position:absolute;z-index:0;top:-60%;left:-95%;width:42%;height:230%;transform:skewX(-23deg);background:linear-gradient(90deg,transparent,rgba(255,255,255,.95),transparent);pointer-events:none}"
+      },
+      {
+        "line": 1370,
+        "text": "/* CONTACT_EXPERIENCE_V2 */"
+      },
+      {
+        "line": 1379,
+        "text": ".site-header{transition:transform .28s ease,filter .28s ease;will-change:transform}"
+      },
+      {
+        "line": 1388,
+        "text": ".site-header.is-sticky{position:fixed;top:0;left:0;right:0;bottom:auto;z-index:1500;transform:translateY(0);filter:drop-shadow(0 8px 18px rgba(27,48,14,.12))}"
+      },
+      {
+        "line": 1397,
+        "text": ".site-header.is-sticky.is-hidden{transform:translateY(-115%)}"
+      },
+      {
+        "line": 1424,
+        "text": ".header-contact{display:flex;align-items:center;justify-content:flex-end;gap:8px;margin-left:auto;flex:none}"
+      },
+      {
+        "line": 1433,
+        "text": ".header-contact-trigger{display:inline-flex;align-items:center;gap:9px;padding:8px 11px;border:1px solid rgba(47,91,19,.17);border-radius:16px;background:rgba(255,255,255,.82);color:#244b12;font:inherit;cursor:pointer;box-shadow:0 4px 14px rgba(35,65,18,.08);transition:transform .18s ease,background .18s ease,border-color .18s ease}"
+      },
+      {
+        "line": 1442,
+        "text": ".header-contact-trigger:hover{transform:translateY(-2px);background:#fff;border-color:#78a64b}"
+      },
+      {
+        "line": 1469,
+        "text": ".header-contact-copy{display:flex;flex-direction:column;align-items:flex-start;gap:2px;white-space:nowrap}"
+      },
+      {
+        "line": 1478,
+        "text": ".header-contact-copy strong{font-size:15.68px;line-height:1.15;font-weight:900;letter-spacing:.01em}"
+      },
+      {
+        "line": 1487,
+        "text": ".header-contact-copy small{font-size:11.2px;line-height:1.2;color:#647451;font-weight:700}"
+      },
+      {
+        "line": 1496,
+        "text": ".header-social{display:grid;place-items:center;width:38px;height:38px;border-radius:13px;border:1px solid rgba(47,91,19,.12);background:#fff;box-shadow:0 4px 12px rgba(35,65,18,.08);transition:transform .18s ease,box-shadow .18s ease}"
+      },
+      {
+        "line": 1505,
+        "text": ".header-social:hover{transform:translateY(-2px);box-shadow:0 8px 18px rgba(35,65,18,.16)}"
+      },
+      {
+        "line": 1541,
+        "text": ".header-contact .round-action{display:inline-flex;align-items:center;justify-content:center;min-height:42px;padding:0 15px;border:0;border-radius:999px;background:#2f7417;color:#fff;font:800 12px Manrope,Arial,sans-serif;cursor:pointer;box-shadow:0 7px 17px rgba(47,116,23,.22);transition:transform .18s ease,background .18s ease,box-shadow .18s ease}"
+      },
+      {
+        "line": 1550,
+        "text": ".header-contact .round-action:hover{transform:translateY(-2px);background:#1e5b0d;box-shadow:0 10px 22px rgba(47,116,23,.28)}"
+      },
+      {
+        "line": 1559,
+        "text": ".nav>a:hover,.nav>a:focus-visible{background:#2f7417!important;color:#fff!important;border-color:#2f7417!important;transform:translateY(-2px);box-shadow:0 9px 20px rgba(47,116,23,.24)!important;outline:none}"
+      },
+      {
+        "line": 1568,
+        "text": ".nav>a:focus-visible,.header-contact button:focus-visible,.header-social:focus-visible{outline:3px solid rgba(120,185,0,.4);outline-offset:3px}"
+      },
+      {
+        "line": 1577,
+        "text": ".cta-email{display:inline-flex;align-items:center;gap:8px;margin:10px 0 0;color:#315d1d;font-weight:800;text-decoration:underline;text-underline-offset:3px}"
+      },
+      {
+        "line": 1586,
+        "text": ".drawer-backdrop[hidden],.callback-overlay[hidden]{display:none}"
+      },
+      {
+        "line": 1604,
+        "text": ".contact-drawer{position:fixed;top:0;right:0;bottom:0;z-index:2101;width:min(470px,100vw);display:flex;flex-direction:column;overflow:hidden;background:#fffdf7;box-shadow:-22px 0 70px rgba(14,32,8,.25);transform:translateX(105%);visibility:hidden;transition:transform .36s cubic-bezier(.2,.8,.2,1),visibility .36s}"
+      },
+      {
+        "line": 1613,
+        "text": ".contact-drawer.is-open{transform:translateX(0);visibility:visible}"
+      },
+      {
+        "line": 1631,
+        "text": ".drawer-eyebrow,.callback-eyebrow{display:block;margin-bottom:9px;font-size:11.2px;font-weight:900;letter-spacing:.16em;color:#d9ecbb}"
+      },
+      {
+        "line": 1658,
+        "text": ".drawer-close,.callback-close{display:grid;place-items:center;width:40px;height:40px;border:1px solid rgba(255,255,255,.32);border-radius:50%;background:rgba(255,255,255,.12);color:#fff;font:300 30px/1 Arial,sans-serif;cursor:pointer;flex:none}"
+      },
+      {
+        "line": 1694,
+        "text": ".drawer-label,.drawer-contact-row small{color:#718060;font-size:12.32px;font-weight:750}"
+      },
+      {
+        "line": 1721,
+        "text": ".drawer-contact-list{display:grid;gap:7px;margin:15px 0}"
+      },
+      {
+        "line": 1730,
+        "text": ".drawer-contact-row{display:flex;align-items:center;gap:13px;padding:10px 12px;border:1px solid #edf0e7;border-radius:13px;color:#2d3e20;text-decoration:none;background:#fff}"
+      },
+      {
+        "line": 1739,
+        "text": ".drawer-contact-row:hover{border-color:#b9d09e;background:#f8fbf2}"
+      },
+      {
+        "line": 1757,
+        "text": ".drawer-contact-row span:last-child{display:flex;flex-direction:column;gap:3px}"
+      },
+      {
+        "line": 1766,
+        "text": ".drawer-contact-row strong{font-size:14.56px}"
+      },
+      {
+        "line": 1874,
+        "text": ".drawer-callback{display:flex;align-items:center;justify-content:space-between;width:100%;margin-top:16px;padding:15px 17px;border:0;border-radius:14px;background:#ffd52c;color:#263f10;font:900 13px Manrope,Arial,sans-serif;cursor:pointer;box-shadow:0 7px 18px rgba(153,122,0,.17)}"
+      },
+      {
+        "line": 1883,
+        "text": ".drawer-callback:hover{background:#ffca00;transform:translateY(-1px)}"
+      },
+      {
+        "line": 1892,
+        "text": ".drawer-callback span{font-size:22.4px}"
+      },
+      {
+        "line": 1910,
+        "text": ".callback-overlay{position:fixed;inset:0;z-index:2200;display:grid;place-items:center;padding:24px;background:rgba(19,31,11,.62);backdrop-filter:blur(5px);-webkit-backdrop-filter:blur(5px);overflow-y:auto}"
+      },
+      {
+        "line": 1919,
+        "text": ".callback-dialog{position:relative;display:grid;grid-template-columns:minmax(0,.88fr) minmax(0,1.12fr);width:min(940px,100%);max-height:min(760px,calc(100dvh - 48px));min-height:560px;overflow:hidden;border-radius:26px;background:#fffdf7;box-shadow:0 28px 90px rgba(10,25,5,.34)}"
+      },
+      {
+        "line": 1928,
+        "text": ".callback-visual{position:relative;min-height:100%;overflow:hidden;background:#244819}"
+      },
+      {
+        "line": 1937,
+        "text": ".callback-visual:after{content:\"\";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,35,8,.05) 5%,rgba(15,35,8,.78) 100%)}"
+      },
+      {
+        "line": 1946,
+        "text": ".callback-visual img{width:100%;height:100%;position:absolute;inset:0;object-fit:cover}"
+      },
+      {
+        "line": 1955,
+        "text": ".callback-visual-caption{position:absolute;z-index:1;left:32px;right:26px;bottom:36px;display:flex;flex-direction:column;gap:12px;color:#fff}"
+      },
+      {
+        "line": 1964,
+        "text": ".callback-visual-caption span{font-size:11.2px;font-weight:900;letter-spacing:.16em;color:#e3f0d2}"
+      },
+      {
+        "line": 1973,
+        "text": ".callback-visual-caption strong{font-size:42.56px;line-height:1.05;font-weight:900}"
+      },
+      {
+        "line": 1982,
+        "text": ".callback-visual-caption small{font-size:13.44px;color:rgba(255,255,255,.82)}"
+      },
+      {
+        "line": 1991,
+        "text": ".callback-content{position:relative;overflow-y:auto;padding:43px 42px 32px}"
+      },
+      {
+        "line": 2000,
+        "text": ".callback-close{position:absolute;top:18px;right:18px;border-color:#e4e9dc;background:#f4f7ed;color:#365b24;font-size:30.24px}"
+      },
+      {
+        "line": 2009,
+        "text": ".callback-close:hover{background:#e7efdc}"
+      },
+      {
+        "line": 2018,
+        "text": ".callback-eyebrow{color:#67933d}"
+      },
+      {
+        "line": 2027,
+        "text": ".callback-content h2{margin:0 0 9px;color:#213b13;font-size:31px;line-height:1.1}"
+      },
+      {
+        "line": 2036,
+        "text": ".callback-intro{margin:0 0 21px;color:#6b7760;font-size:14.56px;line-height:1.55}"
+      },
+      {
+        "line": 2045,
+        "text": ".callback-field{display:flex;flex-direction:column;gap:7px;margin:0 0 14px;color:#344a27;font-size:13.44px;font-weight:850}"
+      },
+      {
+        "line": 2054,
+        "text": ".callback-field input,.callback-field select{width:100%;min-height:48px;padding:0 14px;border:1px solid #dfe6d6;border-radius:12px;background:#fff;color:#2e3b25;font:500 14px Manrope,Arial,sans-serif;outline:none}"
+      },
+      {
+        "line": 2063,
+        "text": ".callback-field input:focus,.callback-field select:focus{border-color:#79a64e;box-shadow:0 0 0 3px rgba(120,185,0,.13)}"
+      },
+      {
+        "line": 2072,
+        "text": ".callback-field input::placeholder{color:#9aa592}"
+      },
+      {
+        "line": 2081,
+        "text": ".callback-consent{display:flex;align-items:flex-start;gap:9px;margin:7px 0 16px;color:#6b7760;font-size:12.32px;line-height:1.45}"
+      },
+      {
+        "line": 2090,
+        "text": ".callback-consent input{width:17px;height:17px;margin:1px 0 0;accent-color:#34751a;flex:none}"
+      },
+      {
+        "line": 2099,
+        "text": ".callback-submit{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:52px;padding:12px 17px;border:0;border-radius:13px;background:#317619;color:#fff;font:900 13px Manrope,Arial,sans-serif;cursor:pointer;box-shadow:0 8px 18px rgba(49,118,25,.22);transition:transform .18s ease,background .18s ease}"
+      },
+      {
+        "line": 2108,
+        "text": ".callback-submit:hover{transform:translateY(-2px);background:#205f0d}"
+      },
+      {
+        "line": 2117,
+        "text": ".callback-submit span{font-size:22.4px}"
+      },
+      {
+        "line": 2126,
+        "text": ".callback-note{margin:11px 0 8px;color:#7a866f;font-size:11.2px;line-height:1.45}"
+      },
+      {
+        "line": 2135,
+        "text": ".callback-email{display:inline-block;color:#386b20;font-size:12.32px;font-weight:850;text-decoration:underline;text-underline-offset:3px}"
+      },
+      {
+        "line": 2144,
+        "text": ".callback-status{min-height:14px;margin:7px 0 0;color:#386b20;font-size:12.32px}"
+      },
+      {
+        "line": 2162,
+        "text": ".floating-action{display:grid;place-items:center;width:54px;height:54px;border:0;border-radius:50%;cursor:pointer;text-decoration:none;box-shadow:0 9px 25px rgba(22,42,10,.23);transition:transform .2s ease,opacity .2s ease,box-shadow .2s ease}"
+      },
+      {
+        "line": 2171,
+        "text": ".floating-action:hover{transform:translateY(-3px);box-shadow:0 13px 30px rgba(22,42,10,.3)}"
+      },
+      {
+        "line": 2216,
+        "text": ".floating-top{width:44px;height:44px;background:#fff;color:#315d1d;border:1px solid #e3eadc;opacity:0;visibility:hidden;transform:translateY(8px);pointer-events:none}"
+      },
+      {
+        "line": 2225,
+        "text": ".floating-top.is-visible{opacity:1;visibility:visible;transform:translateY(0);pointer-events:auto}"
+      },
+      {
+        "line": 2261,
+        "text": ".header-contact{gap:5px}"
+      },
+      {
+        "line": 2270,
+        "text": ".header-contact-trigger{gap:6px;padding:6px 8px;border-radius:13px}"
+      },
+      {
+        "line": 2297,
+        "text": ".header-contact-copy strong{font-size:13.44px}"
+      },
+      {
+        "line": 2306,
+        "text": ".header-contact-copy small{display:none}"
+      },
+      {
+        "line": 2315,
+        "text": ".header-contact .round-action{display:none}"
+      },
+      {
+        "line": 2423,
+        "text": ".header-contact{gap:4px}"
+      },
+      {
+        "line": 2432,
+        "text": ".header-contact-trigger{gap:4px;padding:5px 6px;border-radius:11px}"
+      },
+      {
+        "line": 2459,
+        "text": ".header-contact-copy strong{font-size:11.2px;letter-spacing:-.02em}"
+      },
+      {
+        "line": 2567,
+        "text": ".callback-overlay{padding:10px;align-items:start}"
+      },
+      {
+        "line": 2576,
+        "text": ".callback-dialog{grid-template-columns:1fr;max-height:none;min-height:0;border-radius:20px}"
+      },
+      {
+        "line": 2585,
+        "text": ".callback-visual{height:155px;min-height:155px}"
+      },
+      {
+        "line": 2594,
+        "text": ".callback-visual-caption{left:20px;bottom:17px;gap:6px}"
+      },
+      {
+        "line": 2603,
+        "text": ".callback-visual-caption strong{font-size:28px}"
+      },
+      {
+        "line": 2612,
+        "text": ".callback-content{padding:25px 22px 23px}"
+      },
+      {
+        "line": 2621,
+        "text": ".callback-content h2{font-size:26px}"
+      },
+      {
+        "line": 2630,
+        "text": ".callback-close{top:12px;right:12px;width:34px;height:34px}"
+      },
+      {
+        "line": 2702,
+        "text": ".header-contact-copy strong{font-size:10.08px}"
+      },
+      {
+        "line": 2765,
+        "text": ".site-header,.contact-drawer,.header-contact-trigger,.header-social,.floating-action,.callback-submit{transition:none!important}"
+      },
+      {
+        "line": 2954,
+        "text": ".benefit{position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:19px;min-width:0;min-height:224px;padding:24px 22px 22px;border:1px solid rgba(230,204,143,.23);border-radius:22px;background:linear-gradient(145deg,rgba(255,255,255,.105),rgba(255,255,255,.055));box-shadow:0 14px 34px rgba(0,0,0,.16),inset 0 1px 0 rgba(255,255,255,.08);-webkit-backdrop-filter:blur(9px);backdrop-filter:blur(9px);transition:transform .24s ease,border-color .24s ease,background .24s ease,box-s"
+      },
+      {
+        "line": 2960,
+        "text": ".benefit:hover{transform:translateY(-5px);border-color:rgba(240,214,155,.53);background:linear-gradient(145deg,rgba(255,255,255,.16),rgba(255,255,255,.075));box-shadow:0 19px 42px rgba(0,0,0,.23)}"
+      },
+      {
+        "line": 2984,
+        "text": ".benefits-bottom a{display:inline-flex;align-items:center;gap:12px;color:#f0d99c;font-size:14.56px;font-weight:900;transition:color .18s ease,transform .18s ease}"
+      },
+      {
+        "line": 2987,
+        "text": ".benefits-bottom a:hover{color:#fff3ca;transform:translateX(3px)}"
+      },
+      {
+        "line": 2993,
+        "text": ".callback-visual img{object-position:75% 52%!important}"
+      },
+      {
+        "line": 2996,
+        "text": ".callback-visual{background:#1c4b31}"
+      },
+      {
+        "line": 2999,
+        "text": ".callback-visual:after{background:linear-gradient(180deg,rgba(10,34,21,.02) 5%,rgba(8,29,18,.79) 100%)}"
+      },
+      {
+        "line": 3167,
+        "text": ".about .btn{min-height:52px;padding-inline:27px;border-radius:16px;box-shadow:0 12px 25px rgba(54,116,17,.22);transition:transform .22s ease,box-shadow .22s ease}"
+      },
+      {
+        "line": 3170,
+        "text": ".about .btn:hover{transform:translateY(-3px);box-shadow:0 16px 30px rgba(54,116,17,.28)}"
+      },
+      {
+        "line": 3194,
+        "text": ".step-icon{position:relative;display:grid;place-items:center;width:clamp(82px,7.3vw,108px);height:clamp(82px,7.3vw,108px);margin:0 auto 17px;border:1px solid #dce8c0;border-radius:28px;color:#326515;background:linear-gradient(145deg,#f6f9e9 0%,#e7f0cf 100%);box-shadow:0 12px 24px rgba(64,100,26,.1),inset 0 1px 0 #fff;transition:transform .24s ease,box-shadow .24s ease}"
+      },
+      {
+        "line": 3197,
+        "text": ".step:hover .step-icon{transform:translateY(-5px);box-shadow:0 18px 30px rgba(64,100,26,.16),inset 0 1px 0 #fff}"
+      },
+      {
+        "line": 3251,
+        "text": ".footer-nav a,.footer-service-links a{width:fit-content;max-width:100%;color:rgba(255,255,255,.79);font-size:14.56px;font-weight:600;line-height:1.45;transition:color .2s ease,transform .2s ease}"
+      },
+      {
+        "line": 3254,
+        "text": ".footer-nav a:hover,.footer-service-links a:hover{color:#ffe28d;transform:translateX(4px)}"
+      },
+      {
+        "line": 3257,
+        "text": ".footer-contact-column{display:flex;flex-direction:column;align-items:flex-start}"
+      },
+      {
+        "line": 3266,
+        "text": ".footer-email{margin-top:11px;color:rgba(255,255,255,.78);font-size:14.56px;font-weight:650}"
+      },
+      {
+        "line": 3281,
+        "text": ".footer-socials a{display:grid;place-items:center;width:42px;height:42px;border:1px solid rgba(255,255,255,.26);border-radius:13px;background:rgba(255,255,255,.09);transition:transform .2s ease,background .2s ease,border-color .2s ease}"
+      },
+      {
+        "line": 3284,
+        "text": ".footer-socials a:hover{transform:translateY(-3px);background:rgba(255,255,255,.17);border-color:rgba(241,215,141,.7)}"
+      },
+      {
+        "line": 3305,
+        "text": ".footer-project-button{display:inline-flex;align-items:center;justify-content:center;gap:14px;flex:0 0 auto;min-height:50px;padding:0 23px;border:1px solid rgba(255,231,151,.9);border-radius:14px;color:#283d0e;background:linear-gradient(110deg,#ffe594,#efc95d);font-size:13.44px;font-weight:900;box-shadow:0 10px 24px rgba(0,0,0,.18);transition:transform .2s ease,box-shadow .2s ease}"
+      },
+      {
+        "line": 3308,
+        "text": ".footer-project-button:hover{transform:translateY(-3px);box-shadow:0 15px 28px rgba(0,0,0,.24)}"
+      },
+      {
+        "line": 3323,
+        "text": "@media(max-width:1250px){.split{grid-template-columns:1fr;gap:28px}.about{grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr)}.process{padding:38px}.steps{grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}.footer-layout{grid-template-columns:1.1fr 1fr 1fr}.footer-contact-column{grid-column:1/-1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:24px;align-items:center}.footer-contact-column .footer-heading{grid-column:1/-1;margin-bottom:12px}.footer-hours,.footer-socia"
+      },
+      {
+        "line": 3326,
+        "text": "@media(max-width:760px){.split{padding-block:48px;gap:22px}.split:before{inset:3% 0;border-radius:30px}.about{grid-template-columns:1fr;padding:20px;border-radius:26px;gap:20px}.about>div{padding:2px 2px 8px}.about-photo{order:-1;min-height:260px;height:clamp(250px,68vw,360px);border-width:5px;border-radius:20px 60px 20px 60px}.about:after{right:32px;bottom:auto;top:clamp(214px,58vw,318px);max-width:calc(100% - 64px);font-size:8px}.about h2,.process h2{font-size:clamp(29px,8vw,38px)}.about p{fon"
+      },
+      {
+        "line": 3412,
+        "text": "transform .24s cubic-bezier(.2,.8,.2,1);"
+      },
+      {
+        "line": 3426,
+        "text": "transform:translateY(-50%) scaleY(.35);"
+      },
+      {
+        "line": 3427,
+        "text": "transition:opacity .22s ease,transform .22s ease;"
+      },
+      {
+        "line": 3439,
+        "text": "transform:translateX(-6px);"
+      },
+      {
+        "line": 3440,
+        "text": "transition:opacity .22s ease,transform .22s ease;"
+      },
+      {
+        "line": 3448,
+        "text": "transform:translateX(6px);"
+      },
+      {
+        "line": 3453,
+        "text": "transform:translateY(-50%) scaleY(1);"
+      },
+      {
+        "line": 3458,
+        "text": "transform:translateX(0);"
+      },
+      {
+        "line": 3472,
+        "text": "transform:translateY(-50%) scaleY(1);"
+      },
+      {
+        "line": 3501,
+        "text": ".footer-service-links a:hover{transform:none}"
+      },
+      {
+        "line": 3654,
+        "text": "transform:translate3d(0,0,0);"
+      },
+      {
+        "line": 3655,
+        "text": "transition:transform .48s cubic-bezier(.22,.75,.22,1);"
+      },
+      {
+        "line": 3656,
+        "text": "will-change:transform;"
+      },
+      {
+        "line": 3718,
+        "text": "text-transform:uppercase;"
+      },
+      {
+        "line": 3764,
+        "text": "transition:transform .2s ease,color .2s ease,background .2s ease,box-shadow .2s ease,border-color .2s ease;"
+      },
+      {
+        "line": 3768,
+        "text": "transform:translateY(-2px);"
+      },
+      {
+        "line": 3791,
+        "text": "transition:transform .2s ease,border-color .2s ease,background .2s ease,box-shadow .2s ease;"
+      },
+      {
+        "line": 3793,
+        "text": ".reviews-all-button span{font-size:17.92px;color:#9ebd58;transition:transform .2s ease}"
+      },
+      {
+        "line": 3794,
+        "text": ".reviews-all-button:hover{transform:translateY(-2px);border-color:#9bb760;background:#fff;box-shadow:0 10px 20px rgba(45,78,23,.1)}"
+      },
+      {
+        "line": 3795,
+        "text": ".reviews-all-button:hover span{transform:translate(2px,-2px)}"
+      },
+      {
+        "line": 3962,
+        "text": "transition:transform .24s ease,box-shadow .24s ease,filter .24s ease;"
+      },
+      {
+        "line": 3973,
+        "text": "transform:rotate(22deg);"
+      },
+      {
+        "line": 3978,
+        "text": ".cta .btn.yellow.cta-consult-button span{position:relative;z-index:1;font-size:20.16px;transition:transform .22s ease}"
+      },
+      {
+        "line": 3980,
+        "text": "transform:translateY(-4px);"
+      },
+      {
+        "line": 3984,
+        "text": ".cta .btn.yellow.cta-consult-button:hover span{transform:translateX(4px)}"
+      },
+      {
+        "line": 3986,
+        "text": ".cta .phone,.cta .cta-email{"
+      },
+      {
+        "line": 4003,
+        "text": "transition:transform .2s ease,border-color .2s ease,background .2s ease,box-shadow .2s ease;"
+      },
+      {
+        "line": 4005,
+        "text": ".cta .cta-email{color:#fff!important;text-decoration:none}"
+      },
+      {
+        "line": 4006,
+        "text": ".cta-contact-icon{display:grid;place-items:center;width:22px;height:22px;flex:0 0 22px;border-radius:7px;color:#f6dc98;background:rgba(255,255,255,.1);font-size:13px}"
+      },
+      {
+        "line": 4007,
+        "text": ".cta .phone:hover,.cta .cta-email:hover{transform:translateY(-2px);border-color:rgba(255,231,157,.66);background:rgba(10,45,7,.52);box-shadow:0 8px 18px rgba(0,0,0,.14)}"
+      },
+      {
+        "line": 4053,
+        "text": ".cta .phone,.cta .cta-email{justify-content:flex-start;min-height:41px;font-size:11.2px}"
+      },
+      {
+        "line": 4054,
+        "text": ".cta .cta-email{flex:1}"
+      },
+      {
+        "line": 4066,
+        "text": ".review-track,.review-arrow,.reviews-all-button,.reviews-all-button span,.cta .btn.yellow.cta-consult-button,.cta .btn.yellow.cta-consult-button:before,.cta .phone,.cta .cta-email{transition:none!important;animation:none!important}"
+      },
+      {
+        "line": 4070,
+        "text": "/* Prevent fractional mobile header contact overflow without affecting the nav scroller */"
+      },
+      {
+        "line": 4093,
+        "text": "/* REQUESTED REFINEMENTS: CTA alignment, clean photo gradient, readable copy, persistent glass */"
+      },
+      {
+        "line": 4095,
+        "text": ".cta .cta-email{margin:0!important;align-self:center}"
+      },
+      {
+        "line": 4121,
+        "text": ".works-gallery-arrow{display:grid;place-items:center;width:47px;height:47px;border:1px solid rgba(47,91,19,.17);border-radius:15px;color:#315d1d;background:#fff;box-shadow:0 5px 16px rgba(35,65,18,.07);cursor:pointer;transition:background .2s ease,color .2s ease,border-color .2s ease,transform .2s ease,opacity .2s ease}"
+      },
+      {
+        "line": 4123,
+        "text": ".works-gallery-arrow:hover:not(:disabled){transform:translateY(-2px);border-color:#67952b;color:#fff;background:#39791b}"
+      },
+      {
+        "line": 4129,
+        "text": ".works-gallery-card{display:flex;flex:0 0 calc((100% - 38px)/3);flex-direction:column;min-width:0;overflow:hidden;border:1px solid rgba(54,85,31,.13);border-radius:21px;background:#fff;box-shadow:0 12px 30px rgba(32,60,17,.08);scroll-snap-align:start;transition:transform .24s ease,box-shadow .24s ease,border-color .24s ease}"
+      },
+      {
+        "line": 4130,
+        "text": ".works-gallery-card:hover{transform:translateY(-4px);border-color:rgba(112,153,49,.36);box-shadow:0 18px 38px rgba(32,60,17,.14)}"
+      },
+      {
+        "line": 4133,
+        "text": ".works-gallery-image img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .5s cubic-bezier(.2,.7,.2,1)}"
+      },
+      {
+        "line": 4134,
+        "text": ".works-gallery-card:hover .works-gallery-image img{transform:scale(1.045)}"
+      },
+      {
+        "line": 4176,
+        "text": ".header-contact{gap:8px}"
+      },
+      {
+        "line": 4181,
+        "text": ".works-gallery-card,.works-gallery-card:hover,.works-gallery-card:focus-within{box-shadow:none!important;transform:none!important}"
+      },
+      {
+        "line": 4190,
+        "text": ".works-gallery-all{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:42px;padding:0 18px;border:1px solid rgba(77,125,32,.18);border-radius:999px;color:#fff;background:linear-gradient(110deg,#70b600,#2d8500);font-family:inherit;font-size:13px;font-weight:850;white-space:nowrap;cursor:pointer;box-shadow:none;transition:filter .2s ease,transform .2s ease}"
+      },
+      {
+        "line": 4191,
+        "text": ".works-gallery-all:hover{filter:brightness(1.05);transform:translateY(-1px);box-shadow:none}"
+      },
+      {
+        "line": 4218,
+        "text": ".works-lightbox-image{display:block;max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain;pointer-events:none;user-select:none;-webkit-user-drag:none;opacity:1;transition:transform .28s cubic-bezier(.2,.7,.2,1),opacity .2s ease}"
+      },
+      {
+        "line": 4219,
+        "text": ".works-lightbox-arrow{position:absolute;z-index:3;top:50%;display:grid;place-items:center;width:48px;height:48px;margin-top:-24px;border:1px solid rgba(255,255,255,.5);border-radius:50%;color:#294a1b;background:rgba(255,255,255,.94);cursor:pointer;box-shadow:none;transition:background .18s ease,color .18s ease,transform .18s ease}"
+      },
+      {
+        "line": 4220,
+        "text": ".works-lightbox-arrow:hover{color:#fff;background:#477e22;transform:scale(1.05);box-shadow:none}"
+      },
+      {
+        "line": 4224,
+        "text": ".works-lightbox-category{display:block;margin:0 0 5px;color:#bfd999;font-size:10px;font-weight:850;letter-spacing:.13em;text-transform:uppercase}"
+      },
+      {
+        "line": 4389,
+        "text": "transition:transform .2s ease;"
+      },
+      {
+        "line": 4392,
+        "text": "transform:translateX(4px);"
+      },
+      {
+        "line": 4521,
+        "text": "transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease;"
+      },
+      {
+        "line": 4524,
+        "text": "transform:translateY(-3px);"
+      },
+      {
+        "line": 4640,
+        "text": "/* On narrow phones keep the phone/contact control, remove only social shortcuts. */"
+      },
+      {
+        "line": 4641,
+        "text": ".header-contact > .header-social{"
+      },
+      {
+        "line": 4645,
+        "text": "/* The MAX mark in the contact drawer should sit on a clean white button. */"
+      }
+    ],
+    "includes/header.php": [
+      {
+        "line": 200,
+        "text": "<div class=\"header-contact\">"
+      },
+      {
+        "line": 209,
+        "text": "<button class=\"header-contact-trigger\" type=\"button\" data-open-contacts aria-haspopup=\"dialog\" aria-controls=\"contact-drawer\" aria-expanded=\"false\">"
+      },
+      {
+        "line": 245,
+        "text": "<span class=\"header-contact-copy\"><strong>8 (915) 292-55-64</strong><small>Москва и Подмосковье</small></span>"
+      },
+      {
+        "line": 317,
+        "text": "<button class=\"round-action\" type=\"button\" data-open-callback>Обратный звонок</button>"
+      }
+    ],
+    "pages/contacts.php": [
+      {
+        "line": 4,
+        "text": "$pageMetaTitle = 'Контакты Servis-Remstroi — телефон, почта, Москва и область';"
+      },
+      {
+        "line": 5,
+        "text": "$pageMetaDescription = 'Контакты Servis-Remstroi: телефон, электронная почта и мессенджеры. Работаем в Москве и Московской области, выезжаем на объекты по региону.';"
+      },
+      {
+        "line": 7,
+        "text": "$pageStylesheet = '/assets/css/contacts.css';"
+      },
+      {
+        "line": 38,
+        "text": "<section class=\"ct-contacts wrap\" aria-label=\"Способы связи\">"
+      },
+      {
+        "line": 39,
+        "text": "<a class=\"ct-contact-card ct-contact-phone\" href=\"tel:+79152925564\">"
+      },
+      {
+        "line": 47,
+        "text": "<a class=\"ct-contact-card\" href=\"mailto:alex_stroy2015@mail.ru\">"
+      },
+      {
+        "line": 49,
+        "text": "<span class=\"ct-card-label\">ЭЛЕКТРОННАЯ ПОЧТА</span>"
+      },
+      {
+        "line": 55,
+        "text": "<a class=\"ct-contact-card\" href=\"https://wa.me/79152925564\" target=\"_blank\" rel=\"noopener noreferrer\">"
+      },
+      {
+        "line": 59,
+        "text": "<small>Можно отправить сообщение и фотографии объекта</small>"
+      },
+      {
+        "line": 63,
+        "text": "<a class=\"ct-contact-card\" href=\"https://max.ru/\" target=\"_blank\" rel=\"noopener noreferrer\">"
+      },
+      {
+        "line": 72,
+        "text": "<section class=\"ct-callback wrap\" aria-labelledby=\"ct-callback-title\">"
+      },
+      {
+        "line": 73,
+        "text": "<div class=\"ct-callback-copy\">"
+      },
+      {
+        "line": 75,
+        "text": "<h2 id=\"ct-callback-title\">Расскажите, что нужно сделать</h2>"
+      },
+      {
+        "line": 78,
+        "text": "<div class=\"ct-callback-actions\">"
+      },
+      {
+        "line": 79,
+        "text": "<button class=\"btn yellow\" type=\"button\" data-open-callback>Заказать обратный звонок <span aria-hidden=\"true\">→</span></button>"
+      },
+      {
+        "line": 80,
+        "text": "<button class=\"ct-drawer-button\" type=\"button\" data-open-contacts>Посмотреть контакты и способы связи</button>"
+      }
+    ],
+    "submit-application.php": [
+      {
+        "line": 24,
+        "text": "<main id=\"top\" class=\"application-feedback-page\">"
+      },
+      {
+        "line": 62,
+        "text": "return $path.(isset($parsed['query'])?'?'.$parsed['query']:'').'#contacts';"
+      },
+      {
+        "line": 77,
+        "text": "if(($_SERVER['REQUEST_METHOD']??'')!=='POST'){"
+      },
+      {
+        "line": 79,
+        "text": "render_application_response(405,'Нужна отправка формы','Откройте страницу сайта и заполните одну из форм заявки.','/');"
+      },
+      {
+        "line": 82,
+        "text": "render_application_response(413,'Слишком большой запрос','Сократите текст заявки и отправьте форму повторно.',safe_back_link());"
+      },
+      {
+        "line": 91,
+        "text": "render_application_response(429,'Подождите немного','Заявка уже недавно отправлялась из этого браузера. Подождите 20 секунд и повторите попытку.',safe_back_link());"
+      },
+      {
+        "line": 93,
+        "text": "$formType=clean_application_value($_POST['form_type']??'',24);"
+      },
+      {
+        "line": 94,
+        "text": "if(!in_array($formType,['callback','foundation','service'],true)){"
+      },
+      {
+        "line": 108,
+        "text": "if($formType==='callback'){"
+      },
+      {
+        "line": 111,
+        "text": "$requestTitle='Обратный звонок / консультация';"
+      },
+      {
+        "line": 114,
+        "text": "}elseif($formType==='service'){"
+      },
+      {
+        "line": 132,
+        "text": "render_application_response(422,'Не удалось проверить услугу','Обновите страницу и отправьте заявку ещё раз.','/uslugi/');"
+      },
+      {
+        "line": 135,
+        "text": "$requestTitle=(string)$matchedService['title'];"
+      },
+      {
+        "line": 140,
+        "text": "$requestTitle='Заливка фундаментов';"
+      },
+      {
+        "line": 143,
+        "text": "$submittedAt=(new DateTimeImmutable('now',new DateTimeZone('Europe/Moscow')))->format('d.m.Y H:i').' (МСК)';"
+      },
+      {
+        "line": 157,
+        "text": ".'<tr><td style=\"padding:28px 30px;background:#294b16;background-image:linear-gradient(120deg,#294b16,#547c25);color:#fff;\"><div style=\"font-size:11px;font-weight:bold;letter-spacing:2px;color:#d9e8bf;\">SERVIS-REMSTROI</div><div style=\"margin-top:12px;font-size:25px;line-height:1.2;font-weight:bold;\">Новая заявка</div><div style=\"margin-top:7px;font-size:14px;line-height:1.5;color:#edf4e3;\">'.$escape($requestTitle).'</div></td></tr>'"
+      },
+      {
+        "line": 164,
+        "text": "$subjectText='Новая заявка с сайта Servis-Remstroi — '.$requestTitle;"
+      },
+      {
+        "line": 175,
+        "text": "$sent=mail('alex_stroy2015@mail.ru',$subject,$mailBody,implode(\"\\r\\n\",$headers));"
+      },
+      {
+        "line": 180,
+        "text": "render_application_response(503,'Не удалось отправить заявку','Почтовый сервис временно не принял сообщение. Заявка не отправлена — попробуйте ещё раз или позвоните нам по телефону 8 (915) 292-55-64.',safe_back_link());"
+      }
+    ]
+  },
+  "email_addresses_found": [
+    "5954399@mail.ru",
+    "alex_stroy2015@mail.ru",
+    "no-reply@servis-remstroi.ru"
+  ]
+}

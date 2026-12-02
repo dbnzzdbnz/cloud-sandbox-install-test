@@ -1,0 +1,24 @@
+{
+  "id": "audit_forms_mail_corrected",
+  "name": "Inventory PHP/JS files and inspect all form/mail endpoints with credentials excluded",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 880,
+  "duration_seconds": 9.346,
+  "started_at_utc": "2026-12-02T18:30:10.411194+00:00",
+  "finished_at_utc": "2026-12-02T18:30:19.756740+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\audit_forms_mail_corrected\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/audit_forms_mail_corrected/workspace",
+  "stdout": "tasks/audit_forms_mail_corrected/stdout.log",
+  "stderr": "tasks/audit_forms_mail_corrected/stderr.log",
+  "artifacts": [
+    "tasks/audit_forms_mail_corrected/artifacts/forms_mail_audit.json"
+  ],
+  "error": null
+}
