@@ -1,0 +1,43 @@
+{
+  "status": "success",
+  "read_only": true,
+  "database_modified": false,
+  "site_files_modified": false,
+  "target_files": [
+    {
+      "path": "assets/css/reviews-navigation.css",
+      "bytes": 3217,
+      "sha256": "d0a6fcc89a1a8caccf8e90bb7f93e684c6f09c9c0f9e74920fe45f890363be53",
+      "hits": [
+        {
+          "line": 5,
+          "text": ".nav-reviews-chevron{color:#6b8c38;font-size:17px;line-height:1;transition:transform .2s ease}"
+        },
+        {
+          "line": 6,
+          "text": ".nav-reviews-toggle[aria-expanded=\"true\"] .nav-reviews-chevron{transform:rotate(180deg)}"
+        },
+        {
+          "line": 22,
+          "text": "@media(prefers-reduced-motion:reduce){.nav-reviews-toggle,.nav-reviews-chevron,.nav-reviews-menu,.nav-reviews-menu a{transition:none!important}}"
+        }
+      ]
+    },
+    {
+      "path": "includes/header.php",
+      "bytes": 5857,
+      "sha256": "1acd70530d190902bab48c4d94663bccd74481bfa23613d8e2d302c23018fc36",
+      "hits": [
+        {
+          "line": 152,
+          "text": "    <button class=\"nav-reviews-toggle\" type=\"button\" aria-expanded=\"false\" aria-haspopup=\"true\" aria-controls=\"reviews-submenu\">"
+        },
+        {
+          "line": 153,
+          "text": "      <span>Отзывы</span><span class=\"nav-reviews-chevron\" aria-hidden=\"true\">⌄</span>"
+        }
+      ]
+    }
+  ],
+  "inventory_entries": 1228
+}

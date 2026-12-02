@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "a53ef396555e3dcf5eff1aac36dbdd6f80fe59e9",
+  "run_id": "46923788700",
+  "manifests": [
+    {
+      "path": "inbox/reviews-chevron-svg-audit-20261202a.json",
+      "name": "Read-only audit of reviews navigation chevron source and styles",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 300,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 0,
+  "finished": true
+}
