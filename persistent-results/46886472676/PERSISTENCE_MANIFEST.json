@@ -1,0 +1,105 @@
+{
+  "status": "published",
+  "execution_status": "failed",
+  "execute_step_outcome": "failure",
+  "repository": "dbnzzdbnz/cloud-sandbox-install-test",
+  "run_id": "46886472676",
+  "run_attempt": 1,
+  "source_commit": "e09ea549907d317d13fb7899618e7e1d541cccfe",
+  "results_branch": "sandbox-results/run-46886472676-attempt-1",
+  "published_at_utc": "2026-12-02T12:59:48.924952+00:00",
+  "persisted_file_count": 17,
+  "persisted_bytes": 169614,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 528,
+      "sha256": "62a95a09a97be11fa38ab8eefb1a94ed7df4b1966fef2bb9041ace0f697dc23e"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 2605,
+      "sha256": "b56619c92c069e71432861c439f037787eeec3d888829c3c1f3bb748c162f67c"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 1859,
+      "sha256": "d8c5f587c492addc90f9b7ad15ab4119ee5157b24c80994d54747026f8e7fa7f"
+    },
+    {
+      "path": "tasks/publish-exterior-pages/artifacts/exterior-browser-qa.json",
+      "size_bytes": 17290,
+      "sha256": "e5c4d70ec59e93fb4a59db06a97acb051b5769a7f6e7fd18ba58b310a500a115"
+    },
+    {
+      "path": "tasks/publish-exterior-pages/artifacts/exterior-deployment-report.json",
+      "size_bytes": 3619,
+      "sha256": "c50c510a2ba95a338a677fc8901263cb3dccf9eba06b56dfa3843b58cfa4a5ad"
+    },
+    {
+      "path": "tasks/publish-exterior-pages/artifacts/exterior-rollback.json",
+      "size_bytes": 726,
+      "sha256": "a19b2744ccd708edea9e543c282cb1e04b5027f78fd93833f0bd1704ce75130d"
+    },
+    {
+      "path": "tasks/publish-exterior-pages/artifacts/pre-change-backup/uslugi__naruzhnaya-otdelka__kompleksnaya-otdelka-fasada__index.php.bak",
+      "size_bytes": 267,
+      "sha256": "b34f5855a1d2c2790b7e5499134609aea05864c88664c96e868521e20537b599"
+    },
+    {
+      "path": "tasks/publish-exterior-pages/artifacts/pre-change-backup/uslugi__naruzhnaya-otdelka__obnovlenie-vneshnego-vida-doma__index.php.bak",
+      "size_bytes": 270,
+      "sha256": "c7e441ace4a86550d024bafc3adab72a156bf9b5007766c3809ea773d6e1b551"
+    },
+    {
+      "path": "tasks/publish-exterior-pages/artifacts/pre-change-backup/uslugi__naruzhnaya-otdelka__otdelka-blok-hausom-i-derevom__index.php.bak",
+      "size_bytes": 269,
+      "sha256": "c987b02bb22b2bfa92776d11c48c4fe0fc50d5a1889d5df46219f1978d9ea8ff"
+    },
+    {
+      "path": "tasks/publish-exterior-pages/artifacts/pre-change-backup/uslugi__naruzhnaya-otdelka__otdelka-tsokolya__index.php.bak",
+      "size_bytes": 256,
+      "sha256": "e74f2c29690b2bf0def3d19e1d1fc076738f475c6978571b1410908c58ef3e2b"
+    },
+    {
+      "path": "tasks/publish-exterior-pages/artifacts/pre-change-backup/uslugi__naruzhnaya-otdelka__pokraska-i-zaschita-dereva__index.php.bak",
+      "size_bytes": 266,
+      "sha256": "206e86700197ad793dabcfb92b8f4f768bc01592c806a09e329796f40a435627"
+    },
+    {
+      "path": "tasks/publish-exterior-pages/artifacts/pre-change-backup/uslugi__naruzhnaya-otdelka__remont-i-vosstanovlenie-fasada__index.php.bak",
+      "size_bytes": 270,
+      "sha256": "193876172b8606bac96592a66d00f25e017d824e5faf87bf003931744e346183"
+    },
+    {
+      "path": "tasks/publish-exterior-pages/artifacts/pre-change-backup/uslugi__naruzhnaya-otdelka__uteplenie-fasada__index.php.bak",
+      "size_bytes": 256,
+      "sha256": "2b1a680e306816e2a5e321c4233dbeb696dcbae3a3e27312aa215e6b63a7f4f7"
+    },
+    {
+      "path": "tasks/publish-exterior-pages/result.json",
+      "size_bytes": 2066,
+      "sha256": "d96d01313b7c9953052624fdae1bd599e77b864d576dc3875371468bb5ad255e"
+    },
+    {
+      "path": "tasks/publish-exterior-pages/stderr.log",
+      "size_bytes": 4984,
+      "sha256": "cf9357c9de8cdc73b7007d3ab218e59dadffa4a6fea85fba6399074346fa1e19"
+    },
+    {
+      "path": "tasks/publish-exterior-pages/stdout.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/publish-exterior-pages/workspace/_cloud_task.py",
+      "size_bytes": 134083,
+      "sha256": "bf153139babc5a2b2ab14c7381a4fe9924db2140e299fc38f1721d6731fdca0e"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-46886472676"
+}

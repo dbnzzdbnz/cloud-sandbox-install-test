@@ -1,0 +1,83 @@
+{
+  "status": "deployed_pending_browser_qa",
+  "category": "naruzhnaya-otdelka",
+  "service_count": 7,
+  "slugs": [
+    "kompleksnaya-otdelka-fasada",
+    "otdelka-blok-hausom-i-derevom",
+    "uteplenie-fasada",
+    "remont-i-vosstanovlenie-fasada",
+    "otdelka-tsokolya",
+    "pokraska-i-zaschita-dereva",
+    "obnovlenie-vneshnego-vida-doma"
+  ],
+  "template_path": "uslugi/naruzhnaya-otdelka/exterior-service-template.php",
+  "data_path": "uslugi/naruzhnaya-otdelka/exterior-services-data.php",
+  "template_sha256": "c58f341757f3f358d90adaa2442b79a6314ee6dce4ccb032a925015002494708",
+  "stylesheet_path": "assets/css/service-exterior-pages-v2.css",
+  "stylesheet_sha256": "34a57e15741c895cafaa12b4ac69080c78ea82595108353730e603955e5856ee",
+  "data_sha256": "7ff5df5d249deeba1f46a7f3e6adb20f80dc314997f807b3a6108f6fd353e1c7",
+  "route_backups": [
+    "uslugi/naruzhnaya-otdelka/kompleksnaya-otdelka-fasada/index.php",
+    "uslugi/naruzhnaya-otdelka/otdelka-blok-hausom-i-derevom/index.php",
+    "uslugi/naruzhnaya-otdelka/uteplenie-fasada/index.php",
+    "uslugi/naruzhnaya-otdelka/remont-i-vosstanovlenie-fasada/index.php",
+    "uslugi/naruzhnaya-otdelka/otdelka-tsokolya/index.php",
+    "uslugi/naruzhnaya-otdelka/pokraska-i-zaschita-dereva/index.php",
+    "uslugi/naruzhnaya-otdelka/obnovlenie-vneshnego-vida-doma/index.php"
+  ],
+  "images": {
+    "/assets/images/portfolio/our-works/full/photo-060.webp": {
+      "size": 643282,
+      "sha256": "03d4deab5b3f978c78b513113c77e4b8fafde47e1ff1e7ec242c310a620a5ca6"
+    },
+    "/assets/images/portfolio/our-works/full/photo-061.webp": {
+      "size": 188190,
+      "sha256": "271b339d9f33944c6a0c23da3d06493ba4370c8b434ebb2b160b935e5111b678"
+    },
+    "/assets/images/portfolio/our-works/full/photo-080.webp": {
+      "size": 464534,
+      "sha256": "a3ebb848a8fee7174ccb0918d6c0ccd855ad52b23757d1b0530854d85ebbc8c7"
+    },
+    "/assets/images/portfolio/our-works/full/photo-097.webp": {
+      "size": 217096,
+      "sha256": "bd1b105fab07689edffa4d5ef1a0abc5aa4349c41b47cd59dd9c947bd2ec1a19"
+    },
+    "/assets/images/portfolio/our-works/full/photo-098.webp": {
+      "size": 99926,
+      "sha256": "66eec5dab0f3f0de02c08571b35432ab6af1b561bed061f90b8469fff1868377"
+    },
+    "/assets/images/portfolio/our-works/full/photo-109.webp": {
+      "size": 500220,
+      "sha256": "3d248c9d38a9608b992a76c0e1db1d3d6777112959ad9f3fbccfbb1f147f10c9"
+    },
+    "/assets/images/portfolio/our-works/full/photo-110.webp": {
+      "size": 128024,
+      "sha256": "7527567f9c40a59f2908bf1b8bc3679b8dfcd3aa4e7e6d6a9e9503d2686b7c4f"
+    },
+    "/assets/images/portfolio/our-works/full/photo-115.webp": {
+      "size": 257286,
+      "sha256": "c03f22be064123e4520be52c4f9691e9217c10eacbc56ccab7aecca75b0dde7c"
+    },
+    "/assets/images/portfolio/our-works/full/photo-233.webp": {
+      "size": 279068,
+      "sha256": "e5e7e7343e819ac3b1c1586c49254d78e8405ba8516dbf90a6538f123269c421"
+    },
+    "/assets/images/portfolio/our-works/full/photo-235.webp": {
+      "size": 188648,
+      "sha256": "b325825fa24decd1371b6587d05da634b2f1c8740f5cd813d0663e1cdc34cfd8"
+    },
+    "/assets/images/portfolio/our-works/full/photo-262.webp": {
+      "size": 279452,
+      "sha256": "4ea68621b9a3cc15ee1b64e0d27fa4b9e9b9b2b3c4adfe44ccddf7825aafb5ae"
+    }
+  },
+  "checks": {
+    "database_modified": false,
+    "shared_includes_modified": false,
+    "shared_stylesheet_modified": false,
+    "shared_form_endpoint_modified": false,
+    "other_categories_modified": false,
+    "credentials_emitted": false
+  }
+}

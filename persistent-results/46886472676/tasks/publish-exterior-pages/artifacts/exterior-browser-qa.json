@@ -1,0 +1,477 @@
+{
+  "status": "failed",
+  "pages": [
+    {
+      "slug": "kompleksnaya-otdelka-fasada",
+      "url": "https://servis-remstroi.ru/uslugi/naruzhnaya-otdelka/kompleksnaya-otdelka-fasada/",
+      "http_status": 200,
+      "title": "Комплексная отделка фасада дома в Москве и области — Servis-Remstroi",
+      "h1": "Комплексная отделка фасада",
+      "canonical": "https://servis-remstroi.ru/uslugi/naruzhnaya-otdelka/kompleksnaya-otdelka-fasada/",
+      "description": "Комплексная отделка фасада: обследование стен, подготовка основания, утепление при необходимости, облицовка и оформление примыканий. Состав и смета определяются по объекту.",
+      "faq_count": 8,
+      "h2_count": 11,
+      "form": 1,
+      "form_category": "naruzhnaya-otdelka",
+      "form_slug": "kompleksnaya-otdelka-fasada",
+      "privacy_link": 2,
+      "images": [
+        {
+          "src": "/assets/images/portfolio/our-works/full/photo-109.webp",
+          "alt": "Фото из галереи: фасад дома с подготовкой наружной стены и отделочными слоями",
+          "complete": true,
+          "width": 1600
+        },
+        {
+          "src": "/assets/images/portfolio/our-works/full/photo-115.webp",
+          "alt": "Фото из галереи: завершённая наружная облицовка фасада частного дома",
+          "complete": true,
+          "width": 1280
+        }
+      ],
+      "anchors": 5,
+      "placeholders": false,
+      "viewports": [
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "scroll": 1440,
+          "bodyScroll": 1440
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "scroll": 1024,
+          "bodyScroll": 1024
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "scroll": 768,
+          "bodyScroll": 768
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "scroll": 390,
+          "bodyScroll": 390
+        },
+        {
+          "width": 360,
+          "viewport": 360,
+          "scroll": 360,
+          "bodyScroll": 360
+        }
+      ],
+      "invalid_phone_rejected": true,
+      "unique_meta": true,
+      "valid": false
+    },
+    {
+      "slug": "otdelka-blok-hausom-i-derevom",
+      "url": "https://servis-remstroi.ru/uslugi/naruzhnaya-otdelka/otdelka-blok-hausom-i-derevom/",
+      "http_status": 200,
+      "title": "Отделка фасада блок-хаусом и деревом в Москве и области — Servis-Remstroi",
+      "h1": "Отделка блок-хаусом и деревом",
+      "canonical": "https://servis-remstroi.ru/uslugi/naruzhnaya-otdelka/otdelka-blok-hausom-i-derevom/",
+      "description": "Деревянная облицовка фасада и блок-хаус: оценка стены, подсистема, вентиляционный зазор, углы, проёмы, защитная обработка и уход.",
+      "faq_count": 8,
+      "h2_count": 11,
+      "form": 1,
+      "form_category": "naruzhnaya-otdelka",
+      "form_slug": "otdelka-blok-hausom-i-derevom",
+      "privacy_link": 2,
+      "images": [
+        {
+          "src": "/assets/images/portfolio/our-works/full/photo-060.webp",
+          "alt": "Фото из галереи: деревянный фасад загородного дома среди деревьев",
+          "complete": false,
+          "width": 1600
+        },
+        {
+          "src": "/assets/images/portfolio/our-works/full/photo-080.webp",
+          "alt": "Фото из галереи: деревянный дом с наружной отделкой и фасадными деталями",
+          "complete": false,
+          "width": 1200
+        }
+      ],
+      "anchors": 5,
+      "placeholders": false,
+      "viewports": [
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "scroll": 1440,
+          "bodyScroll": 1440
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "scroll": 1024,
+          "bodyScroll": 1024
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "scroll": 768,
+          "bodyScroll": 768
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "scroll": 390,
+          "bodyScroll": 390
+        },
+        {
+          "width": 360,
+          "viewport": 360,
+          "scroll": 360,
+          "bodyScroll": 360
+        }
+      ],
+      "invalid_phone_rejected": true,
+      "unique_meta": true,
+      "valid": false
+    },
+    {
+      "slug": "uteplenie-fasada",
+      "url": "https://servis-remstroi.ru/uslugi/naruzhnaya-otdelka/uteplenie-fasada/",
+      "http_status": 200,
+      "title": "Утепление фасада частного дома в Москве и области — Servis-Remstroi",
+      "h1": "Утепление фасада",
+      "canonical": "https://servis-remstroi.ru/uslugi/naruzhnaya-otdelka/uteplenie-fasada/",
+      "description": "Утепление фасада дома: оценка стен, выбор теплоизоляции, крепление, защитные слои и оформление оконных узлов. Решение зависит от конструкции здания.",
+      "faq_count": 8,
+      "h2_count": 11,
+      "form": 1,
+      "form_category": "naruzhnaya-otdelka",
+      "form_slug": "uteplenie-fasada",
+      "privacy_link": 2,
+      "images": [
+        {
+          "src": "/assets/images/portfolio/our-works/full/photo-109.webp",
+          "alt": "Фото из галереи: наружная стена частного дома на этапе подготовки к облицовке",
+          "complete": true,
+          "width": 1600
+        },
+        {
+          "src": "/assets/images/portfolio/our-works/full/photo-110.webp",
+          "alt": "Фото из галереи: наружная отделка стены и оконного узла частного дома",
+          "complete": true,
+          "width": 719
+        }
+      ],
+      "anchors": 5,
+      "placeholders": false,
+      "viewports": [
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "scroll": 1440,
+          "bodyScroll": 1440
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "scroll": 1024,
+          "bodyScroll": 1024
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "scroll": 768,
+          "bodyScroll": 768
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "scroll": 390,
+          "bodyScroll": 390
+        },
+        {
+          "width": 360,
+          "viewport": 360,
+          "scroll": 360,
+          "bodyScroll": 360
+        }
+      ],
+      "invalid_phone_rejected": true,
+      "unique_meta": true,
+      "valid": false
+    },
+    {
+      "slug": "remont-i-vosstanovlenie-fasada",
+      "url": "https://servis-remstroi.ru/uslugi/naruzhnaya-otdelka/remont-i-vosstanovlenie-fasada/",
+      "http_status": 200,
+      "title": "Ремонт и восстановление фасада дома в Москве и области — Servis-Remstroi",
+      "h1": "Ремонт и восстановление фасада",
+      "canonical": "https://servis-remstroi.ru/uslugi/naruzhnaya-otdelka/remont-i-vosstanovlenie-fasada/",
+      "description": "Ремонт фасада: обследование трещин и отслоений, локальное восстановление штукатурки и облицовки, ремонт примыканий и защита наружных стен.",
+      "faq_count": 8,
+      "h2_count": 11,
+      "form": 1,
+      "form_category": "naruzhnaya-otdelka",
+      "form_slug": "remont-i-vosstanovlenie-fasada",
+      "privacy_link": 2,
+      "images": [
+        {
+          "src": "/assets/images/portfolio/our-works/full/photo-097.webp",
+          "alt": "Фото из галереи: фасад частного дома на этапе ремонта и наружных отделочных работ",
+          "complete": false,
+          "width": 960
+        },
+        {
+          "src": "/assets/images/portfolio/our-works/full/photo-098.webp",
+          "alt": "Фото из галереи: специалист выполняет наружные фасадные работы на частном доме",
+          "complete": false,
+          "width": 1000
+        }
+      ],
+      "anchors": 5,
+      "placeholders": false,
+      "viewports": [
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "scroll": 1440,
+          "bodyScroll": 1440
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "scroll": 1024,
+          "bodyScroll": 1024
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "scroll": 768,
+          "bodyScroll": 768
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "scroll": 390,
+          "bodyScroll": 390
+        },
+        {
+          "width": 360,
+          "viewport": 360,
+          "scroll": 360,
+          "bodyScroll": 360
+        }
+      ],
+      "invalid_phone_rejected": true,
+      "unique_meta": true,
+      "valid": false
+    },
+    {
+      "slug": "otdelka-tsokolya",
+      "url": "https://servis-remstroi.ru/uslugi/naruzhnaya-otdelka/otdelka-tsokolya/",
+      "http_status": 200,
+      "title": "Отделка цоколя дома в Москве и области — Servis-Remstroi",
+      "h1": "Отделка цоколя",
+      "canonical": "https://servis-remstroi.ru/uslugi/naruzhnaya-otdelka/otdelka-tsokolya/",
+      "description": "Отделка цоколя: оценка основания, защита от влаги, ремонт поверхности, подбор облицовки и оформление примыкания к отмостке.",
+      "faq_count": 8,
+      "h2_count": 11,
+      "form": 1,
+      "form_category": "naruzhnaya-otdelka",
+      "form_slug": "otdelka-tsokolya",
+      "privacy_link": 2,
+      "images": [
+        {
+          "src": "/assets/images/portfolio/our-works/full/photo-235.webp",
+          "alt": "Фото из галереи: нижняя часть фасада частного дома с отделкой цоколя",
+          "complete": false,
+          "width": 1599
+        },
+        {
+          "src": "/assets/images/portfolio/our-works/full/photo-233.webp",
+          "alt": "Фото из галереи: фасад частного дома с заметной нижней цокольной частью",
+          "complete": false,
+          "width": 1200
+        }
+      ],
+      "anchors": 5,
+      "placeholders": false,
+      "viewports": [
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "scroll": 1440,
+          "bodyScroll": 1440
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "scroll": 1024,
+          "bodyScroll": 1024
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "scroll": 768,
+          "bodyScroll": 768
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "scroll": 390,
+          "bodyScroll": 390
+        },
+        {
+          "width": 360,
+          "viewport": 360,
+          "scroll": 360,
+          "bodyScroll": 360
+        }
+      ],
+      "invalid_phone_rejected": true,
+      "unique_meta": true,
+      "valid": false
+    },
+    {
+      "slug": "pokraska-i-zaschita-dereva",
+      "url": "https://servis-remstroi.ru/uslugi/naruzhnaya-otdelka/pokraska-i-zaschita-dereva/",
+      "http_status": 200,
+      "title": "Покраска и защита деревянного дома снаружи в Москве и области — Servis-Remstroi",
+      "h1": "Покраска и защита дерева",
+      "canonical": "https://servis-remstroi.ru/uslugi/naruzhnaya-otdelka/pokraska-i-zaschita-dereva/",
+      "description": "Покраска деревянного фасада: оценка старого покрытия, очистка и подготовка древесины, подбор наружного состава, обработка торцов и контроль нанесения.",
+      "faq_count": 8,
+      "h2_count": 11,
+      "form": 1,
+      "form_category": "naruzhnaya-otdelka",
+      "form_slug": "pokraska-i-zaschita-dereva",
+      "privacy_link": 2,
+      "images": [
+        {
+          "src": "/assets/images/portfolio/our-works/full/photo-061.webp",
+          "alt": "Фото из галереи: деревянный фасад дома, требующий ухода и защиты поверхности",
+          "complete": false,
+          "width": 1280
+        },
+        {
+          "src": "/assets/images/portfolio/our-works/full/photo-262.webp",
+          "alt": "Фото из галереи: деревянный дом с наружной отделкой и видимой текстурой древесины",
+          "complete": false,
+          "width": 1200
+        }
+      ],
+      "anchors": 5,
+      "placeholders": false,
+      "viewports": [
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "scroll": 1440,
+          "bodyScroll": 1440
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "scroll": 1024,
+          "bodyScroll": 1024
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "scroll": 768,
+          "bodyScroll": 768
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "scroll": 390,
+          "bodyScroll": 390
+        },
+        {
+          "width": 360,
+          "viewport": 360,
+          "scroll": 360,
+          "bodyScroll": 360
+        }
+      ],
+      "invalid_phone_rejected": true,
+      "unique_meta": true,
+      "valid": false
+    },
+    {
+      "slug": "obnovlenie-vneshnego-vida-doma",
+      "url": "https://servis-remstroi.ru/uslugi/naruzhnaya-otdelka/obnovlenie-vneshnego-vida-doma/",
+      "http_status": 200,
+      "title": "Обновление внешнего вида и фасада дома в Москве и области — Servis-Remstroi",
+      "h1": "Обновление внешнего вида дома",
+      "canonical": "https://servis-remstroi.ru/uslugi/naruzhnaya-otdelka/obnovlenie-vneshnego-vida-doma/",
+      "description": "Обновление фасада дома: осмотр существующей отделки, локальный ремонт, покраска, облицовка, обновление цоколя и оформление наружных узлов.",
+      "faq_count": 8,
+      "h2_count": 11,
+      "form": 1,
+      "form_category": "naruzhnaya-otdelka",
+      "form_slug": "obnovlenie-vneshnego-vida-doma",
+      "privacy_link": 2,
+      "images": [
+        {
+          "src": "/assets/images/portfolio/our-works/full/photo-098.webp",
+          "alt": "Фото из галереи: частный дом на этапе обновления наружного фасада",
+          "complete": true,
+          "width": 1000
+        },
+        {
+          "src": "/assets/images/portfolio/our-works/full/photo-115.webp",
+          "alt": "Фото из галереи: обновлённый фасад частного дома с наружной отделкой",
+          "complete": true,
+          "width": 1280
+        }
+      ],
+      "anchors": 5,
+      "placeholders": false,
+      "viewports": [
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "scroll": 1440,
+          "bodyScroll": 1440
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "scroll": 1024,
+          "bodyScroll": 1024
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "scroll": 768,
+          "bodyScroll": 768
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "scroll": 390,
+          "bodyScroll": 390
+        },
+        {
+          "width": 360,
+          "viewport": 360,
+          "scroll": 360,
+          "bodyScroll": 360
+        }
+      ],
+      "invalid_phone_rejected": true,
+      "unique_meta": true,
+      "valid": false
+    }
+  ],
+  "browser_errors": [],
+  "viewport_widths": [
+    1440,
+    1024,
+    768,
+    390,
+    360
+  ],
+  "database_modified": false,
+  "credentials_emitted": false
+}
