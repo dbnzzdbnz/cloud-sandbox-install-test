@@ -1,0 +1,65 @@
+{
+  "status": "published",
+  "execution_status": "failed",
+  "execute_step_outcome": "failure",
+  "repository": "dbnzzdbnz/cloud-sandbox-install-test",
+  "run_id": "46787667724",
+  "run_attempt": 1,
+  "source_commit": "5cca52522757e36caae510de88922b737fb791d6",
+  "results_branch": "sandbox-results/run-46787667724-attempt-1",
+  "published_at_utc": "2026-12-02T01:30:16.633960+00:00",
+  "persisted_file_count": 9,
+  "persisted_bytes": 166725,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 520,
+      "sha256": "62918db8ca0fbffec6cb2e45f1d35d8a007626a67af7f7501b59c1823ac71fc2"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 1410,
+      "sha256": "a5adb97fd86ccfb0cc1ec8059ff7f4a7f8af45087a9499c04518149db12f20b0"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 757,
+      "sha256": "76f851aac5dc083409ffece45012ea673fc9e9f14db397ca4dde13aba0db4521"
+    },
+    {
+      "path": "tasks/publish-foundation-service-pages/result.json",
+      "size_bytes": 916,
+      "sha256": "f0dea331a2070e6a8ca895ca676ee5803b4c6462ca9feb35da0a62a36ef19c0d"
+    },
+    {
+      "path": "tasks/publish-foundation-service-pages/stderr.log",
+      "size_bytes": 280,
+      "sha256": "76ea5d22758a2765daf8da1f7f99afe34d8e6c2464a4acd272b965ead0e77a7d"
+    },
+    {
+      "path": "tasks/publish-foundation-service-pages/stdout.log",
+      "size_bytes": 306,
+      "sha256": "8b8d9c827e84171598955701a444a3d0b171110240c7919b541def098f27b517"
+    },
+    {
+      "path": "tasks/publish-foundation-service-pages/workspace/_cloud_task.py",
+      "size_bytes": 15650,
+      "sha256": "16d69a2898efe664312d7b1c62d2aad924665cfbd3b779f39284b1bf1e73da38"
+    },
+    {
+      "path": "tasks/publish-foundation-service-pages/workspace/input/foundation-service-template.php",
+      "size_bytes": 29197,
+      "sha256": "39a87bdda2a79bef16726cb134aebb65524cbbde48c6b331a23d161d4c3b7b3d"
+    },
+    {
+      "path": "tasks/publish-foundation-service-pages/workspace/input/foundation-services-data.php",
+      "size_bytes": 117689,
+      "sha256": "aecd5b33cd2055fd6c185e14d7103a58daf8f93409dcb9a73311b8d080b0e29a"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-46787667724"
+}

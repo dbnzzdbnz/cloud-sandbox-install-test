@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "D:\a\cloud-sandbox-install-test\cloud-sandbox-install-test\cloud-sandbox-output\tasks\publish-foundation-service-pages\workspace\_cloud_task.py", line 44, in <module>
+    slug = spec["slug"]
+           ~~~~^^^^^^^^
+KeyError: 'slug'

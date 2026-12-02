@@ -1,0 +1,40 @@
+{
+  "status": "failed",
+  "started_at_utc": "2026-12-02T01:30:11.812810+00:00",
+  "finished_at_utc": "2026-12-02T01:30:15.294252+00:00",
+  "total_duration_seconds": 3.482,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 0,
+    "failed": 1,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "publish-foundation-service-pages",
+      "name": "Deploy seven unique foundation service pages, images and browser QA",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": 1,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 3.473,
+      "started_at_utc": "2026-12-02T01:30:11.821029+00:00",
+      "finished_at_utc": "2026-12-02T01:30:15.294252+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\publish-foundation-service-pages\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/publish-foundation-service-pages/workspace",
+      "stdout": "tasks/publish-foundation-service-pages/stdout.log",
+      "stderr": "tasks/publish-foundation-service-pages/stderr.log",
+      "artifacts": [],
+      "error": "Task process exited with code 1.",
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

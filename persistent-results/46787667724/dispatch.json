@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "5cca52522757e36caae510de88922b737fb791d6",
+  "run_id": "46787667724",
+  "manifests": [
+    {
+      "path": "inbox/foundation-services-batch-20261202a.json",
+      "name": "Publish seven detailed foundation service pages and optimized WebP images",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 1800,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}
