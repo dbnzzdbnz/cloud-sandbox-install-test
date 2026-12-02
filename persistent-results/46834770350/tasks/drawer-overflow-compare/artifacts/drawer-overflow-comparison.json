@@ -1,0 +1,710 @@
+[
+  {
+    "url": "https://servis-remstroi.ru/",
+    "status": 200,
+    "widths": [
+      {
+        "width": 1440,
+        "scrollWidth": 1440,
+        "bodyScroll": 1440,
+        "drawer": {
+          "left": 1464,
+          "right": 1934,
+          "width": 470,
+          "position": "fixed",
+          "rightCss": "0px",
+          "transform": "matrix(1, 0, 0, 1, 493.5, 0)",
+          "display": "flex",
+          "visibility": "hidden",
+          "opacity": "1",
+          "transition": "transform 0.36s cubic-bezier(0.2, 0.8, 0.2, 1), visibility 0.36s",
+          "overflow": "hidden",
+          "classes": "contact-drawer"
+        }
+      },
+      {
+        "width": 1280,
+        "scrollWidth": 1384,
+        "bodyScroll": 1280,
+        "drawer": {
+          "left": 1304,
+          "right": 1774,
+          "width": 470,
+          "position": "fixed",
+          "rightCss": "0px",
+          "transform": "matrix(1, 0, 0, 1, 493.5, 0)",
+          "display": "flex",
+          "visibility": "hidden",
+          "opacity": "1",
+          "transition": "transform 0.36s cubic-bezier(0.2, 0.8, 0.2, 1), visibility 0.36s",
+          "overflow": "hidden",
+          "classes": "contact-drawer"
+        }
+      },
+      {
+        "width": 1200,
+        "scrollWidth": 1265,
+        "bodyScroll": 1200,
+        "drawer": {
+          "left": 1224,
+          "right": 1694,
+          "width": 470,
+          "position": "fixed",
+          "rightCss": "0px",
+          "transform": "matrix(1, 0, 0, 1, 493.5, 0)",
+          "display": "flex",
+          "visibility": "hidden",
+          "opacity": "1",
+          "transition": "transform 0.36s cubic-bezier(0.2, 0.8, 0.2, 1), visibility 0.36s",
+          "overflow": "hidden",
+          "classes": "contact-drawer"
+        }
+      },
+      {
+        "width": 1180,
+        "scrollWidth": 1265,
+        "bodyScroll": 1180,
+        "drawer": {
+          "left": 1204,
+          "right": 1674,
+          "width": 470,
+          "position": "fixed",
+          "rightCss": "0px",
+          "transform": "matrix(1, 0, 0, 1, 493.5, 0)",
+          "display": "flex",
+          "visibility": "hidden",
+          "opacity": "1",
+          "transition": "transform 0.36s cubic-bezier(0.2, 0.8, 0.2, 1), visibility 0.36s",
+          "overflow": "hidden",
+          "classes": "contact-drawer"
+        }
+      },
+      {
+        "width": 1100,
+        "scrollWidth": 1100,
+        "bodyScroll": 1100,
+        "drawer": {
+          "left": 1124,
+          "right": 1594,
+          "width": 470,
+          "position": "fixed",
+          "rightCss": "0px",
+          "transform": "matrix(1, 0, 0, 1, 493.5, 0)",
+          "display": "flex",
+          "visibility": "hidden",
+          "opacity": "1",
+          "transition": "transform 0.36s cubic-bezier(0.2, 0.8, 0.2, 1), visibility 0.36s",
+          "overflow": "hidden",
+          "classes": "contact-drawer"
+        }
+      },
+      {
+        "width": 1024,
+        "scrollWidth": 1024,
+        "bodyScroll": 1024,
+        "drawer": {
+          "left": 1048,
+          "right": 1518,
+          "width": 470,
+          "position": "fixed",
+          "rightCss": "0px",
+          "transform": "matrix(1, 0, 0, 1, 493.5, 0)",
+          "display": "flex",
+          "visibility": "hidden",
+          "opacity": "1",
+          "transition": "transform 0.36s cubic-bezier(0.2, 0.8, 0.2, 1), visibility 0.36s",
+          "overflow": "hidden",
+          "classes": "contact-drawer"
+        }
+      },
+      {
+        "width": 980,
+        "scrollWidth": 980,
+        "bodyScroll": 980,
+        "drawer": {
+          "left": 1004,
+          "right": 1474,
+          "width": 470,
+          "position": "fixed",
+          "rightCss": "0px",
+          "transform": "matrix(1, 0, 0, 1, 493.5, 0)",
+          "display": "flex",
+          "visibility": "hidden",
+          "opacity": "1",
+          "transition": "transform 0.36s cubic-bezier(0.2, 0.8, 0.2, 1), visibility 0.36s",
+          "overflow": "hidden",
+          "classes": "contact-drawer"
+        }
+      },
+      {
+        "width": 768,
+        "scrollWidth": 768,
+        "bodyScroll": 768,
+        "drawer": {
+          "left": 792,
+          "right": 1262,
+          "width": 470,
+          "position": "fixed",
+          "rightCss": "0px",
+          "transform": "matrix(1, 0, 0, 1, 493.5, 0)",
+          "display": "flex",
+          "visibility": "hidden",
+          "opacity": "1",
+          "transition": "transform 0.36s cubic-bezier(0.2, 0.8, 0.2, 1), visibility 0.36s",
+          "overflow": "hidden",
+          "classes": "contact-drawer"
+        }
+      },
+      {
+        "width": 390,
+        "scrollWidth": 390,
+        "bodyScroll": 390,
+        "drawer": {
+          "left": 410,
+          "right": 800,
+          "width": 390,
+          "position": "fixed",
+          "rightCss": "0px",
+          "transform": "matrix(1, 0, 0, 1, 409.5, 0)",
+          "display": "flex",
+          "visibility": "hidden",
+          "opacity": "1",
+          "transition": "transform 0.36s cubic-bezier(0.2, 0.8, 0.2, 1), visibility 0.36s",
+          "overflow": "hidden",
+          "classes": "contact-drawer"
+        }
+      }
+    ]
+  },
+  {
+    "url": "https://servis-remstroi.ru/uslugi/fundamentnye-raboty/zalivka-fundamentov/",
+    "status": 200,
+    "widths": [
+      {
+        "width": 1440,
+        "scrollWidth": 1440,
+        "bodyScroll": 1440,
+        "drawer": {
+          "left": 1464,
+          "right": 1934,
+          "width": 470,
+          "position": "fixed",
+          "rightCss": "0px",
+          "transform": "matrix(1, 0, 0, 1, 493.5, 0)",
+          "display": "flex",
+          "visibility": "hidden",
+          "opacity": "1",
+          "transition": "transform 0.36s cubic-bezier(0.2, 0.8, 0.2, 1), visibility 0.36s",
+          "overflow": "hidden",
+          "classes": "contact-drawer"
+        }
+      },
+      {
+        "width": 1280,
+        "scrollWidth": 1384,
+        "bodyScroll": 1280,
+        "drawer": {
+          "left": 1304,
+          "right": 1774,
+          "width": 470,
+          "position": "fixed",
+          "rightCss": "0px",
+          "transform": "matrix(1, 0, 0, 1, 493.5, 0)",
+          "display": "flex",
+          "visibility": "hidden",
+          "opacity": "1",
+          "transition": "transform 0.36s cubic-bezier(0.2, 0.8, 0.2, 1), visibility 0.36s",
+          "overflow": "hidden",
+          "classes": "contact-drawer"
+        }
+      },
+      {
+        "width": 1200,
+        "scrollWidth": 1265,
+        "bodyScroll": 1200,
+        "drawer": {
+          "left": 1224,
+          "right": 1694,
+          "width": 470,
+          "position": "fixed",
+          "rightCss": "0px",
+          "transform": "matrix(1, 0, 0, 1, 493.5, 0)",
+          "display": "flex",
+          "visibility": "hidden",
+          "opacity": "1",
+          "transition": "transform 0.36s cubic-bezier(0.2, 0.8, 0.2, 1), visibility 0.36s",
+          "overflow": "hidden",
+          "classes": "contact-drawer"
+        }
+      },
+      {
+        "width": 1180,
+        "scrollWidth": 1265,
+        "bodyScroll": 1180,
+        "drawer": {
+          "left": 1204,
+          "right": 1674,
+          "width": 470,
+          "position": "fixed",
+          "rightCss": "0px",
+          "transform": "matrix(1, 0, 0, 1, 493.5, 0)",
+          "display": "flex",
+          "visibility": "hidden",
+          "opacity": "1",
+          "transition": "transform 0.36s cubic-bezier(0.2, 0.8, 0.2, 1), visibility 0.36s",
+          "overflow": "hidden",
+          "classes": "contact-drawer"
+        }
+      },
+      {
+        "width": 1100,
+        "scrollWidth": 1100,
+        "bodyScroll": 1100,
+        "drawer": {
+          "left": 1124,
+          "right": 1594,
+          "width": 470,
+          "position": "fixed",
+          "rightCss": "0px",
+          "transform": "matrix(1, 0, 0, 1, 493.5, 0)",
+          "display": "flex",
+          "visibility": "hidden",
+          "opacity": "1",
+          "transition": "transform 0.36s cubic-bezier(0.2, 0.8, 0.2, 1), visibility 0.36s",
+          "overflow": "hidden",
+          "classes": "contact-drawer"
+        }
+      },
+      {
+        "width": 1024,
+        "scrollWidth": 1024,
+        "bodyScroll": 1024,
+        "drawer": {
+          "left": 1048,
+          "right": 1518,
+          "width": 470,
+          "position": "fixed",
+          "rightCss": "0px",
+          "transform": "matrix(1, 0, 0, 1, 493.5, 0)",
+          "display": "flex",
+          "visibility": "hidden",
+          "opacity": "1",
+          "transition": "transform 0.36s cubic-bezier(0.2, 0.8, 0.2, 1), visibility 0.36s",
+          "overflow": "hidden",
+          "classes": "contact-drawer"
+        }
+      },
+      {
+        "width": 980,
+        "scrollWidth": 980,
+        "bodyScroll": 980,
+        "drawer": {
+          "left": 1004,
+          "right": 1474,
+          "width": 470,
+          "position": "fixed",
+          "rightCss": "0px",
+          "transform": "matrix(1, 0, 0, 1, 493.5, 0)",
+          "display": "flex",
+          "visibility": "hidden",
+          "opacity": "1",
+          "transition": "transform 0.36s cubic-bezier(0.2, 0.8, 0.2, 1), visibility 0.36s",
+          "overflow": "hidden",
+          "classes": "contact-drawer"
+        }
+      },
+      {
+        "width": 768,
+        "scrollWidth": 768,
+        "bodyScroll": 768,
+        "drawer": {
+          "left": 792,
+          "right": 1262,
+          "width": 470,
+          "position": "fixed",
+          "rightCss": "0px",
+          "transform": "matrix(1, 0, 0, 1, 493.5, 0)",
+          "display": "flex",
+          "visibility": "hidden",
+          "opacity": "1",
+          "transition": "transform 0.36s cubic-bezier(0.2, 0.8, 0.2, 1), visibility 0.36s",
+          "overflow": "hidden",
+          "classes": "contact-drawer"
+        }
+      },
+      {
+        "width": 390,
+        "scrollWidth": 390,
+        "bodyScroll": 390,
+        "drawer": {
+          "left": 410,
+          "right": 800,
+          "width": 390,
+          "position": "fixed",
+          "rightCss": "0px",
+          "transform": "matrix(1, 0, 0, 1, 409.5, 0)",
+          "display": "flex",
+          "visibility": "hidden",
+          "opacity": "1",
+          "transition": "transform 0.36s cubic-bezier(0.2, 0.8, 0.2, 1), visibility 0.36s",
+          "overflow": "hidden",
+          "classes": "contact-drawer"
+        }
+      }
+    ]
+  },
+  {
+    "url": "https://servis-remstroi.ru/uslugi/krovelnye-raboty/remont-protechek/",
+    "status": 200,
+    "widths": [
+      {
+        "width": 1440,
+        "scrollWidth": 1440,
+        "bodyScroll": 1440,
+        "drawer": {
+          "left": 1464,
+          "right": 1934,
+          "width": 470,
+          "position": "fixed",
+          "rightCss": "0px",
+          "transform": "matrix(1, 0, 0, 1, 493.5, 0)",
+          "display": "flex",
+          "visibility": "hidden",
+          "opacity": "1",
+          "transition": "transform 0.36s cubic-bezier(0.2, 0.8, 0.2, 1), visibility 0.36s",
+          "overflow": "hidden",
+          "classes": "contact-drawer"
+        }
+      },
+      {
+        "width": 1280,
+        "scrollWidth": 1383,
+        "bodyScroll": 1280,
+        "drawer": {
+          "left": 1304,
+          "right": 1774,
+          "width": 470,
+          "position": "fixed",
+          "rightCss": "0px",
+          "transform": "matrix(1, 0, 0, 1, 493.5, 0)",
+          "display": "flex",
+          "visibility": "hidden",
+          "opacity": "1",
+          "transition": "transform 0.36s cubic-bezier(0.2, 0.8, 0.2, 1), visibility 0.36s",
+          "overflow": "hidden",
+          "classes": "contact-drawer"
+        }
+      },
+      {
+        "width": 1200,
+        "scrollWidth": 1265,
+        "bodyScroll": 1200,
+        "drawer": {
+          "left": 1224,
+          "right": 1694,
+          "width": 470,
+          "position": "fixed",
+          "rightCss": "0px",
+          "transform": "matrix(1, 0, 0, 1, 493.5, 0)",
+          "display": "flex",
+          "visibility": "hidden",
+          "opacity": "1",
+          "transition": "transform 0.36s cubic-bezier(0.2, 0.8, 0.2, 1), visibility 0.36s",
+          "overflow": "hidden",
+          "classes": "contact-drawer"
+        }
+      },
+      {
+        "width": 1180,
+        "scrollWidth": 1265,
+        "bodyScroll": 1180,
+        "drawer": {
+          "left": 1204,
+          "right": 1674,
+          "width": 470,
+          "position": "fixed",
+          "rightCss": "0px",
+          "transform": "matrix(1, 0, 0, 1, 493.5, 0)",
+          "display": "flex",
+          "visibility": "hidden",
+          "opacity": "1",
+          "transition": "transform 0.36s cubic-bezier(0.2, 0.8, 0.2, 1), visibility 0.36s",
+          "overflow": "hidden",
+          "classes": "contact-drawer"
+        }
+      },
+      {
+        "width": 1100,
+        "scrollWidth": 1100,
+        "bodyScroll": 1100,
+        "drawer": {
+          "left": 1124,
+          "right": 1594,
+          "width": 470,
+          "position": "fixed",
+          "rightCss": "0px",
+          "transform": "matrix(1, 0, 0, 1, 493.5, 0)",
+          "display": "flex",
+          "visibility": "hidden",
+          "opacity": "1",
+          "transition": "transform 0.36s cubic-bezier(0.2, 0.8, 0.2, 1), visibility 0.36s",
+          "overflow": "hidden",
+          "classes": "contact-drawer"
+        }
+      },
+      {
+        "width": 1024,
+        "scrollWidth": 1024,
+        "bodyScroll": 1024,
+        "drawer": {
+          "left": 1048,
+          "right": 1518,
+          "width": 470,
+          "position": "fixed",
+          "rightCss": "0px",
+          "transform": "matrix(1, 0, 0, 1, 493.5, 0)",
+          "display": "flex",
+          "visibility": "hidden",
+          "opacity": "1",
+          "transition": "transform 0.36s cubic-bezier(0.2, 0.8, 0.2, 1), visibility 0.36s",
+          "overflow": "hidden",
+          "classes": "contact-drawer"
+        }
+      },
+      {
+        "width": 980,
+        "scrollWidth": 980,
+        "bodyScroll": 980,
+        "drawer": {
+          "left": 1004,
+          "right": 1474,
+          "width": 470,
+          "position": "fixed",
+          "rightCss": "0px",
+          "transform": "matrix(1, 0, 0, 1, 493.5, 0)",
+          "display": "flex",
+          "visibility": "hidden",
+          "opacity": "1",
+          "transition": "transform 0.36s cubic-bezier(0.2, 0.8, 0.2, 1), visibility 0.36s",
+          "overflow": "hidden",
+          "classes": "contact-drawer"
+        }
+      },
+      {
+        "width": 768,
+        "scrollWidth": 768,
+        "bodyScroll": 768,
+        "drawer": {
+          "left": 792,
+          "right": 1262,
+          "width": 470,
+          "position": "fixed",
+          "rightCss": "0px",
+          "transform": "matrix(1, 0, 0, 1, 493.5, 0)",
+          "display": "flex",
+          "visibility": "hidden",
+          "opacity": "1",
+          "transition": "transform 0.36s cubic-bezier(0.2, 0.8, 0.2, 1), visibility 0.36s",
+          "overflow": "hidden",
+          "classes": "contact-drawer"
+        }
+      },
+      {
+        "width": 390,
+        "scrollWidth": 390,
+        "bodyScroll": 390,
+        "drawer": {
+          "left": 410,
+          "right": 800,
+          "width": 390,
+          "position": "fixed",
+          "rightCss": "0px",
+          "transform": "matrix(1, 0, 0, 1, 409.5, 0)",
+          "display": "flex",
+          "visibility": "hidden",
+          "opacity": "1",
+          "transition": "transform 0.36s cubic-bezier(0.2, 0.8, 0.2, 1), visibility 0.36s",
+          "overflow": "hidden",
+          "classes": "contact-drawer"
+        }
+      }
+    ]
+  },
+  {
+    "url": "https://servis-remstroi.ru/uslugi/krovelnye-raboty/montazh-krovli-s-nulya/",
+    "status": 200,
+    "widths": [
+      {
+        "width": 1440,
+        "scrollWidth": 1440,
+        "bodyScroll": 1440,
+        "drawer": {
+          "left": 1464,
+          "right": 1934,
+          "width": 470,
+          "position": "fixed",
+          "rightCss": "0px",
+          "transform": "matrix(1, 0, 0, 1, 493.5, 0)",
+          "display": "flex",
+          "visibility": "hidden",
+          "opacity": "1",
+          "transition": "transform 0.36s cubic-bezier(0.2, 0.8, 0.2, 1), visibility 0.36s",
+          "overflow": "hidden",
+          "classes": "contact-drawer"
+        }
+      },
+      {
+        "width": 1280,
+        "scrollWidth": 1384,
+        "bodyScroll": 1280,
+        "drawer": {
+          "left": 1304,
+          "right": 1774,
+          "width": 470,
+          "position": "fixed",
+          "rightCss": "0px",
+          "transform": "matrix(1, 0, 0, 1, 493.5, 0)",
+          "display": "flex",
+          "visibility": "hidden",
+          "opacity": "1",
+          "transition": "transform 0.36s cubic-bezier(0.2, 0.8, 0.2, 1), visibility 0.36s",
+          "overflow": "hidden",
+          "classes": "contact-drawer"
+        }
+      },
+      {
+        "width": 1200,
+        "scrollWidth": 1265,
+        "bodyScroll": 1200,
+        "drawer": {
+          "left": 1224,
+          "right": 1694,
+          "width": 470,
+          "position": "fixed",
+          "rightCss": "0px",
+          "transform": "matrix(1, 0, 0, 1, 493.5, 0)",
+          "display": "flex",
+          "visibility": "hidden",
+          "opacity": "1",
+          "transition": "transform 0.36s cubic-bezier(0.2, 0.8, 0.2, 1), visibility 0.36s",
+          "overflow": "hidden",
+          "classes": "contact-drawer"
+        }
+      },
+      {
+        "width": 1180,
+        "scrollWidth": 1265,
+        "bodyScroll": 1180,
+        "drawer": {
+          "left": 1204,
+          "right": 1674,
+          "width": 470,
+          "position": "fixed",
+          "rightCss": "0px",
+          "transform": "matrix(1, 0, 0, 1, 493.5, 0)",
+          "display": "flex",
+          "visibility": "hidden",
+          "opacity": "1",
+          "transition": "transform 0.36s cubic-bezier(0.2, 0.8, 0.2, 1), visibility 0.36s",
+          "overflow": "hidden",
+          "classes": "contact-drawer"
+        }
+      },
+      {
+        "width": 1100,
+        "scrollWidth": 1100,
+        "bodyScroll": 1100,
+        "drawer": {
+          "left": 1124,
+          "right": 1594,
+          "width": 470,
+          "position": "fixed",
+          "rightCss": "0px",
+          "transform": "matrix(1, 0, 0, 1, 493.5, 0)",
+          "display": "flex",
+          "visibility": "hidden",
+          "opacity": "1",
+          "transition": "transform 0.36s cubic-bezier(0.2, 0.8, 0.2, 1), visibility 0.36s",
+          "overflow": "hidden",
+          "classes": "contact-drawer"
+        }
+      },
+      {
+        "width": 1024,
+        "scrollWidth": 1024,
+        "bodyScroll": 1024,
+        "drawer": {
+          "left": 1048,
+          "right": 1518,
+          "width": 470,
+          "position": "fixed",
+          "rightCss": "0px",
+          "transform": "matrix(1, 0, 0, 1, 493.5, 0)",
+          "display": "flex",
+          "visibility": "hidden",
+          "opacity": "1",
+          "transition": "transform 0.36s cubic-bezier(0.2, 0.8, 0.2, 1), visibility 0.36s",
+          "overflow": "hidden",
+          "classes": "contact-drawer"
+        }
+      },
+      {
+        "width": 980,
+        "scrollWidth": 980,
+        "bodyScroll": 980,
+        "drawer": {
+          "left": 1004,
+          "right": 1474,
+          "width": 470,
+          "position": "fixed",
+          "rightCss": "0px",
+          "transform": "matrix(1, 0, 0, 1, 493.5, 0)",
+          "display": "flex",
+          "visibility": "hidden",
+          "opacity": "1",
+          "transition": "transform 0.36s cubic-bezier(0.2, 0.8, 0.2, 1), visibility 0.36s",
+          "overflow": "hidden",
+          "classes": "contact-drawer"
+        }
+      },
+      {
+        "width": 768,
+        "scrollWidth": 768,
+        "bodyScroll": 768,
+        "drawer": {
+          "left": 792,
+          "right": 1262,
+          "width": 470,
+          "position": "fixed",
+          "rightCss": "0px",
+          "transform": "matrix(1, 0, 0, 1, 493.5, 0)",
+          "display": "flex",
+          "visibility": "hidden",
+          "opacity": "1",
+          "transition": "transform 0.36s cubic-bezier(0.2, 0.8, 0.2, 1), visibility 0.36s",
+          "overflow": "hidden",
+          "classes": "contact-drawer"
+        }
+      },
+      {
+        "width": 390,
+        "scrollWidth": 390,
+        "bodyScroll": 390,
+        "drawer": {
+          "left": 410,
+          "right": 800,
+          "width": 390,
+          "position": "fixed",
+          "rightCss": "0px",
+          "transform": "matrix(1, 0, 0, 1, 409.5, 0)",
+          "display": "flex",
+          "visibility": "hidden",
+          "opacity": "1",
+          "transition": "transform 0.36s cubic-bezier(0.2, 0.8, 0.2, 1), visibility 0.36s",
+          "overflow": "hidden",
+          "classes": "contact-drawer"
+        }
+      }
+    ]
+  }
+]

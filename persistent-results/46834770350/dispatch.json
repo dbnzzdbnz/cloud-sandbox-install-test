@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "09f643be04f8f1b3e741f3c2a9fc2b016e6feeb2",
+  "run_id": "46834770350",
+  "manifests": [
+    {
+      "path": "inbox/drawer-overflow-compare-20261202a.json",
+      "name": "Compare hidden contact drawer overflow across site sections",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 900,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 0,
+  "finished": true
+}
