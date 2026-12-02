@@ -1,0 +1,24 @@
+{
+  "id": "current-catalog-fingerprint",
+  "name": "Read-only current service catalogue hash and excerpt",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 240,
+  "duration_seconds": 1.241,
+  "started_at_utc": "2026-12-02T13:51:48.843603+00:00",
+  "finished_at_utc": "2026-12-02T13:51:50.085603+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\current-catalog-fingerprint\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/current-catalog-fingerprint/workspace",
+  "stdout": "tasks/current-catalog-fingerprint/stdout.log",
+  "stderr": "tasks/current-catalog-fingerprint/stderr.log",
+  "artifacts": [
+    "tasks/current-catalog-fingerprint/artifacts/current-service-catalog.php.txt"
+  ],
+  "error": null
+}

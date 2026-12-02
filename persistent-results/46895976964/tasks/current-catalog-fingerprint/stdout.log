@@ -1,0 +1,13 @@
+{
+  "size": 6906,
+  "hashlib_sha256": "5b078f6dace84444475906b375fbfbfc0f701f70fb0cce94403d1658b1d27d18",
+  "api_hash": {
+    "path": "includes/service-catalog.php",
+    "size": 6906,
+    "sha256": "5b078f6dace84444475906b375fbfbfc0f701f70fb0cce94403d1658b1d27d18"
+  },
+  "first_300": "<?php\ndeclare(strict_types=1);\n\nreturn [\n    [\n        'slug' => 'fundamentnye-raboty',\n        'title' => 'Фундаментные работы',\n        'description' => 'Надёжное основание дома',\n        'image' => '/assets/images/services/service-foundation.png',\n        's",
+  "credentials_emitted": false,
+  "site_files_modified": false,
+  "database_modified": false
+}
