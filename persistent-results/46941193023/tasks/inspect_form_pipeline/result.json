@@ -1,0 +1,24 @@
+{
+  "id": "inspect_form_pipeline",
+  "name": "Read shared submit handler and all source forms; inspect sanitized PHP mail capabilities",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 280,
+  "duration_seconds": 13.805,
+  "started_at_utc": "2026-12-02T18:31:56.333850+00:00",
+  "finished_at_utc": "2026-12-02T18:32:10.139828+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\inspect_form_pipeline\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/inspect_form_pipeline/workspace",
+  "stdout": "tasks/inspect_form_pipeline/stdout.log",
+  "stderr": "tasks/inspect_form_pipeline/stderr.log",
+  "artifacts": [
+    "tasks/inspect_form_pipeline/artifacts/form_pipeline_sources.json"
+  ],
+  "error": null
+}
