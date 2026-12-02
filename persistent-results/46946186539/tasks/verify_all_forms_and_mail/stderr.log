@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "D:\a\cloud-sandbox-install-test\cloud-sandbox-install-test\cloud-sandbox-output\tasks\verify_all_forms_and_mail\workspace\_cloud_task.py", line 8, in <module>
+    assert "'-fadmin@servis-remstroi.ru'" in source
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
