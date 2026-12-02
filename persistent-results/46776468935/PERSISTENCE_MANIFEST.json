@@ -1,0 +1,55 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/cloud-sandbox-install-test",
+  "run_id": "46776468935",
+  "run_attempt": 1,
+  "source_commit": "39be5d28c7d86d0795fc65941e626e9738f6830e",
+  "results_branch": "sandbox-results/run-46776468935-attempt-1",
+  "published_at_utc": "2026-12-02T00:10:43.684509+00:00",
+  "persisted_file_count": 7,
+  "persisted_bytes": 7461,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 505,
+      "sha256": "0f63eb4b019972617632f94863c35477d88459a9cfe119e8c32bce2d17c5b89e"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 1418,
+      "sha256": "d8c7806bf94b5aa6245685784a437cc2326b958b9f60be6a1b05b009bed561ae"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 753,
+      "sha256": "dd819bee6e3dfb725e84949a69a484a26c47b919612527bc1f4796a20218c5a2"
+    },
+    {
+      "path": "tasks/diagnose-video-player-resources/result.json",
+      "size_bytes": 922,
+      "sha256": "86e56af3e49d2c0f5d3d571e74d42d4066fbac754053f096f859a465574a7a8d"
+    },
+    {
+      "path": "tasks/diagnose-video-player-resources/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/diagnose-video-player-resources/stdout.log",
+      "size_bytes": 1268,
+      "sha256": "260029c395d7c101b5d3f932126b23fc6e7097aa6909c3fff74d2cd90f204e80"
+    },
+    {
+      "path": "tasks/diagnose-video-player-resources/workspace/_cloud_task.py",
+      "size_bytes": 2595,
+      "sha256": "d10382b98ca4671a239f48d386e5848c5a1ac1b07ec586c494843932f234f105"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-46776468935"
+}

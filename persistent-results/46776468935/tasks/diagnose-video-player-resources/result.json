@@ -1,0 +1,22 @@
+{
+  "id": "diagnose-video-player-resources",
+  "name": "Record every failed resource while video plays and when modal stops/clears the player on desktop and mobile",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 170,
+  "duration_seconds": 16.868,
+  "started_at_utc": "2026-12-02T00:10:25.727275+00:00",
+  "finished_at_utc": "2026-12-02T00:10:42.595583+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\diagnose-video-player-resources\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/diagnose-video-player-resources/workspace",
+  "stdout": "tasks/diagnose-video-player-resources/stdout.log",
+  "stderr": "tasks/diagnose-video-player-resources/stderr.log",
+  "artifacts": [],
+  "error": null
+}

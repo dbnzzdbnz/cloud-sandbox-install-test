@@ -1,0 +1,54 @@
+{
+  "desktop": {
+    "http": 200,
+    "responses": [],
+    "console": [
+      "Failed to load resource: the server responded with a status of 404 ()",
+      "Failed to load resource: the server responded with a status of 404 ()"
+    ],
+    "failed": [
+      {
+        "url": "https://servis-remstroi.ru/assets/videos/testimonials/video-001.mp4",
+        "failure": "net::ERR_ABORTED"
+      }
+    ],
+    "player": {
+      "readyState": 4,
+      "currentTime": 1.250752,
+      "paused": false,
+      "error": null
+    },
+    "after_close": {
+      "paused": true,
+      "src": null,
+      "poster": null,
+      "readyState": 0
+    }
+  },
+  "mobile": {
+    "http": 200,
+    "responses": [],
+    "console": [
+      "Failed to load resource: the server responded with a status of 404 ()"
+    ],
+    "failed": [
+      {
+        "url": "https://servis-remstroi.ru/assets/videos/testimonials/video-001.mp4",
+        "failure": "net::ERR_ABORTED"
+      }
+    ],
+    "player": {
+      "readyState": 4,
+      "currentTime": 1.176492,
+      "paused": false,
+      "error": null
+    },
+    "after_close": {
+      "paused": true,
+      "src": null,
+      "poster": null,
+      "readyState": 0
+    }
+  },
+  "status": "success"
+}

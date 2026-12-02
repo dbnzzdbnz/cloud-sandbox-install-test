@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "39be5d28c7d86d0795fc65941e626e9738f6830e",
+  "run_id": "46776468935",
+  "manifests": [
+    {
+      "path": "inbox/diagnose_video_player_resources_20261202.json",
+      "name": "Inspect MP4 player request logs during open and close",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 200,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 0,
+  "finished": true
+}
