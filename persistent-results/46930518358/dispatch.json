@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "b65c677ff7225dd8f32daf6742b4174a8b70b2d7",
+  "run_id": "46930518358",
+  "manifests": [
+    {
+      "path": "inbox/install-ym-metrika-audit-20261202.json",
+      "name": "Audit site templates before installing Yandex.Metrika counter 114836291",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 300,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 0,
+  "finished": true
+}

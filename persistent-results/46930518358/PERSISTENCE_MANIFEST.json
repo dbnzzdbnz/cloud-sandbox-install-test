@@ -1,0 +1,60 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/cloud-sandbox-install-test",
+  "run_id": "46930518358",
+  "run_attempt": 1,
+  "source_commit": "b65c677ff7225dd8f32daf6742b4174a8b70b2d7",
+  "results_branch": "sandbox-results/run-46930518358-attempt-1",
+  "published_at_utc": "2026-12-02T17:00:29.584523+00:00",
+  "persisted_file_count": 8,
+  "persisted_bytes": 88817,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 516,
+      "sha256": "39d25e23502249db09af18d56de492f00803beef7c1718db13a22f33b456317d"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 1346,
+      "sha256": "1102ef5c39a0cbc6bbbb65a8089c3fa3a9207b0e464d1946f565dc8dd954e9cf"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 694,
+      "sha256": "98a2f4999d7d9f642429ff1317b4b3adc6a7bd64e73443b9c9e2131bceb3e785"
+    },
+    {
+      "path": "tasks/audit_metrika/artifacts/site_inventory.json",
+      "size_bytes": 77456,
+      "sha256": "81feeb84a4d8230a7344d132235a2ea6ae31db7237d75b7f02de1aaa8e24b7ed"
+    },
+    {
+      "path": "tasks/audit_metrika/result.json",
+      "size_bytes": 843,
+      "sha256": "64ad1f139a21b3e1fa012fe939816588f2652a0ec4bbc4de379e68bc52260c9a"
+    },
+    {
+      "path": "tasks/audit_metrika/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/audit_metrika/stdout.log",
+      "size_bytes": 6608,
+      "sha256": "a71bcbafa57d2d5d1640bc3f80902ff2e4f4b3f51fefda7999f4b6eb1988e981"
+    },
+    {
+      "path": "tasks/audit_metrika/workspace/_cloud_task.py",
+      "size_bytes": 1354,
+      "sha256": "85026add13052a7dd1b85d02245f6cf4e768476a258ca0367160a3c3ff249bfa"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-46930518358"
+}

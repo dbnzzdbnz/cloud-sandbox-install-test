@@ -1,0 +1,42 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-02T17:00:21.860512+00:00",
+  "finished_at_utc": "2026-12-02T17:00:28.302652+00:00",
+  "total_duration_seconds": 6.441,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "audit_metrika",
+      "name": "Inventory common templates and existing analytics snippets",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 280,
+      "duration_seconds": 6.429,
+      "started_at_utc": "2026-12-02T17:00:21.872365+00:00",
+      "finished_at_utc": "2026-12-02T17:00:28.300640+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\audit_metrika\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/audit_metrika/workspace",
+      "stdout": "tasks/audit_metrika/stdout.log",
+      "stderr": "tasks/audit_metrika/stderr.log",
+      "artifacts": [
+        "tasks/audit_metrika/artifacts/site_inventory.json"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
