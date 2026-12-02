@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "e870e5b1b5f1419b4533ee94a1349577940f8454",
+  "run_id": "46946514748",
+  "manifests": [
+    {
+      "path": "inbox/inspect-submit-application-mail-call-20261202.json",
+      "name": "Inspect exact live submit application mail call",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 180,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}
