@@ -1,0 +1,517 @@
+{
+  "status": "success",
+  "pages": [
+    {
+      "slug": "kompleksnyy-remont-domov",
+      "url": "https://servis-remstroi.ru/uslugi/remont-i-rekonstrukciya/kompleksnyy-remont-domov/",
+      "http_status": 200,
+      "title": "Комплексный ремонт частных домов в Москве и области — Servis-Remstroi",
+      "h1": "Комплексный ремонт домов",
+      "canonical": "https://servis-remstroi.ru/uslugi/remont-i-rekonstrukciya/kompleksnyy-remont-domov/",
+      "description": "Комплексный ремонт дома: обследование состояния, планирование этапов, ремонт конструкций, инженерных и отделочных систем в согласованном объёме.",
+      "faq_count": 8,
+      "form": 1,
+      "form_category": "remont-i-rekonstrukciya",
+      "form_slug": "kompleksnyy-remont-domov",
+      "privacy_link": 1,
+      "images": [
+        {
+          "src": "/assets/images/portfolio/our-works/full/photo-098.webp",
+          "alt": "Фото из галереи: частный дом с наружными отделочными работами",
+          "complete": true
+        },
+        {
+          "src": "/assets/images/portfolio/our-works/full/photo-050.webp",
+          "alt": "Фото из галереи: внутренние работы в помещении частного дома",
+          "complete": true
+        }
+      ],
+      "anchors": 5,
+      "placeholders": false,
+      "viewports": [
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "scroll": 1440,
+          "bodyScroll": 1440
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "scroll": 1024,
+          "bodyScroll": 1024
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "scroll": 768,
+          "bodyScroll": 768
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "scroll": 390,
+          "bodyScroll": 390
+        },
+        {
+          "width": 360,
+          "viewport": 360,
+          "scroll": 360,
+          "bodyScroll": 360
+        }
+      ],
+      "invalid_phone_rejected": true,
+      "unique_meta": true,
+      "valid": true
+    },
+    {
+      "slug": "kapitalnyy-remont",
+      "url": "https://servis-remstroi.ru/uslugi/remont-i-rekonstrukciya/kapitalnyy-remont/",
+      "http_status": 200,
+      "title": "Капитальный ремонт дома в Москве и области — Servis-Remstroi",
+      "h1": "Капитальный ремонт",
+      "canonical": "https://servis-remstroi.ru/uslugi/remont-i-rekonstrukciya/kapitalnyy-remont/",
+      "description": "Капитальный ремонт дома: оценка конструкций, демонтаж изношенных элементов, восстановление узлов и инженерных систем, отделка и контроль этапов.",
+      "faq_count": 8,
+      "form": 1,
+      "form_category": "remont-i-rekonstrukciya",
+      "form_slug": "kapitalnyy-remont",
+      "privacy_link": 1,
+      "images": [
+        {
+          "src": "/assets/images/portfolio/our-works/full/photo-097.webp",
+          "alt": "Фото из галереи: частный дом на этапе ремонта наружных элементов",
+          "complete": true
+        },
+        {
+          "src": "/assets/images/portfolio/our-works/full/photo-050.webp",
+          "alt": "Фото из галереи: внутренние помещения на этапе ремонтных работ",
+          "complete": true
+        }
+      ],
+      "anchors": 5,
+      "placeholders": false,
+      "viewports": [
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "scroll": 1440,
+          "bodyScroll": 1440
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "scroll": 1024,
+          "bodyScroll": 1024
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "scroll": 768,
+          "bodyScroll": 768
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "scroll": 390,
+          "bodyScroll": 390
+        },
+        {
+          "width": 360,
+          "viewport": 360,
+          "scroll": 360,
+          "bodyScroll": 360
+        }
+      ],
+      "invalid_phone_rejected": true,
+      "unique_meta": true,
+      "valid": true
+    },
+    {
+      "slug": "remont-derevyannyh-domov",
+      "url": "https://servis-remstroi.ru/uslugi/remont-i-rekonstrukciya/remont-derevyannyh-domov/",
+      "http_status": 200,
+      "title": "Ремонт деревянных домов в Москве и области — Servis-Remstroi",
+      "h1": "Ремонт деревянных домов",
+      "canonical": "https://servis-remstroi.ru/uslugi/remont-i-rekonstrukciya/remont-derevyannyh-domov/",
+      "description": "Ремонт деревянного дома: осмотр венцов, стен и перекрытий, оценка влаги и биопоражений, восстановление элементов, защита древесины и отделка.",
+      "faq_count": 8,
+      "form": 1,
+      "form_category": "remont-i-rekonstrukciya",
+      "form_slug": "remont-derevyannyh-domov",
+      "privacy_link": 1,
+      "images": [
+        {
+          "src": "/assets/images/portfolio/our-works/full/photo-060.webp",
+          "alt": "Фото из галереи: деревянный дом с фасадной облицовкой",
+          "complete": true
+        },
+        {
+          "src": "/assets/images/portfolio/our-works/full/photo-080.webp",
+          "alt": "Фото из галереи: загородный деревянный дом среди деревьев",
+          "complete": true
+        }
+      ],
+      "anchors": 5,
+      "placeholders": false,
+      "viewports": [
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "scroll": 1440,
+          "bodyScroll": 1440
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "scroll": 1024,
+          "bodyScroll": 1024
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "scroll": 768,
+          "bodyScroll": 768
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "scroll": 390,
+          "bodyScroll": 390
+        },
+        {
+          "width": 360,
+          "viewport": 360,
+          "scroll": 360,
+          "bodyScroll": 360
+        }
+      ],
+      "invalid_phone_rejected": true,
+      "unique_meta": true,
+      "valid": true
+    },
+    {
+      "slug": "rekonstruktsiya-zdaniy",
+      "url": "https://servis-remstroi.ru/uslugi/remont-i-rekonstrukciya/rekonstruktsiya-zdaniy/",
+      "http_status": 200,
+      "title": "Реконструкция зданий и частных домов в Москве и области — Servis-Remstroi",
+      "h1": "Реконструкция зданий",
+      "canonical": "https://servis-remstroi.ru/uslugi/remont-i-rekonstrukciya/rekonstruktsiya-zdaniy/",
+      "description": "Реконструкция здания: оценка существующей конструкции, уточнение задачи, подготовка технических решений, работы по изменению и восстановлению объекта.",
+      "faq_count": 8,
+      "form": 1,
+      "form_category": "remont-i-rekonstrukciya",
+      "form_slug": "rekonstruktsiya-zdaniy",
+      "privacy_link": 1,
+      "images": [
+        {
+          "src": "/assets/images/portfolio/our-works/full/photo-098.webp",
+          "alt": "Фото из галереи: частный дом с наружными ремонтными работами",
+          "complete": true
+        },
+        {
+          "src": "/assets/images/portfolio/our-works/full/photo-050.webp",
+          "alt": "Фото из галереи: интерьерное помещение после внутренних строительных работ",
+          "complete": true
+        }
+      ],
+      "anchors": 5,
+      "placeholders": false,
+      "viewports": [
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "scroll": 1440,
+          "bodyScroll": 1440
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "scroll": 1024,
+          "bodyScroll": 1024
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "scroll": 768,
+          "bodyScroll": 768
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "scroll": 390,
+          "bodyScroll": 390
+        },
+        {
+          "width": 360,
+          "viewport": 360,
+          "scroll": 360,
+          "bodyScroll": 360
+        }
+      ],
+      "invalid_phone_rejected": true,
+      "unique_meta": true,
+      "valid": true
+    },
+    {
+      "slug": "vosstanovlenie-konstruktsiy",
+      "url": "https://servis-remstroi.ru/uslugi/remont-i-rekonstrukciya/vosstanovlenie-konstruktsiy/",
+      "http_status": 200,
+      "title": "Восстановление строительных конструкций в Москве и области — Servis-Remstroi",
+      "h1": "Восстановление конструкций",
+      "canonical": "https://servis-remstroi.ru/uslugi/remont-i-rekonstrukciya/vosstanovlenie-konstruktsiy/",
+      "description": "Восстановление конструкций дома: осмотр повреждений, определение причин, согласование технического решения, ремонт и контроль узлов.",
+      "faq_count": 8,
+      "form": 1,
+      "form_category": "remont-i-rekonstrukciya",
+      "form_slug": "vosstanovlenie-konstruktsiy",
+      "privacy_link": 1,
+      "images": [
+        {
+          "src": "/assets/images/portfolio/our-works/full/photo-097.webp",
+          "alt": "Фото из галереи: строительный объект с наружными ремонтными работами",
+          "complete": true
+        },
+        {
+          "src": "/assets/images/portfolio/our-works/full/photo-098.webp",
+          "alt": "Фото из галереи: дом с наружной отделкой после ремонтных работ",
+          "complete": true
+        }
+      ],
+      "anchors": 5,
+      "placeholders": false,
+      "viewports": [
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "scroll": 1440,
+          "bodyScroll": 1440
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "scroll": 1024,
+          "bodyScroll": 1024
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "scroll": 768,
+          "bodyScroll": 768
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "scroll": 390,
+          "bodyScroll": 390
+        },
+        {
+          "width": 360,
+          "viewport": 360,
+          "scroll": 360,
+          "bodyScroll": 360
+        }
+      ],
+      "invalid_phone_rejected": true,
+      "unique_meta": true,
+      "valid": true
+    },
+    {
+      "slug": "zamena-povrezhdyonnyh-elementov",
+      "url": "https://servis-remstroi.ru/uslugi/remont-i-rekonstrukciya/zamena-povrezhdyonnyh-elementov/",
+      "http_status": 200,
+      "title": "Замена повреждённых элементов дома в Москве и области — Servis-Remstroi",
+      "h1": "Замена повреждённых элементов",
+      "canonical": "https://servis-remstroi.ru/uslugi/remont-i-rekonstrukciya/zamena-povrezhdyonnyh-elementov/",
+      "description": "Замена повреждённых элементов здания: оценка дефекта, определение границ демонтажа, временное крепление, монтаж нового элемента и восстановление узлов.",
+      "faq_count": 8,
+      "form": 1,
+      "form_category": "remont-i-rekonstrukciya",
+      "form_slug": "zamena-povrezhdyonnyh-elementov",
+      "privacy_link": 1,
+      "images": [
+        {
+          "src": "/assets/images/portfolio/our-works/full/photo-097.webp",
+          "alt": "Фото из галереи: наружные строительные элементы дома в процессе ремонта",
+          "complete": true
+        },
+        {
+          "src": "/assets/images/portfolio/our-works/full/photo-098.webp",
+          "alt": "Фото из галереи: частный дом после ремонта внешних элементов",
+          "complete": true
+        }
+      ],
+      "anchors": 5,
+      "placeholders": false,
+      "viewports": [
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "scroll": 1440,
+          "bodyScroll": 1440
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "scroll": 1024,
+          "bodyScroll": 1024
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "scroll": 768,
+          "bodyScroll": 768
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "scroll": 390,
+          "bodyScroll": 390
+        },
+        {
+          "width": 360,
+          "viewport": 360,
+          "scroll": 360,
+          "bodyScroll": 360
+        }
+      ],
+      "invalid_phone_rejected": true,
+      "unique_meta": true,
+      "valid": true
+    },
+    {
+      "slug": "remont-pristroek",
+      "url": "https://servis-remstroi.ru/uslugi/remont-i-rekonstrukciya/remont-pristroek/",
+      "http_status": 200,
+      "title": "Ремонт пристроек к дому в Москве и области — Servis-Remstroi",
+      "h1": "Ремонт пристроек",
+      "canonical": "https://servis-remstroi.ru/uslugi/remont-i-rekonstrukciya/remont-pristroek/",
+      "description": "Ремонт пристройки: осмотр основания и примыкания к дому, оценка кровли, стен и пола, восстановление узлов и отделки.",
+      "faq_count": 8,
+      "form": 1,
+      "form_category": "remont-i-rekonstrukciya",
+      "form_slug": "remont-pristroek",
+      "privacy_link": 1,
+      "images": [
+        {
+          "src": "/assets/images/portfolio/our-works/full/photo-098.webp",
+          "alt": "Фото из галереи: частный дом с наружными пристроенными элементами",
+          "complete": true
+        },
+        {
+          "src": "/assets/images/portfolio/our-works/full/photo-115.webp",
+          "alt": "Фото из галереи: наружная отделка дома и кровельные элементы",
+          "complete": true
+        }
+      ],
+      "anchors": 5,
+      "placeholders": false,
+      "viewports": [
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "scroll": 1440,
+          "bodyScroll": 1440
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "scroll": 1024,
+          "bodyScroll": 1024
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "scroll": 768,
+          "bodyScroll": 768
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "scroll": 390,
+          "bodyScroll": 390
+        },
+        {
+          "width": 360,
+          "viewport": 360,
+          "scroll": 360,
+          "bodyScroll": 360
+        }
+      ],
+      "invalid_phone_rejected": true,
+      "unique_meta": true,
+      "valid": true
+    },
+    {
+      "slug": "remont-otdelnyh-pomescheniy",
+      "url": "https://servis-remstroi.ru/uslugi/remont-i-rekonstrukciya/remont-otdelnyh-pomescheniy/",
+      "http_status": 200,
+      "title": "Ремонт отдельных помещений дома в Москве и области — Servis-Remstroi",
+      "h1": "Ремонт отдельных помещений",
+      "canonical": "https://servis-remstroi.ru/uslugi/remont-i-rekonstrukciya/remont-otdelnyh-pomescheniy/",
+      "description": "Ремонт отдельных помещений: осмотр комнаты, подготовка стен, пола и потолка, обновление покрытий, локальный ремонт и согласование этапов.",
+      "faq_count": 8,
+      "form": 1,
+      "form_category": "remont-i-rekonstrukciya",
+      "form_slug": "remont-otdelnyh-pomescheniy",
+      "privacy_link": 1,
+      "images": [
+        {
+          "src": "/assets/images/portfolio/our-works/full/photo-010.webp",
+          "alt": "Фото из галереи: помещение с внутренними строительными работами",
+          "complete": true
+        },
+        {
+          "src": "/assets/images/portfolio/our-works/full/photo-125.webp",
+          "alt": "Фото из галереи: интерьер комнаты после внутренней отделки",
+          "complete": true
+        }
+      ],
+      "anchors": 5,
+      "placeholders": false,
+      "viewports": [
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "scroll": 1440,
+          "bodyScroll": 1440
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "scroll": 1024,
+          "bodyScroll": 1024
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "scroll": 768,
+          "bodyScroll": 768
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "scroll": 390,
+          "bodyScroll": 390
+        },
+        {
+          "width": 360,
+          "viewport": 360,
+          "scroll": 360,
+          "bodyScroll": 360
+        }
+      ],
+      "invalid_phone_rejected": true,
+      "unique_meta": true,
+      "valid": true
+    }
+  ],
+  "browser_errors": [],
+  "viewport_widths": [
+    1440,
+    1024,
+    768,
+    390,
+    360
+  ]
+}

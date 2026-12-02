@@ -1,0 +1,105 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/cloud-sandbox-install-test",
+  "run_id": "46893049419",
+  "run_attempt": 1,
+  "source_commit": "11112503a18627b82791abd0984c8486f88455e0",
+  "results_branch": "sandbox-results/run-46893049419-attempt-1",
+  "published_at_utc": "2026-12-02T13:36:44.396365+00:00",
+  "persisted_file_count": 17,
+  "persisted_bytes": 209060,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 545,
+      "sha256": "da16e518a1143840fddac4b4a94be3fc77ce6a98a3ef2e023854835518408582"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 2652,
+      "sha256": "46dc2e00303a0bc3efd064c13259146b81753cde5d0e80c6f0b86ab07b831257"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 1894,
+      "sha256": "126d4a5755f8e0a81b988e11ed4ecd6b67051435dadd792e84ab5eb319504083"
+    },
+    {
+      "path": "tasks/publish-repair-pages/artifacts/pre-change-backup/uslugi__remont-i-rekonstrukciya__kapitalnyy-remont__index.php.bak",
+      "size_bytes": 262,
+      "sha256": "9f9ad4f122c3b4c0ccc29b93b3b77c1e6735eccd67952432e7998cb3046eaac1"
+    },
+    {
+      "path": "tasks/publish-repair-pages/artifacts/pre-change-backup/uslugi__remont-i-rekonstrukciya__kompleksnyy-remont-domov__index.php.bak",
+      "size_bytes": 269,
+      "sha256": "d75ee5f918ddf9f6e2653ae2123bbacbc0a5a48dca29d9fd43107ef96030d11c"
+    },
+    {
+      "path": "tasks/publish-repair-pages/artifacts/pre-change-backup/uslugi__remont-i-rekonstrukciya__rekonstruktsiya-zdaniy__index.php.bak",
+      "size_bytes": 267,
+      "sha256": "dd69866ae59d25636e18be273aab13741c5c2eb73624e2867a1a9f3ff7a63b83"
+    },
+    {
+      "path": "tasks/publish-repair-pages/artifacts/pre-change-backup/uslugi__remont-i-rekonstrukciya__remont-derevyannyh-domov__index.php.bak",
+      "size_bytes": 269,
+      "sha256": "f7cb7041cd71263067cc5d05eccdebaf8c9978e0d21aec2af5c4448ca13172d3"
+    },
+    {
+      "path": "tasks/publish-repair-pages/artifacts/pre-change-backup/uslugi__remont-i-rekonstrukciya__remont-otdelnyh-pomescheniy__index.php.bak",
+      "size_bytes": 272,
+      "sha256": "02c394d48c08fc86fc1318b0024791f696cfacdb97494ecd1516efa2704ec7a1"
+    },
+    {
+      "path": "tasks/publish-repair-pages/artifacts/pre-change-backup/uslugi__remont-i-rekonstrukciya__remont-pristroek__index.php.bak",
+      "size_bytes": 261,
+      "sha256": "72cab9f94a68cefc24b47fd914f706825aa72b3b67e0481920e1206bc49661c5"
+    },
+    {
+      "path": "tasks/publish-repair-pages/artifacts/pre-change-backup/uslugi__remont-i-rekonstrukciya__vosstanovlenie-konstruktsiy__index.php.bak",
+      "size_bytes": 272,
+      "sha256": "bfe5c009c9c8ec08805ba23d2d2b70f99ab1eaf933d1bf22085302f00686494a"
+    },
+    {
+      "path": "tasks/publish-repair-pages/artifacts/pre-change-backup/uslugi__remont-i-rekonstrukciya__zamena-povrezhdyonnyh-elementov__index.php.bak",
+      "size_bytes": 276,
+      "sha256": "026731b98a5216897f4aa55cc709de754cf8a5a07456b44062f46da94c98d7e5"
+    },
+    {
+      "path": "tasks/publish-repair-pages/artifacts/repair-browser-qa.json",
+      "size_bytes": 18745,
+      "sha256": "ab3bd13145050612e59f2b174092642f1be965930042acf56261eee17abe967b"
+    },
+    {
+      "path": "tasks/publish-repair-pages/artifacts/repair-deployment-report.json",
+      "size_bytes": 32472,
+      "sha256": "503869143f1fc6430fbd7016fced3ce7490a88af4d8c3dad8b2dd94aecd18e93"
+    },
+    {
+      "path": "tasks/publish-repair-pages/result.json",
+      "size_bytes": 2112,
+      "sha256": "f3962c4934987abb9dd4781857e3da9aaf8b81a688512e477282d71f4e28a01d"
+    },
+    {
+      "path": "tasks/publish-repair-pages/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/publish-repair-pages/stdout.log",
+      "size_bytes": 10531,
+      "sha256": "759a0f1d8c47b055b1b96978e53d4917853c1299100185175dc2c26b09abdb6e"
+    },
+    {
+      "path": "tasks/publish-repair-pages/workspace/_cloud_task.py",
+      "size_bytes": 137961,
+      "sha256": "4f2e47e1adf101d426f385f0fc1616975512565e993a0ba49fd8f49fc41a4e5b"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-46893049419"
+}
