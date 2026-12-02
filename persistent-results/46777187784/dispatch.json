@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "bd36d53ec5d9225fbe3de7e746ad41c87a04a14e",
+  "run_id": "46777187784",
+  "manifests": [
+    {
+      "path": "inbox/qa_reviews_video_testimonials_final_20261202.json",
+      "name": "Final browser QA after favicon fix",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 300,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 0,
+  "finished": true
+}

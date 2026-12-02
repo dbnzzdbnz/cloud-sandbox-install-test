@@ -1,0 +1,79 @@
+{
+  "status": "success",
+  "desktop": {
+    "home_http": 200,
+    "desktop_dropdown_visible_on_hover": true,
+    "desktop_reviews_link_count": 1,
+    "desktop_video_reviews_link_count": 1,
+    "reviews_http": 200,
+    "reviews_h1": [
+      "Отзывы"
+    ],
+    "actual_review_present": true,
+    "separate_service_direction_cards": 6,
+    "service_examples_correctly_labelled": true,
+    "footer_reviews_link_count": 1,
+    "footer_video_reviews_link_count": 1,
+    "video_reviews_http": 200,
+    "video_reviews_h1": [
+      "Видеоотзывы"
+    ],
+    "video_card_count": 14,
+    "first_poster_loaded": true,
+    "first_poster_dimensions": {
+      "src": "/assets/images/video-testimonials/posters/video-001.webp",
+      "width": 540,
+      "height": 960
+    },
+    "media_http": {
+      "poster": 200,
+      "video": 200,
+      "favicon": 200
+    },
+    "dialog_open_on_click": true,
+    "player_src": "/assets/videos/testimonials/video-001.mp4",
+    "playback": {
+      "readyState": 4,
+      "currentTime": 1.920465,
+      "paused": false,
+      "videoWidth": 576,
+      "videoHeight": 1024,
+      "error": null
+    },
+    "player_after_close": {
+      "paused": true,
+      "hasSrc": false,
+      "hasPoster": false,
+      "readyState": 0
+    },
+    "portfolio_http": 200
+  },
+  "mobile": {
+    "home_http": 200,
+    "mobile_nav_open": true,
+    "submenu_visible_after_tap": true,
+    "reviews_link_visible": true,
+    "video_reviews_link_visible": true,
+    "submenu_aria_expanded": "true",
+    "video_cards_count": 14,
+    "viewport": {
+      "width": 390,
+      "scrollWidth": 390,
+      "bodyWidth": 390
+    },
+    "dialog_open_on_click": true,
+    "player_after_close": {
+      "paused": true,
+      "hasSrc": false
+    }
+  },
+  "errors": [],
+  "screenshots": [
+    "reviews-dropdown-desktop.png",
+    "reviews-page-desktop.png",
+    "video-reviews-page-desktop.png",
+    "reviews-dropdown-mobile.png"
+  ],
+  "checks_passed": 39,
+  "checks_total": 39
+}
