@@ -1,0 +1,16 @@
+CALLBACK_MASK_ALL_PAGES=SUCCESS
+{
+  "status": "success",
+  "routes_expected": 60,
+  "pages_checked": 60,
+  "http_errors": [],
+  "missing_callback_fields": [],
+  "mask_failures": [],
+  "callback_masks_tested": 60,
+  "expected_format": "+7 (999) 123-45-67",
+  "forms_submitted": 0,
+  "database_accessed": false,
+  "database_modified": false,
+  "site_files_modified": false,
+  "credentials_emitted": false
+}

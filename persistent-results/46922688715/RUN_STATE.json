@@ -1,0 +1,10 @@
+{
+  "run_id": "46922688715",
+  "run_attempt": 1,
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "status_source": "dispatch.json",
+  "summary_available": true,
+  "dispatch_report_available": true,
+  "source_commit": "ca5ab8f66a81ab125249074dc3ced40394f28e89"
+}
