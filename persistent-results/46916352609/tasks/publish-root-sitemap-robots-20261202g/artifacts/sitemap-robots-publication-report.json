@@ -1,0 +1,127 @@
+{
+  "status": "success",
+  "routes_expected": 60,
+  "routes_unique": 60,
+  "routes_checked": 60,
+  "http_errors": [],
+  "created_files": [
+    {
+      "path": "sitemap.xml",
+      "bytes": 5701,
+      "sha256": "5c82a0bfa70c7f0fdb50e9771b57ff6357bc6b075ae0abe5aa4606865efc0603",
+      "handler_result": {
+        "path": "sitemap.xml",
+        "operation": "write",
+        "bytes": 5701,
+        "sha256": "5c82a0bfa70c7f0fdb50e9771b57ff6357bc6b075ae0abe5aa4606865efc0603",
+        "backup": null
+      }
+    },
+    {
+      "path": "robots.txt",
+      "bytes": 76,
+      "sha256": "53f8c366fc7feacc434b90bbf51bacb0adf78f90971136705cef9dfbbe13ed06",
+      "handler_result": {
+        "path": "robots.txt",
+        "operation": "write",
+        "bytes": 76,
+        "sha256": "53f8c366fc7feacc434b90bbf51bacb0adf78f90971136705cef9dfbbe13ed06",
+        "backup": null
+      }
+    }
+  ],
+  "preexisting_files_preserved": [],
+  "root_files_before": {
+    "sitemap.xml": {
+      "exists": false
+    },
+    "robots.txt": {
+      "exists": false
+    }
+  },
+  "review_verification": {
+    "homepage": {
+      "http": 200,
+      "quote_fragment_present": true,
+      "authors_present": true
+    },
+    "reviews": {
+      "http": 200,
+      "quote_fragment_present": true,
+      "authors_present": true
+    }
+  },
+  "database_accessed": false,
+  "database_modified": false,
+  "credentials_emitted": false,
+  "site_files_modified": true,
+  "route_statuses": {
+    "/": 200,
+    "/kontakty/": 200,
+    "/nashi-raboty/": 200,
+    "/otzyvy/": 200,
+    "/privacy/": 200,
+    "/uslugi/": 200,
+    "/uslugi/fundamentnye-raboty/": 200,
+    "/uslugi/fundamentnye-raboty/gidroizolyatsiya-fundamenta/": 200,
+    "/uslugi/fundamentnye-raboty/lentochnye-fundamenty/": 200,
+    "/uslugi/fundamentnye-raboty/monolitnye-osnovaniya/": 200,
+    "/uslugi/fundamentnye-raboty/otmostka-vokrug-doma/": 200,
+    "/uslugi/fundamentnye-raboty/remont-staryh-fundamentov/": 200,
+    "/uslugi/fundamentnye-raboty/usilenie-i-ukreplenie/": 200,
+    "/uslugi/fundamentnye-raboty/uteplenie-tsokolya/": 200,
+    "/uslugi/fundamentnye-raboty/zalivka-fundamentov/": 200,
+    "/uslugi/krovelnye-raboty/": 200,
+    "/uslugi/krovelnye-raboty/metallocherepitsa-i-profnastil/": 200,
+    "/uslugi/krovelnye-raboty/montazh-krovli-s-nulya/": 200,
+    "/uslugi/krovelnye-raboty/montazh-myagkoy-krovli/": 200,
+    "/uslugi/krovelnye-raboty/polnaya-zamena-krovli/": 200,
+    "/uslugi/krovelnye-raboty/remont-protechek/": 200,
+    "/uslugi/krovelnye-raboty/remont-stropilnoy-sistemy/": 200,
+    "/uslugi/krovelnye-raboty/uteplenie-i-gidroizolyatsiya-kryshi/": 200,
+    "/uslugi/krovelnye-raboty/vodostoki-i-krovelnye-elementy/": 200,
+    "/uslugi/naruzhnaya-otdelka/": 200,
+    "/uslugi/naruzhnaya-otdelka/kompleksnaya-otdelka-fasada/": 200,
+    "/uslugi/naruzhnaya-otdelka/obnovlenie-vneshnego-vida-doma/": 200,
+    "/uslugi/naruzhnaya-otdelka/obshivka-saydingom/": 200,
+    "/uslugi/naruzhnaya-otdelka/otdelka-blok-hausom-i-derevom/": 200,
+    "/uslugi/naruzhnaya-otdelka/otdelka-tsokolya/": 200,
+    "/uslugi/naruzhnaya-otdelka/pokraska-i-zaschita-dereva/": 200,
+    "/uslugi/naruzhnaya-otdelka/remont-i-vosstanovlenie-fasada/": 200,
+    "/uslugi/naruzhnaya-otdelka/uteplenie-fasada/": 200,
+    "/uslugi/pristroiki-i-dop-raboty/": 200,
+    "/uslugi/pristroiki-i-dop-raboty/betonnye-raboty/": 200,
+    "/uslugi/pristroiki-i-dop-raboty/naruzhnye-lestnitsy/": 200,
+    "/uslugi/pristroiki-i-dop-raboty/navesy/": 200,
+    "/uslugi/pristroiki-i-dop-raboty/podgotovka-osnovaniya/": 200,
+    "/uslugi/pristroiki-i-dop-raboty/remont-kryltsa-i-vhodnoy-gruppy/": 200,
+    "/uslugi/pristroiki-i-dop-raboty/stroitelstvo-pristroek/": 200,
+    "/uslugi/pristroiki-i-dop-raboty/terrasy-i-verandy/": 200,
+    "/uslugi/remont-i-rekonstrukciya/": 200,
+    "/uslugi/remont-i-rekonstrukciya/kapitalnyy-remont/": 200,
+    "/uslugi/remont-i-rekonstrukciya/kompleksnyy-remont-domov/": 200,
+    "/uslugi/remont-i-rekonstrukciya/rekonstruktsiya-zdaniy/": 200,
+    "/uslugi/remont-i-rekonstrukciya/remont-derevyannyh-domov/": 200,
+    "/uslugi/remont-i-rekonstrukciya/remont-otdelnyh-pomescheniy/": 200,
+    "/uslugi/remont-i-rekonstrukciya/remont-pristroek/": 200,
+    "/uslugi/remont-i-rekonstrukciya/vosstanovlenie-konstruktsiy/": 200,
+    "/uslugi/remont-i-rekonstrukciya/zamena-povrezhdyonnyh-elementov/": 200,
+    "/uslugi/vnutrennyaya-otdelka/": 200,
+    "/uslugi/vnutrennyaya-otdelka/chernovaya-i-chistovaya-otdelka/": 200,
+    "/uslugi/vnutrennyaya-otdelka/montazh-gipsokartona/": 200,
+    "/uslugi/vnutrennyaya-otdelka/otdelka-panelyami-i-derevom/": 200,
+    "/uslugi/vnutrennyaya-otdelka/otdelka-potolkov/": 200,
+    "/uslugi/vnutrennyaya-otdelka/pokraska-sten-i-potolkov/": 200,
+    "/uslugi/vnutrennyaya-otdelka/shtukaturka-i-shpaklyovka/": 200,
+    "/uslugi/vnutrennyaya-otdelka/ukladka-laminata-i-napolnyh-pokrytiy/": 200,
+    "/uslugi/vnutrennyaya-otdelka/ukladka-plitki/": 200,
+    "/video-otzyvy/": 200
+  },
+  "final_checks": {
+    "sitemap_http": 200,
+    "robots_http": 200,
+    "sitemap_urls": 60,
+    "sitemap_urls_unique": true,
+    "robots_sitemap_directive": true
+  }
+}

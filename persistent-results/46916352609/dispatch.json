@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "f36e72007b60e07e9d2ba3f7a1a233d476907679",
+  "run_id": "46916352609",
+  "manifests": [
+    {
+      "path": "inbox/publish-root-sitemap-robots-20261202g.json",
+      "name": "Create missing robots.txt and sitemap.xml using corrected verified ASCII routes",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 600,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 0,
+  "finished": true
+}

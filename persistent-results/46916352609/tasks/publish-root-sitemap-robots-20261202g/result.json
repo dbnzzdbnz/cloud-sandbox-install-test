@@ -1,0 +1,24 @@
+{
+  "id": "publish-root-sitemap-robots-20261202g",
+  "name": "Verify 60 routes and safely publish missing root SEO files",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 600,
+  "duration_seconds": 23.798,
+  "started_at_utc": "2026-12-02T15:35:24.585339+00:00",
+  "finished_at_utc": "2026-12-02T15:35:48.385504+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\publish-root-sitemap-robots-20261202g\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/publish-root-sitemap-robots-20261202g/workspace",
+  "stdout": "tasks/publish-root-sitemap-robots-20261202g/stdout.log",
+  "stderr": "tasks/publish-root-sitemap-robots-20261202g/stderr.log",
+  "artifacts": [
+    "tasks/publish-root-sitemap-robots-20261202g/artifacts/sitemap-robots-publication-report.json"
+  ],
+  "error": null
+}
