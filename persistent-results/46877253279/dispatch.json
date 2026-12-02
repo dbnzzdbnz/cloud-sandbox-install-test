@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "303a43c7c9aab8a738a0b19731b7fab83e2a1572",
+  "run_id": "46877253279",
+  "manifests": [
+    {
+      "path": "inbox/publish-siding-pilot-20261202d.json",
+      "name": "Publish one complete siding service page with normalized byte-exact route guard",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 900,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}
