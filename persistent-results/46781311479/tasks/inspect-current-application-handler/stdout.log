@@ -1,0 +1,87 @@
+{
+  "bytes": 12813,
+  "sha256": "a349cb3fac50299b5904397cef4cd89d2bd290d32f6ae02e01a28c01cb5215ee",
+  "line_count": 185,
+  "matches": [
+    {
+      "line": 93,
+      "text": "$formType=clean_application_value($_POST['form_type']??'',24);",
+      "context": "90: if($last>0&&(time()-$last)<20){\n91:     render_application_response(429,'Подождите немного','Заявка уже недавно отправлялась из этого браузера. Подождите 20 секунд и повторите попытку.',safe_back_link());\n92: }\n93: $formType=clean_application_value($_POST['form_type']??'',24);\n94: if(!in_array($formType,['callback','foundation','service'],true)){\n95:     render_application_response(422,'Не удалось проверить форму','Обновите страницу и заполните форму ещё раз.',safe_back_link());\n96: }\n97: $name=clean_application_value($_POST['name']??'',80);\n98: $phone=clean_application_value($_POST['phone']??'',40);"
+    },
+    {
+      "line": 94,
+      "text": "if(!in_array($formType,['callback','foundation','service'],true)){",
+      "context": "91:     render_application_response(429,'Подождите немного','Заявка уже недавно отправлялась из этого браузера. Подождите 20 секунд и повторите попытку.',safe_back_link());\n92: }\n93: $formType=clean_application_value($_POST['form_type']??'',24);\n94: if(!in_array($formType,['callback','foundation','service'],true)){\n95:     render_application_response(422,'Не удалось проверить форму','Обновите страницу и заполните форму ещё раз.',safe_back_link());\n96: }\n97: $name=clean_application_value($_POST['name']??'',80);\n98: $phone=clean_application_value($_POST['phone']??'',40);\n99: $digits=preg_replace('/\\D+/','',$phone)??'';"
+    },
+    {
+      "line": 107,
+      "text": "$foundationOptions=['Пока не определился — нужна консультация','Ленточный фундамент','Монолитная плита','Ростверк и опоры','Отдельное бетонное основание','Нужна только заливка бетона'];",
+      "context": "104:     render_application_response(422,'Проверьте заполнение формы','Укажите имя, корректный номер телефона и подтвердите согласие на обработку персональных данных.',safe_back_link());\n105: }\n106: $serviceOptions=['Нужна консультация','Фундаментные работы','Кровельные работы','Наружная отделка','Внутренняя отделка','Ремонт и реконструкция','Пристройки и террасы'];\n107: $foundationOptions=['Пока не определился — нужна консультация','Ленточный фундамент','Монолитная плита','Ростверк и опоры','Отдельное бетонное основание','Нужна только заливка бетона'];\n108: if($formType==='callback'){\n109:     $typeValue=clean_application_value($_POST['service']??'Нужна консультация',120);\n110:     if(!in_array($typeValue,$serviceOptions,true)) $typeValue='Нужна консультация';\n111:     $requestTitle='Обратный звонок / консультация';\n112:     $typeLabel='Направление работ';"
+    },
+    {
+      "line": 108,
+      "text": "if($formType==='callback'){",
+      "context": "105: }\n106: $serviceOptions=['Нужна консультация','Фундаментные работы','Кровельные работы','Наружная отделка','Внутренняя отделка','Ремонт и реконструкция','Пристройки и террасы'];\n107: $foundationOptions=['Пока не определился — нужна консультация','Ленточный фундамент','Монолитная плита','Ростверк и опоры','Отдельное бетонное основание','Нужна только заливка бетона'];\n108: if($formType==='callback'){\n109:     $typeValue=clean_application_value($_POST['service']??'Нужна консультация',120);\n110:     if(!in_array($typeValue,$serviceOptions,true)) $typeValue='Нужна консультация';\n111:     $requestTitle='Обратный звонок / консультация';\n112:     $typeLabel='Направление работ';\n113:     $details='';"
+    },
+    {
+      "line": 111,
+      "text": "    $requestTitle='Обратный звонок / консультация';",
+      "context": "108: if($formType==='callback'){\n109:     $typeValue=clean_application_value($_POST['service']??'Нужна консультация',120);\n110:     if(!in_array($typeValue,$serviceOptions,true)) $typeValue='Нужна консультация';\n111:     $requestTitle='Обратный звонок / консультация';\n112:     $typeLabel='Направление работ';\n113:     $details='';\n114: }elseif($formType==='service'){\n115:     $submittedCategorySlug=clean_application_value($_POST['service_category']??'',80);\n116:     $submittedServiceSlug=clean_application_value($_POST['service_slug']??'',80);"
+    },
+    {
+      "line": 112,
+      "text": "    $typeLabel='Направление работ';",
+      "context": "109:     $typeValue=clean_application_value($_POST['service']??'Нужна консультация',120);\n110:     if(!in_array($typeValue,$serviceOptions,true)) $typeValue='Нужна консультация';\n111:     $requestTitle='Обратный звонок / консультация';\n112:     $typeLabel='Направление работ';\n113:     $details='';\n114: }elseif($formType==='service'){\n115:     $submittedCategorySlug=clean_application_value($_POST['service_category']??'',80);\n116:     $submittedServiceSlug=clean_application_value($_POST['service_slug']??'',80);\n117:     $catalog=require APP_ROOT.'/includes/service-catalog.php';"
+    },
+    {
+      "line": 114,
+      "text": "}elseif($formType==='service'){",
+      "context": "111:     $requestTitle='Обратный звонок / консультация';\n112:     $typeLabel='Направление работ';\n113:     $details='';\n114: }elseif($formType==='service'){\n115:     $submittedCategorySlug=clean_application_value($_POST['service_category']??'',80);\n116:     $submittedServiceSlug=clean_application_value($_POST['service_slug']??'',80);\n117:     $catalog=require APP_ROOT.'/includes/service-catalog.php';\n118:     $matchedCategory=null;\n119:     $matchedService=null;"
+    },
+    {
+      "line": 135,
+      "text": "    $requestTitle=(string)$matchedService['title'];",
+      "context": "132:         render_application_response(422,'Не удалось проверить услугу','Обновите страницу и отправьте заявку ещё раз.','/uslugi/');\n133:     }\n134:     $typeValue=(string)$matchedCategory['title'].' / '.(string)$matchedService['title'];\n135:     $requestTitle=(string)$matchedService['title'];\n136:     $typeLabel='Услуга';\n137: }else{\n138:     $typeValue=clean_application_value($_POST['foundation']??$foundationOptions[0],120);\n139:     if(!in_array($typeValue,$foundationOptions,true)) $typeValue=$foundationOptions[0];\n140:     $requestTitle='Заливка фундаментов';"
+    },
+    {
+      "line": 136,
+      "text": "    $typeLabel='Услуга';",
+      "context": "133:     }\n134:     $typeValue=(string)$matchedCategory['title'].' / '.(string)$matchedService['title'];\n135:     $requestTitle=(string)$matchedService['title'];\n136:     $typeLabel='Услуга';\n137: }else{\n138:     $typeValue=clean_application_value($_POST['foundation']??$foundationOptions[0],120);\n139:     if(!in_array($typeValue,$foundationOptions,true)) $typeValue=$foundationOptions[0];\n140:     $requestTitle='Заливка фундаментов';\n141:     $typeLabel='Тип основания';"
+    },
+    {
+      "line": 138,
+      "text": "    $typeValue=clean_application_value($_POST['foundation']??$foundationOptions[0],120);",
+      "context": "135:     $requestTitle=(string)$matchedService['title'];\n136:     $typeLabel='Услуга';\n137: }else{\n138:     $typeValue=clean_application_value($_POST['foundation']??$foundationOptions[0],120);\n139:     if(!in_array($typeValue,$foundationOptions,true)) $typeValue=$foundationOptions[0];\n140:     $requestTitle='Заливка фундаментов';\n141:     $typeLabel='Тип основания';\n142: }\n143: $submittedAt=(new DateTimeImmutable('now',new DateTimeZone('Europe/Moscow')))->format('d.m.Y H:i').' (МСК)';"
+    },
+    {
+      "line": 139,
+      "text": "    if(!in_array($typeValue,$foundationOptions,true)) $typeValue=$foundationOptions[0];",
+      "context": "136:     $typeLabel='Услуга';\n137: }else{\n138:     $typeValue=clean_application_value($_POST['foundation']??$foundationOptions[0],120);\n139:     if(!in_array($typeValue,$foundationOptions,true)) $typeValue=$foundationOptions[0];\n140:     $requestTitle='Заливка фундаментов';\n141:     $typeLabel='Тип основания';\n142: }\n143: $submittedAt=(new DateTimeImmutable('now',new DateTimeZone('Europe/Moscow')))->format('d.m.Y H:i').' (МСК)';\n144: $values=['Имя'=>$name,'Телефон'=>$phone,$typeLabel=>$typeValue,'Регион'=>'Москва и Московская область','Дата и время'=>$submittedAt];"
+    },
+    {
+      "line": 140,
+      "text": "    $requestTitle='Заливка фундаментов';",
+      "context": "137: }else{\n138:     $typeValue=clean_application_value($_POST['foundation']??$foundationOptions[0],120);\n139:     if(!in_array($typeValue,$foundationOptions,true)) $typeValue=$foundationOptions[0];\n140:     $requestTitle='Заливка фундаментов';\n141:     $typeLabel='Тип основания';\n142: }\n143: $submittedAt=(new DateTimeImmutable('now',new DateTimeZone('Europe/Moscow')))->format('d.m.Y H:i').' (МСК)';\n144: $values=['Имя'=>$name,'Телефон'=>$phone,$typeLabel=>$typeValue,'Регион'=>'Москва и Московская область','Дата и время'=>$submittedAt];\n145: if($details!=='') $values['Комментарий']=$details;"
+    },
+    {
+      "line": 141,
+      "text": "    $typeLabel='Тип основания';",
+      "context": "138:     $typeValue=clean_application_value($_POST['foundation']??$foundationOptions[0],120);\n139:     if(!in_array($typeValue,$foundationOptions,true)) $typeValue=$foundationOptions[0];\n140:     $requestTitle='Заливка фундаментов';\n141:     $typeLabel='Тип основания';\n142: }\n143: $submittedAt=(new DateTimeImmutable('now',new DateTimeZone('Europe/Moscow')))->format('d.m.Y H:i').' (МСК)';\n144: $values=['Имя'=>$name,'Телефон'=>$phone,$typeLabel=>$typeValue,'Регион'=>'Москва и Московская область','Дата и время'=>$submittedAt];\n145: if($details!=='') $values['Комментарий']=$details;\n146: $escape=static fn(string $v):string=>htmlspecialchars($v,ENT_QUOTES|ENT_SUBSTITUTE,'UTF-8');"
+    },
+    {
+      "line": 144,
+      "text": "$values=['Имя'=>$name,'Телефон'=>$phone,$typeLabel=>$typeValue,'Регион'=>'Москва и Московская область','Дата и время'=>$submittedAt];",
+      "context": "141:     $typeLabel='Тип основания';\n142: }\n143: $submittedAt=(new DateTimeImmutable('now',new DateTimeZone('Europe/Moscow')))->format('d.m.Y H:i').' (МСК)';\n144: $values=['Имя'=>$name,'Телефон'=>$phone,$typeLabel=>$typeValue,'Регион'=>'Москва и Московская область','Дата и время'=>$submittedAt];\n145: if($details!=='') $values['Комментарий']=$details;\n146: $escape=static fn(string $v):string=>htmlspecialchars($v,ENT_QUOTES|ENT_SUBSTITUTE,'UTF-8');\n147: $rows='';\n148: $plainLines=[];\n149: foreach($values as $label=>$value){"
+    },
+    {
+      "line": 157,
+      "text": " .'<tr><td style=\"padding:28px 30px;background:#294b16;background-image:linear-gradient(120deg,#294b16,#547c25);color:#fff;\"><div style=\"font-size:11px;font-weight:bold;letter-spacing:2px;color:#d9e8bf;\">SERVIS-REMSTROI</div><div style=\"margin-top:12px;font-size:25px;line-height:1.2;font-weight:bold;\">Новая заявка</div><div style=\"margin-top:7px;font-size:14px;line-height:1.5;color:#edf4e3;\">'.$escape($requestTitle).'</div></td></tr>'",
+      "context": "154: $plain=wordwrap($plain,72,\"\\r\\n\",true);\n155: $html='<!doctype html><html lang=\"ru\"><body style=\"margin:0;padding:24px 10px;background:#f6f3e9;font-family:Arial,Helvetica,sans-serif;color:#293d1a;\">'\n156:  .'<table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"100%\" style=\"max-width:680px;margin:0 auto;background:#fff;border:1px solid #e8e2d3;border-radius:18px;overflow:hidden;\">'\n157:  .'<tr><td style=\"padding:28px 30px;background:#294b16;background-image:linear-gradient(120deg,#294b16,#547c25);color:#fff;\"><div style=\"font-size:11px;font-weight:bold;letter-spacing:2px;color:#d9e8bf;\">SERVIS-REMSTROI</div><div style=\"margin-top:12px;font-size:25px;line-height:1.2;font-weight:bold;\">Новая заявка</div><div style=\"margin-top:7px;font-size:14px;line-height:1.5;color:#edf4e3;\">'.$escape($requestTitle).'</div></td></tr>'\n158:  .'<tr><td style=\"padding:24px 30px 12px;\"><p style=\"margin:0 0 16px;color:#635d50;font-size:14px;line-height:1.6;\">На сайте оставлена новая заявка. Данные посетителя:</p><table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"100%\" style=\"border-collapse:collapse;\">'.$rows.'</table></td></tr>'\n159:  .'<tr><td style=\"padding:22px 30px;background:#fff9e9;\"><div style=\"font-size:13px;line-height:1.7;color:#625b4d;\">Servis-Remstroi · Москва и Московская область<br><a href=\"tel:+79152925564\" style=\"color:#416f16;font-weight:bold;text-decoration:none;\">8 (915) 292-55-64</a> · <a href=\"https://servis-remstroi.ru/\" style=\"color:#416f16;text-decoration:none;\">servis-remstroi.ru</a></div></td></tr></table></body></html>';\n160: $boundary='=_ServisRemstroi_'.bin2hex(random_bytes(16));\n161: $mailBody='--'.$boundary.\"\\r\\nContent-Type: text/plain; charset=UTF-8\\r\\nContent-Transfer-Encoding: 8bit\\r\\n\\r\\n\".$plain.\"\\r\\n\"\n162:  .'--'.$boundary.\"\\r\\nContent-Type: text/html; charset=UTF-8\\r\\nContent-Transfer-Encoding: 8bit\\r\\n\\r\\n\".$html.\"\\r\\n\""
+    },
+    {
+      "line": 164,
+      "text": "$subjectText='Новая заявка с сайта Servis-Remstroi — '.$requestTitle;",
+      "context": "161: $mailBody='--'.$boundary.\"\\r\\nContent-Type: text/plain; charset=UTF-8\\r\\nContent-Transfer-Encoding: 8bit\\r\\n\\r\\n\".$plain.\"\\r\\n\"\n162:  .'--'.$boundary.\"\\r\\nContent-Type: text/html; charset=UTF-8\\r\\nContent-Transfer-Encoding: 8bit\\r\\n\\r\\n\".$html.\"\\r\\n\"\n163:  .'--'.$boundary.\"--\\r\\n\";\n164: $subjectText='Новая заявка с сайта Servis-Remstroi — '.$requestTitle;\n165: $subject='=?UTF-8?B?'.base64_encode($subjectText).'?=';\n166: $headers=[\n167:  'MIME-Version: 1.0',\n168:  'From: Servis-Remstroi <no-reply@servis-remstroi.ru>',\n169:  'Reply-To: alex_stroy2015@mail.ru',"
+    }
+  ]
+}
