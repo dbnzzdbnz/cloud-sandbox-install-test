@@ -1,0 +1,26 @@
+{
+  "id": "site-global-phone-mask-background-fix-20261202a",
+  "name": "Safely patch common phone handler and normalize all category/service page backgrounds",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 300,
+  "duration_seconds": 9.251,
+  "started_at_utc": "2026-12-02T15:58:56.967428+00:00",
+  "finished_at_utc": "2026-12-02T15:59:06.220198+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\site-global-phone-mask-background-fix-20261202a\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/site-global-phone-mask-background-fix-20261202a/workspace",
+  "stdout": "tasks/site-global-phone-mask-background-fix-20261202a/stdout.log",
+  "stderr": "tasks/site-global-phone-mask-background-fix-20261202a/stderr.log",
+  "artifacts": [
+    "tasks/site-global-phone-mask-background-fix-20261202a/artifacts/backup-after-footer.php",
+    "tasks/site-global-phone-mask-background-fix-20261202a/artifacts/backup-head.php",
+    "tasks/site-global-phone-mask-background-fix-20261202a/artifacts/site-global-phone-mask-background-fix.json"
+  ],
+  "error": null
+}

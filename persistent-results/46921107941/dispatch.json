@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "62a19d5ab0c8df7846469c6de7df0565e80c40d8",
+  "run_id": "46921107941",
+  "manifests": [
+    {
+      "path": "inbox/site-global-phone-mask-background-fix-20261202a.json",
+      "name": "Global phone mask and Contacts background consistency for all service pages",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 300,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 0,
+  "finished": true
+}

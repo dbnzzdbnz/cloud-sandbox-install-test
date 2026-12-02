@@ -1,0 +1,34 @@
+{
+  "status": "success",
+  "files": {
+    "includes/head.php": {
+      "before_sha256": "3620c8701a5e88835565cbd8d398879758e15d23a81509fdd0e6e934dcd5d716",
+      "before_bytes": 118391,
+      "after_sha256": "de5034495226c39e51d9433201ee674d0041ea023d3f22e7ad4d3e83314e764a",
+      "after_bytes": 119847,
+      "readback_verified": true
+    },
+    "includes/after-footer.php": {
+      "before_sha256": "bbeb23d3475a2cd1f0ef5a180df54833f0194c7a5523c6e200f18e3c44aedf75",
+      "before_bytes": 44293,
+      "after_sha256": "de0b3322550070bc742104122d7d7821fdabcd2f9871b7cb5a783dd67159f822",
+      "after_bytes": 48526,
+      "readback_verified": true
+    }
+  },
+  "database_accessed": false,
+  "database_modified": false,
+  "credentials_emitted": false,
+  "site_files_modified": true,
+  "phone_mask_scope": [
+    "input[type=tel]",
+    "input[name*=phone]",
+    "input[name*=tel]",
+    "input[id*=phone]",
+    "input[id*=tel]",
+    "input[autocomplete=tel]"
+  ],
+  "existing_callback_mask_preserved": true,
+  "background_reference": "#fff9e8",
+  "rollback_errors": []
+}

@@ -1,0 +1,70 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/cloud-sandbox-install-test",
+  "run_id": "46921107941",
+  "run_attempt": 1,
+  "source_commit": "62a19d5ab0c8df7846469c6de7df0565e80c40d8",
+  "results_branch": "sandbox-results/run-46921107941-attempt-1",
+  "published_at_utc": "2026-12-02T15:59:07.941250+00:00",
+  "persisted_file_count": 10,
+  "persisted_bytes": 180586,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 534,
+      "sha256": "f3f6edcf5a1c13e48738e8161aee276355fe0e62d43deac9c5c54ba47eed2703"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 1792,
+      "sha256": "58cd3ee22b6cd45508598831a5e6024768147df3c14e76821c6c2b271dcb6bef"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 1084,
+      "sha256": "54287ac2b649c8506b901724c6893bbcb0d5d96289f282ed5d0790656a0a0e79"
+    },
+    {
+      "path": "tasks/site-global-phone-mask-background-fix-20261202a/artifacts/backup-after-footer.php",
+      "size_bytes": 44293,
+      "sha256": "bbeb23d3475a2cd1f0ef5a180df54833f0194c7a5523c6e200f18e3c44aedf75"
+    },
+    {
+      "path": "tasks/site-global-phone-mask-background-fix-20261202a/artifacts/backup-head.php",
+      "size_bytes": 118391,
+      "sha256": "3620c8701a5e88835565cbd8d398879758e15d23a81509fdd0e6e934dcd5d716"
+    },
+    {
+      "path": "tasks/site-global-phone-mask-background-fix-20261202a/artifacts/site-global-phone-mask-background-fix.json",
+      "size_bytes": 1100,
+      "sha256": "d37385996607532afd2fa01c69a47de10309f05dc40bdc7e3c4c96feaae3beb5"
+    },
+    {
+      "path": "tasks/site-global-phone-mask-background-fix-20261202a/result.json",
+      "size_bytes": 1281,
+      "sha256": "78360a6ad094a28eb625c12314ce2c7856217c57faacfad782cdce110e486641"
+    },
+    {
+      "path": "tasks/site-global-phone-mask-background-fix-20261202a/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/site-global-phone-mask-background-fix-20261202a/stdout.log",
+      "size_bytes": 1149,
+      "sha256": "8dcd0d5babbe8e1d18966c3d294d52d1118a5d848e4e1568cbf89b400ad7d546"
+    },
+    {
+      "path": "tasks/site-global-phone-mask-background-fix-20261202a/workspace/_cloud_task.py",
+      "size_bytes": 10962,
+      "sha256": "7f1fd9bdc86813ff33405f14d52bb5447bbafc2cb31ce728c45fa798c334d844"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-46921107941"
+}
