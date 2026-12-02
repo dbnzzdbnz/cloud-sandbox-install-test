@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "name": "Read current PHP form handler source",
+  "workers": 1,
+  "timeout_seconds": 60,
+  "tasks": [
+    {
+      "id": "inspect-current-application-handler",
+      "name": "Inspect current submit-application PHP form-type and service-routing lines",
+      "timeout_seconds": 40,
+      "code": "import os,sys,json\nsys.path.insert(0,os.environ[\"CLOUD_SANDBOX_HELPERS\"])\nfrom site_handler import SiteFilesApiClient\nc=SiteFilesApiClient.from_environment()\nraw=c.read_bytes(\"submit-application.php\")\ns=raw.decode(\"utf-8-sig\")\nlines=s.splitlines()\nmatches=[]\nfor i,l in enumerate(lines):\n    if any(t in l for t in [\"formType\",\"form_type\",\"foundationOptions\",\"requestTitle\",\"typeLabel\"]):\n        matches.append({\"line\":i+1,\"text\":l,\"context\":\"\\n\".join(f\"{j+1}: {lines[j]}\" for j in range(max(0,i-3),min(len(lines),i+6)))})\nprint(json.dumps({\"bytes\":len(raw),\"sha256\":__import__(\"hashlib\").sha256(raw).hexdigest(),\"line_count\":len(lines),\"matches\":matches},ensure_ascii=False,indent=2))\n"
+    }
+  ]
+}
