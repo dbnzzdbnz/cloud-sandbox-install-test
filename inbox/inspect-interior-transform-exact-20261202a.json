@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "name": "Inspect exact interior template transformation and remaining external wording",
+  "workers": 1,
+  "timeout_seconds": 300,
+  "tasks": [
+    {
+      "id": "exact-interior-diagnostic",
+      "name": "Read-only diagnostic applying current interior template replacements exactly",
+      "timeout_seconds": 240,
+      "max_retries": 0,
+      "code": "import os,sys,re,json,hashlib\nfrom pathlib import Path\nsys.path.insert(0,os.environ['CLOUD_SANDBOX_HELPERS'])\nfrom site_handler import SiteFilesApiClient\napi=SiteFilesApiClient.from_environment()\ntemplate=api.read_bytes('uslugi/naruzhnaya-otdelka/exterior-service-template.php').decode('utf-8-sig')\nreplacements=[\n('Фотографии взяты из галереи сайта и показывают примеры фасадных материалов и этапов работ. Применимость конкретного решения определяется после осмотра вашего дома.','Фотографии взяты из галереи сайта и показывают примеры интерьеров и этапов внутренней отделки. Конкретный состав работ определяется после осмотра помещения.'),\n('Наружная отделка — с учётом основания и фасадных узлов','Внутренняя отделка — с учётом оснований и назначения помещения'),\n('Опишите фасад, материал стен или желаемый вариант отделки...','Опишите помещение, тип поверхностей и планируемые работы...'),\n('exterior-services-data.php','interior-services-data.php'),('$allExteriorServices','$allInteriorServices'),('naruzhnaya-otdelka','vnutrennyaya-otdelka'),('exterior-service-form-validation','interior-service-form-validation'),('data-exterior-service-form','data-interior-service-form'),('НАРУЖНАЯ ОТДЕЛКА','ВНУТРЕННЯЯ ОТДЕЛКА'),('Наружная отделка','Внутренняя отделка'),('Другие услуги наружной отделки','Другие услуги внутренней отделки'),('Все услуги наружной отделки','Все услуги внутренней отделки'),('детальных страниц наружной отделки','детальных страниц внутренней отделки'),('service-exterior-pages-v2.css','service-interior-pages-v2.css')]\nfor a,b in replacements:\n if a not in template: print('MISS:'+a)\n template=template.replace(a,b)\nchecked=re.sub(r'EXTERIOR_RELATED_[A-Z_]+','',template)\nmatches=[{'word':m.group(0),'context':checked[max(0,m.start()-250):min(len(checked),m.end()+300)].replace(chr(10),' ')} for m in re.finditer(r'наружн|фасад|exterior|naruzhn',checked,re.I)]\nprint(json.dumps({'count':len(matches),'matches':matches},ensure_ascii=False,indent=2))\nout=Path(os.environ['CLOUD_TASK_ARTIFACTS']);out.mkdir(parents=True,exist_ok=True)\n(out/'remaining-exterior-wording.json').write_text(json.dumps(matches,ensure_ascii=False,indent=2),encoding='utf-8')"
+    }
+  ]
+}
