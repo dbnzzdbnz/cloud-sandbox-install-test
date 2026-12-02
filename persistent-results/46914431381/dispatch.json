@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "02bdba43267944f2cac03c578509fe39ce3df28a",
+  "run_id": "46914431381",
+  "manifests": [
+    {
+      "path": "inbox/contacts-review-source-audit-20261202c.json",
+      "name": "Read-only audit of exact homepage/reviews text and root SEO files",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 300,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}
