@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "135c273b17f90af60e29e4ab1c682253f2c2e916",
+  "run_id": "46778973979",
+  "manifests": [
+    {
+      "path": "inbox/inspect_reference_form_and_project_images_20261202.json",
+      "name": "Inspect reference components and select roof-related images for pilot",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 500,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}
