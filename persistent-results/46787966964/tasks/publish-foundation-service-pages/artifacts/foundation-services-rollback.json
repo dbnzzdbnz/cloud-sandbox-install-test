@@ -1,0 +1,24 @@
+{
+  "rollback_errors": [],
+  "wrappers_restored": [
+    "uslugi/fundamentnye-raboty/lentochnye-fundamenty/index.php",
+    "uslugi/fundamentnye-raboty/monolitnye-osnovaniya/index.php",
+    "uslugi/fundamentnye-raboty/remont-staryh-fundamentov/index.php",
+    "uslugi/fundamentnye-raboty/usilenie-i-ukreplenie/index.php",
+    "uslugi/fundamentnye-raboty/gidroizolyatsiya-fundamenta/index.php",
+    "uslugi/fundamentnye-raboty/uteplenie-tsokolya/index.php",
+    "uslugi/fundamentnye-raboty/otmostka-vokrug-doma/index.php"
+  ],
+  "created_files_removed": [
+    "assets/images/fundament/foundation-pages/strip-finished.webp",
+    "assets/images/fundament/foundation-pages/slab-rebar.webp",
+    "assets/images/fundament/foundation-pages/foundation-formwork.webp",
+    "assets/images/fundament/foundation-pages/fresh-belt.webp",
+    "assets/images/fundament/foundation-pages/slab-poured.webp",
+    "assets/images/fundament/foundation-pages/worker-rebar.webp",
+    "assets/images/fundament/foundation-pages/slab-edge.webp",
+    "assets/images/fundament/foundation-pages/insulated-strip.webp",
+    "uslugi/fundamentnye-raboty/foundation-services-data.php",
+    "uslugi/fundamentnye-raboty/foundation-service-template.php"
+  ]
+}

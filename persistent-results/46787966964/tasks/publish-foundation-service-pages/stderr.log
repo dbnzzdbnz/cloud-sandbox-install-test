@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "D:\a\cloud-sandbox-install-test\cloud-sandbox-install-test\cloud-sandbox-output\tasks\publish-foundation-service-pages\workspace\_cloud_task.py", line 171, in <module>
+    raise RuntimeError(f"{slug}: not all page images loaded: {desktop['images']}")
+RuntimeError: lentochnye-fundamenty: not all page images loaded: [{'src': '/assets/images/fundament/foundation-pages/strip-finished.webp', 'ok': False, 'width': 0, 'alt': 'Фото-пример ленточного бетонного основания'}, {'src': '/assets/images/fundament/foundation-pages/fresh-belt.webp', 'ok': False, 'width': 0, 'alt': 'Фото-пример бетонной ленты после укладки смеси'}]
