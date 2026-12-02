@@ -1,0 +1,25 @@
+{
+  "status": "published",
+  "execution_status": "failed",
+  "execute_step_outcome": "failure",
+  "repository": "dbnzzdbnz/cloud-sandbox-install-test",
+  "run_id": "46940377623",
+  "run_attempt": 1,
+  "source_commit": "584d1dff4f67a49748d1decf88f4293bb91ea688",
+  "results_branch": "sandbox-results/run-46940377623-attempt-1",
+  "published_at_utc": "2026-12-02T18:28:13.058993+00:00",
+  "persisted_file_count": 1,
+  "persisted_bytes": 316,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch-error.json",
+      "size_bytes": 316,
+      "sha256": "78370d092365afc9b57fdeafe226a9a06fe22e6709f5e2fdacc4de60576b466d"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-46940377623"
+}
