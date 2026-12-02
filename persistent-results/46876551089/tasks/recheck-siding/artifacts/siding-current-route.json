@@ -1,0 +1,23 @@
+{
+  "status": "success",
+  "files": {
+    "uslugi/naruzhnaya-otdelka/obshivka-saydingom/index.php": {
+      "exists": true,
+      "size": 258,
+      "sha256": "64450ecc9e1c12d6dd63c3cd8406e508c6203ed67321b4a5f5a90952320a0d8a",
+      "content": "<?php\ndeclare(strict_types=1);\nrequire_once dirname(__DIR__, 3) . '/includes/bootstrap.php';\n$servicePageType = 'service';\n$serviceCategorySlug = 'naruzhnaya-otdelka';\n$serviceSlug = 'obshivka-saydingom';\nrequire APP_ROOT . '/pages/service-placeholder.php';\n"
+    },
+    "pages/service-obshivka-saydingom.php": {
+      "exists": false
+    },
+    "assets/css/service-obshivka-saydingom.css": {
+      "exists": false
+    },
+    "assets/js/service-obshivka-saydingom.js": {
+      "exists": false
+    }
+  },
+  "credentials_emitted": false,
+  "site_files_modified": false,
+  "database_modified": false
+}

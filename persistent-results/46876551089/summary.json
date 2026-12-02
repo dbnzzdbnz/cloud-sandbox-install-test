@@ -1,0 +1,42 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-02T11:59:28.978837+00:00",
+  "finished_at_utc": "2026-12-02T11:59:31.674707+00:00",
+  "total_duration_seconds": 2.696,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "recheck-siding",
+      "name": "Verify current target wrapper and whether page-specific files exist without modifying site",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 150,
+      "duration_seconds": 2.68,
+      "started_at_utc": "2026-12-02T11:59:28.991225+00:00",
+      "finished_at_utc": "2026-12-02T11:59:31.672688+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\recheck-siding\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/recheck-siding/workspace",
+      "stdout": "tasks/recheck-siding/stdout.log",
+      "stderr": "tasks/recheck-siding/stderr.log",
+      "artifacts": [
+        "tasks/recheck-siding/artifacts/siding-current-route.json"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
