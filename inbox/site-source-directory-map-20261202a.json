@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "name": "Read-only site source directory map",
+  "workers": 1,
+  "timeout_seconds": 300,
+  "tasks": [
+    {
+      "id": "site-source-directory-map-20261202a",
+      "name": "List relevant website source directories for precise code updates",
+      "code": "import os,sys,json\nfrom pathlib import Path\nsys.path.insert(0,os.environ[\"CLOUD_SANDBOX_HELPERS\"])\nfrom site_handler import SiteFilesApiClient\napi=SiteFilesApiClient.from_environment()\nout=Path(os.environ[\"CLOUD_TASK_ARTIFACTS\"]); out.mkdir(parents=True,exist_ok=True)\npaths=[\"\",\"pages\",\"includes\",\"assets\",\"assets/css\",\"assets/js\",\"css\",\"js\",\"scripts\",\"templates\",\"components\",\"partials\"]\nreport={\"status\":\"success\",\"read_only\":True,\"database_modified\":False,\"site_files_modified\":False,\"credentials_emitted\":False,\"directories\":{}}\nfor path in paths:\n    try:\n        result=api.list_dir(path,limit=500,cursor=0)\n        report[\"directories\"][path]={\n            \"count\":len(result.get(\"items\",[])),\n            \"has_more\":result.get(\"has_more\"),\n            \"items\":result.get(\"items\",[])[:500]\n        }\n    except Exception as exc:\n        report[\"directories\"][path]={\"error_type\":type(exc).__name__,\"message\":str(exc)[:300]}\n(out/\"site-source-directory-map.json\").write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding=\"utf-8\")\nprint(\"SITE_SOURCE_DIRECTORY_MAP=SUCCESS\")\nprint(json.dumps(report,ensure_ascii=False,indent=2))\n",
+      "timeout_seconds": 300
+    }
+  ]
+}
