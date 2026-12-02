@@ -1,0 +1,24 @@
+{
+  "id": "audit_service_galleries",
+  "name": "Read gallery templates, service templates, and rendered section order",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 580,
+  "duration_seconds": 96.487,
+  "started_at_utc": "2026-12-02T17:16:52.386665+00:00",
+  "finished_at_utc": "2026-12-02T17:18:28.875490+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\audit_service_galleries\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/audit_service_galleries/workspace",
+  "stdout": "tasks/audit_service_galleries/stdout.log",
+  "stderr": "tasks/audit_service_galleries/stderr.log",
+  "artifacts": [
+    "tasks/audit_service_galleries/artifacts/service_gallery_audit.json"
+  ],
+  "error": null
+}
