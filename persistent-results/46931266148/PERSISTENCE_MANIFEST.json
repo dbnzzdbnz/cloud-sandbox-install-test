@@ -1,0 +1,60 @@
+{
+  "status": "published",
+  "execution_status": "failed",
+  "execute_step_outcome": "failure",
+  "repository": "dbnzzdbnz/cloud-sandbox-install-test",
+  "run_id": "46931266148",
+  "run_attempt": 1,
+  "source_commit": "e69a6cc4f9d023efb000854102d7fe101e99181f",
+  "results_branch": "sandbox-results/run-46931266148-attempt-1",
+  "published_at_utc": "2026-12-02T17:08:16.812407+00:00",
+  "persisted_file_count": 8,
+  "persisted_bytes": 15649,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 517,
+      "sha256": "d0671c510930869672b42a6f8ae2fe65548bb235b3e76b1cc0ab383465ad398b"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 1469,
+      "sha256": "713c1710a617807efcb058fba8d7cc15e66d54d2cd25bdcc5e5a8b9c18f9926a"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 822,
+      "sha256": "84ff9239bd6bb416711fe33681a2d935b37984ba18228cdebd55006baf6db10d"
+    },
+    {
+      "path": "tasks/install_yandex_metrika/artifacts/yandex_metrika_install_report.json",
+      "size_bytes": 1891,
+      "sha256": "b0baf51b76d66727a1675131205e48b0b7302210ff3380b912e8405993f42f7b"
+    },
+    {
+      "path": "tasks/install_yandex_metrika/result.json",
+      "size_bytes": 965,
+      "sha256": "e314b112e9e0474fc3da96ff8d34ab3f178e68b50e095a30cebaae3a9b06b124"
+    },
+    {
+      "path": "tasks/install_yandex_metrika/stderr.log",
+      "size_bytes": 513,
+      "sha256": "d534bc4b67646509bb2c912e0aebcc5c13abd224e7a2eeeb176707217293ebe5"
+    },
+    {
+      "path": "tasks/install_yandex_metrika/stdout.log",
+      "size_bytes": 1893,
+      "sha256": "94ef6e39bf7271304883bedb96dc898dd17704860866325c98cb4b015adb43fc"
+    },
+    {
+      "path": "tasks/install_yandex_metrika/workspace/_cloud_task.py",
+      "size_bytes": 7579,
+      "sha256": "7da15d28a5b5c92219c291485e2d2ad75a296180a20cef321fc552c8b8bc17e4"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-46931266148"
+}

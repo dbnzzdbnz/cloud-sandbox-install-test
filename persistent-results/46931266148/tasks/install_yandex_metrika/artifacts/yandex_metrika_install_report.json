@@ -1,0 +1,43 @@
+{
+  "status": "verification_incomplete",
+  "counter_id": "114836291",
+  "files_changed": [
+    "includes/head.php",
+    "includes/header.php"
+  ],
+  "head_before_sha256": "de5034495226c39e51d9433201ee674d0041ea023d3f22e7ad4d3e83314e764a",
+  "head_after_sha256": "5ded7ade50afe53edbc11acae8eca38c81cbc44b91f6abd5fa75c402ccc89282",
+  "header_before_sha256": "042aec0346e1f3554a395fea2e09e44b28d1310381168a3ef9dade1b21522d30",
+  "header_after_sha256": "b7a842332bcb05f6417cfd446049d2d17ddec9347f57cdc8982924bc605bf8e9",
+  "head_bytes_before": 119847,
+  "head_bytes_after": 120575,
+  "header_bytes_before": 6123,
+  "header_bytes_after": 6359,
+  "sitemap_urls": 60,
+  "sitemap_error": null,
+  "checks_passed": 56,
+  "checks_failed": [
+    {
+      "url": "https://servis-remstroi.ru/uslugi/fundamentnye-raboty/uteplenie-tsokolya/",
+      "error": "URLError: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>",
+      "ok": false
+    },
+    {
+      "url": "https://servis-remstroi.ru/uslugi/naruzhnaya-otdelka/obnovlenie-vneshnego-vida-doma/",
+      "error": "URLError: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>",
+      "ok": false
+    },
+    {
+      "url": "https://servis-remstroi.ru/uslugi/pristroiki-i-dop-raboty/stroitelstvo-pristroek/",
+      "error": "URLError: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>",
+      "ok": false
+    },
+    {
+      "url": "https://servis-remstroi.ru/uslugi/vnutrennyaya-otdelka/shtukaturka-i-shpaklyovka/",
+      "error": "URLError: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>",
+      "ok": false
+    }
+  ],
+  "database_accessed": false,
+  "database_modified": false
+}

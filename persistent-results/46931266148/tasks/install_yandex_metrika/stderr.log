@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "D:\a\cloud-sandbox-install-test\cloud-sandbox-install-test\cloud-sandbox-output\tasks\install_yandex_metrika\workspace\_cloud_task.py", line 143, in <module>
+    raise RuntimeError("Counter was installed in shared includes but some route verification checks did not pass; inspect yandex_metrika_install_report.json.")
+RuntimeError: Counter was installed in shared includes but some route verification checks did not pass; inspect yandex_metrika_install_report.json.

@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "e69a6cc4f9d023efb000854102d7fe101e99181f",
+  "run_id": "46931266148",
+  "manifests": [
+    {
+      "path": "inbox/install-yandex-metrika-114836291-20261202.json",
+      "name": "Install Yandex.Metrika 114836291 in shared head and body includes",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 900,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}

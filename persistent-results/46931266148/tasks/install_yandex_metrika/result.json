@@ -1,0 +1,24 @@
+{
+  "id": "install_yandex_metrika",
+  "name": "Add one shared Yandex.Metrika script and noscript fallback; verify sitemap pages",
+  "attempt": 1,
+  "status": "failed",
+  "exit_code": 1,
+  "timed_out": false,
+  "timeout_seconds": 850,
+  "duration_seconds": 196.082,
+  "started_at_utc": "2026-12-02T17:04:58.586465+00:00",
+  "finished_at_utc": "2026-12-02T17:08:14.674281+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\install_yandex_metrika\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/install_yandex_metrika/workspace",
+  "stdout": "tasks/install_yandex_metrika/stdout.log",
+  "stderr": "tasks/install_yandex_metrika/stderr.log",
+  "artifacts": [
+    "tasks/install_yandex_metrika/artifacts/yandex_metrika_install_report.json"
+  ],
+  "error": "Task process exited with code 1."
+}
