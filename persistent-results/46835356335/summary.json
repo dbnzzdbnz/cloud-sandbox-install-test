@@ -1,0 +1,42 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-02T07:46:28.680113+00:00",
+  "finished_at_utc": "2026-12-02T07:47:14.348313+00:00",
+  "total_duration_seconds": 45.668,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "test-drawer-css-variants",
+      "name": "Compare root/body clipping and off-canvas drawer transforms with real scroll tests",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 840,
+      "duration_seconds": 45.658,
+      "started_at_utc": "2026-12-02T07:46:28.688199+00:00",
+      "finished_at_utc": "2026-12-02T07:47:14.346286+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\test-drawer-css-variants\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/test-drawer-css-variants/workspace",
+      "stdout": "tasks/test-drawer-css-variants/stdout.log",
+      "stderr": "tasks/test-drawer-css-variants/stderr.log",
+      "artifacts": [
+        "tasks/test-drawer-css-variants/artifacts/drawer-overflow-css-variants.json"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

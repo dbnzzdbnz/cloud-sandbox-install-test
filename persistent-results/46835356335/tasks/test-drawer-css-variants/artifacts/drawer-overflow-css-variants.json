@@ -1,0 +1,1514 @@
+[
+  {
+    "url": "https://servis-remstroi.ru/",
+    "width": 1280,
+    "variant": "baseline",
+    "before": {
+      "html": 1384,
+      "body": 1280,
+      "client": 1280,
+      "scrollX": 0,
+      "overflowX": "visible"
+    },
+    "moved": {
+      "scrollX": 104,
+      "scrollY": 0,
+      "html": 1384,
+      "body": 1280
+    },
+    "opened": {
+      "scrollX": 0,
+      "html": 1384,
+      "body": 1280,
+      "left": 1304,
+      "right": 1774,
+      "visibility": "hidden",
+      "transform": "matrix(1, 0, 0, 1, 493.5, 0)"
+    }
+  },
+  {
+    "url": "https://servis-remstroi.ru/",
+    "width": 1280,
+    "variant": "root_hidden",
+    "before": {
+      "html": 1384,
+      "body": 1280,
+      "client": 1280,
+      "scrollX": 0,
+      "overflowX": "hidden"
+    },
+    "moved": {
+      "scrollX": 104,
+      "scrollY": 0,
+      "html": 1384,
+      "body": 1280
+    },
+    "opened": {
+      "scrollX": 0,
+      "html": 1384,
+      "body": 1280,
+      "left": 1211,
+      "right": 1681,
+      "visibility": "visible",
+      "transform": "matrix(1, 0, 0, 1, 400.901, 0)"
+    }
+  },
+  {
+    "url": "https://servis-remstroi.ru/",
+    "width": 1280,
+    "variant": "both_hidden",
+    "before": {
+      "html": 1384,
+      "body": 1280,
+      "client": 1280,
+      "scrollX": 0,
+      "overflowX": "hidden"
+    },
+    "moved": {
+      "scrollX": 104,
+      "scrollY": 0,
+      "html": 1384,
+      "body": 1280
+    },
+    "opened": {
+      "scrollX": 0,
+      "html": 1384,
+      "body": 1280,
+      "left": 1304,
+      "right": 1774,
+      "visibility": "hidden",
+      "transform": "matrix(1, 0, 0, 1, 493.5, 0)"
+    }
+  },
+  {
+    "url": "https://servis-remstroi.ru/",
+    "width": 1280,
+    "variant": "body_hidden",
+    "before": {
+      "html": 1384,
+      "body": 1280,
+      "client": 1280,
+      "scrollX": 0,
+      "overflowX": "visible"
+    },
+    "moved": {
+      "scrollX": 104,
+      "scrollY": 0,
+      "html": 1384,
+      "body": 1280
+    },
+    "opened": {
+      "scrollX": 0,
+      "html": 1384,
+      "body": 1280,
+      "left": 1122,
+      "right": 1592,
+      "visibility": "visible",
+      "transform": "matrix(1, 0, 0, 1, 311.597, 0)"
+    }
+  },
+  {
+    "url": "https://servis-remstroi.ru/",
+    "width": 1280,
+    "variant": "root_clip",
+    "before": {
+      "html": 1384,
+      "body": 1280,
+      "client": 1280,
+      "scrollX": 0,
+      "overflowX": "clip"
+    },
+    "moved": {
+      "scrollX": 104,
+      "scrollY": 0,
+      "html": 1384,
+      "body": 1280
+    },
+    "opened": {
+      "scrollX": 0,
+      "html": 1384,
+      "body": 1280,
+      "left": 1043,
+      "right": 1513,
+      "visibility": "visible",
+      "transform": "matrix(1, 0, 0, 1, 233.157, 0)"
+    }
+  },
+  {
+    "url": "https://servis-remstroi.ru/",
+    "width": 1280,
+    "variant": "drawer_clip",
+    "before": {
+      "html": 1384,
+      "body": 1280,
+      "client": 1280,
+      "scrollX": 0,
+      "overflowX": "visible"
+    },
+    "moved": {
+      "scrollX": 104,
+      "scrollY": 0,
+      "html": 1384,
+      "body": 1280
+    },
+    "opened": {
+      "scrollX": 0,
+      "html": 1384,
+      "body": 1280,
+      "left": 1121,
+      "right": 1591,
+      "visibility": "visible",
+      "transform": "matrix(1, 0, 0, 1, 311.084, 0)"
+    }
+  },
+  {
+    "url": "https://servis-remstroi.ru/",
+    "width": 1280,
+    "variant": "drawer_translate100",
+    "before": {
+      "html": 1384,
+      "body": 1280,
+      "client": 1280,
+      "scrollX": 0,
+      "overflowX": "visible"
+    },
+    "moved": {
+      "scrollX": 104,
+      "scrollY": 0,
+      "html": 1384,
+      "body": 1280
+    },
+    "opened": {
+      "scrollX": 0,
+      "html": 1384,
+      "body": 1280,
+      "left": 1193,
+      "right": 1663,
+      "visibility": "visible",
+      "transform": "matrix(1, 0, 0, 1, 383.314, 0)"
+    }
+  },
+  {
+    "url": "https://servis-remstroi.ru/",
+    "width": 1200,
+    "variant": "baseline",
+    "before": {
+      "html": 1265,
+      "body": 1200,
+      "client": 1200,
+      "scrollX": 0,
+      "overflowX": "visible"
+    },
+    "moved": {
+      "scrollX": 65,
+      "scrollY": 0,
+      "html": 1265,
+      "body": 1200
+    },
+    "opened": {
+      "scrollX": 0,
+      "html": 1265,
+      "body": 1200,
+      "left": 827,
+      "right": 1297,
+      "visibility": "visible",
+      "transform": "matrix(1, 0, 0, 1, 97.0703, 0)"
+    }
+  },
+  {
+    "url": "https://servis-remstroi.ru/",
+    "width": 1200,
+    "variant": "root_hidden",
+    "before": {
+      "html": 1265,
+      "body": 1200,
+      "client": 1200,
+      "scrollX": 0,
+      "overflowX": "hidden"
+    },
+    "moved": {
+      "scrollX": 65,
+      "scrollY": 0,
+      "html": 1265,
+      "body": 1200
+    },
+    "opened": {
+      "scrollX": 0,
+      "html": 1265,
+      "body": 1200,
+      "left": 963,
+      "right": 1433,
+      "visibility": "visible",
+      "transform": "matrix(1, 0, 0, 1, 233.32, 0)"
+    }
+  },
+  {
+    "url": "https://servis-remstroi.ru/",
+    "width": 1200,
+    "variant": "both_hidden",
+    "before": {
+      "html": 1265,
+      "body": 1200,
+      "client": 1200,
+      "scrollX": 0,
+      "overflowX": "hidden"
+    },
+    "moved": {
+      "scrollX": 65,
+      "scrollY": 0,
+      "html": 1265,
+      "body": 1200
+    },
+    "opened": {
+      "scrollX": 0,
+      "html": 1265,
+      "body": 1200,
+      "left": 1224,
+      "right": 1694,
+      "visibility": "hidden",
+      "transform": "matrix(1, 0, 0, 1, 493.5, 0)"
+    }
+  },
+  {
+    "url": "https://servis-remstroi.ru/",
+    "width": 1200,
+    "variant": "body_hidden",
+    "before": {
+      "html": 1265,
+      "body": 1200,
+      "client": 1200,
+      "scrollX": 0,
+      "overflowX": "visible"
+    },
+    "moved": {
+      "scrollX": 65,
+      "scrollY": 0,
+      "html": 1265,
+      "body": 1200
+    },
+    "opened": {
+      "scrollX": 0,
+      "html": 1265,
+      "body": 1200,
+      "left": 1224,
+      "right": 1694,
+      "visibility": "hidden",
+      "transform": "matrix(1, 0, 0, 1, 493.5, 0)"
+    }
+  },
+  {
+    "url": "https://servis-remstroi.ru/",
+    "width": 1200,
+    "variant": "root_clip",
+    "before": {
+      "html": 1265,
+      "body": 1200,
+      "client": 1200,
+      "scrollX": 0,
+      "overflowX": "clip"
+    },
+    "moved": {
+      "scrollX": 65,
+      "scrollY": 0,
+      "html": 1265,
+      "body": 1200
+    },
+    "opened": {
+      "scrollX": 0,
+      "html": 1265,
+      "body": 1200,
+      "left": 1224,
+      "right": 1694,
+      "visibility": "hidden",
+      "transform": "matrix(1, 0, 0, 1, 493.5, 0)"
+    }
+  },
+  {
+    "url": "https://servis-remstroi.ru/",
+    "width": 1200,
+    "variant": "drawer_clip",
+    "before": {
+      "html": 1265,
+      "body": 1200,
+      "client": 1200,
+      "scrollX": 0,
+      "overflowX": "visible"
+    },
+    "moved": {
+      "scrollX": 65,
+      "scrollY": 0,
+      "html": 1265,
+      "body": 1200
+    },
+    "opened": {
+      "scrollX": 0,
+      "html": 1265,
+      "body": 1200,
+      "left": 1131,
+      "right": 1601,
+      "visibility": "visible",
+      "transform": "matrix(1, 0, 0, 1, 400.901, 0)"
+    }
+  },
+  {
+    "url": "https://servis-remstroi.ru/",
+    "width": 1200,
+    "variant": "drawer_translate100",
+    "before": {
+      "html": 1265,
+      "body": 1200,
+      "client": 1200,
+      "scrollX": 0,
+      "overflowX": "visible"
+    },
+    "moved": {
+      "scrollX": 65,
+      "scrollY": 0,
+      "html": 1265,
+      "body": 1200
+    },
+    "opened": {
+      "scrollX": 0,
+      "html": 1265,
+      "body": 1200,
+      "left": 1121,
+      "right": 1591,
+      "visibility": "visible",
+      "transform": "matrix(1, 0, 0, 1, 390.831, 0)"
+    }
+  },
+  {
+    "url": "https://servis-remstroi.ru/",
+    "width": 1180,
+    "variant": "baseline",
+    "before": {
+      "html": 1265,
+      "body": 1180,
+      "client": 1180,
+      "scrollX": 0,
+      "overflowX": "visible"
+    },
+    "moved": {
+      "scrollX": 85,
+      "scrollY": 0,
+      "html": 1265,
+      "body": 1180
+    },
+    "opened": {
+      "scrollX": 0,
+      "html": 1265,
+      "body": 1180,
+      "left": 1111,
+      "right": 1581,
+      "visibility": "visible",
+      "transform": "matrix(1, 0, 0, 1, 401.456, 0)"
+    }
+  },
+  {
+    "url": "https://servis-remstroi.ru/",
+    "width": 1180,
+    "variant": "root_hidden",
+    "before": {
+      "html": 1265,
+      "body": 1180,
+      "client": 1180,
+      "scrollX": 0,
+      "overflowX": "hidden"
+    },
+    "moved": {
+      "scrollX": 85,
+      "scrollY": 0,
+      "html": 1265,
+      "body": 1180
+    },
+    "opened": {
+      "scrollX": 0,
+      "html": 1265,
+      "body": 1180,
+      "left": 1021,
+      "right": 1491,
+      "visibility": "visible",
+      "transform": "matrix(1, 0, 0, 1, 311.423, 0)"
+    }
+  },
+  {
+    "url": "https://servis-remstroi.ru/",
+    "width": 1180,
+    "variant": "both_hidden",
+    "before": {
+      "html": 1265,
+      "body": 1180,
+      "client": 1180,
+      "scrollX": 0,
+      "overflowX": "hidden"
+    },
+    "moved": {
+      "scrollX": 85,
+      "scrollY": 0,
+      "html": 1265,
+      "body": 1180
+    },
+    "opened": {
+      "scrollX": 0,
+      "html": 1265,
+      "body": 1180,
+      "left": 1204,
+      "right": 1674,
+      "visibility": "hidden",
+      "transform": "matrix(1, 0, 0, 1, 493.5, 0)"
+    }
+  },
+  {
+    "url": "https://servis-remstroi.ru/",
+    "width": 1180,
+    "variant": "body_hidden",
+    "before": {
+      "html": 1265,
+      "body": 1180,
+      "client": 1180,
+      "scrollX": 0,
+      "overflowX": "visible"
+    },
+    "moved": {
+      "scrollX": 85,
+      "scrollY": 0,
+      "html": 1265,
+      "body": 1180
+    },
+    "opened": {
+      "scrollX": 0,
+      "html": 1265,
+      "body": 1180,
+      "left": 883,
+      "right": 1353,
+      "visibility": "visible",
+      "transform": "matrix(1, 0, 0, 1, 173.218, 0)"
+    }
+  },
+  {
+    "url": "https://servis-remstroi.ru/",
+    "width": 1180,
+    "variant": "root_clip",
+    "before": {
+      "html": 1265,
+      "body": 1180,
+      "client": 1180,
+      "scrollX": 0,
+      "overflowX": "clip"
+    },
+    "moved": {
+      "scrollX": 85,
+      "scrollY": 0,
+      "html": 1265,
+      "body": 1180
+    },
+    "opened": {
+      "scrollX": 0,
+      "html": 1265,
+      "body": 1180,
+      "left": 1021,
+      "right": 1491,
+      "visibility": "visible",
+      "transform": "matrix(1, 0, 0, 1, 311.084, 0)"
+    }
+  },
+  {
+    "url": "https://servis-remstroi.ru/",
+    "width": 1180,
+    "variant": "drawer_clip",
+    "before": {
+      "html": 1265,
+      "body": 1180,
+      "client": 1180,
+      "scrollX": 0,
+      "overflowX": "visible"
+    },
+    "moved": {
+      "scrollX": 85,
+      "scrollY": 0,
+      "html": 1265,
+      "body": 1180
+    },
+    "opened": {
+      "scrollX": 0,
+      "html": 1265,
+      "body": 1180,
+      "left": 1021,
+      "right": 1491,
+      "visibility": "visible",
+      "transform": "matrix(1, 0, 0, 1, 311.084, 0)"
+    }
+  },
+  {
+    "url": "https://servis-remstroi.ru/",
+    "width": 1180,
+    "variant": "drawer_translate100",
+    "before": {
+      "html": 1265,
+      "body": 1180,
+      "client": 1180,
+      "scrollX": 0,
+      "overflowX": "visible"
+    },
+    "moved": {
+      "scrollX": 85,
+      "scrollY": 0,
+      "html": 1265,
+      "body": 1180
+    },
+    "opened": {
+      "scrollX": 0,
+      "html": 1265,
+      "body": 1180,
+      "left": 1204,
+      "right": 1674,
+      "visibility": "hidden",
+      "transform": "matrix(1, 0, 0, 1, 493.5, 0)"
+    }
+  },
+  {
+    "url": "https://servis-remstroi.ru/",
+    "width": 1100,
+    "variant": "baseline",
+    "before": {
+      "html": 1100,
+      "body": 1100,
+      "client": 1100,
+      "scrollX": 0,
+      "overflowX": "visible"
+    },
+    "moved": {
+      "scrollX": 0,
+      "scrollY": 0,
+      "html": 1100,
+      "body": 1100
+    },
+    "opened": {
+      "scrollX": 0,
+      "html": 1100,
+      "body": 1100,
+      "left": 941,
+      "right": 1411,
+      "visibility": "visible",
+      "transform": "matrix(1, 0, 0, 1, 311.259, 0)"
+    }
+  },
+  {
+    "url": "https://servis-remstroi.ru/",
+    "width": 1100,
+    "variant": "root_hidden",
+    "before": {
+      "html": 1100,
+      "body": 1100,
+      "client": 1100,
+      "scrollX": 0,
+      "overflowX": "hidden"
+    },
+    "moved": {
+      "scrollX": 0,
+      "scrollY": 0,
+      "html": 1100,
+      "body": 1100
+    },
+    "opened": {
+      "scrollX": 0,
+      "html": 1100,
+      "body": 1100,
+      "left": 1031,
+      "right": 1501,
+      "visibility": "visible",
+      "transform": "matrix(1, 0, 0, 1, 400.901, 0)"
+    }
+  },
+  {
+    "url": "https://servis-remstroi.ru/",
+    "width": 1100,
+    "variant": "both_hidden",
+    "before": {
+      "html": 1100,
+      "body": 1100,
+      "client": 1100,
+      "scrollX": 0,
+      "overflowX": "hidden"
+    },
+    "moved": {
+      "scrollX": 0,
+      "scrollY": 0,
+      "html": 1100,
+      "body": 1100
+    },
+    "opened": {
+      "scrollX": 0,
+      "html": 1100,
+      "body": 1100,
+      "left": 1031,
+      "right": 1501,
+      "visibility": "visible",
+      "transform": "matrix(1, 0, 0, 1, 401.089, 0)"
+    }
+  },
+  {
+    "url": "https://servis-remstroi.ru/",
+    "width": 1100,
+    "variant": "body_hidden",
+    "before": {
+      "html": 1100,
+      "body": 1100,
+      "client": 1100,
+      "scrollX": 0,
+      "overflowX": "visible"
+    },
+    "moved": {
+      "scrollX": 0,
+      "scrollY": 0,
+      "html": 1100,
+      "body": 1100
+    },
+    "opened": {
+      "scrollX": 0,
+      "html": 1100,
+      "body": 1100,
+      "left": 941,
+      "right": 1411,
+      "visibility": "visible",
+      "transform": "matrix(1, 0, 0, 1, 310.91, 0)"
+    }
+  },
+  {
+    "url": "https://servis-remstroi.ru/",
+    "width": 1100,
+    "variant": "root_clip",
+    "before": {
+      "html": 1100,
+      "body": 1100,
+      "client": 1100,
+      "scrollX": 0,
+      "overflowX": "clip"
+    },
+    "moved": {
+      "scrollX": 0,
+      "scrollY": 0,
+      "html": 1100,
+      "body": 1100
+    },
+    "opened": {
+      "scrollX": 0,
+      "html": 1100,
+      "body": 1100,
+      "left": 863,
+      "right": 1333,
+      "visibility": "visible",
+      "transform": "matrix(1, 0, 0, 1, 233.433, 0)"
+    }
+  },
+  {
+    "url": "https://servis-remstroi.ru/",
+    "width": 1100,
+    "variant": "drawer_clip",
+    "before": {
+      "html": 1100,
+      "body": 1100,
+      "client": 1100,
+      "scrollX": 0,
+      "overflowX": "visible"
+    },
+    "moved": {
+      "scrollX": 0,
+      "scrollY": 0,
+      "html": 1100,
+      "body": 1100
+    },
+    "opened": {
+      "scrollX": 0,
+      "html": 1100,
+      "body": 1100,
+      "left": 1031,
+      "right": 1501,
+      "visibility": "visible",
+      "transform": "matrix(1, 0, 0, 1, 401.456, 0)"
+    }
+  },
+  {
+    "url": "https://servis-remstroi.ru/",
+    "width": 1100,
+    "variant": "drawer_translate100",
+    "before": {
+      "html": 1100,
+      "body": 1100,
+      "client": 1100,
+      "scrollX": 0,
+      "overflowX": "visible"
+    },
+    "moved": {
+      "scrollX": 0,
+      "scrollY": 0,
+      "html": 1100,
+      "body": 1100
+    },
+    "opened": {
+      "scrollX": 0,
+      "html": 1100,
+      "body": 1100,
+      "left": 1017,
+      "right": 1487,
+      "visibility": "visible",
+      "transform": "matrix(1, 0, 0, 1, 386.791, 0)"
+    }
+  },
+  {
+    "url": "https://servis-remstroi.ru/uslugi/krovelnye-raboty/montazh-krovli-s-nulya/",
+    "width": 1280,
+    "variant": "baseline",
+    "before": {
+      "html": 1384,
+      "body": 1280,
+      "client": 1280,
+      "scrollX": 0,
+      "overflowX": "visible"
+    },
+    "moved": {
+      "scrollX": 104,
+      "scrollY": 0,
+      "html": 1384,
+      "body": 1280
+    },
+    "opened": {
+      "scrollX": 0,
+      "html": 1384,
+      "body": 1280,
+      "left": 1121,
+      "right": 1591,
+      "visibility": "visible",
+      "transform": "matrix(1, 0, 0, 1, 310.91, 0)"
+    }
+  },
+  {
+    "url": "https://servis-remstroi.ru/uslugi/krovelnye-raboty/montazh-krovli-s-nulya/",
+    "width": 1280,
+    "variant": "root_hidden",
+    "before": {
+      "html": 1384,
+      "body": 1280,
+      "client": 1280,
+      "scrollX": 0,
+      "overflowX": "hidden"
+    },
+    "moved": {
+      "scrollX": 104,
+      "scrollY": 0,
+      "html": 1384,
+      "body": 1280
+    },
+    "opened": {
+      "scrollX": 0,
+      "html": 1384,
+      "body": 1280,
+      "left": 1211,
+      "right": 1681,
+      "visibility": "visible",
+      "transform": "matrix(1, 0, 0, 1, 400.901, 0)"
+    }
+  },
+  {
+    "url": "https://servis-remstroi.ru/uslugi/krovelnye-raboty/montazh-krovli-s-nulya/",
+    "width": 1280,
+    "variant": "both_hidden",
+    "before": {
+      "html": 1384,
+      "body": 1280,
+      "client": 1280,
+      "scrollX": 0,
+      "overflowX": "hidden"
+    },
+    "moved": {
+      "scrollX": 104,
+      "scrollY": 0,
+      "html": 1384,
+      "body": 1280
+    },
+    "opened": {
+      "scrollX": 0,
+      "html": 1384,
+      "body": 1280,
+      "left": 1121,
+      "right": 1591,
+      "visibility": "visible",
+      "transform": "matrix(1, 0, 0, 1, 311.423, 0)"
+    }
+  },
+  {
+    "url": "https://servis-remstroi.ru/uslugi/krovelnye-raboty/montazh-krovli-s-nulya/",
+    "width": 1280,
+    "variant": "body_hidden",
+    "before": {
+      "html": 1384,
+      "body": 1280,
+      "client": 1280,
+      "scrollX": 0,
+      "overflowX": "visible"
+    },
+    "moved": {
+      "scrollX": 104,
+      "scrollY": 0,
+      "html": 1384,
+      "body": 1280
+    },
+    "opened": {
+      "scrollX": 0,
+      "html": 1384,
+      "body": 1280,
+      "left": 1211,
+      "right": 1681,
+      "visibility": "visible",
+      "transform": "matrix(1, 0, 0, 1, 401.456, 0)"
+    }
+  },
+  {
+    "url": "https://servis-remstroi.ru/uslugi/krovelnye-raboty/montazh-krovli-s-nulya/",
+    "width": 1280,
+    "variant": "root_clip",
+    "before": {
+      "html": 1384,
+      "body": 1280,
+      "client": 1280,
+      "scrollX": 0,
+      "overflowX": "clip"
+    },
+    "moved": {
+      "scrollX": 104,
+      "scrollY": 0,
+      "html": 1384,
+      "body": 1280
+    },
+    "opened": {
+      "scrollX": 0,
+      "html": 1384,
+      "body": 1280,
+      "left": 1211,
+      "right": 1681,
+      "visibility": "visible",
+      "transform": "matrix(1, 0, 0, 1, 400.901, 0)"
+    }
+  },
+  {
+    "url": "https://servis-remstroi.ru/uslugi/krovelnye-raboty/montazh-krovli-s-nulya/",
+    "width": 1280,
+    "variant": "drawer_clip",
+    "before": {
+      "html": 1384,
+      "body": 1280,
+      "client": 1280,
+      "scrollX": 0,
+      "overflowX": "visible"
+    },
+    "moved": {
+      "scrollX": 104,
+      "scrollY": 0,
+      "html": 1384,
+      "body": 1280
+    },
+    "opened": {
+      "scrollX": 0,
+      "html": 1384,
+      "body": 1280,
+      "left": 1211,
+      "right": 1681,
+      "visibility": "visible",
+      "transform": "matrix(1, 0, 0, 1, 401.456, 0)"
+    }
+  },
+  {
+    "url": "https://servis-remstroi.ru/uslugi/krovelnye-raboty/montazh-krovli-s-nulya/",
+    "width": 1280,
+    "variant": "drawer_translate100",
+    "before": {
+      "html": 1384,
+      "body": 1280,
+      "client": 1280,
+      "scrollX": 0,
+      "overflowX": "visible"
+    },
+    "moved": {
+      "scrollX": 104,
+      "scrollY": 0,
+      "html": 1384,
+      "body": 1280
+    },
+    "opened": {
+      "scrollX": 0,
+      "html": 1384,
+      "body": 1280,
+      "left": 1199,
+      "right": 1669,
+      "visibility": "visible",
+      "transform": "matrix(1, 0, 0, 1, 389.025, 0)"
+    }
+  },
+  {
+    "url": "https://servis-remstroi.ru/uslugi/krovelnye-raboty/montazh-krovli-s-nulya/",
+    "width": 1200,
+    "variant": "baseline",
+    "before": {
+      "html": 1265,
+      "body": 1200,
+      "client": 1200,
+      "scrollX": 0,
+      "overflowX": "visible"
+    },
+    "moved": {
+      "scrollX": 65,
+      "scrollY": 0,
+      "html": 1265,
+      "body": 1200
+    },
+    "opened": {
+      "scrollX": 0,
+      "html": 1265,
+      "body": 1200,
+      "left": 963,
+      "right": 1433,
+      "visibility": "visible",
+      "transform": "matrix(1, 0, 0, 1, 233.3, 0)"
+    }
+  },
+  {
+    "url": "https://servis-remstroi.ru/uslugi/krovelnye-raboty/montazh-krovli-s-nulya/",
+    "width": 1200,
+    "variant": "root_hidden",
+    "before": {
+      "html": 1265,
+      "body": 1200,
+      "client": 1200,
+      "scrollX": 0,
+      "overflowX": "hidden"
+    },
+    "moved": {
+      "scrollX": 65,
+      "scrollY": 0,
+      "html": 1265,
+      "body": 1200
+    },
+    "opened": {
+      "scrollX": 0,
+      "html": 1265,
+      "body": 1200,
+      "left": 1131,
+      "right": 1601,
+      "visibility": "visible",
+      "transform": "matrix(1, 0, 0, 1, 401.456, 0)"
+    }
+  },
+  {
+    "url": "https://servis-remstroi.ru/uslugi/krovelnye-raboty/montazh-krovli-s-nulya/",
+    "width": 1200,
+    "variant": "both_hidden",
+    "before": {
+      "html": 1265,
+      "body": 1200,
+      "client": 1200,
+      "scrollX": 0,
+      "overflowX": "hidden"
+    },
+    "moved": {
+      "scrollX": 65,
+      "scrollY": 0,
+      "html": 1265,
+      "body": 1200
+    },
+    "opened": {
+      "scrollX": 0,
+      "html": 1265,
+      "body": 1200,
+      "left": 964,
+      "right": 1434,
+      "visibility": "visible",
+      "transform": "matrix(1, 0, 0, 1, 233.576, 0)"
+    }
+  },
+  {
+    "url": "https://servis-remstroi.ru/uslugi/krovelnye-raboty/montazh-krovli-s-nulya/",
+    "width": 1200,
+    "variant": "body_hidden",
+    "before": {
+      "html": 1265,
+      "body": 1200,
+      "client": 1200,
+      "scrollX": 0,
+      "overflowX": "visible"
+    },
+    "moved": {
+      "scrollX": 65,
+      "scrollY": 0,
+      "html": 1265,
+      "body": 1200
+    },
+    "opened": {
+      "scrollX": 0,
+      "html": 1265,
+      "body": 1200,
+      "left": 1131,
+      "right": 1601,
+      "visibility": "visible",
+      "transform": "matrix(1, 0, 0, 1, 400.901, 0)"
+    }
+  },
+  {
+    "url": "https://servis-remstroi.ru/uslugi/krovelnye-raboty/montazh-krovli-s-nulya/",
+    "width": 1200,
+    "variant": "root_clip",
+    "before": {
+      "html": 1265,
+      "body": 1200,
+      "client": 1200,
+      "scrollX": 0,
+      "overflowX": "clip"
+    },
+    "moved": {
+      "scrollX": 65,
+      "scrollY": 0,
+      "html": 1265,
+      "body": 1200
+    },
+    "opened": {
+      "scrollX": 0,
+      "html": 1265,
+      "body": 1200,
+      "left": 1132,
+      "right": 1602,
+      "visibility": "visible",
+      "transform": "matrix(1, 0, 0, 1, 402.011, 0)"
+    }
+  },
+  {
+    "url": "https://servis-remstroi.ru/uslugi/krovelnye-raboty/montazh-krovli-s-nulya/",
+    "width": 1200,
+    "variant": "drawer_clip",
+    "before": {
+      "html": 1265,
+      "body": 1200,
+      "client": 1200,
+      "scrollX": 0,
+      "overflowX": "visible"
+    },
+    "moved": {
+      "scrollX": 65,
+      "scrollY": 0,
+      "html": 1265,
+      "body": 1200
+    },
+    "opened": {
+      "scrollX": 0,
+      "html": 1265,
+      "body": 1200,
+      "left": 859,
+      "right": 1329,
+      "visibility": "visible",
+      "transform": "matrix(1, 0, 0, 1, 128.827, 0)"
+    }
+  },
+  {
+    "url": "https://servis-remstroi.ru/uslugi/krovelnye-raboty/montazh-krovli-s-nulya/",
+    "width": 1200,
+    "variant": "drawer_translate100",
+    "before": {
+      "html": 1265,
+      "body": 1200,
+      "client": 1200,
+      "scrollX": 0,
+      "overflowX": "visible"
+    },
+    "moved": {
+      "scrollX": 65,
+      "scrollY": 0,
+      "html": 1265,
+      "body": 1200
+    },
+    "opened": {
+      "scrollX": 0,
+      "html": 1265,
+      "body": 1200,
+      "left": 1118,
+      "right": 1588,
+      "visibility": "visible",
+      "transform": "matrix(1, 0, 0, 1, 388.487, 0)"
+    }
+  },
+  {
+    "url": "https://servis-remstroi.ru/uslugi/krovelnye-raboty/montazh-krovli-s-nulya/",
+    "width": 1180,
+    "variant": "baseline",
+    "before": {
+      "html": 1265,
+      "body": 1180,
+      "client": 1180,
+      "scrollX": 0,
+      "overflowX": "visible"
+    },
+    "moved": {
+      "scrollX": 85,
+      "scrollY": 0,
+      "html": 1265,
+      "body": 1180
+    },
+    "opened": {
+      "scrollX": 0,
+      "html": 1265,
+      "body": 1180,
+      "left": 1111,
+      "right": 1581,
+      "visibility": "visible",
+      "transform": "matrix(1, 0, 0, 1, 401.456, 0)"
+    }
+  },
+  {
+    "url": "https://servis-remstroi.ru/uslugi/krovelnye-raboty/montazh-krovli-s-nulya/",
+    "width": 1180,
+    "variant": "root_hidden",
+    "before": {
+      "html": 1265,
+      "body": 1180,
+      "client": 1180,
+      "scrollX": 0,
+      "overflowX": "hidden"
+    },
+    "moved": {
+      "scrollX": 85,
+      "scrollY": 0,
+      "html": 1265,
+      "body": 1180
+    },
+    "opened": {
+      "scrollX": 0,
+      "html": 1265,
+      "body": 1180,
+      "left": 943,
+      "right": 1413,
+      "visibility": "visible",
+      "transform": "matrix(1, 0, 0, 1, 233.433, 0)"
+    }
+  },
+  {
+    "url": "https://servis-remstroi.ru/uslugi/krovelnye-raboty/montazh-krovli-s-nulya/",
+    "width": 1180,
+    "variant": "both_hidden",
+    "before": {
+      "html": 1265,
+      "body": 1180,
+      "client": 1180,
+      "scrollX": 0,
+      "overflowX": "hidden"
+    },
+    "moved": {
+      "scrollX": 85,
+      "scrollY": 0,
+      "html": 1265,
+      "body": 1180
+    },
+    "opened": {
+      "scrollX": 0,
+      "html": 1265,
+      "body": 1180,
+      "left": 1111,
+      "right": 1581,
+      "visibility": "visible",
+      "transform": "matrix(1, 0, 0, 1, 401.456, 0)"
+    }
+  },
+  {
+    "url": "https://servis-remstroi.ru/uslugi/krovelnye-raboty/montazh-krovli-s-nulya/",
+    "width": 1180,
+    "variant": "body_hidden",
+    "before": {
+      "html": 1265,
+      "body": 1180,
+      "client": 1180,
+      "scrollX": 0,
+      "overflowX": "visible"
+    },
+    "moved": {
+      "scrollX": 85,
+      "scrollY": 0,
+      "html": 1265,
+      "body": 1180
+    },
+    "opened": {
+      "scrollX": 0,
+      "html": 1265,
+      "body": 1180,
+      "left": 1021,
+      "right": 1491,
+      "visibility": "visible",
+      "transform": "matrix(1, 0, 0, 1, 311.423, 0)"
+    }
+  },
+  {
+    "url": "https://servis-remstroi.ru/uslugi/krovelnye-raboty/montazh-krovli-s-nulya/",
+    "width": 1180,
+    "variant": "root_clip",
+    "before": {
+      "html": 1265,
+      "body": 1180,
+      "client": 1180,
+      "scrollX": 0,
+      "overflowX": "clip"
+    },
+    "moved": {
+      "scrollX": 85,
+      "scrollY": 0,
+      "html": 1265,
+      "body": 1180
+    },
+    "opened": {
+      "scrollX": 0,
+      "html": 1265,
+      "body": 1180,
+      "left": 1111,
+      "right": 1581,
+      "visibility": "visible",
+      "transform": "matrix(1, 0, 0, 1, 401.456, 0)"
+    }
+  },
+  {
+    "url": "https://servis-remstroi.ru/uslugi/krovelnye-raboty/montazh-krovli-s-nulya/",
+    "width": 1180,
+    "variant": "drawer_clip",
+    "before": {
+      "html": 1265,
+      "body": 1180,
+      "client": 1180,
+      "scrollX": 0,
+      "overflowX": "visible"
+    },
+    "moved": {
+      "scrollX": 85,
+      "scrollY": 0,
+      "html": 1265,
+      "body": 1180
+    },
+    "opened": {
+      "scrollX": 0,
+      "html": 1265,
+      "body": 1180,
+      "left": 1111,
+      "right": 1581,
+      "visibility": "visible",
+      "transform": "matrix(1, 0, 0, 1, 401.456, 0)"
+    }
+  },
+  {
+    "url": "https://servis-remstroi.ru/uslugi/krovelnye-raboty/montazh-krovli-s-nulya/",
+    "width": 1180,
+    "variant": "drawer_translate100",
+    "before": {
+      "html": 1265,
+      "body": 1180,
+      "client": 1180,
+      "scrollX": 0,
+      "overflowX": "visible"
+    },
+    "moved": {
+      "scrollX": 85,
+      "scrollY": 0,
+      "html": 1265,
+      "body": 1180
+    },
+    "opened": {
+      "scrollX": 0,
+      "html": 1265,
+      "body": 1180,
+      "left": 1099,
+      "right": 1569,
+      "visibility": "visible",
+      "transform": "matrix(1, 0, 0, 1, 389.037, 0)"
+    }
+  },
+  {
+    "url": "https://servis-remstroi.ru/uslugi/krovelnye-raboty/montazh-krovli-s-nulya/",
+    "width": 1100,
+    "variant": "baseline",
+    "before": {
+      "html": 1100,
+      "body": 1100,
+      "client": 1100,
+      "scrollX": 0,
+      "overflowX": "visible"
+    },
+    "moved": {
+      "scrollX": 0,
+      "scrollY": 0,
+      "html": 1100,
+      "body": 1100
+    },
+    "opened": {
+      "scrollX": 0,
+      "html": 1100,
+      "body": 1100,
+      "left": 941,
+      "right": 1411,
+      "visibility": "visible",
+      "transform": "matrix(1, 0, 0, 1, 310.91, 0)"
+    }
+  },
+  {
+    "url": "https://servis-remstroi.ru/uslugi/krovelnye-raboty/montazh-krovli-s-nulya/",
+    "width": 1100,
+    "variant": "root_hidden",
+    "before": {
+      "html": 1100,
+      "body": 1100,
+      "client": 1100,
+      "scrollX": 0,
+      "overflowX": "hidden"
+    },
+    "moved": {
+      "scrollX": 0,
+      "scrollY": 0,
+      "html": 1100,
+      "body": 1100
+    },
+    "opened": {
+      "scrollX": 0,
+      "html": 1100,
+      "body": 1100,
+      "left": 941,
+      "right": 1411,
+      "visibility": "visible",
+      "transform": "matrix(1, 0, 0, 1, 311.423, 0)"
+    }
+  },
+  {
+    "url": "https://servis-remstroi.ru/uslugi/krovelnye-raboty/montazh-krovli-s-nulya/",
+    "width": 1100,
+    "variant": "both_hidden",
+    "before": {
+      "html": 1100,
+      "body": 1100,
+      "client": 1100,
+      "scrollX": 0,
+      "overflowX": "hidden"
+    },
+    "moved": {
+      "scrollX": 0,
+      "scrollY": 0,
+      "html": 1100,
+      "body": 1100
+    },
+    "opened": {
+      "scrollX": 0,
+      "html": 1100,
+      "body": 1100,
+      "left": 1031,
+      "right": 1501,
+      "visibility": "visible",
+      "transform": "matrix(1, 0, 0, 1, 400.901, 0)"
+    }
+  },
+  {
+    "url": "https://servis-remstroi.ru/uslugi/krovelnye-raboty/montazh-krovli-s-nulya/",
+    "width": 1100,
+    "variant": "body_hidden",
+    "before": {
+      "html": 1100,
+      "body": 1100,
+      "client": 1100,
+      "scrollX": 0,
+      "overflowX": "visible"
+    },
+    "moved": {
+      "scrollX": 0,
+      "scrollY": 0,
+      "html": 1100,
+      "body": 1100
+    },
+    "opened": {
+      "scrollX": 0,
+      "html": 1100,
+      "body": 1100,
+      "left": 1031,
+      "right": 1501,
+      "visibility": "visible",
+      "transform": "matrix(1, 0, 0, 1, 400.901, 0)"
+    }
+  },
+  {
+    "url": "https://servis-remstroi.ru/uslugi/krovelnye-raboty/montazh-krovli-s-nulya/",
+    "width": 1100,
+    "variant": "root_clip",
+    "before": {
+      "html": 1100,
+      "body": 1100,
+      "client": 1100,
+      "scrollX": 0,
+      "overflowX": "clip"
+    },
+    "moved": {
+      "scrollX": 0,
+      "scrollY": 0,
+      "html": 1100,
+      "body": 1100
+    },
+    "opened": {
+      "scrollX": 0,
+      "html": 1100,
+      "body": 1100,
+      "left": 1031,
+      "right": 1501,
+      "visibility": "visible",
+      "transform": "matrix(1, 0, 0, 1, 401.456, 0)"
+    }
+  },
+  {
+    "url": "https://servis-remstroi.ru/uslugi/krovelnye-raboty/montazh-krovli-s-nulya/",
+    "width": 1100,
+    "variant": "drawer_clip",
+    "before": {
+      "html": 1100,
+      "body": 1100,
+      "client": 1100,
+      "scrollX": 0,
+      "overflowX": "visible"
+    },
+    "moved": {
+      "scrollX": 0,
+      "scrollY": 0,
+      "html": 1100,
+      "body": 1100
+    },
+    "opened": {
+      "scrollX": 0,
+      "html": 1100,
+      "body": 1100,
+      "left": 1031,
+      "right": 1501,
+      "visibility": "visible",
+      "transform": "matrix(1, 0, 0, 1, 401.456, 0)"
+    }
+  },
+  {
+    "url": "https://servis-remstroi.ru/uslugi/krovelnye-raboty/montazh-krovli-s-nulya/",
+    "width": 1100,
+    "variant": "drawer_translate100",
+    "before": {
+      "html": 1100,
+      "body": 1100,
+      "client": 1100,
+      "scrollX": 0,
+      "overflowX": "visible"
+    },
+    "moved": {
+      "scrollX": 0,
+      "scrollY": 0,
+      "html": 1100,
+      "body": 1100
+    },
+    "opened": {
+      "scrollX": 0,
+      "html": 1100,
+      "body": 1100,
+      "left": 1018,
+      "right": 1488,
+      "visibility": "visible",
+      "transform": "matrix(1, 0, 0, 1, 388.499, 0)"
+    }
+  }
+]

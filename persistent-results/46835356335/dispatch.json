@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "cfffe5d647cf91354e7092e625bc966b8449e6cd",
+  "run_id": "46835356335",
+  "manifests": [
+    {
+      "path": "inbox/test-drawer-css-variants-20261202a.json",
+      "name": "Test safe overflow CSS alternatives for the global contact drawer",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 900,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 0,
+  "finished": true
+}
