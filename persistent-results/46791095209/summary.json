@@ -1,0 +1,42 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-02T01:56:23.459960+00:00",
+  "finished_at_utc": "2026-12-02T01:56:42.686177+00:00",
+  "total_duration_seconds": 19.225,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "foundation-css-cache-check",
+      "name": "Check stylesheet href generation and shared head include",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 300,
+      "duration_seconds": 19.215,
+      "started_at_utc": "2026-12-02T01:56:23.468028+00:00",
+      "finished_at_utc": "2026-12-02T01:56:42.684156+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\foundation-css-cache-check\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/foundation-css-cache-check/workspace",
+      "stdout": "tasks/foundation-css-cache-check/stdout.log",
+      "stderr": "tasks/foundation-css-cache-check/stderr.log",
+      "artifacts": [
+        "tasks/foundation-css-cache-check/artifacts/head.php.txt"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

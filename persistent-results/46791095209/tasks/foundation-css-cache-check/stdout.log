@@ -1,0 +1,6 @@
+{
+  "stylesheet_href": "/assets/css/service-zalivka-fundamentov.css",
+  "head_has_filemtime": false,
+  "head_refs_pageStylesheet": true,
+  "head_excerpt": "<?php /* page-stylesheet-hook: optional page-level CSS, limited to local assets/css files */ if (isset($pageStylesheet) && is_string($pageStylesheet) && preg_match('~^/assets/css/[A-Za-z0-9._/-]+$~', $pageStylesheet) === 1 && strpos($pageStylesheet, '..') === false): ?>\n<link rel=\"stylesheet\" href=\"<?= htmlspecialchars($pageStylesheet, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8') ?>\">\n<link rel=\"stylesheet\" href=\"/assets/css/reviews-navigation.css\">"
+}
