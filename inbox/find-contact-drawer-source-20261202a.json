@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "name": "Locate shared CSS and JS controlling the global contact drawer",
+  "workers": 1,
+  "timeout_seconds": 600,
+  "tasks": [
+    {
+      "id": "find-contact-drawer-source",
+      "name": "Find exact shared site files defining and animating the off-canvas contact drawer",
+      "timeout_seconds": 540,
+      "code": "from pathlib import Path\nimport os,sys,json,re,hashlib\nsys.path.insert(0,os.environ[\"CLOUD_SANDBOX_HELPERS\"])\nfrom site_handler import SiteFilesApiClient\napi=SiteFilesApiClient.from_environment()\nart=Path(os.environ[\"CLOUD_TASK_ARTIFACTS\"]);art.mkdir(parents=True,exist_ok=True)\npaths={}\nfor folder in [\"assets/css\",\"assets/js\",\"includes\",\"pages\"]:\n try:\n  entries=api.walk_all(folder,limit=500,max_depth=5,max_entries=3000,include_hidden=False)\n except Exception: entries=[]\n for item in entries:\n  if item.get(\"type\")!=\"file\": continue\n  path=item.get(\"path\",\"\")\n  if not path.lower().endswith((\".css\",\".js\",\".php\")): continue\n  try:\n   raw=api.read_bytes(path)\n   if len(raw)>1_500_000: continue\n   text=raw.decode(\"utf-8-sig\",errors=\"replace\")\n   if any(x in text for x in [\"contact-drawer\",\".drawer-body\",\".drawer-phone-card\",\"id=\\\"contact-drawer\\\"\"]):\n    positions={x:[m.start() for m in re.finditer(re.escape(x),text)][:10] for x in [\"contact-drawer\",\".drawer-body\",\".drawer-phone-card\",\"id=\\\"contact-drawer\\\"\"] if x in text}\n    paths[path]={\"size\":len(raw),\"sha256\":hashlib.sha256(raw).hexdigest(),\"positions\":positions}\n  except Exception: pass\nreport={\"candidate_files\":paths}\n(art/\"contact-drawer-source-files.json\").write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding=\"utf-8\")\nfor k,v in paths.items(): print(k,v)\n"
+    }
+  ]
+}
