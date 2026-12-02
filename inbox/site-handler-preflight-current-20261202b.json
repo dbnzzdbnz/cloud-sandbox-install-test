@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "name": "Current read-only Site Handler preflight for servis-remstroi.ru",
+  "workers": 1,
+  "timeout_seconds": 240,
+  "tasks": [
+    {
+      "id": "site-handler-preflight",
+      "name": "Verify key domain, handler reachability and read-only MySQL connectivity status",
+      "timeout_seconds": 210,
+      "max_retries": 0,
+      "code": "from __future__ import annotations\n\nimport json\nimport os\nimport sys\nfrom pathlib import Path\nfrom typing import Any\n\nsys.path.insert(0, os.environ['CLOUD_SANDBOX_HELPERS'])\nfrom site_handler import SiteFilesApiClient, domain_from_api_key\n\nexpected_domain = 'servis-remstroi.ru'\napi_key = os.environ.get('SITE_HANDLER_API_KEY', '')\nif not api_key.strip():\n    raise RuntimeError('SITE_HANDLER_API_KEY is not configured.')\nkey_domain = domain_from_api_key(api_key)\nif key_domain != expected_domain:\n    raise RuntimeError('The configured site-handler key is not assigned to the requested domain.')\n\napi = SiteFilesApiClient.from_environment()\nhandler = api.handler_capabilities()\nsite_ping = api.ping()\ncapabilities = api.capabilities(refresh=True)\nfeatures = capabilities.get('features', {}) if isinstance(capabilities, dict) else {}\nif not isinstance(features, dict):\n    features = {}\n\ndatabase = {\n    'configured': features.get('database') is True,\n    'checked': False,\n    'connected': None,\n    'driver': None,\n}\nif database['configured']:\n    db = api.db_ping()\n    database.update({'checked': True, 'connected': db.get('connected') is True, 'driver': db.get('driver')})\n\nnested = handler.get('capabilities', {}) if isinstance(handler, dict) else {}\nhandler_meta = nested.get('handler', {}) if isinstance(nested, dict) else {}\nresult: dict[str, Any] = {\n    'status': 'success',\n    'expected_domain': expected_domain,\n    'key_domain_matches_expected': True,\n    'handler_version': handler_meta.get('version') if isinstance(handler_meta, dict) else None,\n    'site_files_api_reachable': isinstance(site_ping, dict),\n    'database': database,\n    'available_features': sorted(name for name, enabled in features.items() if enabled is True),\n    'credentials_emitted': False,\n    'database_modified': False,\n    'site_files_modified': False,\n}\nif not result['site_files_api_reachable']:\n    raise RuntimeError('The Site Files API did not return a valid ping response.')\n\noutput_dir = Path(os.environ['CLOUD_TASK_ARTIFACTS'])\noutput_dir.mkdir(parents=True, exist_ok=True)\n(output_dir / 'site-handler-preflight.json').write_text(json.dumps(result, ensure_ascii=False, indent=2), encoding='utf-8')\nprint('SITE_HANDLER_PREFLIGHT=SUCCESS')\nprint(json.dumps(result, ensure_ascii=False, indent=2))"
+    }
+  ]
+}
