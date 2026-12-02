@@ -1,0 +1,18 @@
+{
+  "hash": "d0ca5c3b940766a439c56e47d51b36592bcfc7e5549569a029be4b2c9afa949e",
+  "match_count": 3,
+  "matches": [
+    [
+      "наружн",
+      "<?php\ndeclare(strict_types=1);\n\n/*\n * Общий шаблон детальных страниц наружной отделки.\n * Данные каждой услуги хранятся отдельно в interior-services-data.php.\n */\n$allInteriorServices = require __DIR__ . '/interior-services-data.php';\n$serviceSlug = isset($serviceSlug) && is_string($serviceSlug"
+    ],
+    [
+      "наружн",
+      "elated-title\">\n    <div class=\"wrap\">\n      <div class=\"sf-section-head\"><span class=\"sf-kicker\">СВЯЗАННЫЕ УСЛУГИ</span><h2 id=\"sf-related-title\">Другие услуги наружной отделки</h2><p>Некоторые задачи удобнее планировать в комплексе. Выберите смежную услугу или вернитесь к общему разделу.</p></div>\n      <div class=\"sf-bottom-links sf-related-links\">\n        <?php foreach ($serviceDa"
+    ],
+    [
+      "наружн",
+      "/></svg><small><?= $e($relatedDescriptions[$slug] ?? '') ?></small></a>\n        <?php endforeach; ?>\n        <a href=\"/uslugi/vnutrennyaya-otdelka/\">Все услуги наружной отделки <svg class=\"sf-inline-arrow-icon\" viewBox=\"0 0 24 24\" fill=\"none\" aria-hidden=\"true\"><path d=\"M5 12h14M13 6l6 6-6 6\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg"
+    ]
+  ]
+}

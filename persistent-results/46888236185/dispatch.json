@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "542acda5bac3363d5c193fe391fa58d48b629c3d",
+  "run_id": "46888236185",
+  "manifests": [
+    {
+      "path": "inbox/inspect-interior-template-wording-20261202a.json",
+      "name": "Inspect remaining exterior words in a read-only transformed service template",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 300,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 0,
+  "finished": true
+}
