@@ -1,0 +1,405 @@
+<!DOCTYPE html><html lang="ru"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,follow">
+<title>ТЗ: наполнение страниц сайта — Servis-Remstroi</title>
+<meta name="description" content="Техническое задание и чек-лист наполнения каталога услуг Servis-Remstroi по эталонной странице «Заливка фундаментов».">
+<style>
+:root{--cream:#fff9e8;--paper:#fffef9;--ink:#2d2518;--muted:#6d6657;--green:#245c12;--deep:#123d08;--lime:#78a928;--line:#e7e4d6;--soft:#f3f6e9;--gold:#ffdf72}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font:16px/1.72 Manrope,Arial,sans-serif}
+a{color:#386c1c;text-decoration-thickness:1px;text-underline-offset:3px;overflow-wrap:anywhere}
+a:hover{color:var(--deep)}
+.wrap{width:min(1120px,calc(100% - 40px));margin:0 auto}
+.top{padding:42px 0 34px;background:linear-gradient(135deg,#17490d,#2d6817 60%,#6a8f2f);color:#fff}
+.eyebrow{font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#d9edbd}
+h1{max-width:900px;margin:12px 0 15px;font-size:clamp(32px,5vw,52px);line-height:1.08;letter-spacing:-.04em}
+.lead{max-width:840px;margin:0;color:#f0f6e8;font-size:18px}
+.meta{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.meta span{padding:7px 12px;border:1px solid #ffffff44;border-radius:999px;background:#ffffff12;font-size:12px}
+nav.toc{margin:24px 0;padding:20px 24px;border:1px solid var(--line);border-radius:18px;background:var(--paper)}
+nav.toc strong{display:block;margin-bottom:8px;color:var(--green)}
+nav.toc ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px 25px;margin:0;padding-left:19px}
+main{padding:26px 0 70px}
+section{margin:26px 0;padding:30px 32px;border:1px solid var(--line);border-radius:22px;background:var(--paper);box-shadow:0 12px 36px #463c1a0a}
+h2{margin:0 0 17px;color:var(--green);font-size:clamp(24px,3vw,34px);line-height:1.2;letter-spacing:-.025em}
+h3{margin:24px 0 8px;color:#355b19;font-size:20px;line-height:1.3}
+h4{margin:18px 0 7px;color:#355b19;font-size:16px}
+p{margin:9px 0}
+ul,ol{padding-left:22px}
+li{margin:5px 0}
+.note{padding:16px 18px;border-left:4px solid var(--lime);border-radius:0 13px 13px 0;background:var(--soft)}
+.warning{padding:16px 18px;border-left:4px solid #c28d20;border-radius:0 13px 13px 0;background:#fff7dc}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.tile{padding:17px 18px;border:1px solid var(--line);border-radius:15px;background:#fff}
+.tile strong{display:block;color:#315b19;margin-bottom:5px}
+.table-wrap{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{padding:11px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{background:#f1f5e7;color:#315b19;font-weight:800}
+code{padding:2px 6px;border-radius:5px;background:#f0f1e7;font: .92em ui-monospace,monospace;overflow-wrap:anywhere}
+.flow{counter-reset:step;display:grid;gap:10px}
+.flow li{list-style:none;position:relative;padding:13px 15px 13px 48px;border:1px solid var(--line);border-radius:13px;background:#fff}
+.flow li:before{counter-increment:step;content:counter(step);position:absolute;left:13px;top:11px;display:grid;place-items:center;width:25px;height:25px;border-radius:50%;background:#e8f1d8;color:var(--green);font-weight:900;font-size:12px}
+.category{margin:16px 0;border:1px solid var(--line);border-radius:16px;background:#fff;overflow:hidden}
+.category summary{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:15px 18px;cursor:pointer;color:var(--green);font-weight:850}
+.category summary em{font-size:12px;font-style:normal;color:var(--muted);white-space:nowrap}
+.category-url{margin:0;padding:0 18px 9px;color:var(--muted);font-size:13px}
+.page-list{margin:0;padding:8px 18px 16px;list-style:none}
+.page-list li{display:flex;gap:12px;padding:9px 0;border-top:1px solid #f0eee6}
+.page-list li.reference{background:#f7faef}
+.page-list .tick{display:block;flex:none;width:20px;color:#5a861e;font-size:16px;font-weight:900}
+.page-list strong{display:block}
+.page-list a{display:block;font:12px/1.5 ui-monospace,monospace}
+.page-list small{display:block;color:var(--muted);font-size:12px}
+.checklist{list-style:none;padding:0}
+.checklist li{position:relative;padding:8px 0 8px 30px;border-bottom:1px solid #f0eee6}
+.checklist li:before{content:"☐";position:absolute;left:2px;top:7px;color:#638a2b;font-size:18px}
+.kpi{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:18px 0}
+.kpi div{padding:16px;border-radius:14px;background:#eff5e4;text-align:center}
+.kpi b{display:block;font-size:30px;line-height:1.2;color:var(--green)}
+.kpi span{font-size:12px;color:var(--muted)}
+footer{padding:26px 0 42px;color:var(--muted);font-size:13px}
+.small{font-size:13px;color:var(--muted)}
+@media(max-width:700px){
+ .wrap{width:min(100% - 26px,1120px)}
+ .top{padding:32px 0 27px}
+ .lead{font-size:16px}
+ nav.toc ul,.grid{grid-template-columns:1fr}
+ section{padding:23px 19px;margin:17px 0}
+ .kpi{grid-template-columns:1fr}
+ .category summary{align-items:flex-start}
+}
+@media print{
+ body{background:#fff;font-size:11pt}
+ .top{background:#fff!important;color:#000;padding:10px 0}
+ .lead,.eyebrow{color:#333}
+ .wrap{width:100%}
+ section,nav.toc,.category{box-shadow:none;break-inside:avoid}
+ nav.toc ul{grid-template-columns:repeat(2,minmax(0,1fr))}
+ a{color:#000;text-decoration:none}
+ .category:not([open]) .page-list{display:block}
+ footer{padding-bottom:0}
+}
+</style>
+</head>
+<body>
+<header class="top">
+<div class="wrap">
+<div class="eyebrow">Техническое задание · Servis-Remstroi</div>
+<h1>Наполнение остальных страниц сайта по эталону «Заливка фундаментов»</h1>
+<p class="lead">Единый стандарт содержательных, визуальных и технических работ для каталога услуг. Каждая страница должна помогать посетителю понять услугу, оценить подход к работе и оставить заявку — без шаблонного текста и искусственного наполнения.</p>
+<div class="meta"><span>Версия 1.0</span><span>Дата: 01.12.2026</span><span>Эталон: /uslugi/fundamentnye-raboty/zalivka-fundamentov/</span><span>Объём: 53 страницы</span></div>
+</div>
+</header>
+<div class="wrap">
+<nav class="toc" aria-label="Содержание">
+<strong>Содержание ТЗ</strong>
+<ul>
+<li><a href="#scope">Объём и состав работ</a></li>
+<li><a href="#reference">Что берём из эталона</a></li>
+<li><a href="#structure">Структура страницы услуги</a></li>
+<li><a href="#content">Требования к текстам</a></li>
+<li><a href="#visual">Фото и оформление</a></li>
+<li><a href="#function">Формы и техническая часть</a></li>
+<li><a href="#seo">SEO и внутренняя перелинковка</a></li>
+<li><a href="#category">Категории и общий каталог</a></li>
+<li><a href="#per-page">Чек-лист одной страницы</a></li>
+<li><a href="#inventory">Полный список страниц</a></li>
+<li><a href="#acceptance">Проверка и приёмка</a></li>
+<li><a href="#risks">Текущие технические блокеры</a></li>
+</ul>
+</nav>
+<main>
+<section id="scope">
+<h2>1. Цель и объём работ</h2>
+<p>Привести страницы услуг к единому уровню качества, наглядности и конверсии, используя страницу «Заливка фундаментов» как визуальный и структурный ориентир. При этом содержание каждой страницы пишется под конкретную услугу и её поисковый интент, а не копируется с эталона.</p>
+<div class="kpi">
+<div><b>53</b><span>страницы в объёме наполнения</span></div>
+<div><b>46</b><span>страниц отдельных услуг, кроме эталона</span></div>
+<div><b>7</b><span>страниц каталога и категорий</span></div>
+</div>
+<p><strong>Включено:</strong> общий каталог <code>/uslugi/</code>, шесть страниц категорий и 46 остальных страниц отдельных услуг. Страница «Заливка фундаментов» остаётся эталоном и повторно не переписывается.</p>
+<p><strong>Не переписывать в рамках этого ТЗ:</strong> главную страницу, страницу благодарности <code>/spasibo/</code>, политику персональных данных <code>/privacy/</code>, общий header/footer и существующую страницу-эталон. Их проверять только на отсутствие регрессий после внедрения.</p>
+<div class="note"><strong>Важно:</strong> сейчас каталог содержит 47 услуг: одна уже наполнена как эталон, остальные 46 должны получить самостоятельные полноценные страницы. Временный общий шаблон-заглушка не считается наполнением.</div>
+</section>
+<section id="reference">
+<h2>2. Разбор эталонной страницы</h2>
+<p>Текущая страница «Заливка фундаментов» построена как отдельная полноценная посадочная страница с общими компонентами сайта и собственным CSS. Ниже — элементы, которые задают стандарт для новых страниц.</p>
+<div class="grid">
+<div class="tile"><strong>Компактная обложка</strong>Общий page-hero с заголовком, хлебными крошками, CTA и предложением бесплатного выезда/замера; плавная многослойная волна внизу.</div>
+<div class="tile"><strong>Вводный экран</strong>Содержательный лид, короткое объяснение задачи, карточка с ключевыми аргументами и быстрый путь к обращению.</div>
+<div class="tile"><strong>Якорная навигация</strong>Кнопки перехода к важным разделам текущей страницы; ссылки ведут на локальные ID, а не на главную.</div>
+<div class="tile"><strong>Блок преимуществ</strong>Несколько конкретных преимуществ с кратким объяснением, иконками SVG и единым стилем карточек.</div>
+<div class="tile"><strong>Заметная форма</strong>Контрастный зелёный фон с мягкими световыми эффектами, светлая форма, выделенная кнопка с бликом и понятный призыв к действию.</div>
+<div class="tile"><strong>Редакционные блоки</strong>Чередование фотографии и текстового материала, чтобы длинная страница воспринималась визуально легче.</div>
+<div class="tile"><strong>Содержательные разделы</strong>Варианты/типы решения, последовательность работ, критерии качества и факторы стоимости.</div>
+<div class="tile"><strong>Галерея</strong>Сетка фотографий, увеличение в lightbox, закрытие SVG-кнопкой, прокрутка мышью и касанием с плавным инерционным движением.</div>
+</div>
+<p>Фактический порядок блоков эталона: вводный блок → якорная навигация → преимущества → форма заявки (третья содержательная секция) → иллюстрированное раскрытие подготовки → варианты основания → иллюстрированное раскрытие армирования → этапы процесса → визуальный акцент → контроль качества → галерея → оценка стоимости → FAQ → общий CTA/футер.</p>
+<div class="warning"><strong>Фотографии эталона:</strong> часть изображений используется как иллюстративные примеры, а не как подтверждённые фотографии выполненных компанией объектов. Для новых страниц нельзя выдавать стоковые или демонстрационные изображения за собственные работы.</div>
+</section>
+<section id="structure">
+<h2>3. Рекомендуемая структура каждой страницы услуги</h2>
+<p>Не требуется механически копировать одинаковое число карточек и абзацев. Сохраняются логика, ритм и уровень проработки эталона; конкретные разделы адаптируются к услуге.</p>
+<ol class="flow">
+<li><strong>Компактная обложка.</strong> H1 с названием услуги, хлебные крошки, CTA, ссылка/кнопка консультации. Использовать общий <code>includes/page-hero.php</code>, не создавать вторую несовместимую шапку.</li>
+<li><strong>Уникальное вступление.</strong> 2–4 содержательных абзаца: какую задачу решает услуга, когда она нужна, что получает заказчик. Добавить короткую карточку с 3–4 тезисами о подходе.</li>
+<li><strong>Быстрая навигация.</strong> 4–6 якорей на реально существующие разделы этой же страницы. На внутренних страницах ссылки должны сохранять текущий путь и вести на существующий ID.</li>
+<li><strong>Преимущества и подход.</strong> Обычно 4–6 карточек; каждое преимущество объясняет конкретный процесс, критерий или результат, а не содержит общую фразу «высокое качество».</li>
+<li><strong>Форма заявки.</strong> Размещать в верхней части страницы — ориентиром служит третья содержательная секция эталона, сразу после вводного блока и преимуществ. Заголовок должен быть связан с конкретной услугой.</li>
+<li><strong>Что входит в услугу.</strong> Подробно раскрыть состав работ, границы ответственности, исходные условия и что может потребовать отдельного согласования.</li>
+<li><strong>Варианты и технологии.</strong> Описать релевантные типы конструкций, материалы, покрытия, методы или сценарии выбора. Не добавлять блок, если для услуги он искусственный.</li>
+<li><strong>Иллюстрированные пояснения.</strong> 2–4 блока «фото + текст» с чередованием расположения. Изображения должны объяснять важную часть работ, а не просто заполнять место.</li>
+<li><strong>Этапы работ.</strong> Обычно 5–8 шагов от осмотра и подготовки до сдачи результата. Для каждого этапа указать действие и его смысл для качества.</li>
+<li><strong>Контроль качества и важные нюансы.</strong> Проверки, типовые риски, условия эксплуатации, ограничения и признаки правильно выполненной работы.</li>
+<li><strong>Галерея или примеры.</strong> Подходящая подборка реальных фото объектов либо честно обозначенных фото-примеров. При достаточном количестве кадров — увеличение и мобильная прокрутка.</li>
+<li><strong>Стоимость и расчёт.</strong> Перечислить факторы цены и что нужно для расчёта. Не публиковать выдуманные расценки, скидки или сроки.</li>
+<li><strong>FAQ.</strong> Обычно 6–10 реальных вопросов с полезными ответами; не дублировать один и тот же общий список на всех услугах.</li>
+<li><strong>Завершающий CTA и связи.</strong> Предложить следующий шаг и дать 3–5 уместных ссылок на связанные услуги и родительскую категорию.</li>
+</ol>
+</section>
+<section id="content">
+<h2>4. Требования к текстовому наполнению</h2>
+<h3>Смысл и уникальность</h3>
+<ul>
+<li>Каждая страница отвечает на свой запрос: что делают, в каких случаях, какие есть варианты, как проходит работа, что влияет на результат и цену.</li>
+<li>Не копировать текст эталона с заменой слов «фундамент» на «кровля» или «фасад». Допустимы только общие короткие сервисные формулировки и юридически необходимые согласованные тексты.</li>
+<li>Не использовать пустые SEO-абзацы, повтор ключевой фразы, искусственные списки городов и бессодержательные обещания.</li>
+<li>Писать конкретно: действия, материалы, последовательность, критерии, ограничения, исходные данные для сметы.</li>
+<li>Объём определять сложностью услуги. Ориентир — 6–10 содержательных разделов и примерно 5–9 тысяч знаков основного текста; это ориентир, а не требование «добить объём» повторами.</li>
+<li>Не придумывать опыт, стаж, количество объектов, сертификаты, гарантии, цены, сроки, отзывы, адреса и юридические реквизиты. Неподтверждённое согласовывать с владельцем или не публиковать.</li>
+</ul>
+<h3>Обязательные предметные сведения</h3>
+<ul>
+<li>Когда услуга нужна и какие проблемы решает.</li>
+<li>Что осматривается и какие исходные данные нужны до начала работ.</li>
+<li>Какие операции входят в услугу; что оплачивается или согласуется отдельно.</li>
+<li>Доступные варианты/материалы/технологии и критерии выбора — только применимые к конкретной услуге.</li>
+<li>Порядок выполнения и контрольные точки.</li>
+<li>Что влияет на цену, сроки и возможность выполнения.</li>
+<li>Какие смежные работы могут понадобиться.</li>
+<li>Ответы на практические вопросы клиента, а не только на поисковые формулировки.</li>
+</ul>
+</section>
+<section id="visual">
+<h2>5. Фото, графика и визуальный стиль</h2>
+<ul>
+<li>По возможности использовать собственные фотографии объектов компании: общий вид, детали до/во время/после, этапы и узлы.</li>
+<li>Если собственных фото нет, использовать изображения с подтверждёнными правами и релевантным содержанием. На странице явно обозначать «Фото-пример»; не называть изображение объектом компании.</li>
+<li>Не подключать удалённые изображения как горячие ссылки на фотохостинги. Хранить оптимизированные файлы в организованных каталогах <code>assets/images/</code>.</li>
+<li>Подбирать изображения под блок: одна фотография должна пояснять соседний текст. Избегать повторения одного снимка в нескольких карточках без смысловой причины.</li>
+<li>Ориентир для детальной страницы — 4–8 уместных изображений, включая галерею; качество и релевантность важнее количества.</li>
+<li>Для каждого изображения задать осмысленный alt, корректные размеры width/height, современный формат WebP/AVIF при наличии исходника и lazy loading для изображений ниже первого экрана. Не откладывать загрузку главного LCP-изображения.</li>
+<li>Соблюдать визуальную систему сайта: общий кремовый фон <code>#fff9e8</code>, зелёные акценты, светлые карточки, мягкие тени там, где они уже предусмотрены, скругления и свободные отступы.</li>
+<li>Иконки — inline SVG или локальные SVG, в одном стиле. Не использовать текстовые символы-заменители для иконок интерфейса.</li>
+<li>Не перегружать страницу декоративными эффектами. Анимации не должны мешать чтению и обязаны учитывать <code>prefers-reduced-motion</code>.</li>
+</ul>
+<h3>Галерея</h3>
+<p>Если для услуги есть 5 и более подходящих кадров — сделать галерею с увеличением изображения. Обеспечить работу мышью, касанием и клавиатурой; кнопку закрытия оформить SVG; не блокировать вертикальную прокрутку мобильного устройства; предусмотреть подписи и корректный alt. Если фото недостаточно, лучше сделать 2–3 сильных редакционных блока, чем повторять одинаковые снимки ради сетки.</p>
+</section>
+<section id="function">
+<h2>6. Формы, компоненты и технические ограничения</h2>
+<h3>Общие компоненты</h3>
+<ul>
+<li>Использовать существующие <code>includes/head.php</code>, <code>includes/header.php</code>, <code>includes/footer.php</code> и <code>includes/after-footer.php</code>.</li>
+<li>Обложку строить через <code>includes/page-hero.php</code> и передавать корректные заголовок и breadcrumbs.</li>
+<li>Не копировать общую шапку, меню, подвал, модальное окно обратного звонка или глобальные стили внутрь отдельных страниц.</li>
+<li>Индивидуальные стили держать в отдельном CSS-файле страницы или в согласованном общем компонентном CSS. Селекторы ограничивать корневым классом конкретной страницы, чтобы не менять соседние страницы.</li>
+<li>Общие функции и скрипты не дублировать; новые JS-обработчики связывать только с элементами своей страницы, избегая конфликтов ID и глобальных переменных.</li>
+</ul>
+<h3>Форма заявки</h3>
+<ul>
+<li>Использовать действующий POST endpoint <code>/submit-application.php</code>, а не заменять серверную отправку открытием WhatsApp, <code>mailto:</code> или фиктивным сообщением «успешно отправлено».</li>
+<li>Передавать корректный скрытый тип формы и название выбранной услуги; не принимать название услуги из произвольного пользовательского текста без серверной проверки.</li>
+<li>Минимальные поля: имя, телефон, согласие на обработку данных. Дополнительные поля — только если они помогают подготовить расчёт по этой услуге.</li>
+<li>Согласие должно быть обязательным; рядом должна быть ссылка на <code>/privacy/</code>. Honeypot и серверная проверка должны оставаться включёнными.</li>
+<li>Телефон проверять и на клиенте, и на сервере; учитывать ввод с пробелами, скобками, дефисами и кодом страны.</li>
+<li>Кнопка показывает состояние отправки, блокируется от повторного клика и возвращается в рабочее состояние при ошибке. Результат показывать только после реального ответа сервера.</li>
+<li>Проверять валидацию и реальную доставку тестового обращения на согласованные адреса. Синтетический тест должен быть явно помечен как тестовый и не создавать реальную заявку.</li>
+</ul>
+<h3>URL и безопасность</h3>
+<ul>
+<li>Сохранять существующую иерархию чистых URL: <code>/uslugi/&lt;категория&gt;/&lt;услуга&gt;/</code>. Использовать существующие директории и <code>index.php</code>; не вводить универсальные rewrite-правила без отдельной необходимости.</li>
+<li>Не менять <code>.htaccess</code>, маршрутизацию, конфигурацию, <code>cloud-agent/updater.php</code>, защитные правила <code>config/</code>, <code>includes/</code> и <code>pages/</code> в рамках обычного наполнения.</li>
+<li>Не допускать прямой выдачи PHP-исходников, открытого доступа к конфигурации и секретам, ошибок PHP/JS и несанкционированных изменений общих файлов.</li>
+<li>Проверить, что файлы подключаются через абсолютные пути сайта, а все внутренние ссылки работают из вложенного URL.</li>
+</ul>
+</section>
+<section id="seo">
+<h2>7. SEO и внутренняя перелинковка</h2>
+<ul>
+<li>Уникальные для каждой страницы <code>&lt;title&gt;</code>, meta description и H1. Один главный H1; далее логичная иерархия H2/H3.</li>
+<li>Title должен точно отражать услугу и регион, если регион действительно обслуживается. Не дублировать один и тот же шаблонный title для всех услуг.</li>
+<li>Добавить canonical на основную чистую версию URL. Не создавать альтернативные индексируемые адреса с параметрами или дублями.</li>
+<li>Изображения снабдить содержательными alt. Названия файлов должны быть понятными и тематическими.</li>
+<li>Хлебные крошки должны показывать путь: главная → услуги → категория → услуга.</li>
+<li>В тексте дать естественные ссылки на родительскую категорию и 3–5 близких услуг. Из соседних страниц должны существовать обратные релевантные ссылки.</li>
+<li>Не добавлять фиктивные рейтинги, отзывы или разметку Review. Разметку Service, BreadcrumbList, FAQPage и LocalBusiness внедрять только при корректных фактических данных и валидной структуре.</li>
+<li>Проверить отсутствие пустых страниц, дублей title/H1, битых внутренних ссылок, ошибок canonical и случайного <code>noindex</code> на посадочных страницах.</li>
+</ul>
+</section>
+<section id="category">
+<h2>8. Требования к каталогу и страницам категорий</h2>
+<h3>Общий каталог <code>/uslugi/</code></h3>
+<ul>
+<li>Короткий вводный текст о направлениях работ и понятная навигация по всем шести категориям.</li>
+<li>Шесть крупных карточек категорий: изображение, название, уникальное описание и переход на категорию.</li>
+<li>Показывать состав категорий и доступ к отдельным услугам без повторения длинных описаний страниц услуг.</li>
+<li>CTA к консультации и понятная возможность перейти к нужному направлению.</li>
+</ul>
+<h3>Каждая из шести категорий</h3>
+<ul>
+<li>Уникальная обложка с H1, breadcrumbs и CTA.</li>
+<li>Вводный текст о направлении, типичных задачах и случаях, когда обращаются за работами.</li>
+<li>Карточки всех услуг этой категории с уникальными краткими описаниями и прямыми ссылками.</li>
+<li>Пояснение, как выбрать нужную услугу, какие работы обычно связаны между собой и что влияет на оценку объёма.</li>
+<li>Уместные фото направления, CTA и ссылки на каталог/смежные категории.</li>
+<li>Не превращать страницу категории в копию первой услуги и не размещать на ней длинные одинаковые тексты из дочерних страниц.</li>
+</ul>
+</section>
+<section id="per-page">
+<h2>9. Чек-лист выполнения одной страницы услуги</h2>
+<p>Использовать этот чек-лист для каждой из 46 новых страниц услуг. Страница считается завершённой, только когда пройдены все обязательные пункты.</p>
+<ul class="checklist">
+<li>Утверждены назначение страницы, поисковый интент, целевая аудитория и фактический состав услуги.</li>
+<li>Подготовлены уникальные title, description, H1, breadcrumbs и URL; canonical проверен.</li>
+<li>Написаны уникальные вступление и карточка-резюме, не копирующие соседние услуги.</li>
+<li>Подготовлены релевантные якоря, преимущества и CTA; каждый якорь ведёт на существующий раздел.</li>
+<li>Подробно раскрыты состав работ, варианты/материалы, этапы, условия, ограничения и контроль качества.</li>
+<li>Добавлены 2–4 редакционных блока с фото там, где они действительно поясняют технологию.</li>
+<li>Подготовлена подходящая галерея/кейсы с корректной маркировкой иллюстративных фото.</li>
+<li>Описаны факторы стоимости без неподтверждённых цен и гарантий; добавлены 6–10 уникальных FAQ.</li>
+<li>Добавлена форма заявки для конкретной услуги через существующий POST endpoint, обязательное согласие и ссылка на политику.</li>
+<li>Добавлены 3–5 релевантных внутренних ссылок и переход к родительской категории.</li>
+<li>Проверены SVG, alt, адаптивность, доступность с клавиатуры, отсутствие горизонтального переполнения.</li>
+<li>Проверены HTTP 200, отсутствие PHP/JS ошибок, битых картинок, ошибок якорей и ссылок.</li>
+<li>Проверены метаданные, canonical, robots, один H1 и отображение страницы на мобильном, планшетном и десктопном экранах.</li>
+<li>Форма протестирована на ошибочные данные и успешное серверное принятие; доставка письма подтверждена отдельно.</li>
+<li>Сделана финальная визуальная проверка и зафиксирован статус страницы в реестре.</li>
+</ul>
+</section>
+<section id="inventory">
+<h2>10. Полный реестр страниц и чек-лист по URL</h2>
+<p>Ниже — весь перечень каталога из текущего реестра <code>includes/service-catalog.php</code>. Категории раскрыты; ссылки ведут на адреса сайта. Галочка у «Заливка фундаментов» означает, что это уже готовый эталон, а не новую задачу.</p>
+<p><strong>Отдельные страницы каталога и категорий:</strong></p>
+<ul class="checklist">
+<li>Общий каталог — <a href="/uslugi/">/uslugi/</a></li>
+</ul>
+<details class="category" open=""><summary><span>Фундаментные работы</span><em>8 страниц</em></summary><p class="category-url"><a href="/uslugi/fundamentnye-raboty/">/uslugi/fundamentnye-raboty/</a> — страница категории; наполнение включено в объём работ.</p><ol class="page-list"><li class="reference"><span class="tick">✓</span><div><strong>Заливка фундаментов</strong><a href="/uslugi/fundamentnye-raboty/zalivka-fundamentov/">/uslugi/fundamentnye-raboty/zalivka-fundamentov/</a><small>Эталон — уже наполнена; использовать как образец, повторно не переписывать.</small></div></li>
+<li class=""><span class="tick">☐</span><div><strong>Ленточные фундаменты</strong><a href="/uslugi/fundamentnye-raboty/lentochnye-fundamenty/">/uslugi/fundamentnye-raboty/lentochnye-fundamenty/</a></div></li>
+<li class=""><span class="tick">☐</span><div><strong>Монолитные основания</strong><a href="/uslugi/fundamentnye-raboty/monolitnye-osnovaniya/">/uslugi/fundamentnye-raboty/monolitnye-osnovaniya/</a></div></li>
+<li class=""><span class="tick">☐</span><div><strong>Ремонт старых фундаментов</strong><a href="/uslugi/fundamentnye-raboty/remont-staryh-fundamentov/">/uslugi/fundamentnye-raboty/remont-staryh-fundamentov/</a></div></li>
+<li class=""><span class="tick">☐</span><div><strong>Усиление и укрепление</strong><a href="/uslugi/fundamentnye-raboty/usilenie-i-ukreplenie/">/uslugi/fundamentnye-raboty/usilenie-i-ukreplenie/</a></div></li>
+<li class=""><span class="tick">☐</span><div><strong>Гидроизоляция фундамента</strong><a href="/uslugi/fundamentnye-raboty/gidroizolyatsiya-fundamenta/">/uslugi/fundamentnye-raboty/gidroizolyatsiya-fundamenta/</a></div></li>
+<li class=""><span class="tick">☐</span><div><strong>Утепление цоколя</strong><a href="/uslugi/fundamentnye-raboty/uteplenie-tsokolya/">/uslugi/fundamentnye-raboty/uteplenie-tsokolya/</a></div></li>
+<li class=""><span class="tick">☐</span><div><strong>Отмостка вокруг дома</strong><a href="/uslugi/fundamentnye-raboty/otmostka-vokrug-doma/">/uslugi/fundamentnye-raboty/otmostka-vokrug-doma/</a></div></li></ol></details>
+<details class="category" open=""><summary><span>Кровельные работы</span><em>8 страниц</em></summary><p class="category-url"><a href="/uslugi/krovelnye-raboty/">/uslugi/krovelnye-raboty/</a> — страница категории; наполнение включено в объём работ.</p><ol class="page-list"><li class=""><span class="tick">☐</span><div><strong>Монтаж кровли с нуля</strong><a href="/uslugi/krovelnye-raboty/montazh-krovli-s-nulya/">/uslugi/krovelnye-raboty/montazh-krovli-s-nulya/</a></div></li>
+<li class=""><span class="tick">☐</span><div><strong>Полная замена кровли</strong><a href="/uslugi/krovelnye-raboty/polnaya-zamena-krovli/">/uslugi/krovelnye-raboty/polnaya-zamena-krovli/</a></div></li>
+<li class=""><span class="tick">☐</span><div><strong>Ремонт протечек</strong><a href="/uslugi/krovelnye-raboty/remont-protechek/">/uslugi/krovelnye-raboty/remont-protechek/</a></div></li>
+<li class=""><span class="tick">☐</span><div><strong>Металлочерепица и профнастил</strong><a href="/uslugi/krovelnye-raboty/metallocherepitsa-i-profnastil/">/uslugi/krovelnye-raboty/metallocherepitsa-i-profnastil/</a></div></li>
+<li class=""><span class="tick">☐</span><div><strong>Монтаж мягкой кровли</strong><a href="/uslugi/krovelnye-raboty/montazh-myagkoy-krovli/">/uslugi/krovelnye-raboty/montazh-myagkoy-krovli/</a></div></li>
+<li class=""><span class="tick">☐</span><div><strong>Ремонт стропильной системы</strong><a href="/uslugi/krovelnye-raboty/remont-stropilnoy-sistemy/">/uslugi/krovelnye-raboty/remont-stropilnoy-sistemy/</a></div></li>
+<li class=""><span class="tick">☐</span><div><strong>Утепление и гидроизоляция крыши</strong><a href="/uslugi/krovelnye-raboty/uteplenie-i-gidroizolyatsiya-kryshi/">/uslugi/krovelnye-raboty/uteplenie-i-gidroizolyatsiya-kryshi/</a></div></li>
+<li class=""><span class="tick">☐</span><div><strong>Водостоки и кровельные элементы</strong><a href="/uslugi/krovelnye-raboty/vodostoki-i-krovelnye-elementy/">/uslugi/krovelnye-raboty/vodostoki-i-krovelnye-elementy/</a></div></li></ol></details>
+<details class="category" open=""><summary><span>Наружная отделка</span><em>8 страниц</em></summary><p class="category-url"><a href="/uslugi/naruzhnaya-otdelka/">/uslugi/naruzhnaya-otdelka/</a> — страница категории; наполнение включено в объём работ.</p><ol class="page-list"><li class=""><span class="tick">☐</span><div><strong>Комплексная отделка фасада</strong><a href="/uslugi/naruzhnaya-otdelka/kompleksnaya-otdelka-fasada/">/uslugi/naruzhnaya-otdelka/kompleksnaya-otdelka-fasada/</a></div></li>
+<li class=""><span class="tick">☐</span><div><strong>Обшивка сайдингом</strong><a href="/uslugi/naruzhnaya-otdelka/obshivka-saydingom/">/uslugi/naruzhnaya-otdelka/obshivka-saydingom/</a></div></li>
+<li class=""><span class="tick">☐</span><div><strong>Отделка блок-хаусом и деревом</strong><a href="/uslugi/naruzhnaya-otdelka/otdelka-blok-hausom-i-derevom/">/uslugi/naruzhnaya-otdelka/otdelka-blok-hausom-i-derevom/</a></div></li>
+<li class=""><span class="tick">☐</span><div><strong>Утепление фасада</strong><a href="/uslugi/naruzhnaya-otdelka/uteplenie-fasada/">/uslugi/naruzhnaya-otdelka/uteplenie-fasada/</a></div></li>
+<li class=""><span class="tick">☐</span><div><strong>Ремонт и восстановление фасада</strong><a href="/uslugi/naruzhnaya-otdelka/remont-i-vosstanovlenie-fasada/">/uslugi/naruzhnaya-otdelka/remont-i-vosstanovlenie-fasada/</a></div></li>
+<li class=""><span class="tick">☐</span><div><strong>Отделка цоколя</strong><a href="/uslugi/naruzhnaya-otdelka/otdelka-tsokolya/">/uslugi/naruzhnaya-otdelka/otdelka-tsokolya/</a></div></li>
+<li class=""><span class="tick">☐</span><div><strong>Покраска и защита дерева</strong><a href="/uslugi/naruzhnaya-otdelka/pokraska-i-zaschita-dereva/">/uslugi/naruzhnaya-otdelka/pokraska-i-zaschita-dereva/</a></div></li>
+<li class=""><span class="tick">☐</span><div><strong>Обновление внешнего вида дома</strong><a href="/uslugi/naruzhnaya-otdelka/obnovlenie-vneshnego-vida-doma/">/uslugi/naruzhnaya-otdelka/obnovlenie-vneshnego-vida-doma/</a></div></li></ol></details>
+<details class="category" open=""><summary><span>Внутренняя отделка</span><em>8 страниц</em></summary><p class="category-url"><a href="/uslugi/vnutrennyaya-otdelka/">/uslugi/vnutrennyaya-otdelka/</a> — страница категории; наполнение включено в объём работ.</p><ol class="page-list"><li class=""><span class="tick">☐</span><div><strong>Черновая и чистовая отделка</strong><a href="/uslugi/vnutrennyaya-otdelka/chernovaya-i-chistovaya-otdelka/">/uslugi/vnutrennyaya-otdelka/chernovaya-i-chistovaya-otdelka/</a></div></li>
+<li class=""><span class="tick">☐</span><div><strong>Штукатурка и шпаклёвка</strong><a href="/uslugi/vnutrennyaya-otdelka/shtukaturka-i-shpaklyovka/">/uslugi/vnutrennyaya-otdelka/shtukaturka-i-shpaklyovka/</a></div></li>
+<li class=""><span class="tick">☐</span><div><strong>Монтаж гипсокартона</strong><a href="/uslugi/vnutrennyaya-otdelka/montazh-gipsokartona/">/uslugi/vnutrennyaya-otdelka/montazh-gipsokartona/</a></div></li>
+<li class=""><span class="tick">☐</span><div><strong>Покраска стен и потолков</strong><a href="/uslugi/vnutrennyaya-otdelka/pokraska-sten-i-potolkov/">/uslugi/vnutrennyaya-otdelka/pokraska-sten-i-potolkov/</a></div></li>
+<li class=""><span class="tick">☐</span><div><strong>Отделка потолков</strong><a href="/uslugi/vnutrennyaya-otdelka/otdelka-potolkov/">/uslugi/vnutrennyaya-otdelka/otdelka-potolkov/</a></div></li>
+<li class=""><span class="tick">☐</span><div><strong>Укладка ламината и напольных покрытий</strong><a href="/uslugi/vnutrennyaya-otdelka/ukladka-laminata-i-napolnyh-pokrytiy/">/uslugi/vnutrennyaya-otdelka/ukladka-laminata-i-napolnyh-pokrytiy/</a></div></li>
+<li class=""><span class="tick">☐</span><div><strong>Укладка плитки</strong><a href="/uslugi/vnutrennyaya-otdelka/ukladka-plitki/">/uslugi/vnutrennyaya-otdelka/ukladka-plitki/</a></div></li>
+<li class=""><span class="tick">☐</span><div><strong>Отделка панелями и деревом</strong><a href="/uslugi/vnutrennyaya-otdelka/otdelka-panelyami-i-derevom/">/uslugi/vnutrennyaya-otdelka/otdelka-panelyami-i-derevom/</a></div></li></ol></details>
+<details class="category" open=""><summary><span>Ремонт и реконструкция</span><em>8 страниц</em></summary><p class="category-url"><a href="/uslugi/remont-i-rekonstrukciya/">/uslugi/remont-i-rekonstrukciya/</a> — страница категории; наполнение включено в объём работ.</p><ol class="page-list"><li class=""><span class="tick">☐</span><div><strong>Комплексный ремонт домов</strong><a href="/uslugi/remont-i-rekonstrukciya/kompleksnyy-remont-domov/">/uslugi/remont-i-rekonstrukciya/kompleksnyy-remont-domov/</a></div></li>
+<li class=""><span class="tick">☐</span><div><strong>Капитальный ремонт</strong><a href="/uslugi/remont-i-rekonstrukciya/kapitalnyy-remont/">/uslugi/remont-i-rekonstrukciya/kapitalnyy-remont/</a></div></li>
+<li class=""><span class="tick">☐</span><div><strong>Ремонт деревянных домов</strong><a href="/uslugi/remont-i-rekonstrukciya/remont-derevyannyh-domov/">/uslugi/remont-i-rekonstrukciya/remont-derevyannyh-domov/</a></div></li>
+<li class=""><span class="tick">☐</span><div><strong>Реконструкция зданий</strong><a href="/uslugi/remont-i-rekonstrukciya/rekonstruktsiya-zdaniy/">/uslugi/remont-i-rekonstrukciya/rekonstruktsiya-zdaniy/</a></div></li>
+<li class=""><span class="tick">☐</span><div><strong>Восстановление конструкций</strong><a href="/uslugi/remont-i-rekonstrukciya/vosstanovlenie-konstruktsiy/">/uslugi/remont-i-rekonstrukciya/vosstanovlenie-konstruktsiy/</a></div></li>
+<li class=""><span class="tick">☐</span><div><strong>Замена повреждённых элементов</strong><a href="/uslugi/remont-i-rekonstrukciya/zamena-povrezhdyonnyh-elementov/">/uslugi/remont-i-rekonstrukciya/zamena-povrezhdyonnyh-elementov/</a></div></li>
+<li class=""><span class="tick">☐</span><div><strong>Ремонт пристроек</strong><a href="/uslugi/remont-i-rekonstrukciya/remont-pristroek/">/uslugi/remont-i-rekonstrukciya/remont-pristroek/</a></div></li>
+<li class=""><span class="tick">☐</span><div><strong>Ремонт отдельных помещений</strong><a href="/uslugi/remont-i-rekonstrukciya/remont-otdelnyh-pomescheniy/">/uslugi/remont-i-rekonstrukciya/remont-otdelnyh-pomescheniy/</a></div></li></ol></details>
+<details class="category" open=""><summary><span>Пристройки и доп. работы</span><em>7 страниц</em></summary><p class="category-url"><a href="/uslugi/pristroiki-i-dop-raboty/">/uslugi/pristroiki-i-dop-raboty/</a> — страница категории; наполнение включено в объём работ.</p><ol class="page-list"><li class=""><span class="tick">☐</span><div><strong>Строительство пристроек</strong><a href="/uslugi/pristroiki-i-dop-raboty/stroitelstvo-pristroek/">/uslugi/pristroiki-i-dop-raboty/stroitelstvo-pristroek/</a></div></li>
+<li class=""><span class="tick">☐</span><div><strong>Террасы и веранды</strong><a href="/uslugi/pristroiki-i-dop-raboty/terrasy-i-verandy/">/uslugi/pristroiki-i-dop-raboty/terrasy-i-verandy/</a></div></li>
+<li class=""><span class="tick">☐</span><div><strong>Ремонт крыльца и входной группы</strong><a href="/uslugi/pristroiki-i-dop-raboty/remont-kryltsa-i-vhodnoy-gruppy/">/uslugi/pristroiki-i-dop-raboty/remont-kryltsa-i-vhodnoy-gruppy/</a></div></li>
+<li class=""><span class="tick">☐</span><div><strong>Навесы</strong><a href="/uslugi/pristroiki-i-dop-raboty/navesy/">/uslugi/pristroiki-i-dop-raboty/navesy/</a></div></li>
+<li class=""><span class="tick">☐</span><div><strong>Наружные лестницы</strong><a href="/uslugi/pristroiki-i-dop-raboty/naruzhnye-lestnitsy/">/uslugi/pristroiki-i-dop-raboty/naruzhnye-lestnitsy/</a></div></li>
+<li class=""><span class="tick">☐</span><div><strong>Бетонные работы</strong><a href="/uslugi/pristroiki-i-dop-raboty/betonnye-raboty/">/uslugi/pristroiki-i-dop-raboty/betonnye-raboty/</a></div></li>
+<li class=""><span class="tick">☐</span><div><strong>Подготовка основания</strong><a href="/uslugi/pristroiki-i-dop-raboty/podgotovka-osnovaniya/">/uslugi/pristroiki-i-dop-raboty/podgotovka-osnovaniya/</a></div></li></ol></details>
+<p class="small">Итого: 6 категорий и 47 карточек услуг. Из 47 детальных услуг одна — эталон, 46 ожидают самостоятельного наполнения. Вместе с каталогом и категориями это 53 страницы в плане работ.</p>
+</section>
+<section id="acceptance">
+<h2>11. Критерии приёмки всей партии</h2>
+<h3>Контент и визуал</h3>
+<ul class="checklist">
+<li>Все 53 целевые страницы имеют самостоятельное и предметное наполнение; заглушки «Описание будет добавлено» и аналогичные тексты отсутствуют.</li>
+<li>У каждой страницы есть уникальный title, description, H1, вступление, основное тело, CTA и релевантные внутренние ссылки.</li>
+<li>Сохранены общая стилистика, кремовый фон, компактная внутренняя обложка и плавная нижняя волна.</li>
+<li>Тексты не копируют эталон дословно и не содержат фактов, которые компания не подтверждала.</li>
+<li>Фотографии релевантны, оптимизированы, подписаны и не вводят посетителя в заблуждение относительно реальных работ компании.</li>
+</ul>
+<h3>Функциональность и адаптивность</h3>
+<ul class="checklist">
+<li>Все URL отвечают HTTP 200; отсутствуют циклические перенаправления, 404 и ошибки PHP.</li>
+<li>Шапка, меню, подвал, модальное окно и общий контактный drawer функционируют на всех вложенных страницах.</li>
+<li>Все локальные якоря, breadcrumbs, карточки и CTA ведут по правильным адресам.</li>
+<li>На экранах 360, 390, 420, 620, 768, 820, 1024 и 1440 px нет горизонтальной прокрутки страницы.</li>
+<li>Галереи и диалоги работают на мыши, сенсорном экране и клавиатуре; крестик закрытия — SVG; фон не прокручивается некорректно при открытом окне.</li>
+<li>Формы имеют валидные подписи полей, понятные ошибки, состояние отправки и реальное серверное подтверждение.</li>
+<li>Нет ошибок JavaScript/PHP, пустых изображений, повреждённых SVG, некорректных ссылок и повторяющихся ID.</li>
+</ul>
+<h3>SEO и производительность</h3>
+<ul class="checklist">
+<li>Нет дублирующихся title/H1/description и конфликтующих canonical.</li>
+<li>Изображения имеют alt, размеры и подходящую стратегию загрузки; первый экран не перегружен лишними изображениями.</li>
+<li>Нет тяжёлых новых библиотек без обоснования; индивидуальные CSS и JS подключаются только там, где нужны.</li>
+<li>Проверены базовые показатели Core Web Vitals/CLS на типовых страницах после наполнения.</li>
+</ul>
+<h3>Фиксация результата</h3>
+<ul class="checklist">
+<li>По каждой странице проставлен статус «готово» в реестре работ; тестировщик и дата приёмки зафиксированы.</li>
+<li>Перед изменением существующих общих файлов созданы резервные копии; изменения проверены после записи.</li>
+<li>После каждой партии проведена регрессия главной, каталога, эталона, страницы благодарности и политики.</li>
+</ul>
+</section>
+<section id="risks">
+<h2>12. Текущие блокеры, которые нельзя скрывать</h2>
+<div class="warning"><strong>Почтовый транспорт формы пока не подтверждён.</strong> В последнем тестовом POST обработчик <code>/submit-application.php</code> вернул HTTP 503. На стороне хостинга локальный SMTP на порту 25 не принимал соединение; прямое подключение к внешним SMTP-портам также было недоступно. До подтверждения рабочего SMTP/API нельзя считать формы полностью принятыми только потому, что браузер показал экран благодарности.</div>
+<p>До финальной приёмки владелец сайта/хостинг должен предоставить рабочую конфигурацию почтового API или SMTP с подтверждённым отправителем. Секреты хранить вне публичного web-root или в закрытом конфигурационном файле; не помещать API-ключи в HTML, JS или публичные файлы.</p>
+<p>Также политика <code>/privacy/</code> создана, но юридические сведения об операторе персональных данных должны быть проверены и дополнены владельцем компании. Не публиковать неподтверждённые реквизиты.</p>
+<h3>Что считать фактическим успешным тестом заявки</h3>
+<ol>
+<li>Сервер принимает валидный POST и возвращает ожидаемый успешный статус.</li>
+<li>Заявка формируется с правильным названием услуги и переданными контактными данными.</li>
+<li>Почтовый API/SMTP подтверждает принятие сообщения, а контрольный адрес получает письмо.</li>
+<li>Повторный клик не создаёт дубликаты; неверный телефон, пустые обязательные поля и отсутствие согласия отклоняются.</li>
+<li>В интерфейсе показан результат реального серверного ответа, а не заранее заданный текст успеха.</li>
+</ol>
+</section>
+<section>
+<h2>13. Рекомендуемый порядок выполнения</h2>
+<ol class="flow">
+<li><strong>Подготовка.</strong> Сверить содержание каждой услуги с фактическим перечнем работ компании; собрать фотографии и фактические данные; решить почтовый блокер.</li>
+<li><strong>Пилот.</strong> Наполнить одну дополнительную страницу в другой категории, проверить, что стандарт универсален и не превратился в копию фундамента.</li>
+<li><strong>Партия 1 — фундамент.</strong> Завершить остальные фундаментные услуги и проверить взаимные ссылки внутри категории.</li>
+<li><strong>Партии 2–6.</strong> Кровля, наружная отделка, внутренняя отделка, ремонт/реконструкция, пристройки и дополнительные работы.</li>
+<li><strong>Категории и каталог.</strong> После наполнения дочерних услуг обновить карточки категорий и общий каталог, чтобы описания и ссылки отражали реальное наполнение.</li>
+<li><strong>Финальная проверка.</strong> Пройти приёмочный чек-лист, устранить ошибки и только потом считать весь раздел завершённым.</li>
+</ol>
+<div class="note"><strong>Правило качества:</strong> лучше выпустить страницу позже, но с уникальным и достоверным содержанием, чем формально заполнить все блоки общими фразами. Структура задаёт стандарт, но не должна становиться шаблоном пустого текста.</div>
+</section>
+</main>
+<footer class="wrap">
+Документ предназначен для планирования и приёмки работ по сайту Servis-Remstroi. Эталонная страница: <a href="/uslugi/fundamentnye-raboty/zalivka-fundamentov/">«Заливка фундаментов»</a>. Реестр услуг синхронизирован с текущим файлом <code>includes/service-catalog.php</code>.
+</footer>
+</div>
+
+</body></html>
