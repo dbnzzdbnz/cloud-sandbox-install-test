@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "989e73c2f9b923c8629ec05264ef1a47357b5086",
+  "run_id": "46874007910",
+  "manifests": [
+    {
+      "path": "inbox/site-handler-preflight-current-20261202b.json",
+      "name": "Current read-only Site Handler preflight for servis-remstroi.ru",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 240,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 0,
+  "finished": true
+}
