@@ -1,0 +1,17 @@
+{
+  "deleted": [
+    "assets/css/service-exterior-pages-v2.css",
+    "uslugi/naruzhnaya-otdelka/exterior-service-template.php",
+    "uslugi/naruzhnaya-otdelka/exterior-services-data.php"
+  ],
+  "restored": [
+    "uslugi/naruzhnaya-otdelka/obnovlenie-vneshnego-vida-doma/index.php",
+    "uslugi/naruzhnaya-otdelka/pokraska-i-zaschita-dereva/index.php",
+    "uslugi/naruzhnaya-otdelka/otdelka-tsokolya/index.php",
+    "uslugi/naruzhnaya-otdelka/remont-i-vosstanovlenie-fasada/index.php",
+    "uslugi/naruzhnaya-otdelka/uteplenie-fasada/index.php",
+    "uslugi/naruzhnaya-otdelka/otdelka-blok-hausom-i-derevom/index.php",
+    "uslugi/naruzhnaya-otdelka/kompleksnaya-otdelka-fasada/index.php"
+  ],
+  "errors": []
+}

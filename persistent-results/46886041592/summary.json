@@ -1,0 +1,50 @@
+{
+  "status": "failed",
+  "started_at_utc": "2026-12-02T12:56:00.430702+00:00",
+  "finished_at_utc": "2026-12-02T12:56:53.822023+00:00",
+  "total_duration_seconds": 53.392,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 0,
+    "failed": 1,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "publish-exterior-pages",
+      "name": "Deploy seven exterior service pages with valid gallery image names and responsive QA",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": 1,
+      "timed_out": false,
+      "timeout_seconds": 1700,
+      "duration_seconds": 53.379,
+      "started_at_utc": "2026-12-02T12:56:00.440540+00:00",
+      "finished_at_utc": "2026-12-02T12:56:53.821507+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\publish-exterior-pages\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/publish-exterior-pages/workspace",
+      "stdout": "tasks/publish-exterior-pages/stdout.log",
+      "stderr": "tasks/publish-exterior-pages/stderr.log",
+      "artifacts": [
+        "tasks/publish-exterior-pages/artifacts/exterior-deployment-report.json",
+        "tasks/publish-exterior-pages/artifacts/exterior-rollback.json",
+        "tasks/publish-exterior-pages/artifacts/pre-change-backup/uslugi__naruzhnaya-otdelka__kompleksnaya-otdelka-fasada__index.php.bak",
+        "tasks/publish-exterior-pages/artifacts/pre-change-backup/uslugi__naruzhnaya-otdelka__obnovlenie-vneshnego-vida-doma__index.php.bak",
+        "tasks/publish-exterior-pages/artifacts/pre-change-backup/uslugi__naruzhnaya-otdelka__otdelka-blok-hausom-i-derevom__index.php.bak",
+        "tasks/publish-exterior-pages/artifacts/pre-change-backup/uslugi__naruzhnaya-otdelka__otdelka-tsokolya__index.php.bak",
+        "tasks/publish-exterior-pages/artifacts/pre-change-backup/uslugi__naruzhnaya-otdelka__pokraska-i-zaschita-dereva__index.php.bak",
+        "tasks/publish-exterior-pages/artifacts/pre-change-backup/uslugi__naruzhnaya-otdelka__remont-i-vosstanovlenie-fasada__index.php.bak",
+        "tasks/publish-exterior-pages/artifacts/pre-change-backup/uslugi__naruzhnaya-otdelka__uteplenie-fasada__index.php.bak"
+      ],
+      "error": "Task process exited with code 1.",
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
