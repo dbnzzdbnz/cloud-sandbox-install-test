@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "name": "Read-only exact reviews chevron source and CSS",
+  "workers": 1,
+  "timeout_seconds": 300,
+  "tasks": [
+    {
+      "id": "reviews-chevron-svg-source-details-20261202a",
+      "name": "Inspect exact glyph count and nav chevron styles",
+      "code": "import os,sys,json,hashlib\nfrom pathlib import Path\nsys.path.insert(0,os.environ[\"CLOUD_SANDBOX_HELPERS\"])\nfrom site_handler import SiteFilesApiClient\napi=SiteFilesApiClient.from_environment()\nout=Path(os.environ[\"CLOUD_TASK_ARTIFACTS\"]); out.mkdir(parents=True,exist_ok=True)\npaths=[\"includes/header.php\",\"assets/css/reviews-navigation.css\",\"assets/js/reviews-navigation.js\"]\nreport={\"status\":\"success\",\"read_only\":True,\"database_modified\":False,\"site_files_modified\":False,\"files\":{}}\nfor path in paths:\n    try:\n        raw=api.read_bytes(path); text=raw.decode(\"utf-8-sig\",errors=\"replace\")\n        report[\"files\"][path]={\"bytes\":len(raw),\"sha256\":hashlib.sha256(raw).hexdigest(),\"content\":text}\n        if path.endswith(\"header.php\"):\n            token='<span class=\"nav-reviews-chevron\" aria-hidden=\"true\">⌄</span>'\n            report[\"files\"][path][\"exact_glyph_count\"]=text.count(token)\n            report[\"files\"][path][\"total_chevron_refs\"]=text.count(\"nav-reviews-chevron\")\n        else:\n            report[\"files\"][path][\"relevant_lines\"]=[{\"line\":i+1,\"text\":line[:900]} for i,line in enumerate(text.splitlines()) if \"nav-reviews\" in line or \"chevron\" in line]\n    except Exception as exc:\n        report[\"files\"][path]={\"error_type\":type(exc).__name__,\"message\":str(exc)[:300]}\n(out/\"reviews-chevron-svg-source-details.json\").write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding=\"utf-8\")\n# Print source content for targeted files only; this output is part of the task logs.\nfor path,v in report[\"files\"].items():\n    print(\"\\\\n### \"+path)\n    if \"content\" in v:\n        if path.endswith(\".css\"): print(v[\"content\"])\n        else:\n            token='<span class=\"nav-reviews-chevron\" aria-hidden=\"true\">⌄</span>'\n            print(\"sha256=\"+v[\"sha256\"]+\" exact_count=\"+str(v.get(\"exact_glyph_count\")))\n            for m in [i for i in range(len(v[\"content\"])) if v[\"content\"].startswith(token,i)]:\n                print(v[\"content\"][max(0,m-250):m+len(token)+250])\n    else: print(v)\n",
+      "timeout_seconds": 300
+    }
+  ]
+}
