@@ -1,0 +1,42 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-02T16:17:58.133365+00:00",
+  "finished_at_utc": "2026-12-02T16:18:00.228036+00:00",
+  "total_duration_seconds": 2.095,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "reviews-chevron-svg-source-details-20261202a",
+      "name": "Inspect exact glyph count and nav chevron styles",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 300,
+      "duration_seconds": 2.085,
+      "started_at_utc": "2026-12-02T16:17:58.141167+00:00",
+      "finished_at_utc": "2026-12-02T16:18:00.228036+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\reviews-chevron-svg-source-details-20261202a\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/reviews-chevron-svg-source-details-20261202a/workspace",
+      "stdout": "tasks/reviews-chevron-svg-source-details-20261202a/stdout.log",
+      "stderr": "tasks/reviews-chevron-svg-source-details-20261202a/stderr.log",
+      "artifacts": [
+        "tasks/reviews-chevron-svg-source-details-20261202a/artifacts/reviews-chevron-svg-source-details.json"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/cloud-sandbox-install-test",
+  "run_id": "46924196066",
+  "run_attempt": 1,
+  "source_commit": "c4ec1fcdbbf4a01cea38e19ec61c8d1353469c54",
+  "results_branch": "sandbox-results/run-46924196066-attempt-1",
+  "published_at_utc": "2026-12-02T16:18:01.565198+00:00",
+  "persisted_file_count": 8,
+  "persisted_bytes": 26259,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 502,
+      "sha256": "8edfcd51e0b9022044864216be5c8857935d3ec4fc60b85706e19816cc768c8a"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 1542,
+      "sha256": "af79c6ec3a4e0046052749aacff6a83e4bb9475add302883c39624e1c017ff4f"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 859,
+      "sha256": "1f1259d7b7e57e77b4d61189278d73f604f699f227d566be09876dc195115c75"
+    },
+    {
+      "path": "tasks/reviews-chevron-svg-source-details-20261202a/artifacts/reviews-chevron-svg-source-details.json",
+      "size_bytes": 16101,
+      "sha256": "0e75a7e9c28c37a3f20eea0e43bf53d9b4d532ba11896988bb428ea5ebdf99c6"
+    },
+    {
+      "path": "tasks/reviews-chevron-svg-source-details-20261202a/result.json",
+      "size_bytes": 1039,
+      "sha256": "06982b380ff17c805df95aab4e4b4b1385d72dda24c213403e55ffdca7274725"
+    },
+    {
+      "path": "tasks/reviews-chevron-svg-source-details-20261202a/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/reviews-chevron-svg-source-details-20261202a/stdout.log",
+      "size_bytes": 4170,
+      "sha256": "61dea999f1896699331e2973ae8f03913da50ab938b9a6d80a65b34b6183c540"
+    },
+    {
+      "path": "tasks/reviews-chevron-svg-source-details-20261202a/workspace/_cloud_task.py",
+      "size_bytes": 2046,
+      "sha256": "c9ab53641569465db8b17d270681e37cca8d5a24f0cf8a6e397ac82b52c339d3"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-46924196066"
+}
