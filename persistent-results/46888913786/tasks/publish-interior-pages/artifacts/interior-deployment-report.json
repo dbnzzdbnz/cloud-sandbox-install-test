@@ -1,0 +1,779 @@
+{
+  "status": "success",
+  "category": "vnutrennyaya-otdelka",
+  "service_count": 8,
+  "slugs": [
+    "chernovaya-i-chistovaya-otdelka",
+    "shtukaturka-i-shpaklyovka",
+    "montazh-gipsokartona",
+    "pokraska-sten-i-potolkov",
+    "otdelka-potolkov",
+    "ukladka-laminata-i-napolnyh-pokrytiy",
+    "ukladka-plitki",
+    "otdelka-panelyami-i-derevom"
+  ],
+  "template_path": "uslugi/vnutrennyaya-otdelka/interior-service-template.php",
+  "data_path": "uslugi/vnutrennyaya-otdelka/interior-services-data.php",
+  "stylesheet_path": "assets/css/service-interior-pages-v2.css",
+  "template_sha256": "902602ff43a25a57856988485a20ba5da3566b4b3a32b59b295e2be7e6664a32",
+  "data_sha256": "e307ded7809a8046481042f4b92246a64ef5a560c7ec4df211bfdf5ff13fd880",
+  "images": {
+    "/assets/images/portfolio/our-works/full/photo-010.webp": {
+      "size": 123430,
+      "sha256": "3518f5e6d4b7517cd4646b0879abd843ff4e12f575c12fdc01eb57df9fe93d03"
+    },
+    "/assets/images/portfolio/our-works/full/photo-050.webp": {
+      "size": 83678,
+      "sha256": "8037ca66cb0c2093eae1dd2a920f5aff2052cf4a16f4478816ff23ec1859d559"
+    },
+    "/assets/images/portfolio/our-works/full/photo-125.webp": {
+      "size": 91980,
+      "sha256": "cb5cc4e0e2a57c7fea4f88c5cb5f65546f0551579cff2a4f97aa275b74c4551c"
+    },
+    "/assets/images/portfolio/our-works/full/photo-211.webp": {
+      "size": 116838,
+      "sha256": "035244b0d6abd2d25cdc1de3f5b95a6cca5ff2f388120cc4e516c459a8a3e468"
+    },
+    "/assets/images/portfolio/our-works/full/photo-212.webp": {
+      "size": 149830,
+      "sha256": "3f373c3b8e7ed183f70729637ac945c65f56691f69555e328a14206a4bd2d7d3"
+    },
+    "/assets/images/portfolio/our-works/full/photo-214.webp": {
+      "size": 119892,
+      "sha256": "63d150f22be46c5e95848c2d85aac68ce8d4425d2b2f3e614e785abf481e7fab"
+    },
+    "/assets/images/portfolio/our-works/full/photo-215.webp": {
+      "size": 159980,
+      "sha256": "b9e31d9cfedb712d4b87b18ad984c38f24f3931f35dddb29f554c48037ef7000"
+    }
+  },
+  "route_backups": [
+    "uslugi/vnutrennyaya-otdelka/chernovaya-i-chistovaya-otdelka/index.php",
+    "uslugi/vnutrennyaya-otdelka/shtukaturka-i-shpaklyovka/index.php",
+    "uslugi/vnutrennyaya-otdelka/montazh-gipsokartona/index.php",
+    "uslugi/vnutrennyaya-otdelka/pokraska-sten-i-potolkov/index.php",
+    "uslugi/vnutrennyaya-otdelka/otdelka-potolkov/index.php",
+    "uslugi/vnutrennyaya-otdelka/ukladka-laminata-i-napolnyh-pokrytiy/index.php",
+    "uslugi/vnutrennyaya-otdelka/ukladka-plitki/index.php",
+    "uslugi/vnutrennyaya-otdelka/otdelka-panelyami-i-derevom/index.php"
+  ],
+  "checks": {
+    "database_modified": false,
+    "shared_includes_modified": false,
+    "shared_stylesheet_modified": false,
+    "shared_form_endpoint_modified": false,
+    "other_categories_modified": false,
+    "credentials_emitted": false
+  },
+  "pages": [
+    {
+      "slug": "chernovaya-i-chistovaya-otdelka",
+      "url": "https://servis-remstroi.ru/uslugi/vnutrennyaya-otdelka/chernovaya-i-chistovaya-otdelka/",
+      "http_status": 200,
+      "title": "Черновая и чистовая отделка дома в Москве и области — Servis-Remstroi",
+      "h1": "Черновая и чистовая отделка",
+      "canonical": "https://servis-remstroi.ru/uslugi/vnutrennyaya-otdelka/chernovaya-i-chistovaya-otdelka/",
+      "faq_count": 8,
+      "images": [
+        {
+          "src": "/assets/images/portfolio/our-works/full/photo-010.webp",
+          "alt": "Фото из галереи: помещение на этапе внутренней отделки с открытыми поверхностями",
+          "complete": true
+        },
+        {
+          "src": "/assets/images/portfolio/our-works/full/photo-050.webp",
+          "alt": "Фото из галереи: внутренние отделочные работы в комнате",
+          "complete": true
+        }
+      ],
+      "form_category": "vnutrennyaya-otdelka",
+      "form_slug": "chernovaya-i-chistovaya-otdelka",
+      "mobile_overflow": false
+    },
+    {
+      "slug": "shtukaturka-i-shpaklyovka",
+      "url": "https://servis-remstroi.ru/uslugi/vnutrennyaya-otdelka/shtukaturka-i-shpaklyovka/",
+      "http_status": 200,
+      "title": "Штукатурка и шпаклёвка стен в Москве и области — Servis-Remstroi",
+      "h1": "Штукатурка и шпаклёвка",
+      "canonical": "https://servis-remstroi.ru/uslugi/vnutrennyaya-otdelka/shtukaturka-i-shpaklyovka/",
+      "faq_count": 8,
+      "images": [
+        {
+          "src": "/assets/images/portfolio/our-works/full/photo-050.webp",
+          "alt": "Фото из галереи: мастер выполняет внутренние отделочные работы в комнате",
+          "complete": true
+        },
+        {
+          "src": "/assets/images/portfolio/our-works/full/photo-125.webp",
+          "alt": "Фото из галереи: помещение с подготовленными внутренними стенами",
+          "complete": true
+        }
+      ],
+      "form_category": "vnutrennyaya-otdelka",
+      "form_slug": "shtukaturka-i-shpaklyovka",
+      "mobile_overflow": false
+    },
+    {
+      "slug": "montazh-gipsokartona",
+      "url": "https://servis-remstroi.ru/uslugi/vnutrennyaya-otdelka/montazh-gipsokartona/",
+      "http_status": 200,
+      "title": "Монтаж гипсокартона на стены и потолок в Москве и области — Servis-Remstroi",
+      "h1": "Монтаж гипсокартона",
+      "canonical": "https://servis-remstroi.ru/uslugi/vnutrennyaya-otdelka/montazh-gipsokartona/",
+      "faq_count": 8,
+      "images": [
+        {
+          "src": "/assets/images/portfolio/our-works/full/photo-010.webp",
+          "alt": "Фото из галереи: помещение на этапе подготовки внутренних поверхностей",
+          "complete": true
+        },
+        {
+          "src": "/assets/images/portfolio/our-works/full/photo-211.webp",
+          "alt": "Фото из галереи: внутренняя отделка комнаты с листовыми и потолочными поверхностями",
+          "complete": true
+        }
+      ],
+      "form_category": "vnutrennyaya-otdelka",
+      "form_slug": "montazh-gipsokartona",
+      "mobile_overflow": false
+    },
+    {
+      "slug": "pokraska-sten-i-potolkov",
+      "url": "https://servis-remstroi.ru/uslugi/vnutrennyaya-otdelka/pokraska-sten-i-potolkov/",
+      "http_status": 200,
+      "title": "Покраска стен и потолков в Москве и области — Servis-Remstroi",
+      "h1": "Покраска стен и потолков",
+      "canonical": "https://servis-remstroi.ru/uslugi/vnutrennyaya-otdelka/pokraska-sten-i-potolkov/",
+      "faq_count": 8,
+      "images": [
+        {
+          "src": "/assets/images/portfolio/our-works/full/photo-050.webp",
+          "alt": "Фото из галереи: специалист работает с внутренней поверхностью комнаты",
+          "complete": true
+        },
+        {
+          "src": "/assets/images/portfolio/our-works/full/photo-125.webp",
+          "alt": "Фото из галереи: интерьер комнаты с отделанными стенами и потолком",
+          "complete": true
+        }
+      ],
+      "form_category": "vnutrennyaya-otdelka",
+      "form_slug": "pokraska-sten-i-potolkov",
+      "mobile_overflow": false
+    },
+    {
+      "slug": "otdelka-potolkov",
+      "url": "https://servis-remstroi.ru/uslugi/vnutrennyaya-otdelka/otdelka-potolkov/",
+      "http_status": 200,
+      "title": "Отделка потолков в Москве и области — Servis-Remstroi",
+      "h1": "Отделка потолков",
+      "canonical": "https://servis-remstroi.ru/uslugi/vnutrennyaya-otdelka/otdelka-potolkov/",
+      "faq_count": 8,
+      "images": [
+        {
+          "src": "/assets/images/portfolio/our-works/full/photo-211.webp",
+          "alt": "Фото из галереи: отделка потолка внутри помещения деревянными панелями",
+          "complete": true
+        },
+        {
+          "src": "/assets/images/portfolio/our-works/full/photo-215.webp",
+          "alt": "Фото из галереи: внутренняя отделка потолочной поверхности и комнаты",
+          "complete": true
+        }
+      ],
+      "form_category": "vnutrennyaya-otdelka",
+      "form_slug": "otdelka-potolkov",
+      "mobile_overflow": false
+    },
+    {
+      "slug": "ukladka-laminata-i-napolnyh-pokrytiy",
+      "url": "https://servis-remstroi.ru/uslugi/vnutrennyaya-otdelka/ukladka-laminata-i-napolnyh-pokrytiy/",
+      "http_status": 200,
+      "title": "Укладка ламината и напольных покрытий в Москве и области — Servis-Remstroi",
+      "h1": "Укладка ламината и напольных покрытий",
+      "canonical": "https://servis-remstroi.ru/uslugi/vnutrennyaya-otdelka/ukladka-laminata-i-napolnyh-pokrytiy/",
+      "faq_count": 8,
+      "images": [
+        {
+          "src": "/assets/images/portfolio/our-works/full/photo-010.webp",
+          "alt": "Фото из галереи: пол внутри помещения на этапе внутренней отделки",
+          "complete": true
+        },
+        {
+          "src": "/assets/images/portfolio/our-works/full/photo-212.webp",
+          "alt": "Фото из галереи: помещение с внутренней деревянной отделкой и напольной поверхностью",
+          "complete": true
+        }
+      ],
+      "form_category": "vnutrennyaya-otdelka",
+      "form_slug": "ukladka-laminata-i-napolnyh-pokrytiy",
+      "mobile_overflow": false
+    },
+    {
+      "slug": "ukladka-plitki",
+      "url": "https://servis-remstroi.ru/uslugi/vnutrennyaya-otdelka/ukladka-plitki/",
+      "http_status": 200,
+      "title": "Укладка плитки на пол и стены в Москве и области — Servis-Remstroi",
+      "h1": "Укладка плитки",
+      "canonical": "https://servis-remstroi.ru/uslugi/vnutrennyaya-otdelka/ukladka-plitki/",
+      "faq_count": 8,
+      "images": [
+        {
+          "src": "/assets/images/portfolio/our-works/full/photo-125.webp",
+          "alt": "Фото из галереи: внутреннее помещение на этапе отделки",
+          "complete": true
+        },
+        {
+          "src": "/assets/images/portfolio/our-works/full/photo-214.webp",
+          "alt": "Фото из галереи: внутренняя отделка помещения с отделанными поверхностями",
+          "complete": true
+        }
+      ],
+      "form_category": "vnutrennyaya-otdelka",
+      "form_slug": "ukladka-plitki",
+      "mobile_overflow": false
+    },
+    {
+      "slug": "otdelka-panelyami-i-derevom",
+      "url": "https://servis-remstroi.ru/uslugi/vnutrennyaya-otdelka/otdelka-panelyami-i-derevom/",
+      "http_status": 200,
+      "title": "Отделка стен панелями и деревом в Москве и области — Servis-Remstroi",
+      "h1": "Отделка панелями и деревом",
+      "canonical": "https://servis-remstroi.ru/uslugi/vnutrennyaya-otdelka/otdelka-panelyami-i-derevom/",
+      "faq_count": 8,
+      "images": [
+        {
+          "src": "/assets/images/portfolio/our-works/full/photo-211.webp",
+          "alt": "Фото из галереи: внутренняя деревянная панельная отделка стены и потолка",
+          "complete": true
+        },
+        {
+          "src": "/assets/images/portfolio/our-works/full/photo-214.webp",
+          "alt": "Фото из галереи: деревянная внутренняя отделка комнаты",
+          "complete": true
+        }
+      ],
+      "form_category": "vnutrennyaya-otdelka",
+      "form_slug": "otdelka-panelyami-i-derevom",
+      "mobile_overflow": false
+    }
+  ],
+  "browser_qa": {
+    "status": "success",
+    "pages": [
+      {
+        "slug": "chernovaya-i-chistovaya-otdelka",
+        "url": "https://servis-remstroi.ru/uslugi/vnutrennyaya-otdelka/chernovaya-i-chistovaya-otdelka/",
+        "http_status": 200,
+        "title": "Черновая и чистовая отделка дома в Москве и области — Servis-Remstroi",
+        "h1": "Черновая и чистовая отделка",
+        "canonical": "https://servis-remstroi.ru/uslugi/vnutrennyaya-otdelka/chernovaya-i-chistovaya-otdelka/",
+        "description": "Черновая и чистовая отделка помещений: подготовка оснований, инженерные вводы, выравнивание стен и полов, монтаж покрытий и финишная приёмка.",
+        "faq_count": 8,
+        "form": 1,
+        "form_category": "vnutrennyaya-otdelka",
+        "form_slug": "chernovaya-i-chistovaya-otdelka",
+        "privacy_link": 1,
+        "images": [
+          {
+            "src": "/assets/images/portfolio/our-works/full/photo-010.webp",
+            "alt": "Фото из галереи: помещение на этапе внутренней отделки с открытыми поверхностями",
+            "complete": true
+          },
+          {
+            "src": "/assets/images/portfolio/our-works/full/photo-050.webp",
+            "alt": "Фото из галереи: внутренние отделочные работы в комнате",
+            "complete": true
+          }
+        ],
+        "anchors": 5,
+        "placeholders": false,
+        "viewports": [
+          {
+            "width": 1440,
+            "viewport": 1440,
+            "scroll": 1440,
+            "bodyScroll": 1440
+          },
+          {
+            "width": 1024,
+            "viewport": 1024,
+            "scroll": 1024,
+            "bodyScroll": 1024
+          },
+          {
+            "width": 768,
+            "viewport": 768,
+            "scroll": 768,
+            "bodyScroll": 768
+          },
+          {
+            "width": 390,
+            "viewport": 390,
+            "scroll": 390,
+            "bodyScroll": 390
+          },
+          {
+            "width": 360,
+            "viewport": 360,
+            "scroll": 360,
+            "bodyScroll": 360
+          }
+        ],
+        "invalid_phone_rejected": true,
+        "unique_meta": true,
+        "valid": true
+      },
+      {
+        "slug": "shtukaturka-i-shpaklyovka",
+        "url": "https://servis-remstroi.ru/uslugi/vnutrennyaya-otdelka/shtukaturka-i-shpaklyovka/",
+        "http_status": 200,
+        "title": "Штукатурка и шпаклёвка стен в Москве и области — Servis-Remstroi",
+        "h1": "Штукатурка и шпаклёвка",
+        "canonical": "https://servis-remstroi.ru/uslugi/vnutrennyaya-otdelka/shtukaturka-i-shpaklyovka/",
+        "description": "Штукатурка и шпаклёвка стен: оценка основания, выставление плоскостей, подготовка углов и проёмов, выравнивание и подготовка под финиш.",
+        "faq_count": 8,
+        "form": 1,
+        "form_category": "vnutrennyaya-otdelka",
+        "form_slug": "shtukaturka-i-shpaklyovka",
+        "privacy_link": 1,
+        "images": [
+          {
+            "src": "/assets/images/portfolio/our-works/full/photo-050.webp",
+            "alt": "Фото из галереи: мастер выполняет внутренние отделочные работы в комнате",
+            "complete": true
+          },
+          {
+            "src": "/assets/images/portfolio/our-works/full/photo-125.webp",
+            "alt": "Фото из галереи: помещение с подготовленными внутренними стенами",
+            "complete": true
+          }
+        ],
+        "anchors": 5,
+        "placeholders": false,
+        "viewports": [
+          {
+            "width": 1440,
+            "viewport": 1440,
+            "scroll": 1440,
+            "bodyScroll": 1440
+          },
+          {
+            "width": 1024,
+            "viewport": 1024,
+            "scroll": 1024,
+            "bodyScroll": 1024
+          },
+          {
+            "width": 768,
+            "viewport": 768,
+            "scroll": 768,
+            "bodyScroll": 768
+          },
+          {
+            "width": 390,
+            "viewport": 390,
+            "scroll": 390,
+            "bodyScroll": 390
+          },
+          {
+            "width": 360,
+            "viewport": 360,
+            "scroll": 360,
+            "bodyScroll": 360
+          }
+        ],
+        "invalid_phone_rejected": true,
+        "unique_meta": true,
+        "valid": true
+      },
+      {
+        "slug": "montazh-gipsokartona",
+        "url": "https://servis-remstroi.ru/uslugi/vnutrennyaya-otdelka/montazh-gipsokartona/",
+        "http_status": 200,
+        "title": "Монтаж гипсокартона на стены и потолок в Москве и области — Servis-Remstroi",
+        "h1": "Монтаж гипсокартона",
+        "canonical": "https://servis-remstroi.ru/uslugi/vnutrennyaya-otdelka/montazh-gipsokartona/",
+        "description": "Монтаж гипсокартона: каркас или клеевой способ, разметка, профили, листы, усиления, проёмы, швы и подготовка поверхности под финиш.",
+        "faq_count": 8,
+        "form": 1,
+        "form_category": "vnutrennyaya-otdelka",
+        "form_slug": "montazh-gipsokartona",
+        "privacy_link": 1,
+        "images": [
+          {
+            "src": "/assets/images/portfolio/our-works/full/photo-010.webp",
+            "alt": "Фото из галереи: помещение на этапе подготовки внутренних поверхностей",
+            "complete": true
+          },
+          {
+            "src": "/assets/images/portfolio/our-works/full/photo-211.webp",
+            "alt": "Фото из галереи: внутренняя отделка комнаты с листовыми и потолочными поверхностями",
+            "complete": true
+          }
+        ],
+        "anchors": 5,
+        "placeholders": false,
+        "viewports": [
+          {
+            "width": 1440,
+            "viewport": 1440,
+            "scroll": 1440,
+            "bodyScroll": 1440
+          },
+          {
+            "width": 1024,
+            "viewport": 1024,
+            "scroll": 1024,
+            "bodyScroll": 1024
+          },
+          {
+            "width": 768,
+            "viewport": 768,
+            "scroll": 768,
+            "bodyScroll": 768
+          },
+          {
+            "width": 390,
+            "viewport": 390,
+            "scroll": 390,
+            "bodyScroll": 390
+          },
+          {
+            "width": 360,
+            "viewport": 360,
+            "scroll": 360,
+            "bodyScroll": 360
+          }
+        ],
+        "invalid_phone_rejected": true,
+        "unique_meta": true,
+        "valid": true
+      },
+      {
+        "slug": "pokraska-sten-i-potolkov",
+        "url": "https://servis-remstroi.ru/uslugi/vnutrennyaya-otdelka/pokraska-sten-i-potolkov/",
+        "http_status": 200,
+        "title": "Покраска стен и потолков в Москве и области — Servis-Remstroi",
+        "h1": "Покраска стен и потолков",
+        "canonical": "https://servis-remstroi.ru/uslugi/vnutrennyaya-otdelka/pokraska-sten-i-potolkov/",
+        "description": "Покраска стен и потолков: оценка и подготовка основания, шпаклёвка и шлифование при необходимости, грунтование и нанесение финишных слоёв.",
+        "faq_count": 8,
+        "form": 1,
+        "form_category": "vnutrennyaya-otdelka",
+        "form_slug": "pokraska-sten-i-potolkov",
+        "privacy_link": 1,
+        "images": [
+          {
+            "src": "/assets/images/portfolio/our-works/full/photo-050.webp",
+            "alt": "Фото из галереи: специалист работает с внутренней поверхностью комнаты",
+            "complete": true
+          },
+          {
+            "src": "/assets/images/portfolio/our-works/full/photo-125.webp",
+            "alt": "Фото из галереи: интерьер комнаты с отделанными стенами и потолком",
+            "complete": true
+          }
+        ],
+        "anchors": 5,
+        "placeholders": false,
+        "viewports": [
+          {
+            "width": 1440,
+            "viewport": 1440,
+            "scroll": 1440,
+            "bodyScroll": 1440
+          },
+          {
+            "width": 1024,
+            "viewport": 1024,
+            "scroll": 1024,
+            "bodyScroll": 1024
+          },
+          {
+            "width": 768,
+            "viewport": 768,
+            "scroll": 768,
+            "bodyScroll": 768
+          },
+          {
+            "width": 390,
+            "viewport": 390,
+            "scroll": 390,
+            "bodyScroll": 390
+          },
+          {
+            "width": 360,
+            "viewport": 360,
+            "scroll": 360,
+            "bodyScroll": 360
+          }
+        ],
+        "invalid_phone_rejected": true,
+        "unique_meta": true,
+        "valid": true
+      },
+      {
+        "slug": "otdelka-potolkov",
+        "url": "https://servis-remstroi.ru/uslugi/vnutrennyaya-otdelka/otdelka-potolkov/",
+        "http_status": 200,
+        "title": "Отделка потолков в Москве и области — Servis-Remstroi",
+        "h1": "Отделка потолков",
+        "canonical": "https://servis-remstroi.ru/uslugi/vnutrennyaya-otdelka/otdelka-potolkov/",
+        "description": "Отделка потолков: подготовка перекрытия, выравнивание, гипсокартонные и панельные решения, ниши, световые выводы и финишное покрытие.",
+        "faq_count": 8,
+        "form": 1,
+        "form_category": "vnutrennyaya-otdelka",
+        "form_slug": "otdelka-potolkov",
+        "privacy_link": 1,
+        "images": [
+          {
+            "src": "/assets/images/portfolio/our-works/full/photo-211.webp",
+            "alt": "Фото из галереи: отделка потолка внутри помещения деревянными панелями",
+            "complete": true
+          },
+          {
+            "src": "/assets/images/portfolio/our-works/full/photo-215.webp",
+            "alt": "Фото из галереи: внутренняя отделка потолочной поверхности и комнаты",
+            "complete": true
+          }
+        ],
+        "anchors": 5,
+        "placeholders": false,
+        "viewports": [
+          {
+            "width": 1440,
+            "viewport": 1440,
+            "scroll": 1440,
+            "bodyScroll": 1440
+          },
+          {
+            "width": 1024,
+            "viewport": 1024,
+            "scroll": 1024,
+            "bodyScroll": 1024
+          },
+          {
+            "width": 768,
+            "viewport": 768,
+            "scroll": 768,
+            "bodyScroll": 768
+          },
+          {
+            "width": 390,
+            "viewport": 390,
+            "scroll": 390,
+            "bodyScroll": 390
+          },
+          {
+            "width": 360,
+            "viewport": 360,
+            "scroll": 360,
+            "bodyScroll": 360
+          }
+        ],
+        "invalid_phone_rejected": true,
+        "unique_meta": true,
+        "valid": true
+      },
+      {
+        "slug": "ukladka-laminata-i-napolnyh-pokrytiy",
+        "url": "https://servis-remstroi.ru/uslugi/vnutrennyaya-otdelka/ukladka-laminata-i-napolnyh-pokrytiy/",
+        "http_status": 200,
+        "title": "Укладка ламината и напольных покрытий в Москве и области — Servis-Remstroi",
+        "h1": "Укладка ламината и напольных покрытий",
+        "canonical": "https://servis-remstroi.ru/uslugi/vnutrennyaya-otdelka/ukladka-laminata-i-napolnyh-pokrytiy/",
+        "description": "Укладка ламината и напольных покрытий: проверка основания, подготовка пола, подложка, раскладка, стыки, зазоры и монтаж плинтусов.",
+        "faq_count": 8,
+        "form": 1,
+        "form_category": "vnutrennyaya-otdelka",
+        "form_slug": "ukladka-laminata-i-napolnyh-pokrytiy",
+        "privacy_link": 1,
+        "images": [
+          {
+            "src": "/assets/images/portfolio/our-works/full/photo-010.webp",
+            "alt": "Фото из галереи: пол внутри помещения на этапе внутренней отделки",
+            "complete": true
+          },
+          {
+            "src": "/assets/images/portfolio/our-works/full/photo-212.webp",
+            "alt": "Фото из галереи: помещение с внутренней деревянной отделкой и напольной поверхностью",
+            "complete": true
+          }
+        ],
+        "anchors": 5,
+        "placeholders": false,
+        "viewports": [
+          {
+            "width": 1440,
+            "viewport": 1440,
+            "scroll": 1440,
+            "bodyScroll": 1440
+          },
+          {
+            "width": 1024,
+            "viewport": 1024,
+            "scroll": 1024,
+            "bodyScroll": 1024
+          },
+          {
+            "width": 768,
+            "viewport": 768,
+            "scroll": 768,
+            "bodyScroll": 768
+          },
+          {
+            "width": 390,
+            "viewport": 390,
+            "scroll": 390,
+            "bodyScroll": 390
+          },
+          {
+            "width": 360,
+            "viewport": 360,
+            "scroll": 360,
+            "bodyScroll": 360
+          }
+        ],
+        "invalid_phone_rejected": true,
+        "unique_meta": true,
+        "valid": true
+      },
+      {
+        "slug": "ukladka-plitki",
+        "url": "https://servis-remstroi.ru/uslugi/vnutrennyaya-otdelka/ukladka-plitki/",
+        "http_status": 200,
+        "title": "Укладка плитки на пол и стены в Москве и области — Servis-Remstroi",
+        "h1": "Укладка плитки",
+        "canonical": "https://servis-remstroi.ru/uslugi/vnutrennyaya-otdelka/ukladka-plitki/",
+        "description": "Укладка плитки: проверка основания, гидроизоляция влажных зон по задаче, раскладка, подбор клеевой системы, затирка и оформление углов и примыканий.",
+        "faq_count": 8,
+        "form": 1,
+        "form_category": "vnutrennyaya-otdelka",
+        "form_slug": "ukladka-plitki",
+        "privacy_link": 1,
+        "images": [
+          {
+            "src": "/assets/images/portfolio/our-works/full/photo-125.webp",
+            "alt": "Фото из галереи: внутреннее помещение на этапе отделки",
+            "complete": true
+          },
+          {
+            "src": "/assets/images/portfolio/our-works/full/photo-214.webp",
+            "alt": "Фото из галереи: внутренняя отделка помещения с отделанными поверхностями",
+            "complete": true
+          }
+        ],
+        "anchors": 5,
+        "placeholders": false,
+        "viewports": [
+          {
+            "width": 1440,
+            "viewport": 1440,
+            "scroll": 1440,
+            "bodyScroll": 1440
+          },
+          {
+            "width": 1024,
+            "viewport": 1024,
+            "scroll": 1024,
+            "bodyScroll": 1024
+          },
+          {
+            "width": 768,
+            "viewport": 768,
+            "scroll": 768,
+            "bodyScroll": 768
+          },
+          {
+            "width": 390,
+            "viewport": 390,
+            "scroll": 390,
+            "bodyScroll": 390
+          },
+          {
+            "width": 360,
+            "viewport": 360,
+            "scroll": 360,
+            "bodyScroll": 360
+          }
+        ],
+        "invalid_phone_rejected": true,
+        "unique_meta": true,
+        "valid": true
+      },
+      {
+        "slug": "otdelka-panelyami-i-derevom",
+        "url": "https://servis-remstroi.ru/uslugi/vnutrennyaya-otdelka/otdelka-panelyami-i-derevom/",
+        "http_status": 200,
+        "title": "Отделка стен панелями и деревом в Москве и области — Servis-Remstroi",
+        "h1": "Отделка панелями и деревом",
+        "canonical": "https://servis-remstroi.ru/uslugi/vnutrennyaya-otdelka/otdelka-panelyami-i-derevom/",
+        "description": "Отделка стен панелями и деревом: проверка основания, подсистема, раскладка, крепление, оформление углов, проёмов и защитная обработка древесины.",
+        "faq_count": 8,
+        "form": 1,
+        "form_category": "vnutrennyaya-otdelka",
+        "form_slug": "otdelka-panelyami-i-derevom",
+        "privacy_link": 1,
+        "images": [
+          {
+            "src": "/assets/images/portfolio/our-works/full/photo-211.webp",
+            "alt": "Фото из галереи: внутренняя деревянная панельная отделка стены и потолка",
+            "complete": true
+          },
+          {
+            "src": "/assets/images/portfolio/our-works/full/photo-214.webp",
+            "alt": "Фото из галереи: деревянная внутренняя отделка комнаты",
+            "complete": true
+          }
+        ],
+        "anchors": 5,
+        "placeholders": false,
+        "viewports": [
+          {
+            "width": 1440,
+            "viewport": 1440,
+            "scroll": 1440,
+            "bodyScroll": 1440
+          },
+          {
+            "width": 1024,
+            "viewport": 1024,
+            "scroll": 1024,
+            "bodyScroll": 1024
+          },
+          {
+            "width": 768,
+            "viewport": 768,
+            "scroll": 768,
+            "bodyScroll": 768
+          },
+          {
+            "width": 390,
+            "viewport": 390,
+            "scroll": 390,
+            "bodyScroll": 390
+          },
+          {
+            "width": 360,
+            "viewport": 360,
+            "scroll": 360,
+            "bodyScroll": 360
+          }
+        ],
+        "invalid_phone_rejected": true,
+        "unique_meta": true,
+        "valid": true
+      }
+    ],
+    "browser_errors": [],
+    "viewport_widths": [
+      1440,
+      1024,
+      768,
+      390,
+      360
+    ]
+  }
+}

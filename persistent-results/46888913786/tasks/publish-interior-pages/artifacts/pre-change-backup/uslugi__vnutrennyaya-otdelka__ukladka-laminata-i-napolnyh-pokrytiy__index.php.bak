@@ -1,0 +1,7 @@
+<?php
+declare(strict_types=1);
+require_once dirname(__DIR__, 3) . '/includes/bootstrap.php';
+$servicePageType = 'service';
+$serviceCategorySlug = 'vnutrennyaya-otdelka';
+$serviceSlug = 'ukladka-laminata-i-napolnyh-pokrytiy';
+require APP_ROOT . '/pages/service-placeholder.php';

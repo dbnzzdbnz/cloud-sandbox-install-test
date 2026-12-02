@@ -1,0 +1,517 @@
+{
+  "status": "success",
+  "pages": [
+    {
+      "slug": "chernovaya-i-chistovaya-otdelka",
+      "url": "https://servis-remstroi.ru/uslugi/vnutrennyaya-otdelka/chernovaya-i-chistovaya-otdelka/",
+      "http_status": 200,
+      "title": "Черновая и чистовая отделка дома в Москве и области — Servis-Remstroi",
+      "h1": "Черновая и чистовая отделка",
+      "canonical": "https://servis-remstroi.ru/uslugi/vnutrennyaya-otdelka/chernovaya-i-chistovaya-otdelka/",
+      "description": "Черновая и чистовая отделка помещений: подготовка оснований, инженерные вводы, выравнивание стен и полов, монтаж покрытий и финишная приёмка.",
+      "faq_count": 8,
+      "form": 1,
+      "form_category": "vnutrennyaya-otdelka",
+      "form_slug": "chernovaya-i-chistovaya-otdelka",
+      "privacy_link": 1,
+      "images": [
+        {
+          "src": "/assets/images/portfolio/our-works/full/photo-010.webp",
+          "alt": "Фото из галереи: помещение на этапе внутренней отделки с открытыми поверхностями",
+          "complete": true
+        },
+        {
+          "src": "/assets/images/portfolio/our-works/full/photo-050.webp",
+          "alt": "Фото из галереи: внутренние отделочные работы в комнате",
+          "complete": true
+        }
+      ],
+      "anchors": 5,
+      "placeholders": false,
+      "viewports": [
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "scroll": 1440,
+          "bodyScroll": 1440
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "scroll": 1024,
+          "bodyScroll": 1024
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "scroll": 768,
+          "bodyScroll": 768
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "scroll": 390,
+          "bodyScroll": 390
+        },
+        {
+          "width": 360,
+          "viewport": 360,
+          "scroll": 360,
+          "bodyScroll": 360
+        }
+      ],
+      "invalid_phone_rejected": true,
+      "unique_meta": true,
+      "valid": true
+    },
+    {
+      "slug": "shtukaturka-i-shpaklyovka",
+      "url": "https://servis-remstroi.ru/uslugi/vnutrennyaya-otdelka/shtukaturka-i-shpaklyovka/",
+      "http_status": 200,
+      "title": "Штукатурка и шпаклёвка стен в Москве и области — Servis-Remstroi",
+      "h1": "Штукатурка и шпаклёвка",
+      "canonical": "https://servis-remstroi.ru/uslugi/vnutrennyaya-otdelka/shtukaturka-i-shpaklyovka/",
+      "description": "Штукатурка и шпаклёвка стен: оценка основания, выставление плоскостей, подготовка углов и проёмов, выравнивание и подготовка под финиш.",
+      "faq_count": 8,
+      "form": 1,
+      "form_category": "vnutrennyaya-otdelka",
+      "form_slug": "shtukaturka-i-shpaklyovka",
+      "privacy_link": 1,
+      "images": [
+        {
+          "src": "/assets/images/portfolio/our-works/full/photo-050.webp",
+          "alt": "Фото из галереи: мастер выполняет внутренние отделочные работы в комнате",
+          "complete": true
+        },
+        {
+          "src": "/assets/images/portfolio/our-works/full/photo-125.webp",
+          "alt": "Фото из галереи: помещение с подготовленными внутренними стенами",
+          "complete": true
+        }
+      ],
+      "anchors": 5,
+      "placeholders": false,
+      "viewports": [
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "scroll": 1440,
+          "bodyScroll": 1440
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "scroll": 1024,
+          "bodyScroll": 1024
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "scroll": 768,
+          "bodyScroll": 768
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "scroll": 390,
+          "bodyScroll": 390
+        },
+        {
+          "width": 360,
+          "viewport": 360,
+          "scroll": 360,
+          "bodyScroll": 360
+        }
+      ],
+      "invalid_phone_rejected": true,
+      "unique_meta": true,
+      "valid": true
+    },
+    {
+      "slug": "montazh-gipsokartona",
+      "url": "https://servis-remstroi.ru/uslugi/vnutrennyaya-otdelka/montazh-gipsokartona/",
+      "http_status": 200,
+      "title": "Монтаж гипсокартона на стены и потолок в Москве и области — Servis-Remstroi",
+      "h1": "Монтаж гипсокартона",
+      "canonical": "https://servis-remstroi.ru/uslugi/vnutrennyaya-otdelka/montazh-gipsokartona/",
+      "description": "Монтаж гипсокартона: каркас или клеевой способ, разметка, профили, листы, усиления, проёмы, швы и подготовка поверхности под финиш.",
+      "faq_count": 8,
+      "form": 1,
+      "form_category": "vnutrennyaya-otdelka",
+      "form_slug": "montazh-gipsokartona",
+      "privacy_link": 1,
+      "images": [
+        {
+          "src": "/assets/images/portfolio/our-works/full/photo-010.webp",
+          "alt": "Фото из галереи: помещение на этапе подготовки внутренних поверхностей",
+          "complete": true
+        },
+        {
+          "src": "/assets/images/portfolio/our-works/full/photo-211.webp",
+          "alt": "Фото из галереи: внутренняя отделка комнаты с листовыми и потолочными поверхностями",
+          "complete": true
+        }
+      ],
+      "anchors": 5,
+      "placeholders": false,
+      "viewports": [
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "scroll": 1440,
+          "bodyScroll": 1440
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "scroll": 1024,
+          "bodyScroll": 1024
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "scroll": 768,
+          "bodyScroll": 768
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "scroll": 390,
+          "bodyScroll": 390
+        },
+        {
+          "width": 360,
+          "viewport": 360,
+          "scroll": 360,
+          "bodyScroll": 360
+        }
+      ],
+      "invalid_phone_rejected": true,
+      "unique_meta": true,
+      "valid": true
+    },
+    {
+      "slug": "pokraska-sten-i-potolkov",
+      "url": "https://servis-remstroi.ru/uslugi/vnutrennyaya-otdelka/pokraska-sten-i-potolkov/",
+      "http_status": 200,
+      "title": "Покраска стен и потолков в Москве и области — Servis-Remstroi",
+      "h1": "Покраска стен и потолков",
+      "canonical": "https://servis-remstroi.ru/uslugi/vnutrennyaya-otdelka/pokraska-sten-i-potolkov/",
+      "description": "Покраска стен и потолков: оценка и подготовка основания, шпаклёвка и шлифование при необходимости, грунтование и нанесение финишных слоёв.",
+      "faq_count": 8,
+      "form": 1,
+      "form_category": "vnutrennyaya-otdelka",
+      "form_slug": "pokraska-sten-i-potolkov",
+      "privacy_link": 1,
+      "images": [
+        {
+          "src": "/assets/images/portfolio/our-works/full/photo-050.webp",
+          "alt": "Фото из галереи: специалист работает с внутренней поверхностью комнаты",
+          "complete": true
+        },
+        {
+          "src": "/assets/images/portfolio/our-works/full/photo-125.webp",
+          "alt": "Фото из галереи: интерьер комнаты с отделанными стенами и потолком",
+          "complete": true
+        }
+      ],
+      "anchors": 5,
+      "placeholders": false,
+      "viewports": [
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "scroll": 1440,
+          "bodyScroll": 1440
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "scroll": 1024,
+          "bodyScroll": 1024
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "scroll": 768,
+          "bodyScroll": 768
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "scroll": 390,
+          "bodyScroll": 390
+        },
+        {
+          "width": 360,
+          "viewport": 360,
+          "scroll": 360,
+          "bodyScroll": 360
+        }
+      ],
+      "invalid_phone_rejected": true,
+      "unique_meta": true,
+      "valid": true
+    },
+    {
+      "slug": "otdelka-potolkov",
+      "url": "https://servis-remstroi.ru/uslugi/vnutrennyaya-otdelka/otdelka-potolkov/",
+      "http_status": 200,
+      "title": "Отделка потолков в Москве и области — Servis-Remstroi",
+      "h1": "Отделка потолков",
+      "canonical": "https://servis-remstroi.ru/uslugi/vnutrennyaya-otdelka/otdelka-potolkov/",
+      "description": "Отделка потолков: подготовка перекрытия, выравнивание, гипсокартонные и панельные решения, ниши, световые выводы и финишное покрытие.",
+      "faq_count": 8,
+      "form": 1,
+      "form_category": "vnutrennyaya-otdelka",
+      "form_slug": "otdelka-potolkov",
+      "privacy_link": 1,
+      "images": [
+        {
+          "src": "/assets/images/portfolio/our-works/full/photo-211.webp",
+          "alt": "Фото из галереи: отделка потолка внутри помещения деревянными панелями",
+          "complete": true
+        },
+        {
+          "src": "/assets/images/portfolio/our-works/full/photo-215.webp",
+          "alt": "Фото из галереи: внутренняя отделка потолочной поверхности и комнаты",
+          "complete": true
+        }
+      ],
+      "anchors": 5,
+      "placeholders": false,
+      "viewports": [
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "scroll": 1440,
+          "bodyScroll": 1440
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "scroll": 1024,
+          "bodyScroll": 1024
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "scroll": 768,
+          "bodyScroll": 768
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "scroll": 390,
+          "bodyScroll": 390
+        },
+        {
+          "width": 360,
+          "viewport": 360,
+          "scroll": 360,
+          "bodyScroll": 360
+        }
+      ],
+      "invalid_phone_rejected": true,
+      "unique_meta": true,
+      "valid": true
+    },
+    {
+      "slug": "ukladka-laminata-i-napolnyh-pokrytiy",
+      "url": "https://servis-remstroi.ru/uslugi/vnutrennyaya-otdelka/ukladka-laminata-i-napolnyh-pokrytiy/",
+      "http_status": 200,
+      "title": "Укладка ламината и напольных покрытий в Москве и области — Servis-Remstroi",
+      "h1": "Укладка ламината и напольных покрытий",
+      "canonical": "https://servis-remstroi.ru/uslugi/vnutrennyaya-otdelka/ukladka-laminata-i-napolnyh-pokrytiy/",
+      "description": "Укладка ламината и напольных покрытий: проверка основания, подготовка пола, подложка, раскладка, стыки, зазоры и монтаж плинтусов.",
+      "faq_count": 8,
+      "form": 1,
+      "form_category": "vnutrennyaya-otdelka",
+      "form_slug": "ukladka-laminata-i-napolnyh-pokrytiy",
+      "privacy_link": 1,
+      "images": [
+        {
+          "src": "/assets/images/portfolio/our-works/full/photo-010.webp",
+          "alt": "Фото из галереи: пол внутри помещения на этапе внутренней отделки",
+          "complete": true
+        },
+        {
+          "src": "/assets/images/portfolio/our-works/full/photo-212.webp",
+          "alt": "Фото из галереи: помещение с внутренней деревянной отделкой и напольной поверхностью",
+          "complete": true
+        }
+      ],
+      "anchors": 5,
+      "placeholders": false,
+      "viewports": [
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "scroll": 1440,
+          "bodyScroll": 1440
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "scroll": 1024,
+          "bodyScroll": 1024
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "scroll": 768,
+          "bodyScroll": 768
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "scroll": 390,
+          "bodyScroll": 390
+        },
+        {
+          "width": 360,
+          "viewport": 360,
+          "scroll": 360,
+          "bodyScroll": 360
+        }
+      ],
+      "invalid_phone_rejected": true,
+      "unique_meta": true,
+      "valid": true
+    },
+    {
+      "slug": "ukladka-plitki",
+      "url": "https://servis-remstroi.ru/uslugi/vnutrennyaya-otdelka/ukladka-plitki/",
+      "http_status": 200,
+      "title": "Укладка плитки на пол и стены в Москве и области — Servis-Remstroi",
+      "h1": "Укладка плитки",
+      "canonical": "https://servis-remstroi.ru/uslugi/vnutrennyaya-otdelka/ukladka-plitki/",
+      "description": "Укладка плитки: проверка основания, гидроизоляция влажных зон по задаче, раскладка, подбор клеевой системы, затирка и оформление углов и примыканий.",
+      "faq_count": 8,
+      "form": 1,
+      "form_category": "vnutrennyaya-otdelka",
+      "form_slug": "ukladka-plitki",
+      "privacy_link": 1,
+      "images": [
+        {
+          "src": "/assets/images/portfolio/our-works/full/photo-125.webp",
+          "alt": "Фото из галереи: внутреннее помещение на этапе отделки",
+          "complete": true
+        },
+        {
+          "src": "/assets/images/portfolio/our-works/full/photo-214.webp",
+          "alt": "Фото из галереи: внутренняя отделка помещения с отделанными поверхностями",
+          "complete": true
+        }
+      ],
+      "anchors": 5,
+      "placeholders": false,
+      "viewports": [
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "scroll": 1440,
+          "bodyScroll": 1440
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "scroll": 1024,
+          "bodyScroll": 1024
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "scroll": 768,
+          "bodyScroll": 768
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "scroll": 390,
+          "bodyScroll": 390
+        },
+        {
+          "width": 360,
+          "viewport": 360,
+          "scroll": 360,
+          "bodyScroll": 360
+        }
+      ],
+      "invalid_phone_rejected": true,
+      "unique_meta": true,
+      "valid": true
+    },
+    {
+      "slug": "otdelka-panelyami-i-derevom",
+      "url": "https://servis-remstroi.ru/uslugi/vnutrennyaya-otdelka/otdelka-panelyami-i-derevom/",
+      "http_status": 200,
+      "title": "Отделка стен панелями и деревом в Москве и области — Servis-Remstroi",
+      "h1": "Отделка панелями и деревом",
+      "canonical": "https://servis-remstroi.ru/uslugi/vnutrennyaya-otdelka/otdelka-panelyami-i-derevom/",
+      "description": "Отделка стен панелями и деревом: проверка основания, подсистема, раскладка, крепление, оформление углов, проёмов и защитная обработка древесины.",
+      "faq_count": 8,
+      "form": 1,
+      "form_category": "vnutrennyaya-otdelka",
+      "form_slug": "otdelka-panelyami-i-derevom",
+      "privacy_link": 1,
+      "images": [
+        {
+          "src": "/assets/images/portfolio/our-works/full/photo-211.webp",
+          "alt": "Фото из галереи: внутренняя деревянная панельная отделка стены и потолка",
+          "complete": true
+        },
+        {
+          "src": "/assets/images/portfolio/our-works/full/photo-214.webp",
+          "alt": "Фото из галереи: деревянная внутренняя отделка комнаты",
+          "complete": true
+        }
+      ],
+      "anchors": 5,
+      "placeholders": false,
+      "viewports": [
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "scroll": 1440,
+          "bodyScroll": 1440
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "scroll": 1024,
+          "bodyScroll": 1024
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "scroll": 768,
+          "bodyScroll": 768
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "scroll": 390,
+          "bodyScroll": 390
+        },
+        {
+          "width": 360,
+          "viewport": 360,
+          "scroll": 360,
+          "bodyScroll": 360
+        }
+      ],
+      "invalid_phone_rejected": true,
+      "unique_meta": true,
+      "valid": true
+    }
+  ],
+  "browser_errors": [],
+  "viewport_widths": [
+    1440,
+    1024,
+    768,
+    390,
+    360
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/cloud-sandbox-install-test",
+  "run_id": "46888913786",
+  "run_attempt": 1,
+  "source_commit": "5e5bb85a074d3449278f984f6e5c6621ead67301",
+  "results_branch": "sandbox-results/run-46888913786-attempt-1",
+  "published_at_utc": "2026-12-02T13:13:23.218815+00:00",
+  "persisted_file_count": 17,
+  "persisted_bytes": 203494,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 525,
+      "sha256": "6cc1291d91cdaf2da06e7e3daa6046298d86a50f020ec43734d370d0426eee50"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 2625,
+      "sha256": "90ad38cd7ebb8c54c1ea2c75931a2519ccd4fcd97ce274009dafd7c1856e180a"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 1865,
+      "sha256": "79b4a3361215846ad51408ba757f6c974c6bd25f473f21912ab132ca403788c5"
+    },
+    {
+      "path": "tasks/publish-interior-pages/artifacts/interior-browser-qa.json",
+      "size_bytes": 18829,
+      "sha256": "ce1e9d9309b70d8e8749f3d9fe71f14471e3be510c9f145478bf768739a01522"
+    },
+    {
+      "path": "tasks/publish-interior-pages/artifacts/interior-deployment-report.json",
+      "size_bytes": 32485,
+      "sha256": "ea98452706d84438781a626b4ce8c68e2ae40b7f9229ed6ea1cc5380456d7672"
+    },
+    {
+      "path": "tasks/publish-interior-pages/artifacts/pre-change-backup/uslugi__vnutrennyaya-otdelka__chernovaya-i-chistovaya-otdelka__index.php.bak",
+      "size_bytes": 273,
+      "sha256": "111c59895e968f8354f8804317e1b52035a23d5a1ef562bac81fbf089e77ebbd"
+    },
+    {
+      "path": "tasks/publish-interior-pages/artifacts/pre-change-backup/uslugi__vnutrennyaya-otdelka__montazh-gipsokartona__index.php.bak",
+      "size_bytes": 262,
+      "sha256": "352a2ba7de871723df03633a0034cc838567b2c4c8c90d65b9fc5647cbb063e3"
+    },
+    {
+      "path": "tasks/publish-interior-pages/artifacts/pre-change-backup/uslugi__vnutrennyaya-otdelka__otdelka-panelyami-i-derevom__index.php.bak",
+      "size_bytes": 269,
+      "sha256": "09b4db8f142492c21f6dd378d83a7a461996395314b202cf08c9c71ffd584035"
+    },
+    {
+      "path": "tasks/publish-interior-pages/artifacts/pre-change-backup/uslugi__vnutrennyaya-otdelka__otdelka-potolkov__index.php.bak",
+      "size_bytes": 258,
+      "sha256": "3398f97dde8416998a05f95addd26dbc9bf44615a0bee209fbf8bbcc07ca0ffc"
+    },
+    {
+      "path": "tasks/publish-interior-pages/artifacts/pre-change-backup/uslugi__vnutrennyaya-otdelka__pokraska-sten-i-potolkov__index.php.bak",
+      "size_bytes": 266,
+      "sha256": "595cfb1e7495c713dfbcf24e2e7aabaebef98b30f32d45527bed577d1d61b942"
+    },
+    {
+      "path": "tasks/publish-interior-pages/artifacts/pre-change-backup/uslugi__vnutrennyaya-otdelka__shtukaturka-i-shpaklyovka__index.php.bak",
+      "size_bytes": 267,
+      "sha256": "e30a07e98ad3830184fd3ac7df6f1a7f7cf2301aca21d9964fa0c8eff2b0d6e5"
+    },
+    {
+      "path": "tasks/publish-interior-pages/artifacts/pre-change-backup/uslugi__vnutrennyaya-otdelka__ukladka-laminata-i-napolnyh-pokrytiy__index.php.bak",
+      "size_bytes": 278,
+      "sha256": "a1f211a24653c761747c481e5307eb59726f9e9431800ec9b65f14b88c7860b6"
+    },
+    {
+      "path": "tasks/publish-interior-pages/artifacts/pre-change-backup/uslugi__vnutrennyaya-otdelka__ukladka-plitki__index.php.bak",
+      "size_bytes": 256,
+      "sha256": "494fbc42707cfb50625e408e8d1a89126edca1545152813d65da9878ff0a98fd"
+    },
+    {
+      "path": "tasks/publish-interior-pages/result.json",
+      "size_bytes": 2085,
+      "sha256": "2975fff6cc3f834f72b29d8f03bed2851d361db22a164268c7101e256bef009b"
+    },
+    {
+      "path": "tasks/publish-interior-pages/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/publish-interior-pages/stdout.log",
+      "size_bytes": 10637,
+      "sha256": "b11351036642f830cbf661131f24e1c650f415fae276d18ab7869f2398ac3c40"
+    },
+    {
+      "path": "tasks/publish-interior-pages/workspace/_cloud_task.py",
+      "size_bytes": 132314,
+      "sha256": "d8919662629fcd6f15c79dd522a4123868e71aed04c8d1028e2a7e3350613813"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-46888913786"
+}
