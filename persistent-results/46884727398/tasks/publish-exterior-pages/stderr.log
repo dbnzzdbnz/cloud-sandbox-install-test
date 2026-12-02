@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "D:\a\cloud-sandbox-install-test\cloud-sandbox-install-test\cloud-sandbox-output\tasks\publish-exterior-pages\workspace\_cloud_task.py", line 46, in <module>
+    raise RuntimeError("Required template text not found for safe replacement: " + old[:100])
+RuntimeError: Required template text not found for safe replacement: фундаментных

@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "3d551861ef36e8f50d473c9fda31492c62f6c82b",
+  "run_id": "46884727398",
+  "manifests": [
+    {
+      "path": "inbox/publish-exterior-service-pages-20261202a.json",
+      "name": "Publish seven detailed exterior finishing pages with selected gallery photos and responsive QA",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 1800,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}
