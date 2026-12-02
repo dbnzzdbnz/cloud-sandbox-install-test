@@ -1,0 +1,55 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/cloud-sandbox-install-test",
+  "run_id": "46780079960",
+  "run_attempt": 1,
+  "source_commit": "8d27234940a39333c8fa401c8a6d9f350a7d958a",
+  "results_branch": "sandbox-results/run-46780079960-attempt-1",
+  "published_at_utc": "2026-12-02T00:35:29.511145+00:00",
+  "persisted_file_count": 7,
+  "persisted_bytes": 4963,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 499,
+      "sha256": "7acdb482e0c4020650aa7e551c12ff0a6e1afc11c086ec034f0221c3588daa9b"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 1381,
+      "sha256": "ec27d7d789df616b7f82c8cdcb69fe2fa7e10796bca994a263d7f75bbe61db03"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 719,
+      "sha256": "5968420be12f65acf4e8a2decfaa15621d43343bc9d8004f5f32387af5b5d8cf"
+    },
+    {
+      "path": "tasks/measure-roof-portfolio-images/result.json",
+      "size_bytes": 885,
+      "sha256": "bf2505ab189754015c5c01958aab274e6e19b51ec0d88dbba9b0a98984ae98a3"
+    },
+    {
+      "path": "tasks/measure-roof-portfolio-images/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/measure-roof-portfolio-images/stdout.log",
+      "size_bytes": 460,
+      "sha256": "33610493ef3e2be2c0c6a66639bb4b49c8d00d2ff80c06b9d7bd4124cc9cee1c"
+    },
+    {
+      "path": "tasks/measure-roof-portfolio-images/workspace/_cloud_task.py",
+      "size_bytes": 1019,
+      "sha256": "7e6e1bbee988ab86c64e5f886f2fb32a302e37142fba589bb9aa3c9158ca9b37"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-46780079960"
+}

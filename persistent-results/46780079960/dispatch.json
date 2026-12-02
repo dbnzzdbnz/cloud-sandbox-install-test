@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "8d27234940a39333c8fa401c8a6d9f350a7d958a",
+  "run_id": "46780079960",
+  "manifests": [
+    {
+      "path": "inbox/measure_roof_portfolio_images_20261202.json",
+      "name": "Get dimensions for selected roof portfolio images",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 180,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 0,
+  "finished": true
+}
