@@ -1,0 +1,22 @@
+{
+  "id": "publish-interior-pages",
+  "name": "Deploy eight interior finishing pages with unique technical content, gallery imagery and responsive browser QA",
+  "attempt": 1,
+  "status": "failed",
+  "exit_code": 1,
+  "timed_out": false,
+  "timeout_seconds": 1700,
+  "duration_seconds": 2.242,
+  "started_at_utc": "2026-12-02T13:06:45.594164+00:00",
+  "finished_at_utc": "2026-12-02T13:06:47.834795+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\publish-interior-pages\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/publish-interior-pages/workspace",
+  "stdout": "tasks/publish-interior-pages/stdout.log",
+  "stderr": "tasks/publish-interior-pages/stderr.log",
+  "artifacts": [],
+  "error": "Task process exited with code 1."
+}
