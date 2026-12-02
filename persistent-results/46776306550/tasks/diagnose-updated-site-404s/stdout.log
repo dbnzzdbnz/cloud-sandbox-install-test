@@ -1,0 +1,62 @@
+{
+  "paths": {
+    "/": {
+      "http": 200,
+      "title": "Servis-Remstroi — ремонт и строительство от фундамента до кровли",
+      "stylesheets": [
+        {
+          "href": "https://servis-remstroi.ru/assets/css/reviews-navigation.css",
+          "sheet": true
+        }
+      ]
+    },
+    "/otzyvy/": {
+      "http": 200,
+      "title": "Отзывы клиентов — Servis-Remstroi",
+      "stylesheets": [
+        {
+          "href": "https://servis-remstroi.ru/assets/css/reviews.css",
+          "sheet": true
+        },
+        {
+          "href": "https://servis-remstroi.ru/assets/css/reviews-navigation.css",
+          "sheet": true
+        }
+      ]
+    },
+    "/video-otzyvy/": {
+      "http": 200,
+      "title": "Видеоотзывы клиентов — Servis-Remstroi",
+      "stylesheets": [
+        {
+          "href": "https://servis-remstroi.ru/assets/css/video-testimonials.css",
+          "sheet": true
+        },
+        {
+          "href": "https://servis-remstroi.ru/assets/css/reviews-navigation.css",
+          "sheet": true
+        }
+      ],
+      "poster_count": 14,
+      "posters_loaded": 14
+    },
+    "/nashi-raboty/": {
+      "http": 200,
+      "title": "Наши работы — фотогалерея Servis-Remstroi",
+      "stylesheets": [
+        {
+          "href": "https://servis-remstroi.ru/assets/css/our-works.css",
+          "sheet": true
+        },
+        {
+          "href": "https://servis-remstroi.ru/assets/css/reviews-navigation.css",
+          "sheet": true
+        }
+      ]
+    }
+  },
+  "all_404": [],
+  "request_failures": [],
+  "page_errors": [],
+  "status": "success"
+}
