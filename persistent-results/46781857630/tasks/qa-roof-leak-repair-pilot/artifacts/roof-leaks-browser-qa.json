@@ -1,0 +1,231 @@
+{
+  "status": "failed",
+  "desktop": {
+    "http": 200,
+    "title": "Ремонт протечек кровли в Москве и области — Servis-Remstroi",
+    "description": "Поиск причины протечки и ремонт кровельных узлов: крепёж, стыки, примыкания, ендовы и водоотвод. Осмотр кровли, согласование состава работ и расчёт по объекту.",
+    "canonical": "https://servis-remstroi.ru/uslugi/krovelnye-raboty/remont-protechek/",
+    "h1": [
+      "Ремонт протечек"
+    ],
+    "h1_count": 1,
+    "h2_count": 15,
+    "h2": [
+      "Найти путь воды — первый шаг к сухому дому",
+      "Что важно при ремонте протечки",
+      "Расскажите, где и когда появляется вода",
+      "Протечка может начинаться в незаметном узле",
+      "Состав ремонта зависит от найденного дефекта",
+      "Какие узлы и покрытия могут потребовать ремонта",
+      "Учитываем состояние слоёв под покрытием",
+      "Как проходит ремонт протечки",
+      "Ремонт должен устранять причину, а не только след воды",
+      "Что важно проверить после ремонта",
+      "Кровельные покрытия и рабочие этапы",
+      "От чего зависит стоимость ремонта",
+      "Частые вопросы о протечках кровли",
+      "Другие кровельные работы",
+      "Начните с диагностики и понятного плана"
+    ],
+    "image_count": 9,
+    "loaded_image_count": 1,
+    "broken_images": [
+      {
+        "src": "/assets/images/portfolio/our-works/full/photo-240.webp",
+        "alt": "Фото-пример работ с подкровельным слоем и утеплением кровли",
+        "widthAttr": "1599",
+        "heightAttr": "899",
+        "width": 0,
+        "height": 0,
+        "loading": "lazy"
+      },
+      {
+        "src": "/assets/images/portfolio/our-works/full/photo-249.webp",
+        "alt": "Фото-пример работ на поверхности кровельного ската",
+        "widthAttr": "1280",
+        "heightAttr": "960",
+        "width": 0,
+        "height": 0,
+        "loading": "lazy"
+      },
+      {
+        "src": "/assets/images/portfolio/our-works/thumbs/photo-068.webp",
+        "alt": "Фото-пример металлического кровельного покрытия на скате дома",
+        "widthAttr": "1205",
+        "heightAttr": "1600",
+        "width": 0,
+        "height": 0,
+        "loading": "lazy"
+      },
+      {
+        "src": "/assets/images/portfolio/our-works/thumbs/photo-174.webp",
+        "alt": "Фото-пример конструкции кровельного ската с обрешёткой",
+        "widthAttr": "960",
+        "heightAttr": "1280",
+        "width": 0,
+        "height": 0,
+        "loading": "lazy"
+      },
+      {
+        "src": "/assets/images/portfolio/our-works/thumbs/photo-179.webp",
+        "alt": "Фото-пример крупного плана кровельного покрытия",
+        "widthAttr": "720",
+        "heightAttr": "1280",
+        "width": 0,
+        "height": 0,
+        "loading": "lazy"
+      },
+      {
+        "src": "/assets/images/portfolio/our-works/thumbs/photo-249.webp",
+        "alt": "Фото-пример работ на скате металлической кровли",
+        "widthAttr": "1280",
+        "heightAttr": "960",
+        "width": 0,
+        "height": 0,
+        "loading": "lazy"
+      },
+      {
+        "src": "/assets/images/portfolio/our-works/thumbs/photo-252.webp",
+        "alt": "Фото-пример подкровельного слоя и элементов конструкции",
+        "widthAttr": "960",
+        "heightAttr": "1280",
+        "width": 0,
+        "height": 0,
+        "loading": "lazy"
+      },
+      {
+        "src": "",
+        "alt": "",
+        "widthAttr": null,
+        "heightAttr": null,
+        "width": 0,
+        "height": 0,
+        "loading": "auto"
+      }
+    ],
+    "anchor_count": 11,
+    "bad_anchors": [],
+    "form": {
+      "count": 1,
+      "action": "/submit-application.php",
+      "method": "post",
+      "form_type": "service",
+      "service_category": "krovelnye-raboty",
+      "service_slug": "remont-protechek",
+      "name_required": true,
+      "phone_required": true,
+      "agreement_required": true,
+      "privacy_link": "/privacy/",
+      "honeypot_present": true
+    },
+    "invalid_catalog_post": {
+      "http": 422,
+      "body": "<!doctype html>\n<html lang=\"ru\"><head><meta charset=\"utf-8\">\n<base href=\"/\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><meta name=\"theme-color\" content=\"#245c12\"><meta name=\"description\" content=\"Обновите страницу и отправьте заявку ещё раз.\"><title>Не удалось проверить услугу — Servis-Remstroi</title><link rel=\"preload\" as=\"image\" href=\"assets/images/hero/servis-hero-house-hq.png\"><style>@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Caveat:wght@600;700&display=swap');\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n:root{--green:#245c12;--deep:#123d08;--lime:#78b900;--yellow:#ffd400;--cream:#fff9e8;--ink:#2d2518;--max:1920px}\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);font-family:Manrope,Arial,sans-serif;background:#fff9e8}a{color:inherit;text-decoration:none}img{display:block;max-width:100%}.wrap{width:min(100%,var(--max));margin:0 auto;padding-inline:clamp(22px,4vw,76px)}.script{font-family:Caveat,cursive;font-weight:700}.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border:0;border-radius:999px;padding:15px 28px;background:linear-gradient(110deg,#70b600,#2d8500);color:#fff;font-weight:800;box-shadow:0 8px 22px #316d1933}.btn.yellow{background:linear-gradient(110deg,#ffe600,#ffca00);color:#243a09}.site-header{position:absolute;z-index:5;inset:0 0 auto;color:#14210d}.header-inner{display:flex;align-items:center;gap:28px;min-height:104px;padding:12px 22px;margin-top:14px;background:rgba(255,255,255,.46);border:1px solid rgba(255,255,255,.72);border-radius:28px;box-shadow:0 12px 38px rgba(35,65,18,.14),inset 0 1px 0 rgba(255,255,255,.82);backdrop-filter:blur(20px) saturate(155%);-webkit-backdrop-filter:blur(20px) saturate(155%)}.brand{width:245px;flex:none}.brand img{width:100%;height:auto}.nav{display:flex;align-items:center;gap:clamp(12px,1.5vw,28px);font-size:15.68px;font-weight:700}.nav a:hover{color:#4c8900}.header-contact{margin-left:auto;display:flex;align-items:center;gap:16px;font-weight:800;white-space:nowrap}.phone small{display:block;font-size:12.32px;font-weight:500;text-align:right}.round-action{border:1px solid #6a9b18;border-radius:28px;padding:12px 18px;font-size:14.56px}.hero{position:relative;min-height:650px;padding-top:112px;background:#dff0d2 url('assets/images/hero/servis-hero-house-hq.png') center 44%/cover no-repeat;isolation:isolate}.hero:before{content:\"\";position:absolute;inset:0;z-index:-1;background:l"
+    },
+    "gallery_cards": 5,
+    "dialog_open": true,
+    "lightbox_initial": "01 / 05",
+    "lightbox_after_next": "02 / 05",
+    "lightbox_after_keyboard": "03 / 05",
+    "dialog_closes_on_escape": true
+  },
+  "mobile": {
+    "breakpoints": [
+      {
+        "width": 390,
+        "height": 844,
+        "viewport": 390,
+        "document": 390,
+        "body": 390,
+        "no_horizontal_overflow": true,
+        "gallery_cards": 5,
+        "form_visible_in_dom": true
+      },
+      {
+        "width": 360,
+        "height": 800,
+        "viewport": 360,
+        "document": 360,
+        "body": 360,
+        "no_horizontal_overflow": true,
+        "gallery_cards": 5,
+        "form_visible_in_dom": true
+      },
+      {
+        "width": 768,
+        "height": 1024,
+        "viewport": 768,
+        "document": 768,
+        "body": 768,
+        "no_horizontal_overflow": true,
+        "gallery_cards": 5,
+        "form_visible_in_dom": true
+      },
+      {
+        "width": 1024,
+        "height": 900,
+        "viewport": 1024,
+        "document": 1024,
+        "body": 1024,
+        "no_horizontal_overflow": true,
+        "gallery_cards": 5,
+        "form_visible_in_dom": true
+      }
+    ]
+  },
+  "errors": [],
+  "failed_requests": [
+    {
+      "url": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-174.webp",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-068.webp",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-179.webp",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-240.webp",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-068.webp",
+      "failure": "net::ERR_ABORTED"
+    }
+  ],
+  "http_errors": [],
+  "mobile_dialog": {
+    "opens": true,
+    "closes": true
+  },
+  "network": {
+    "http_errors": [],
+    "failed_requests": [
+      {
+        "url": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-174.webp",
+        "failure": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-068.webp",
+        "failure": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-179.webp",
+        "failure": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-240.webp",
+        "failure": "net::ERR_ABORTED"
+      },
+      {
+        "url": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-068.webp",
+        "failure": "net::ERR_ABORTED"
+      }
+    ]
+  },
+  "checks_passed": 16,
+  "checks_total": 17
+}

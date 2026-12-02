@@ -1,0 +1,26 @@
+{
+  "id": "qa-roof-leak-repair-pilot",
+  "name": "Verify roof leak repair page SEO, content, seven photo assets, anchors, catalog form validation, lightbox keyboard controls and mobile/tablet layout",
+  "attempt": 1,
+  "status": "failed",
+  "exit_code": 1,
+  "timed_out": false,
+  "timeout_seconds": 220,
+  "duration_seconds": 22.871,
+  "started_at_utc": "2026-12-02T00:47:49.039296+00:00",
+  "finished_at_utc": "2026-12-02T00:48:11.909996+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\qa-roof-leak-repair-pilot\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/qa-roof-leak-repair-pilot/workspace",
+  "stdout": "tasks/qa-roof-leak-repair-pilot/stdout.log",
+  "stderr": "tasks/qa-roof-leak-repair-pilot/stderr.log",
+  "artifacts": [
+    "tasks/qa-roof-leak-repair-pilot/artifacts/roof-leaks-browser-qa.json",
+    "tasks/qa-roof-leak-repair-pilot/artifacts/roof-leaks-desktop.png",
+    "tasks/qa-roof-leak-repair-pilot/artifacts/roof-leaks-mobile.png"
+  ],
+  "error": "Task process exited with code 1."
+}
