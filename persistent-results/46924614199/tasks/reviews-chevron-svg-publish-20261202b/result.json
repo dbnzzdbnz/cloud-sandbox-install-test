@@ -1,0 +1,25 @@
+{
+  "id": "reviews-chevron-svg-publish-20261202b",
+  "name": "Update common header only and browser-verify the SVG menu button on desktop and mobile",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 300,
+  "duration_seconds": 17.411,
+  "started_at_utc": "2026-12-02T16:20:49.936852+00:00",
+  "finished_at_utc": "2026-12-02T16:21:07.349325+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\reviews-chevron-svg-publish-20261202b\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/reviews-chevron-svg-publish-20261202b/workspace",
+  "stdout": "tasks/reviews-chevron-svg-publish-20261202b/stdout.log",
+  "stderr": "tasks/reviews-chevron-svg-publish-20261202b/stderr.log",
+  "artifacts": [
+    "tasks/reviews-chevron-svg-publish-20261202b/artifacts/backup-header.php",
+    "tasks/reviews-chevron-svg-publish-20261202b/artifacts/reviews-chevron-svg-publish-report.json"
+  ],
+  "error": null
+}

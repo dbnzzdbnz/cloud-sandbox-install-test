@@ -1,0 +1,65 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/cloud-sandbox-install-test",
+  "run_id": "46924614199",
+  "run_attempt": 1,
+  "source_commit": "1b3f7467f0d5d85afccbb1d55498f3724e70d90b",
+  "results_branch": "sandbox-results/run-46924614199-attempt-1",
+  "published_at_utc": "2026-12-02T16:21:08.541984+00:00",
+  "persisted_file_count": 9,
+  "persisted_bytes": 19778,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 505,
+      "sha256": "1d831541e6d76fa3a9557dd11c66ff3615dd6239603e1f592ff5c87c356e8476"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 1624,
+      "sha256": "b9f0df5d3fd9956a2f9843846b19d91475993f5887982f93066e5152da2af281"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 937,
+      "sha256": "c9021e395774f3693a486710b5c085f86d384ad1887b19457f05e8688ac2fc20"
+    },
+    {
+      "path": "tasks/reviews-chevron-svg-publish-20261202b/artifacts/backup-header.php",
+      "size_bytes": 5857,
+      "sha256": "1acd70530d190902bab48c4d94663bccd74481bfa23613d8e2d302c23018fc36"
+    },
+    {
+      "path": "tasks/reviews-chevron-svg-publish-20261202b/artifacts/reviews-chevron-svg-publish-report.json",
+      "size_bytes": 1510,
+      "sha256": "56ba4da5f55a6231cafdd0e96573d6b6117622178dd33913897e297b9f923fc4"
+    },
+    {
+      "path": "tasks/reviews-chevron-svg-publish-20261202b/result.json",
+      "size_bytes": 1116,
+      "sha256": "abf9a5ed341d08309e51f2ff2c526c620706d23658015e670239fe2f8fd63df7"
+    },
+    {
+      "path": "tasks/reviews-chevron-svg-publish-20261202b/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/reviews-chevron-svg-publish-20261202b/stdout.log",
+      "size_bytes": 1549,
+      "sha256": "b92c21d90855ee19370a045076003c4b26c47d3998bd8031aa12c614811246c0"
+    },
+    {
+      "path": "tasks/reviews-chevron-svg-publish-20261202b/workspace/_cloud_task.py",
+      "size_bytes": 6680,
+      "sha256": "323d88bb2dfecaa695401757842303844a7ded06782603e2bb0f7dc4eef9d3e1"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-46924614199"
+}

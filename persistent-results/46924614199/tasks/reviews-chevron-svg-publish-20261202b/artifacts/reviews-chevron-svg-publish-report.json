@@ -1,0 +1,56 @@
+{
+  "status": "success",
+  "database_accessed": false,
+  "database_modified": false,
+  "credentials_emitted": false,
+  "site_files_modified": true,
+  "file": {
+    "path": "includes/header.php",
+    "before_sha256": "1acd70530d190902bab48c4d94663bccd74481bfa23613d8e2d302c23018fc36",
+    "after_sha256": "042aec0346e1f3554a395fea2e09e44b28d1310381168a3ef9dade1b21522d30",
+    "before_bytes": 5857,
+    "after_bytes": 6123,
+    "readback_verified": true,
+    "old_glyph_count_after": 0,
+    "svg_chevron_count_after": 1
+  },
+  "browser_checks": [
+    {
+      "route": "/",
+      "viewport_width": 1280,
+      "http": 200,
+      "svg_present": true,
+      "button_label_preserved": true,
+      "aria_expanded_toggles": true,
+      "rotation_preserved": true
+    },
+    {
+      "route": "/otzyvy/",
+      "viewport_width": 1280,
+      "http": 200,
+      "svg_present": true,
+      "button_label_preserved": true,
+      "aria_expanded_toggles": true,
+      "rotation_preserved": true
+    },
+    {
+      "route": "/",
+      "viewport_width": 390,
+      "http": 200,
+      "svg_present": true,
+      "button_label_preserved": true,
+      "aria_expanded_toggles": true,
+      "rotation_preserved": true
+    },
+    {
+      "route": "/otzyvy/",
+      "viewport_width": 390,
+      "http": 200,
+      "svg_present": true,
+      "button_label_preserved": true,
+      "aria_expanded_toggles": true,
+      "rotation_preserved": true
+    }
+  ],
+  "rollback_errors": []
+}

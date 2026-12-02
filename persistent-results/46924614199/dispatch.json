@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "1b3f7467f0d5d85afccbb1d55498f3724e70d90b",
+  "run_id": "46924614199",
+  "manifests": [
+    {
+      "path": "inbox/reviews-chevron-svg-publish-20261202b.json",
+      "name": "Replace reviews navigation chevron glyph with inline SVG",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 300,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 0,
+  "finished": true
+}
