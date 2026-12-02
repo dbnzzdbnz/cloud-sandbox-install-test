@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "name": "Inspect SPF DMARC DKIM DNS records on hosting runtime",
+  "workers": 1,
+  "timeout_seconds": 180,
+  "tasks": [
+    {
+      "id": "inspect_mail_dns",
+      "name": "Query public SPF DMARC and common DKIM selector records",
+      "timeout_seconds": 160,
+      "code": "import os,sys,json\nfrom pathlib import Path\nsys.path.insert(0,os.environ[\"CLOUD_SANDBOX_HELPERS\"])\nfrom site_handler import SiteFilesApiClient\napi=SiteFilesApiClient.from_environment()\nphp = r'''\n$names = [\n \"servis-remstroi.ru\",\n \"_dmarc.servis-remstroi.ru\",\n \"mail._domainkey.servis-remstroi.ru\",\n \"default._domainkey.servis-remstroi.ru\",\n \"selector1._domainkey.servis-remstroi.ru\",\n \"s1._domainkey.servis-remstroi.ru\"\n];\n$out = [];\nforeach ($names as $name) {\n  $rows = @dns_get_record($name, DNS_TXT);\n  $out[$name] = [];\n  if (is_array($rows)) {\n    foreach ($rows as $row) {\n      $txt = (string)($row['txt'] ?? '');\n      // TXT records contain public DNS values only; private key records are never queried here.\n      $out[$name][] = $txt;\n    }\n  }\n}\n$spf = [];\nforeach (($out['servis-remstroi.ru'] ?? []) as $txt) {\n  if (stripos($txt, 'v=spf1') === 0) $spf[] = $txt;\n}\n$dmarc = $out['_dmarc.servis-remstroi.ru'] ?? [];\necho json_encode([\n 'spf_records' => $spf,\n 'dmarc_records' => $dmarc,\n 'dkim_txt_records' => [\n   'mail' => $out['mail._domainkey.servis-remstroi.ru'] ?? [],\n   'default' => $out['default._domainkey.servis-remstroi.ru'] ?? [],\n   'selector1' => $out['selector1._domainkey.servis-remstroi.ru'] ?? [],\n   's1' => $out['s1._domainkey.servis-remstroi.ru'] ?? []\n ]\n], JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES);\n'''\nruntime=api.execute_php(php,request_timeout_seconds=60)\nout=Path(os.environ[\"CLOUD_TASK_ARTIFACTS\"]); out.mkdir(parents=True,exist_ok=True)\nreport={\"php_dns_diagnostic\":runtime}\n(out/\"domain_mail_dns.json\").write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding=\"utf-8\")\nprint(json.dumps(report,ensure_ascii=False,indent=2))\nif runtime.get(\"ok\") is not True:\n    raise RuntimeError(\"Could not run DNS diagnostic on the hosting PHP runtime.\")\n"
+    }
+  ]
+}
