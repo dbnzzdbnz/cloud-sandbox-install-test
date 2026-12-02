@@ -1,0 +1,66 @@
+{
+  "head_init_count": 1,
+  "head_inside_marker": true,
+  "header_pixel_count": 1,
+  "head_sha256": "5ded7ade50afe53edbc11acae8eca38c81cbc44b91f6abd5fa75c402ccc89282",
+  "header_sha256": "b7a842332bcb05f6417cfd446049d2d17ddec9347f57cdc8982924bc605bf8e9",
+  "checks_passed": 6,
+  "checks": [
+    {
+      "url": "https://servis-remstroi.ru/",
+      "http_status": 200,
+      "init_count": 1,
+      "pixel_count": 1,
+      "script_in_head": true,
+      "noscript_in_body": true,
+      "ok": true
+    },
+    {
+      "url": "https://servis-remstroi.ru/kontakty/",
+      "http_status": 200,
+      "init_count": 1,
+      "pixel_count": 1,
+      "script_in_head": true,
+      "noscript_in_body": true,
+      "ok": true
+    },
+    {
+      "url": "https://servis-remstroi.ru/otzyvy/",
+      "http_status": 200,
+      "init_count": 1,
+      "pixel_count": 1,
+      "script_in_head": true,
+      "noscript_in_body": true,
+      "ok": true
+    },
+    {
+      "url": "https://servis-remstroi.ru/uslugi/",
+      "http_status": 200,
+      "init_count": 1,
+      "pixel_count": 1,
+      "script_in_head": true,
+      "noscript_in_body": true,
+      "ok": true
+    },
+    {
+      "url": "https://servis-remstroi.ru/privacy/",
+      "http_status": 200,
+      "init_count": 1,
+      "pixel_count": 1,
+      "script_in_head": true,
+      "noscript_in_body": true,
+      "ok": true
+    },
+    {
+      "url": "https://servis-remstroi.ru/spasibo/",
+      "http_status": 200,
+      "init_count": 1,
+      "pixel_count": 1,
+      "script_in_head": true,
+      "noscript_in_body": true,
+      "ok": true
+    }
+  ],
+  "database_accessed": false,
+  "database_modified": false
+}

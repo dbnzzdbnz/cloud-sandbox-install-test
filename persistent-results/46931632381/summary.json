@@ -1,0 +1,42 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-02T17:07:33.936500+00:00",
+  "finished_at_utc": "2026-12-02T17:07:44.675704+00:00",
+  "total_duration_seconds": 10.74,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "verify_yandex_metrika",
+      "name": "Read back common includes and check six live pages",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 280,
+      "duration_seconds": 10.729,
+      "started_at_utc": "2026-12-02T17:07:33.945820+00:00",
+      "finished_at_utc": "2026-12-02T17:07:44.675704+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\verify_yandex_metrika\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/verify_yandex_metrika/workspace",
+      "stdout": "tasks/verify_yandex_metrika/stdout.log",
+      "stderr": "tasks/verify_yandex_metrika/stderr.log",
+      "artifacts": [
+        "tasks/verify_yandex_metrika/artifacts/yandex_metrika_short_verification.json"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
