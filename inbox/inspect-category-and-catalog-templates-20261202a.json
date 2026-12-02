@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "name": "Inspect category landing and service catalogue templates read-only",
+  "workers": 1,
+  "timeout_seconds": 300,
+  "tasks": [
+    {
+      "id": "inspect-category-templates",
+      "name": "Read-only inspection of current category route wrappers, shared template and services catalogue",
+      "timeout_seconds": 240,
+      "max_retries": 0,
+      "code": "import os,sys,json,hashlib\nfrom pathlib import Path\nsys.path.insert(0,os.environ['CLOUD_SANDBOX_HELPERS'])\nfrom site_handler import SiteFilesApiClient\napi=SiteFilesApiClient.from_environment()\nout=Path(os.environ['CLOUD_TASK_ARTIFACTS']); out.mkdir(parents=True,exist_ok=True)\npaths=['pages/service-category.php','pages/service-placeholder.php','pages/services.php','pages/services-index.php','uslugi/index.php','includes/service-catalog.php','assets/css/service-category.css','assets/css/category-pages.css']\nreport=[]\nfor path in paths:\n try:\n  raw=api.read_bytes(path); target=out/(path.replace('/','__')+'.txt'); target.write_bytes(raw)\n  report.append({'path':path,'size':len(raw),'sha256':hashlib.sha256(raw).hexdigest(),'artifact':target.name})\n except Exception as e: report.append({'path':path,'error':str(e)[:250]})\nfor slug in ['fundamentnye-raboty','krovelnye-raboty','naruzhnaya-otdelka','vnutrennyaya-otdelka','remont-i-rekonstrukciya','pristroiki-i-dop-raboty']:\n path='uslugi/'+slug+'/index.php'\n try:\n  raw=api.read_bytes(path); target=out/(path.replace('/','__')+'.txt'); target.write_bytes(raw)\n  report.append({'path':path,'size':len(raw),'sha256':hashlib.sha256(raw).hexdigest(),'artifact':target.name})\n except Exception as e: report.append({'path':path,'error':str(e)[:250]})\ntry:\n raw=api.read_bytes('uslugi/index.php'); target=out/'uslugi__index.php.txt'; target.write_bytes(raw)\n report.append({'path':'uslugi/index.php','size':len(raw),'sha256':hashlib.sha256(raw).hexdigest(),'artifact':target.name})\nexcept Exception as e: report.append({'path':'uslugi/index.php','error':str(e)[:250]})\n(out/'category-template-inventory.json').write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding='utf-8')\nprint(json.dumps(report,ensure_ascii=False,indent=2))"
+    }
+  ]
+}
