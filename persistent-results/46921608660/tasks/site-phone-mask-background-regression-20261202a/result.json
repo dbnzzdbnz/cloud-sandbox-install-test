@@ -1,0 +1,24 @@
+{
+  "id": "site-phone-mask-background-regression-20261202a",
+  "name": "Test each public route at desktop and mobile widths; type into phone inputs without submitting",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1500,
+  "duration_seconds": 291.095,
+  "started_at_utc": "2026-12-02T16:01:20.108728+00:00",
+  "finished_at_utc": "2026-12-02T16:06:11.203864+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\site-phone-mask-background-regression-20261202a\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/site-phone-mask-background-regression-20261202a/workspace",
+  "stdout": "tasks/site-phone-mask-background-regression-20261202a/stdout.log",
+  "stderr": "tasks/site-phone-mask-background-regression-20261202a/stderr.log",
+  "artifacts": [
+    "tasks/site-phone-mask-background-regression-20261202a/artifacts/site-phone-mask-background-regression.json"
+  ],
+  "error": null
+}

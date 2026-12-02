@@ -1,0 +1,265 @@
+SITE_PHONE_MASK_BACKGROUND_REGRESSION=PARTIAL
+{
+  "status": "partial",
+  "routes_expected": 60,
+  "desktop": {
+    "pages_checked": 60,
+    "http_errors": [],
+    "background_mismatches": [],
+    "service_pages_checked": 54
+  },
+  "mobile": {
+    "pages_checked": 60,
+    "http_errors": [],
+    "background_mismatches": [],
+    "service_pages_checked": 54
+  },
+  "phone_mask": {
+    "visible_fields_tested": 94,
+    "visible_field_failures": [],
+    "callback_forms_tested": 13,
+    "callback_form_failures": [
+      {
+        "route": "/uslugi/fundamentnye-raboty/gidroizolyatsiya-fundamenta/",
+        "error_type": "TimeoutError",
+        "message": "Locator.click: Timeout 2500ms exceeded.\nCall log:\n  - waiting for locator(\"[data-open-callback]\").first\n    - locator resolved to <button type=\"button\" data-open-callback=\"\" data-button-sheen-ready=\"true\" class=\"round-action button-sheen-position button-sheen-target\">Обратный звонок</button>\n  - att"
+      },
+      {
+        "route": "/uslugi/fundamentnye-raboty/lentochnye-fundamenty/",
+        "error_type": "TimeoutError",
+        "message": "Locator.click: Timeout 2500ms exceeded.\nCall log:\n  - waiting for locator(\"[data-open-callback]\").first\n    - locator resolved to <button type=\"button\" data-open-callback=\"\" data-button-sheen-ready=\"true\" class=\"round-action button-sheen-position button-sheen-target\">Обратный звонок</button>\n  - att"
+      },
+      {
+        "route": "/uslugi/fundamentnye-raboty/monolitnye-osnovaniya/",
+        "error_type": "TimeoutError",
+        "message": "Locator.click: Timeout 2500ms exceeded.\nCall log:\n  - waiting for locator(\"[data-open-callback]\").first\n    - locator resolved to <button type=\"button\" data-open-callback=\"\" data-button-sheen-ready=\"true\" class=\"round-action button-sheen-position button-sheen-target\">Обратный звонок</button>\n  - att"
+      },
+      {
+        "route": "/uslugi/fundamentnye-raboty/otmostka-vokrug-doma/",
+        "error_type": "TimeoutError",
+        "message": "Locator.click: Timeout 2500ms exceeded.\nCall log:\n  - waiting for locator(\"[data-open-callback]\").first\n    - locator resolved to <button type=\"button\" data-open-callback=\"\" data-button-sheen-ready=\"true\" class=\"round-action button-sheen-position button-sheen-target\">Обратный звонок</button>\n  - att"
+      },
+      {
+        "route": "/uslugi/fundamentnye-raboty/remont-staryh-fundamentov/",
+        "error_type": "TimeoutError",
+        "message": "Locator.click: Timeout 2500ms exceeded.\nCall log:\n  - waiting for locator(\"[data-open-callback]\").first\n    - locator resolved to <button type=\"button\" data-open-callback=\"\" data-button-sheen-ready=\"true\" class=\"round-action button-sheen-position button-sheen-target\">Обратный звонок</button>\n  - att"
+      },
+      {
+        "route": "/uslugi/fundamentnye-raboty/usilenie-i-ukreplenie/",
+        "error_type": "TimeoutError",
+        "message": "Locator.click: Timeout 2500ms exceeded.\nCall log:\n  - waiting for locator(\"[data-open-callback]\").first\n    - locator resolved to <button type=\"button\" data-open-callback=\"\" data-button-sheen-ready=\"true\" class=\"round-action button-sheen-position button-sheen-target\">Обратный звонок</button>\n  - att"
+      },
+      {
+        "route": "/uslugi/fundamentnye-raboty/uteplenie-tsokolya/",
+        "error_type": "TimeoutError",
+        "message": "Locator.click: Timeout 2500ms exceeded.\nCall log:\n  - waiting for locator(\"[data-open-callback]\").first\n    - locator resolved to <button type=\"button\" data-open-callback=\"\" data-button-sheen-ready=\"true\" class=\"round-action button-sheen-position button-sheen-target\">Обратный звонок</button>\n  - att"
+      },
+      {
+        "route": "/uslugi/fundamentnye-raboty/zalivka-fundamentov/",
+        "error_type": "TimeoutError",
+        "message": "Locator.click: Timeout 2500ms exceeded.\nCall log:\n  - waiting for locator(\"[data-open-callback]\").first\n    - locator resolved to <button type=\"button\" data-open-callback=\"\" data-button-sheen-ready=\"true\" class=\"round-action button-sheen-position button-sheen-target\">Обратный звонок</button>\n  - att"
+      },
+      {
+        "route": "/uslugi/krovelnye-raboty/metallocherepitsa-i-profnastil/",
+        "error_type": "TimeoutError",
+        "message": "Locator.click: Timeout 2500ms exceeded.\nCall log:\n  - waiting for locator(\"[data-open-callback]\").first\n    - locator resolved to <button type=\"button\" data-open-callback=\"\" data-button-sheen-ready=\"true\" class=\"round-action button-sheen-position button-sheen-target\">Обратный звонок</button>\n  - att"
+      },
+      {
+        "route": "/uslugi/krovelnye-raboty/montazh-krovli-s-nulya/",
+        "error_type": "TimeoutError",
+        "message": "Locator.click: Timeout 2500ms exceeded.\nCall log:\n  - waiting for locator(\"[data-open-callback]\").first\n    - locator resolved to <button type=\"button\" data-open-callback=\"\" data-button-sheen-ready=\"true\" class=\"round-action button-sheen-position button-sheen-target\">Обратный звонок</button>\n  - att"
+      },
+      {
+        "route": "/uslugi/krovelnye-raboty/montazh-myagkoy-krovli/",
+        "error_type": "TimeoutError",
+        "message": "Locator.click: Timeout 2500ms exceeded.\nCall log:\n  - waiting for locator(\"[data-open-callback]\").first\n    - locator resolved to <button type=\"button\" data-open-callback=\"\" data-button-sheen-ready=\"true\" class=\"round-action button-sheen-position button-sheen-target\">Обратный звонок</button>\n  - att"
+      },
+      {
+        "route": "/uslugi/krovelnye-raboty/polnaya-zamena-krovli/",
+        "error_type": "TimeoutError",
+        "message": "Locator.click: Timeout 2500ms exceeded.\nCall log:\n  - waiting for locator(\"[data-open-callback]\").first\n    - locator resolved to <button type=\"button\" data-open-callback=\"\" data-button-sheen-ready=\"true\" class=\"round-action button-sheen-position button-sheen-target\">Обратный звонок</button>\n  - att"
+      },
+      {
+        "route": "/uslugi/krovelnye-raboty/remont-protechek/",
+        "error_type": "TimeoutError",
+        "message": "Locator.click: Timeout 2500ms exceeded.\nCall log:\n  - waiting for locator(\"[data-open-callback]\").first\n    - locator resolved to <button type=\"button\" data-open-callback=\"\" data-button-sheen-ready=\"true\" class=\"round-action button-sheen-position button-sheen-target\">Обратный звонок</button>\n  - att"
+      },
+      {
+        "route": "/uslugi/krovelnye-raboty/remont-stropilnoy-sistemy/",
+        "error_type": "TimeoutError",
+        "message": "Locator.click: Timeout 2500ms exceeded.\nCall log:\n  - waiting for locator(\"[data-open-callback]\").first\n    - locator resolved to <button type=\"button\" data-open-callback=\"\" data-button-sheen-ready=\"true\" class=\"round-action button-sheen-position button-sheen-target\">Обратный звонок</button>\n  - att"
+      },
+      {
+        "route": "/uslugi/krovelnye-raboty/uteplenie-i-gidroizolyatsiya-kryshi/",
+        "error_type": "TimeoutError",
+        "message": "Locator.click: Timeout 2500ms exceeded.\nCall log:\n  - waiting for locator(\"[data-open-callback]\").first\n    - locator resolved to <button type=\"button\" data-open-callback=\"\" data-button-sheen-ready=\"true\" class=\"round-action button-sheen-position button-sheen-target\">Обратный звонок</button>\n  - att"
+      },
+      {
+        "route": "/uslugi/krovelnye-raboty/vodostoki-i-krovelnye-elementy/",
+        "error_type": "TimeoutError",
+        "message": "Locator.click: Timeout 2500ms exceeded.\nCall log:\n  - waiting for locator(\"[data-open-callback]\").first\n    - locator resolved to <button type=\"button\" data-open-callback=\"\" data-button-sheen-ready=\"true\" class=\"round-action button-sheen-position button-sheen-target\">Обратный звонок</button>\n  - att"
+      },
+      {
+        "route": "/uslugi/naruzhnaya-otdelka/kompleksnaya-otdelka-fasada/",
+        "error_type": "TimeoutError",
+        "message": "Locator.click: Timeout 2500ms exceeded.\nCall log:\n  - waiting for locator(\"[data-open-callback]\").first\n    - locator resolved to <button type=\"button\" data-open-callback=\"\" data-button-sheen-ready=\"true\" class=\"round-action button-sheen-position button-sheen-target\">Обратный звонок</button>\n  - att"
+      },
+      {
+        "route": "/uslugi/naruzhnaya-otdelka/obnovlenie-vneshnego-vida-doma/",
+        "error_type": "TimeoutError",
+        "message": "Locator.click: Timeout 2500ms exceeded.\nCall log:\n  - waiting for locator(\"[data-open-callback]\").first\n    - locator resolved to <button type=\"button\" data-open-callback=\"\" data-button-sheen-ready=\"true\" class=\"round-action button-sheen-position button-sheen-target\">Обратный звонок</button>\n  - att"
+      },
+      {
+        "route": "/uslugi/naruzhnaya-otdelka/obshivka-saydingom/",
+        "error_type": "TimeoutError",
+        "message": "Locator.click: Timeout 2500ms exceeded.\nCall log:\n  - waiting for locator(\"[data-open-callback]\").first\n    - locator resolved to <button type=\"button\" data-open-callback=\"\" data-button-sheen-ready=\"true\" class=\"round-action button-sheen-position button-sheen-target\">Обратный звонок</button>\n  - att"
+      },
+      {
+        "route": "/uslugi/naruzhnaya-otdelka/otdelka-blok-hausom-i-derevom/",
+        "error_type": "TimeoutError",
+        "message": "Locator.click: Timeout 2500ms exceeded.\nCall log:\n  - waiting for locator(\"[data-open-callback]\").first\n    - locator resolved to <button type=\"button\" data-open-callback=\"\" data-button-sheen-ready=\"true\" class=\"round-action button-sheen-position button-sheen-target\">Обратный звонок</button>\n  - att"
+      },
+      {
+        "route": "/uslugi/naruzhnaya-otdelka/otdelka-tsokolya/",
+        "error_type": "TimeoutError",
+        "message": "Locator.click: Timeout 2500ms exceeded.\nCall log:\n  - waiting for locator(\"[data-open-callback]\").first\n    - locator resolved to <button type=\"button\" data-open-callback=\"\" data-button-sheen-ready=\"true\" class=\"round-action button-sheen-position button-sheen-target\">Обратный звонок</button>\n  - att"
+      },
+      {
+        "route": "/uslugi/naruzhnaya-otdelka/pokraska-i-zaschita-dereva/",
+        "error_type": "TimeoutError",
+        "message": "Locator.click: Timeout 2500ms exceeded.\nCall log:\n  - waiting for locator(\"[data-open-callback]\").first\n    - locator resolved to <button type=\"button\" data-open-callback=\"\" data-button-sheen-ready=\"true\" class=\"round-action button-sheen-position button-sheen-target\">Обратный звонок</button>\n  - att"
+      },
+      {
+        "route": "/uslugi/naruzhnaya-otdelka/remont-i-vosstanovlenie-fasada/",
+        "error_type": "TimeoutError",
+        "message": "Locator.click: Timeout 2500ms exceeded.\nCall log:\n  - waiting for locator(\"[data-open-callback]\").first\n    - locator resolved to <button type=\"button\" data-open-callback=\"\" data-button-sheen-ready=\"true\" class=\"round-action button-sheen-position button-sheen-target\">Обратный звонок</button>\n  - att"
+      },
+      {
+        "route": "/uslugi/naruzhnaya-otdelka/uteplenie-fasada/",
+        "error_type": "TimeoutError",
+        "message": "Locator.click: Timeout 2500ms exceeded.\nCall log:\n  - waiting for locator(\"[data-open-callback]\").first\n    - locator resolved to <button type=\"button\" data-open-callback=\"\" data-button-sheen-ready=\"true\" class=\"round-action button-sheen-position button-sheen-target\">Обратный звонок</button>\n  - att"
+      },
+      {
+        "route": "/uslugi/pristroiki-i-dop-raboty/betonnye-raboty/",
+        "error_type": "TimeoutError",
+        "message": "Locator.click: Timeout 2500ms exceeded.\nCall log:\n  - waiting for locator(\"[data-open-callback]\").first\n    - locator resolved to <button type=\"button\" data-open-callback=\"\" data-button-sheen-ready=\"true\" class=\"round-action button-sheen-position button-sheen-target\">Обратный звонок</button>\n  - att"
+      },
+      {
+        "route": "/uslugi/pristroiki-i-dop-raboty/naruzhnye-lestnitsy/",
+        "error_type": "TimeoutError",
+        "message": "Locator.click: Timeout 2500ms exceeded.\nCall log:\n  - waiting for locator(\"[data-open-callback]\").first\n    - locator resolved to <button type=\"button\" data-open-callback=\"\" data-button-sheen-ready=\"true\" class=\"round-action button-sheen-position button-sheen-target\">Обратный звонок</button>\n  - att"
+      },
+      {
+        "route": "/uslugi/pristroiki-i-dop-raboty/navesy/",
+        "error_type": "TimeoutError",
+        "message": "Locator.click: Timeout 2500ms exceeded.\nCall log:\n  - waiting for locator(\"[data-open-callback]\").first\n    - locator resolved to <button type=\"button\" data-open-callback=\"\" data-button-sheen-ready=\"true\" class=\"round-action button-sheen-position button-sheen-target\">Обратный звонок</button>\n  - att"
+      },
+      {
+        "route": "/uslugi/pristroiki-i-dop-raboty/podgotovka-osnovaniya/",
+        "error_type": "TimeoutError",
+        "message": "Locator.click: Timeout 2500ms exceeded.\nCall log:\n  - waiting for locator(\"[data-open-callback]\").first\n    - locator resolved to <button type=\"button\" data-open-callback=\"\" data-button-sheen-ready=\"true\" class=\"round-action button-sheen-position button-sheen-target\">Обратный звонок</button>\n  - att"
+      },
+      {
+        "route": "/uslugi/pristroiki-i-dop-raboty/remont-kryltsa-i-vhodnoy-gruppy/",
+        "error_type": "TimeoutError",
+        "message": "Locator.click: Timeout 2500ms exceeded.\nCall log:\n  - waiting for locator(\"[data-open-callback]\").first\n    - locator resolved to <button type=\"button\" data-open-callback=\"\" data-button-sheen-ready=\"true\" class=\"round-action button-sheen-position button-sheen-target\">Обратный звонок</button>\n  - att"
+      },
+      {
+        "route": "/uslugi/pristroiki-i-dop-raboty/stroitelstvo-pristroek/",
+        "error_type": "TimeoutError",
+        "message": "Locator.click: Timeout 2500ms exceeded.\nCall log:\n  - waiting for locator(\"[data-open-callback]\").first\n    - locator resolved to <button type=\"button\" data-open-callback=\"\" data-button-sheen-ready=\"true\" class=\"round-action button-sheen-position button-sheen-target\">Обратный звонок</button>\n  - att"
+      },
+      {
+        "route": "/uslugi/pristroiki-i-dop-raboty/terrasy-i-verandy/",
+        "error_type": "TimeoutError",
+        "message": "Locator.click: Timeout 2500ms exceeded.\nCall log:\n  - waiting for locator(\"[data-open-callback]\").first\n    - locator resolved to <button type=\"button\" data-open-callback=\"\" data-button-sheen-ready=\"true\" class=\"round-action button-sheen-position button-sheen-target\">Обратный звонок</button>\n  - att"
+      },
+      {
+        "route": "/uslugi/remont-i-rekonstrukciya/kapitalnyy-remont/",
+        "error_type": "TimeoutError",
+        "message": "Locator.click: Timeout 2500ms exceeded.\nCall log:\n  - waiting for locator(\"[data-open-callback]\").first\n    - locator resolved to <button type=\"button\" data-open-callback=\"\" data-button-sheen-ready=\"true\" class=\"round-action button-sheen-position button-sheen-target\">Обратный звонок</button>\n  - att"
+      },
+      {
+        "route": "/uslugi/remont-i-rekonstrukciya/kompleksnyy-remont-domov/",
+        "error_type": "TimeoutError",
+        "message": "Locator.click: Timeout 2500ms exceeded.\nCall log:\n  - waiting for locator(\"[data-open-callback]\").first\n    - locator resolved to <button type=\"button\" data-open-callback=\"\" data-button-sheen-ready=\"true\" class=\"round-action button-sheen-position button-sheen-target\">Обратный звонок</button>\n  - att"
+      },
+      {
+        "route": "/uslugi/remont-i-rekonstrukciya/rekonstruktsiya-zdaniy/",
+        "error_type": "TimeoutError",
+        "message": "Locator.click: Timeout 2500ms exceeded.\nCall log:\n  - waiting for locator(\"[data-open-callback]\").first\n    - locator resolved to <button type=\"button\" data-open-callback=\"\" data-button-sheen-ready=\"true\" class=\"round-action button-sheen-position button-sheen-target\">Обратный звонок</button>\n  - att"
+      },
+      {
+        "route": "/uslugi/remont-i-rekonstrukciya/remont-derevyannyh-domov/",
+        "error_type": "TimeoutError",
+        "message": "Locator.click: Timeout 2500ms exceeded.\nCall log:\n  - waiting for locator(\"[data-open-callback]\").first\n    - locator resolved to <button type=\"button\" data-open-callback=\"\" data-button-sheen-ready=\"true\" class=\"round-action button-sheen-position button-sheen-target\">Обратный звонок</button>\n  - att"
+      },
+      {
+        "route": "/uslugi/remont-i-rekonstrukciya/remont-otdelnyh-pomescheniy/",
+        "error_type": "TimeoutError",
+        "message": "Locator.click: Timeout 2500ms exceeded.\nCall log:\n  - waiting for locator(\"[data-open-callback]\").first\n    - locator resolved to <button type=\"button\" data-open-callback=\"\" data-button-sheen-ready=\"true\" class=\"round-action button-sheen-position button-sheen-target\">Обратный звонок</button>\n  - att"
+      },
+      {
+        "route": "/uslugi/remont-i-rekonstrukciya/remont-pristroek/",
+        "error_type": "TimeoutError",
+        "message": "Locator.click: Timeout 2500ms exceeded.\nCall log:\n  - waiting for locator(\"[data-open-callback]\").first\n    - locator resolved to <button type=\"button\" data-open-callback=\"\" data-button-sheen-ready=\"true\" class=\"round-action button-sheen-position button-sheen-target\">Обратный звонок</button>\n  - att"
+      },
+      {
+        "route": "/uslugi/remont-i-rekonstrukciya/vosstanovlenie-konstruktsiy/",
+        "error_type": "TimeoutError",
+        "message": "Locator.click: Timeout 2500ms exceeded.\nCall log:\n  - waiting for locator(\"[data-open-callback]\").first\n    - locator resolved to <button type=\"button\" data-open-callback=\"\" data-button-sheen-ready=\"true\" class=\"round-action button-sheen-position button-sheen-target\">Обратный звонок</button>\n  - att"
+      },
+      {
+        "route": "/uslugi/remont-i-rekonstrukciya/zamena-povrezhdyonnyh-elementov/",
+        "error_type": "TimeoutError",
+        "message": "Locator.click: Timeout 2500ms exceeded.\nCall log:\n  - waiting for locator(\"[data-open-callback]\").first\n    - locator resolved to <button type=\"button\" data-open-callback=\"\" data-button-sheen-ready=\"true\" class=\"round-action button-sheen-position button-sheen-target\">Обратный звонок</button>\n  - att"
+      },
+      {
+        "route": "/uslugi/vnutrennyaya-otdelka/chernovaya-i-chistovaya-otdelka/",
+        "error_type": "TimeoutError",
+        "message": "Locator.click: Timeout 2500ms exceeded.\nCall log:\n  - waiting for locator(\"[data-open-callback]\").first\n    - locator resolved to <button type=\"button\" data-open-callback=\"\" data-button-sheen-ready=\"true\" class=\"round-action button-sheen-position button-sheen-target\">Обратный звонок</button>\n  - att"
+      },
+      {
+        "route": "/uslugi/vnutrennyaya-otdelka/montazh-gipsokartona/",
+        "error_type": "TimeoutError",
+        "message": "Locator.click: Timeout 2500ms exceeded.\nCall log:\n  - waiting for locator(\"[data-open-callback]\").first\n    - locator resolved to <button type=\"button\" data-open-callback=\"\" data-button-sheen-ready=\"true\" class=\"round-action button-sheen-position button-sheen-target\">Обратный звонок</button>\n  - att"
+      },
+      {
+        "route": "/uslugi/vnutrennyaya-otdelka/otdelka-panelyami-i-derevom/",
+        "error_type": "TimeoutError",
+        "message": "Locator.click: Timeout 2500ms exceeded.\nCall log:\n  - waiting for locator(\"[data-open-callback]\").first\n    - locator resolved to <button type=\"button\" data-open-callback=\"\" data-button-sheen-ready=\"true\" class=\"round-action button-sheen-position button-sheen-target\">Обратный звонок</button>\n  - att"
+      },
+      {
+        "route": "/uslugi/vnutrennyaya-otdelka/otdelka-potolkov/",
+        "error_type": "TimeoutError",
+        "message": "Locator.click: Timeout 2500ms exceeded.\nCall log:\n  - waiting for locator(\"[data-open-callback]\").first\n    - locator resolved to <button type=\"button\" data-open-callback=\"\" data-button-sheen-ready=\"true\" class=\"round-action button-sheen-position button-sheen-target\">Обратный звонок</button>\n  - att"
+      },
+      {
+        "route": "/uslugi/vnutrennyaya-otdelka/pokraska-sten-i-potolkov/",
+        "error_type": "TimeoutError",
+        "message": "Locator.click: Timeout 2500ms exceeded.\nCall log:\n  - waiting for locator(\"[data-open-callback]\").first\n    - locator resolved to <button type=\"button\" data-open-callback=\"\" data-button-sheen-ready=\"true\" class=\"round-action button-sheen-position button-sheen-target\">Обратный звонок</button>\n  - att"
+      },
+      {
+        "route": "/uslugi/vnutrennyaya-otdelka/shtukaturka-i-shpaklyovka/",
+        "error_type": "TimeoutError",
+        "message": "Locator.click: Timeout 2500ms exceeded.\nCall log:\n  - waiting for locator(\"[data-open-callback]\").first\n    - locator resolved to <button type=\"button\" data-open-callback=\"\" data-button-sheen-ready=\"true\" class=\"round-action button-sheen-position button-sheen-target\">Обратный звонок</button>\n  - att"
+      },
+      {
+        "route": "/uslugi/vnutrennyaya-otdelka/ukladka-laminata-i-napolnyh-pokrytiy/",
+        "error_type": "TimeoutError",
+        "message": "Locator.click: Timeout 2500ms exceeded.\nCall log:\n  - waiting for locator(\"[data-open-callback]\").first\n    - locator resolved to <button type=\"button\" data-open-callback=\"\" data-button-sheen-ready=\"true\" class=\"round-action button-sheen-position button-sheen-target\">Обратный звонок</button>\n  - att"
+      },
+      {
+        "route": "/uslugi/vnutrennyaya-otdelka/ukladka-plitki/",
+        "error_type": "TimeoutError",
+        "message": "Locator.click: Timeout 2500ms exceeded.\nCall log:\n  - waiting for locator(\"[data-open-callback]\").first\n    - locator resolved to <button type=\"button\" data-open-callback=\"\" data-button-sheen-ready=\"true\" class=\"round-action button-sheen-position button-sheen-target\">Обратный звонок</button>\n  - att"
+      }
+    ],
+    "expected_format": "+7 (999) 123-45-67",
+    "forms_submitted": 0
+  },
+  "database_accessed": false,
+  "database_modified": false,
+  "credentials_emitted": false,
+  "site_files_modified": false
+}
