@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "96f080a9b24fef03352523dc19c666c55c4b0387",
+  "run_id": "46781651319",
+  "manifests": [
+    {
+      "path": "inbox/publish_roof_leak_repair_pilot_retry4_20261202.json",
+      "name": "Publish first filled roofing service page pilot",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 300,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}

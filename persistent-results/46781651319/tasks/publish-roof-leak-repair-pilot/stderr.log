@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "D:\a\cloud-sandbox-install-test\cloud-sandbox-install-test\cloud-sandbox-output\tasks\publish-roof-leak-repair-pilot\workspace\_cloud_task.py", line 1031, in <module>
+    "faq_count":len(faqs),
+                    ^^^^
+NameError: name 'faqs' is not defined

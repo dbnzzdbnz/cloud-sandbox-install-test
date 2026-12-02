@@ -1,0 +1,70 @@
+{
+  "status": "published",
+  "execution_status": "failed",
+  "execute_step_outcome": "failure",
+  "repository": "dbnzzdbnz/cloud-sandbox-install-test",
+  "run_id": "46781651319",
+  "run_attempt": 1,
+  "source_commit": "96f080a9b24fef03352523dc19c666c55c4b0387",
+  "results_branch": "sandbox-results/run-46781651319-attempt-1",
+  "published_at_utc": "2026-12-02T00:46:29.229868+00:00",
+  "persisted_file_count": 10,
+  "persisted_bytes": 229803,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 504,
+      "sha256": "7cee3f7c1076918800dd0609ee59a2392201e40b59471d0cc5310c7a77ba6dc0"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 1811,
+      "sha256": "4733a685cd91501cbfb27a1b6430b232407e67b8733feb293b660fe097e8c814"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 1134,
+      "sha256": "0a1b9ee3a97765e652713bcbbe27c5f316fb1a2bfeed59451284f298d19f412e"
+    },
+    {
+      "path": "tasks/publish-roof-leak-repair-pilot/artifacts/pre-change-backup/includes__head.php",
+      "size_bytes": 113887,
+      "sha256": "a37d75cadb6ac7f604c45fc084a25c0bd7581e379645705bca394b44325b9b58"
+    },
+    {
+      "path": "tasks/publish-roof-leak-repair-pilot/artifacts/pre-change-backup/submit-application.php",
+      "size_bytes": 12813,
+      "sha256": "a349cb3fac50299b5904397cef4cd89d2bd290d32f6ae02e01a28c01cb5215ee"
+    },
+    {
+      "path": "tasks/publish-roof-leak-repair-pilot/artifacts/pre-change-backup/uslugi__krovelnye-raboty__remont-protechek__index.php",
+      "size_bytes": 254,
+      "sha256": "adfeaeb2b9f04f62e18c9524bcc007ea40fe0b54a57e45255ba11952f1571bd7"
+    },
+    {
+      "path": "tasks/publish-roof-leak-repair-pilot/result.json",
+      "size_bytes": 1300,
+      "sha256": "89cd6bb1b17addf968b1dec66823cd2eb12c0c20779840cc01d62a242ffae849"
+    },
+    {
+      "path": "tasks/publish-roof-leak-repair-pilot/stderr.log",
+      "size_bytes": 305,
+      "sha256": "f41bcf3f540f7a1a2ea2eb14a3325bb5ab09996ed2cd0093c96475f0192d4b1e"
+    },
+    {
+      "path": "tasks/publish-roof-leak-repair-pilot/stdout.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/publish-roof-leak-repair-pilot/workspace/_cloud_task.py",
+      "size_bytes": 97795,
+      "sha256": "2c2031c85910694c569809957fdf5f66058f4ecd85340e36c40f0a81fec0007f"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-46781651319"
+}
