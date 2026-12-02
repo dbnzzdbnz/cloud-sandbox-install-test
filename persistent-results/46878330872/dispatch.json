@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "348d326a46235a189ee14bf4e89ffefdc48c8b0a",
+  "run_id": "46878330872",
+  "manifests": [
+    {
+      "path": "inbox/publish-siding-pilot-20261202g.json",
+      "name": "Publish one complete siding service page with final report fix",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 900,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 0,
+  "finished": true
+}

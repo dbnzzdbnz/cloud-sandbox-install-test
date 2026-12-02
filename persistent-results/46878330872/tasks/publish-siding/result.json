@@ -1,0 +1,27 @@
+{
+  "id": "publish-siding",
+  "name": "Replace the siding placeholder with unique content, local CSS/JS, accessible diagrams and a catalog-validated form",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 840,
+  "duration_seconds": 23.762,
+  "started_at_utc": "2026-12-02T12:10:19.769562+00:00",
+  "finished_at_utc": "2026-12-02T12:10:43.532352+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\publish-siding\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/publish-siding/workspace",
+  "stdout": "tasks/publish-siding/stdout.log",
+  "stderr": "tasks/publish-siding/stderr.log",
+  "artifacts": [
+    "tasks/publish-siding/artifacts/siding-deployment-report.json",
+    "tasks/publish-siding/artifacts/siding-pilot-desktop.png",
+    "tasks/publish-siding/artifacts/siding-pilot-mobile.png",
+    "tasks/publish-siding/artifacts/pre-change-backup/obshivka-saydingom-index.php"
+  ],
+  "error": null
+}
