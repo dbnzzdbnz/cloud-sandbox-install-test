@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "name": "Inspect remaining exterior words in a read-only transformed service template",
+  "workers": 1,
+  "timeout_seconds": 300,
+  "tasks": [
+    {
+      "id": "template-diagnostic",
+      "name": "Read-only diagnostic of exterior terminology remaining after interior adaptation",
+      "timeout_seconds": 240,
+      "max_retries": 0,
+      "code": "import os,sys,re,json,hashlib\nfrom pathlib import Path\nsys.path.insert(0,os.environ['CLOUD_SANDBOX_HELPERS'])\nfrom site_handler import SiteFilesApiClient\napi=SiteFilesApiClient.from_environment()\nsrc=api.read_bytes('uslugi/naruzhnaya-otdelka/exterior-service-template.php').decode('utf-8-sig')\nreplacements=[\n('Фотографии взяты из галереи сайта и показывают примеры фасадных материалов и этапов работ. Применимость конкретного решения определяется после осмотра вашего дома.','Фотографии взяты из галереи сайта и показывают примеры интерьеров и этапов внутренней отделки. Конкретный состав работ определяется после осмотра помещения.'),\n('Наружная отделка — с учётом основания и фасадных узлов','Внутренняя отделка — с учётом оснований и назначения помещения'),\n('Опишите фасад, материал стен или желаемый вариант отделки...','Опишите помещение, тип поверхностей и планируемые работы...'),\n('exterior-services-data.php','interior-services-data.php'),('$allExteriorServices','$allInteriorServices'),('naruzhnaya-otdelka','vnutrennyaya-otdelka'),('exterior-service-form-validation','interior-service-form-validation'),('data-exterior-service-form','data-interior-service-form'),('НАРУЖНАЯ ОТДЕЛКА','ВНУТРЕННЯЯ ОТДЕЛКА'),('Наружная отделка','Внутренняя отделка'),('service-exterior-pages-v2.css','service-interior-pages-v2.css')]\nfor a,b in replacements:\n if a not in src: print('MISS:'+a)\n src=src.replace(a,b)\nrs=src.find(\"$relatedTitles = json_decode(<<<'EXTERIOR_RELATED_TITLES'\")\nreend=src.find('\\n\\n?>',rs)\nif rs>=0 and reend>=0: src=src[:rs]+'$relatedTitles = [];\\\\n$relatedDescriptions = []'+src[reend:]\nmatches=[(m.group(0),src[max(0,m.start()-160):min(len(src),m.end()+220)].replace('\\\\n',' ')) for m in re.finditer(r'наружн|фасад|exterior|naruzhn',src,re.I)]\nprint(json.dumps({'hash':hashlib.sha256(src.encode()).hexdigest(),'match_count':len(matches),'matches':matches},ensure_ascii=False,indent=2))\nout=Path(os.environ['CLOUD_TASK_ARTIFACTS']); out.mkdir(parents=True,exist_ok=True)\n(out/'exterior-template-transformed-diagnostic.txt').write_text(src,encoding='utf-8')"
+    }
+  ]
+}
