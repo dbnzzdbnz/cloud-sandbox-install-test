@@ -1,0 +1,442 @@
+<?php
+declare(strict_types=1);
+
+$pageMetaTitle = 'Ремонт протечек кровли в Москве и области — Servis-Remstroi';
+$pageMetaDescription = 'Поиск причины протечки и ремонт кровельных узлов: крепёж, стыки, примыкания, ендовы и водоотвод. Осмотр кровли, согласование состава работ и расчёт по объекту.';
+$pageCanonicalUrl = 'https://servis-remstroi.ru/uslugi/krovelnye-raboty/remont-protechek/';
+$pageStylesheet = '/assets/css/service-remont-protechek.css';
+$pageHeroTitle = 'Ремонт протечек';
+$pageHeroBreadcrumbs = [
+    ['label' => 'Услуги', 'url' => '/uslugi/'],
+    ['label' => 'Кровельные работы', 'url' => '/uslugi/krovelnye-raboty/'],
+];
+
+$e = static function ($value): string {
+    return htmlspecialchars((string) $value, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8');
+};
+$pagePath = '/uslugi/krovelnye-raboty/remont-protechek/';
+
+$icon = static function (string $name): string {
+    $paths = [
+        'search' => '<circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/>',
+        'drop' => '<path d="M12 3S5.5 10 5.5 14.5a6.5 6.5 0 0 0 13 0C18.5 10 12 3 12 3Z"/><path d="M9 15.5a3 3 0 0 0 3 3"/>',
+        'shield' => '<path d="M12 3 20 6v5.5c0 5-3.4 8.2-8 10.5-4.6-2.3-8-5.5-8-10.5V6l8-3Z"/><path d="m8.5 12 2.2 2.2 4.8-5"/>',
+        'layers' => '<path d="m12 3 9 5-9 5-9-5 9-5Z"/><path d="m3 12 9 5 9-5M3 16l9 5 9-5"/>',
+        'ruler' => '<path d="m4 16 12-12 5 5L9 21l-5-5Z"/><path d="m13 7 3 3M10 10l2 2M7 13l3 3"/>',
+        'clipboard' => '<rect x="5" y="5" width="14" height="16" rx="2"/><path d="M9 5V4a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v1M8 11h8M8 15h8"/>',
+        'wrench' => '<path d="M14.5 6.5a5 5 0 0 0-6.7 6.7L3 18l3 3 4.8-4.8a5 5 0 0 0 6.7-6.7l-3 3-3-3 3-3Z"/>',
+        'wallet' => '<rect x="3" y="6" width="18" height="15" rx="2"/><path d="M3 9V7a2 2 0 0 1 2-2h13M15 14h6M16.5 14h.1"/>',
+        'check' => '<path d="m5 12 4.2 4.2L19 6.5"/>',
+        'arrow' => '<path d="M4 12h16M13 5l7 7-7 7"/>',
+        'home' => '<path d="m3 11 9-8 9 8M5 10v11h14V10M9 21v-7h6v7"/>',
+    ];
+    $content = $paths[$name] ?? $paths['check'];
+    return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">'.$content.'</svg>';
+};
+
+$advantages = [
+    ['icon'=>'search','title'=>'Сначала находим причину','text'=>'Осматриваем покрытие и узлы, через которые вода может попадать под кровлю. Не ограничиваемся местом, где появилось пятно внутри дома.'],
+    ['icon'=>'layers','title'=>'Учитываем устройство крыши','text'=>'Способ ремонта зависит от покрытия, основания, подкровельного слоя и конкретного узла. Универсальная замазка подходит не для каждой ситуации.'],
+    ['icon'=>'shield','title'=>'Согласуем границы работ','text'=>'Объясняем, что можно восстановить локально, а где обнаружены повреждения, требующие отдельного ремонта или замены элементов.'],
+    ['icon'=>'clipboard','title'=>'Понятный объём и смета','text'=>'Разбираем доступ к месту ремонта, материалы, дополнительные операции и факторы, влияющие на стоимость.'],
+];
+
+$stages = [
+    ['title'=>'Уточняем симптомы','text'=>'Когда появляется вода, при каком направлении дождя, в какой комнате и на каком участке потолка заметны следы. Эти сведения помогают подготовить осмотр.'],
+    ['title'=>'Осматриваем кровлю','text'=>'Проверяем покрытие, крепёж, стыки, конёк, ендовы, примыкания к стенам и трубам, проходки и состояние водоотвода.'],
+    ['title'=>'Проверяем подкровельную часть','text'=>'При безопасном доступе осматриваем чердак или доступные внутренние участки: следы влаги, подкровельную мембрану, обрешётку и соседние элементы.'],
+    ['title'=>'Определяем вариант ремонта','text'=>'Разделяем локальный дефект и системную проблему. Подбираем совместимый способ восстановления с учётом материала покрытия и состояния узла.'],
+    ['title'=>'Выполняем согласованные работы','text'=>'Меняем повреждённые или изношенные элементы, восстанавливаем крепления, стыки и примыкания в пределах согласованной сметы.'],
+    ['title'=>'Проверяем результат','text'=>'Осматриваем отремонтированный узел, крепёж, нахлёсты и путь отвода воды. Объясняем, какие участки требуют дальнейшего наблюдения или отдельного ремонта.'],
+];
+
+$faqs = [
+    ['q'=>'Почему вода появляется не прямо под местом протечки?','a'=>'Вода может пройти по подкровельной мембране, обрешётке, стропильной детали или внутренней поверхности покрытия и выйти в другом месте. Поэтому точку пятна на потолке нельзя автоматически считать местом повреждения кровли.'],
+    ['q'=>'Почему крыша протекает только при косом дожде или сильном ветре?','a'=>'При ветровом дожде вода может попадать в стык или примыкание с направления, при котором обычный дождь туда почти не попадает. Важно сообщить, при какой погоде проявляется проблема, и проверить соответствующий узел.'],
+    ['q'=>'Можно ли просто промазать место протечки герметиком?','a'=>'Иногда герметик является частью ремонта конкретного узла, но не универсальным способом. Если причина — повреждённый крепёж, трещина покрытия, неверный нахлёст или неисправный фартук примыкания, нужно восстановить сам узел, а не только закрыть видимый след.'],
+    ['q'=>'Нужно ли менять всю кровлю из-за одной протечки?','a'=>'Не всегда. Если дефект локальный, а покрытие и подкровельный слой в остальном сохранны, может быть достаточно ремонта отдельного участка. При множественных протечках, большой коррозии, хрупком покрытии или повреждении основания потребуется более широкий объём работ.'],
+    ['q'=>'Что сфотографировать перед обращением?','a'=>'Полезны общий вид крыши с земли, участок покрытия, где предполагается проблема, следы воды внутри и доступная часть чердака. Не поднимайтесь на мокрую или заснеженную крышу ради фотографии — достаточно безопасных кадров с земли или из помещения.'],
+    ['q'=>'Можно ли ремонтировать крышу во время дождя?','a'=>'Для диагностики иногда важно понять, как вода попадает внутрь во время осадков. Но сами наружные ремонтные операции зависят от безопасных погодных условий и требований к материалам: многие герметизирующие составы наносят только на подходящее сухое основание.'],
+    ['q'=>'Как отличить протечку от конденсата?','a'=>'Важны сезонность, влажность, вентиляция подкровельного пространства, расположение пятен и их связь с осадками. Следы влаги могут возникать не только из-за повреждения покрытия, поэтому при осмотре нужно учитывать и внутреннюю конструкцию крыши.'],
+    ['q'=>'От чего зависит стоимость ремонта протечки?','a'=>'На смету влияют высота и уклон крыши, тип покрытия, доступ к узлу, количество повреждений, состояние подкровельного слоя и необходимость менять элементы обрешётки, фартуки, крепёж или водосток. Точный состав работ можно определить после осмотра.'],
+    ['q'=>'Что делать, если протекает возле дымохода или трубы?','a'=>'Нужно проверить примыкание по периметру проходки, фартук, соседние листы покрытия и подкровельный слой. Конкретный способ зависит от конструкции трубы, кровельного материала и состояния примыкания.'],
+];
+
+$gallery = [
+    ['id'=>68,'src'=>'/assets/images/portfolio/our-works/thumbs/photo-068.webp','full'=>'/assets/images/portfolio/our-works/full/photo-068.webp','alt'=>'Фото-пример металлического кровельного покрытия на скате дома','title'=>'Металлическое покрытие','caption'=>'Фото-пример кровельного ската','width'=>1205,'height'=>1600],
+    ['id'=>174,'src'=>'/assets/images/portfolio/our-works/thumbs/photo-174.webp','full'=>'/assets/images/portfolio/our-works/full/photo-174.webp','alt'=>'Фото-пример конструкции кровельного ската с обрешёткой','title'=>'Обрешётка кровли','caption'=>'Фото-пример конструкции ската','width'=>960,'height'=>1280],
+    ['id'=>179,'src'=>'/assets/images/portfolio/our-works/thumbs/photo-179.webp','full'=>'/assets/images/portfolio/our-works/full/photo-179.webp','alt'=>'Фото-пример крупного плана кровельного покрытия','title'=>'Детали покрытия','caption'=>'Фото-пример поверхности кровли','width'=>720,'height'=>1280],
+    ['id'=>249,'src'=>'/assets/images/portfolio/our-works/thumbs/photo-249.webp','full'=>'/assets/images/portfolio/our-works/full/photo-249.webp','alt'=>'Фото-пример работ на скате металлической кровли','title'=>'Работа на скате','caption'=>'Фото-пример кровельных работ','width'=>1280,'height'=>960],
+    ['id'=>252,'src'=>'/assets/images/portfolio/our-works/thumbs/photo-252.webp','full'=>'/assets/images/portfolio/our-works/full/photo-252.webp','alt'=>'Фото-пример подкровельного слоя и элементов конструкции','title'=>'Подкровельный слой','caption'=>'Фото-пример кровельного узла','width'=>960,'height'=>1280],
+];
+
+$related = [
+    ['title'=>'Кровельные работы','text'=>'Все услуги направления','url'=>'/uslugi/krovelnye-raboty/'],
+    ['title'=>'Полная замена кровли','text'=>'Когда локального ремонта уже недостаточно','url'=>'/uslugi/krovelnye-raboty/polnaya-zamena-krovli/'],
+    ['title'=>'Ремонт стропильной системы','text'=>'Для повреждений несущих элементов крыши','url'=>'/uslugi/krovelnye-raboty/remont-stropilnoy-sistemy/'],
+    ['title'=>'Водостоки и кровельные элементы','text'=>'Водоотвод и узлы крыши','url'=>'/uslugi/krovelnye-raboty/vodostoki-i-krovelnye-elementy/'],
+    ['title'=>'Металлочерепица и профнастил','text'=>'Покрытия и особенности монтажа','url'=>'/uslugi/krovelnye-raboty/metallocherepitsa-i-profnastil/'],
+];
+?>
+<!doctype html>
+<html lang="ru">
+<?php require APP_ROOT . '/includes/head.php'; ?>
+<body>
+<?php require APP_ROOT . '/includes/header.php'; ?>
+<main class="sr-page" id="top">
+  <?php require APP_ROOT . '/includes/page-hero.php'; ?>
+
+  <section class="sr-intro sr-section" aria-labelledby="sr-intro-title">
+    <div class="wrap sr-intro-grid">
+      <div class="sr-intro-copy">
+        <span class="sr-kicker">КРОВЕЛЬНЫЕ РАБОТЫ · ДИАГНОСТИКА И ВОССТАНОВЛЕНИЕ</span>
+        <h2 id="sr-intro-title">Найти путь воды — <span>первый шаг к сухому дому</span></h2>
+        <p class="sr-lead">Протечка кровли не всегда находится там, где на потолке появилось мокрое пятно. Вода может пройти по стыку, подкровельному слою или элементам конструкции и проявиться в стороне от места, через которое она попала внутрь.</p>
+        <p>Поэтому ремонт начинаем с осмотра покрытия и связанных с ним узлов: крепежа, нахлёстов, конька, ендов, примыканий к трубам и стенам, проходок и водоотвода. Важно определить причину, а затем выбрать подходящий для данного материала вариант восстановления.</p>
+        <div class="sr-intro-actions">
+          <a class="sr-button" href="#contacts">Обсудить протечку <?= $icon('arrow') ?></a>
+          <a class="sr-phone-link" href="tel:+79152925564"><span class="sr-phone-icon"><?= $icon('clipboard') ?></span><span><small>Можно позвонить</small><strong>8 (915) 292-55-64</strong></span></a>
+        </div>
+      </div>
+      <aside class="sr-intro-card">
+        <div class="sr-intro-card-top"><span class="sr-intro-mark"><?= $icon('shield') ?></span><span>ПОДХОД К РАБОТЕ</span></div>
+        <h3>Сначала причина — затем способ ремонта</h3>
+        <ul class="sr-check-list">
+          <li><?= $icon('check') ?><span>Осматриваем покрытие и уязвимые узлы</span></li>
+          <li><?= $icon('check') ?><span>Учитываем материал и устройство крыши</span></li>
+          <li><?= $icon('check') ?><span>Отделяем локальный дефект от системной проблемы</span></li>
+          <li><?= $icon('check') ?><span>Согласуем объём и факторы стоимости</span></li>
+        </ul>
+        <div class="sr-intro-card-foot"><span><?= $icon('ruler') ?></span><p><strong>Бесплатный выезд и замер</strong><small>Москва и Московская область</small></p></div>
+      </aside>
+    </div>
+  </section>
+
+  <div class="sr-quick-nav-wrap">
+    <nav class="wrap sr-quick-nav" aria-label="Навигация по странице">
+      <a href="<?= $e($pagePath) ?>#sr-advantages"><?= $icon('shield') ?><span>Наш подход</span></a>
+      <a href="<?= $e($pagePath) ?>#sr-scope"><?= $icon('clipboard') ?><span>Состав работ</span></a>
+      <a href="<?= $e($pagePath) ?>#sr-methods"><?= $icon('layers') ?><span>Варианты ремонта</span></a>
+      <a href="<?= $e($pagePath) ?>#sr-process"><?= $icon('search') ?><span>Этапы</span></a>
+      <a href="<?= $e($pagePath) ?>#sr-gallery"><?= $icon('home') ?><span>Фото-примеры</span></a>
+      <a href="<?= $e($pagePath) ?>#sr-faq"><?= $icon('clipboard') ?><span>Вопросы</span></a>
+    </nav>
+  </div>
+
+  <section class="sr-section sr-advantages" id="sr-advantages" aria-labelledby="sr-advantages-title">
+    <div class="wrap">
+      <div class="sr-section-head">
+        <span class="sr-kicker">ДИАГНОСТИКА ВАЖНЕЕ СЛУЧАЙНОЙ ЗАПЛАТЫ</span>
+        <h2 id="sr-advantages-title">Что важно при ремонте протечки</h2>
+        <p>Надёжность локального восстановления зависит от того, правильно ли определён источник воды и подходит ли выбранный способ к конкретной кровельной системе.</p>
+      </div>
+      <div class="sr-advantage-grid">
+        <?php foreach ($advantages as $item): ?>
+          <article class="sr-advantage-card">
+            <span class="sr-icon"><?= $icon($item['icon']) ?></span>
+            <h3><?= $e($item['title']) ?></h3>
+            <p><?= $e($item['text']) ?></p>
+          </article>
+        <?php endforeach; ?>
+      </div>
+    </div>
+  </section>
+
+  <section class="sr-section sr-order-section" id="contacts" aria-labelledby="sr-order-title">
+    <div class="wrap">
+      <div class="sr-order-shell">
+        <div class="sr-order-copy">
+          <span class="sr-order-eyebrow"><i aria-hidden="true"></i> ОБСУДИМ СОСТОЯНИЕ КРОВЛИ</span>
+          <h2 id="sr-order-title">Расскажите, где и когда появляется вода</h2>
+          <p>Опишите ситуацию и оставьте телефон. Уточним исходные данные, обсудим возможный осмотр и объясним, что понадобится для оценки объёма ремонта.</p>
+          <div class="sr-order-points">
+            <div><span><?= $icon('search') ?></span><p><strong>Уточним симптомы</strong><small>Когда появляется протечка и при какой погоде</small></p></div>
+            <div><span><?= $icon('layers') ?></span><p><strong>Разберём конструкцию</strong><small>Тип покрытия и доступность узла</small></p></div>
+            <div><span><?= $icon('wallet') ?></span><p><strong>Обсудим смету</strong><small>Без неподтверждённой цены «по фотографии»</small></p></div>
+          </div>
+          <div class="sr-order-phone"><span><?= $icon('clipboard') ?></span><p><small>Удобнее поговорить?</small><a href="tel:+79152925564">8 (915) 292-55-64</a></p></div>
+        </div>
+        <div class="sr-form-card">
+          <div class="sr-form-head">
+            <span class="sr-form-badge"><?= $icon('check') ?> КОНСУЛЬТАЦИЯ ПО КРОВЛЕ</span>
+            <h3>Оставьте заявку</h3>
+            <p>Заполните обязательные поля. Результат отправки появится после ответа сервера.</p>
+          </div>
+          <form class="sr-form" id="sr-order-form" action="/submit-application.php" method="post" accept-charset="UTF-8">
+            <input type="hidden" name="form_type" value="service">
+            <input type="hidden" name="service_category" value="krovelnye-raboty">
+            <input type="hidden" name="service_slug" value="remont-protechek">
+            <div class="sr-honeypot" aria-hidden="true"><label>Не заполняйте это поле<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+            <label class="sr-field">
+              <span>Как к вам обращаться <b>*</b></span>
+              <input type="text" name="name" autocomplete="name" maxlength="70" placeholder="Ваше имя" required>
+            </label>
+            <label class="sr-field">
+              <span>Номер телефона <b>*</b></span>
+              <input type="tel" name="phone" autocomplete="tel" inputmode="tel" maxlength="22" placeholder="+7 (___) ___-__-__" required>
+            </label>
+            <label class="sr-field">
+              <span>Что происходит? <small>необязательно</small></span>
+              <textarea name="details" rows="3" maxlength="700" placeholder="Например: вода появляется возле дымохода после сильного дождя..."></textarea>
+            </label>
+            <label class="sr-consent">
+              <input type="checkbox" name="agreement" value="1" required>
+              <span>Даю согласие на обработку персональных данных по <a href="/privacy/" target="_blank" rel="noopener">Политике обработки персональных данных</a> <b>*</b></span>
+            </label>
+            <button type="submit" class="sr-submit"><span class="sr-submit-shine" aria-hidden="true"></span><span>Отправить заявку</span><?= $icon('arrow') ?></button>
+            <p class="sr-form-status" id="sr-form-status" role="status" aria-live="polite"></p>
+            <p class="sr-form-footnote">При недоступности сервиса отправки на странице появится сообщение. В таком случае можно связаться с нами по телефону.</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sr-editorial sr-editorial-inspection" aria-labelledby="sr-inspection-title">
+    <div class="wrap sr-editorial-grid">
+      <figure class="sr-editorial-visual">
+        <img src="/assets/images/portfolio/our-works/full/photo-027.webp" alt="Фото-пример осмотра металлического кровельного покрытия на скате" width="1200" height="1600" loading="lazy" decoding="async">
+        <figcaption><span>ФОТО-ПРИМЕР</span><strong>Осмотр покрытия и деталей ската</strong></figcaption>
+        <span class="sr-photo-number" aria-hidden="true">01</span>
+      </figure>
+      <div class="sr-editorial-copy">
+        <span class="sr-kicker">ПОИСК ИСТОЧНИКА ВОДЫ</span>
+        <h2 id="sr-inspection-title">Протечка может начинаться в незаметном узле</h2>
+        <p>При осмотре обращают внимание не только на видимые повреждения листа или черепицы. Важны состояние крепежа и уплотнительных шайб, правильность нахлёстов, стыки покрытия, примыкания к дымоходу и стенам, проходы вентиляции, ендовы и коньковые элементы.</p>
+        <p>На внутренней стороне крыши ищут следы потёков, намокания утеплителя, древесины и подкровельного слоя. Путь воды иногда проходит вдоль конструкции, поэтому полезно сопоставить наружные дефекты с местом появления влаги внутри дома.</p>
+        <div class="sr-note"><?= $icon('search') ?><p><strong>Не ориентируемся только на пятно</strong><span>Место проявления влаги — подсказка для осмотра, но не всегда точка входа воды.</span></p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sr-section sr-scope" id="sr-scope" aria-labelledby="sr-scope-title">
+    <div class="wrap">
+      <div class="sr-section-head sr-section-head-row">
+        <div><span class="sr-kicker">ЧТО ВХОДИТ В РАБОТУ</span><h2 id="sr-scope-title">Состав ремонта зависит от найденного дефекта</h2></div>
+        <p>После осмотра определяем границы ремонта и отдельно согласуем операции, которые выходят за пределы локального восстановления.</p>
+      </div>
+      <div class="sr-scope-grid">
+        <article class="sr-scope-card">
+          <span class="sr-scope-num">01</span><div><h3>Осмотр покрытия</h3><p>Проверка видимых трещин, деформаций, следов коррозии, смещения элементов, крепежа и участков с нарушенной герметичностью.</p></div>
+        </article>
+        <article class="sr-scope-card">
+          <span class="sr-scope-num">02</span><div><h3>Проверка соединений и примыканий</h3><p>Осмотр нахлёстов, конька, ендов, карнизов, фартуков, проходок и соединений кровли с вертикальными конструкциями.</p></div>
+        </article>
+        <article class="sr-scope-card">
+          <span class="sr-scope-num">03</span><div><h3>Проверка доступной подкровельной части</h3><p>При возможности — оценка мембраны, обрешётки, утеплителя и деревянных элементов на наличие следов длительного намокания.</p></div>
+        </article>
+        <article class="sr-scope-card">
+          <span class="sr-scope-num">04</span><div><h3>Локальное восстановление</h3><p>Замена повреждённых элементов и крепежа, восстановление примыканий, соединений и отдельных участков покрытия совместимыми материалами.</p></div>
+        </article>
+        <article class="sr-scope-card">
+          <span class="sr-scope-num">05</span><div><h3>Согласование дополнительных работ</h3><p>Повреждение основания, обрешётки, стропил, утеплителя или большой площади покрытия может потребовать отдельного ремонта, который включается в смету только после согласования.</p></div>
+        </article>
+      </div>
+      <div class="sr-scope-disclaimer"><strong>Важно:</strong> локальный ремонт не решает проблему, если причина связана с масштабным износом покрытия, нарушением подкровельной вентиляции или повреждением несущих элементов. В таком случае сначала обсуждается полный объём необходимых работ.</div>
+    </div>
+  </section>
+
+  <section class="sr-section sr-methods" id="sr-methods" aria-labelledby="sr-methods-title">
+    <div class="wrap">
+      <div class="sr-section-head">
+        <span class="sr-kicker">СПОСОБ ПОДБИРАЕТСЯ ПОД МАТЕРИАЛ</span>
+        <h2 id="sr-methods-title">Какие узлы и покрытия могут потребовать ремонта</h2>
+        <p>Материал покрытия и конструкция соединений определяют, какие детали можно восстановить локально и что потребуется заменить.</p>
+      </div>
+      <div class="sr-method-grid">
+        <article class="sr-method-card">
+          <div class="sr-method-top"><span class="sr-icon"><?= $icon('layers') ?></span><span>01 · ЛИСТОВОЕ ПОКРЫТИЕ</span></div>
+          <h3>Металлочерепица и профнастил</h3>
+          <p>Проверяют крепёж, уплотнительные шайбы, состояние защитного покрытия, нахлёсты и примыкания. В зависимости от дефекта меняют крепёж или повреждённый лист, восстанавливают соединение или конкретный кровельный узел.</p>
+          <small>Уплотнители и крепёж должны подходить к типу покрытия и условиям монтажа.</small>
+        </article>
+        <article class="sr-method-card">
+          <div class="sr-method-top"><span class="sr-icon"><?= $icon('shield') ?></span><span>02 · ГИБКОЕ ПОКРЫТИЕ</span></div>
+          <h3>Мягкая битумная кровля</h3>
+          <p>Осматривают состояние гонтов, швов, ендов и подкладочного ковра. Локально повреждённые элементы заменяют или восстанавливают системой совместимых материалов с учётом температуры и состояния основания.</p>
+          <small>Если влага добралась до основания, одного поверхностного слоя может быть недостаточно.</small>
+        </article>
+        <article class="sr-method-card">
+          <div class="sr-method-top"><span class="sr-icon"><?= $icon('drop') ?></span><span>03 · УЯЗВИМЫЕ УЗЛЫ</span></div>
+          <h3>Примыкания, проходки и водоотвод</h3>
+          <p>Проверяют фартуки вокруг дымоходов и вентиляционных выходов, соединения со стенами, ендовы, карниз и водосточные элементы. Ремонт должен учитывать, как вода отводится с поверхности и как устроено соединение.</p>
+          <small>Нельзя закрывать герметиком без разбора узел, который требует правильного нахлёста или механического крепления.</small>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="sr-editorial sr-editorial-reverse sr-editorial-underroof" aria-labelledby="sr-underroof-title">
+    <div class="wrap sr-editorial-grid">
+      <figure class="sr-editorial-visual">
+        <img src="/assets/images/portfolio/our-works/full/photo-240.webp" alt="Фото-пример работ с подкровельным слоем и утеплением кровли" width="1599" height="899" loading="lazy" decoding="async">
+        <figcaption><span>ФОТО-ПРИМЕР</span><strong>Подкровельные слои и узлы крыши</strong></figcaption>
+        <span class="sr-photo-number" aria-hidden="true">02</span>
+      </figure>
+      <div class="sr-editorial-copy">
+        <span class="sr-kicker">НЕ ВСЯ ВЛАГА ПРИХОДИТ СНАРУЖИ</span>
+        <h2 id="sr-underroof-title">Учитываем состояние слоёв под покрытием</h2>
+        <p>Если вода попала под наружный материал, важно понять, куда она затем направляется. Подкровельная мембрана, утеплитель, обрешётка и стропильные элементы могут скрывать последствия намокания, даже если снаружи дефект кажется небольшим.</p>
+        <p>При доступе осматриваем соседние участки и отмечаем, что требует отдельного внимания. Замена намокшего утеплителя или ремонт деревянного основания не должны незаметно добавляться к локальному ремонту: эти операции согласуются отдельно после оценки их состояния.</p>
+        <div class="sr-note"><?= $icon('layers') ?><p><strong>Проверяем не только верхний слой</strong><span>Видимое устранение следа воды не заменяет оценку повреждений внутри кровельной конструкции.</span></p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sr-section sr-process" id="sr-process" aria-labelledby="sr-process-title">
+    <div class="wrap">
+      <div class="sr-section-head">
+        <span class="sr-kicker">ПОСЛЕДОВАТЕЛЬНОСТЬ РАБОТ</span>
+        <h2 id="sr-process-title">Как проходит ремонт протечки</h2>
+        <p>Точный порядок зависит от типа кровли, погоды, доступа к повреждённому узлу и согласованного объёма.</p>
+      </div>
+      <div class="sr-stage-grid">
+        <?php foreach ($stages as $index => $stage): ?>
+          <article class="sr-stage-card">
+            <div class="sr-stage-top"><span class="sr-stage-number"><?= str_pad((string)($index+1),2,'0',STR_PAD_LEFT) ?></span><span class="sr-stage-mark"><?= $icon($index===0?'search':($index===4?'wrench':'check')) ?></span></div>
+            <h3><?= $e($stage['title']) ?></h3>
+            <p><?= $e($stage['text']) ?></p>
+          </article>
+        <?php endforeach; ?>
+      </div>
+    </div>
+  </section>
+
+  <section class="sr-editorial-banner" aria-labelledby="sr-banner-title">
+    <div class="sr-banner-image">
+      <img src="/assets/images/portfolio/our-works/full/photo-249.webp" alt="Фото-пример работ на поверхности кровельного ската" width="1280" height="960" loading="lazy" decoding="async">
+      <span>ФОТО-ПРИМЕР · КРОВЕЛЬНЫЕ РАБОТЫ</span>
+    </div>
+    <div class="sr-banner-copy">
+      <span class="sr-kicker">НЕ ЗАКРЫВАТЬ СИМПТОМ</span>
+      <h2 id="sr-banner-title">Ремонт должен устранять причину, а не только след воды</h2>
+      <p>Если повреждён крепёж, восстановить нужно крепёжный узел. Если вода проходит через примыкание, важно разобраться с самим соединением. Поверхностная герметизация без диагностики может скрыть симптом, оставив исходную проблему.</p>
+      <a href="<?= $e($pagePath) ?>#contacts" class="sr-inline-link">Обсудить осмотр кровли <?= $icon('arrow') ?></a>
+    </div>
+  </section>
+
+  <section class="sr-section sr-quality" aria-labelledby="sr-quality-title">
+    <div class="wrap sr-quality-grid">
+      <div class="sr-quality-copy">
+        <span class="sr-kicker">КОНТРОЛЬНЫЕ ТОЧКИ</span>
+        <h2 id="sr-quality-title">Что важно проверить после ремонта</h2>
+        <p>Состояние кровли оценивают не по одному нанесённому слою состава. Важны целостность покрытия, правильность соединений и возможность отвода воды.</p>
+        <a class="sr-inline-link" href="<?= $e($pagePath) ?>#sr-process">Посмотреть этапы работ <?= $icon('arrow') ?></a>
+      </div>
+      <div class="sr-quality-list">
+        <div class="sr-quality-item"><span><?= $icon('shield') ?></span><p><strong>Покрытие и крепёж</strong><small>Нет ли смещённых, повреждённых или ненадёжно закреплённых элементов.</small></p></div>
+        <div class="sr-quality-item"><span><?= $icon('layers') ?></span><p><strong>Нахлёсты и примыкания</strong><small>Соединения собраны в соответствии с конструкцией и типом покрытия.</small></p></div>
+        <div class="sr-quality-item"><span><?= $icon('drop') ?></span><p><strong>Путь воды</strong><small>Ендовы, карнизы и водоотвод не перекрыты мусором или элементами ремонта.</small></p></div>
+        <div class="sr-quality-item"><span><?= $icon('clipboard') ?></span><p><strong>Состояние изнутри</strong><small>Отмечены доступные для осмотра следы намокания и участки, требующие наблюдения.</small></p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sr-section sr-gallery-section" id="sr-gallery" aria-labelledby="sr-gallery-title">
+    <div class="wrap">
+      <div class="sr-section-head sr-gallery-heading">
+        <div><span class="sr-kicker">ВИЗУАЛЬНЫЕ ПРИМЕРЫ</span><h2 id="sr-gallery-title">Кровельные покрытия и рабочие этапы</h2></div>
+        <p>Подборка иллюстраций для знакомства с разными типами покрытия и узлами крыши. Это фото-примеры, а не подтверждённые кейсы именно по ремонту протечек.</p>
+      </div>
+      <div class="sr-gallery" data-sr-gallery>
+        <div class="sr-gallery-toolbar">
+          <span class="sr-gallery-count"><strong data-sr-current>01–03</strong><span> / <?= count($gallery) ?> фото</span></span>
+          <div class="sr-gallery-controls">
+            <button type="button" data-sr-prev aria-label="Предыдущие фотографии"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m15 5-7 7 7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+            <button type="button" data-sr-next aria-label="Следующие фотографии"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m9 5 7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          </div>
+        </div>
+        <div class="sr-gallery-track" data-sr-track tabindex="0" aria-label="Фото-примеры кровельных покрытий. Используйте стрелки или проведите по фотографиям">
+          <?php foreach ($gallery as $index => $photo): ?>
+            <article class="sr-gallery-card">
+              <button type="button" class="sr-gallery-open" data-sr-open="<?= (int)$index ?>" data-full="<?= $e($photo['full']) ?>" data-alt="<?= $e($photo['alt']) ?>" data-title="<?= $e($photo['title']) ?>" data-caption="<?= $e($photo['caption']) ?>" aria-label="Открыть фото-пример: <?= $e($photo['title']) ?>">
+                <span class="sr-gallery-image"><img src="<?= $e($photo['src']) ?>" alt="<?= $e($photo['alt']) ?>" width="<?= (int)$photo['width'] ?>" height="<?= (int)$photo['height'] ?>" loading="lazy" decoding="async"><span class="sr-gallery-zoom" aria-hidden="true"><?= $icon('search') ?></span></span>
+                <span class="sr-gallery-copy"><small>ФОТО-ПРИМЕР · <?= str_pad((string)($index+1),2,'0',STR_PAD_LEFT) ?></small><strong><?= $e($photo['title']) ?></strong><span><?= $e($photo['caption']) ?></span></span>
+              </button>
+            </article>
+          <?php endforeach; ?>
+        </div>
+        <div class="sr-gallery-progress"><span data-sr-progress></span></div>
+        <div class="sr-gallery-foot"><span>Перетаскивайте карточки или листайте кнопками.</span><strong><?= $icon('search') ?> Открыть фото целиком — нажмите на карточку</strong></div>
+      </div>
+      <p class="sr-gallery-disclaimer">Фото-примеры показывают элементы кровельных конструкций и отдельные рабочие этапы. Они не являются подтверждением выполнения компанией конкретного ремонта протечки. Для портфолио выполненных ремонтов нужны фотографии соответствующих объектов с подтверждённой принадлежностью компании.</p>
+    </div>
+  </section>
+
+  <dialog class="sr-lightbox" data-sr-lightbox aria-label="Просмотр фото-примера кровельных работ">
+    <div class="sr-lightbox-head"><span data-sr-light-count>01 / <?= count($gallery) ?></span><button type="button" data-sr-close aria-label="Закрыть просмотр"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button></div>
+    <div class="sr-lightbox-stage">
+      <button type="button" data-sr-light-prev aria-label="Предыдущее фото"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m15 5-7 7 7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      <img src="" alt="" data-sr-light-image>
+      <button type="button" data-sr-light-next aria-label="Следующее фото"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m9 5 7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    </div>
+    <div class="sr-lightbox-caption"><strong data-sr-light-title></strong><span data-sr-light-caption></span></div>
+  </dialog>
+
+  <section class="sr-section sr-estimate" id="sr-cost" aria-labelledby="sr-cost-title">
+    <div class="wrap sr-estimate-grid">
+      <div class="sr-estimate-copy">
+        <span class="sr-kicker">ПОНЯТНЫЙ РАСЧЁТ</span>
+        <h2 id="sr-cost-title">От чего зависит стоимость ремонта</h2>
+        <p>Цена определяется не только размером пятна внутри помещения. Для расчёта нужно понять тип кровли, место и характер повреждения, доступ к нему и состояние связанных элементов.</p>
+        <div class="sr-estimate-list">
+          <div><?= $icon('layers') ?><p><strong>Тип и состояние покрытия</strong><small>Листовой металл, гибкая черепица, износ, повреждения и площадь дефекта.</small></p></div>
+          <div><?= $icon('ruler') ?><p><strong>Высота и геометрия крыши</strong><small>Уклон, этажность, доступ к месту и необходимость специальных средств доступа.</small></p></div>
+          <div><?= $icon('search') ?><p><strong>Сложность узла</strong><small>Примыкания, ендовы, проходки, конёк, крепёж и количество связанных дефектов.</small></p></div>
+          <div><?= $icon('wrench') ?><p><strong>Дополнительные повреждения</strong><small>Состояние мембраны, обрешётки, утеплителя и деревянных элементов.</small></p></div>
+          <div><?= $icon('clipboard') ?><p><strong>Материалы и объём операций</strong><small>Совместимые детали, крепёж, фартуки и восстановление водоотвода.</small></p></div>
+        </div>
+      </div>
+      <aside class="sr-estimate-card">
+        <span class="sr-estimate-icon"><?= $icon('wallet') ?></span>
+        <span class="sr-estimate-eyebrow">РАСЧЁТ ПО РЕАЛЬНЫМ УСЛОВИЯМ</span>
+        <h3>Без цены «на глаз»</h3>
+        <p>Для первичного обсуждения полезны фотографии с безопасной точки, описание симптомов и информация о типе кровельного покрытия. Окончательный объём зависит от осмотра.</p>
+        <a class="sr-button" href="#contacts">Обсудить расчёт <?= $icon('arrow') ?></a>
+        <div class="sr-estimate-free"><?= $icon('ruler') ?><span><strong>Бесплатный выезд и замер</strong><small>Москва и Московская область</small></span></div>
+      </aside>
+    </div>
+  </section>
+
+  <section class="sr-section sr-faq-section" id="sr-faq" aria-labelledby="sr-faq-title">
+    <div class="wrap sr-faq-grid">
+      <div class="sr-faq-aside">
+        <span class="sr-kicker">ОТВЕЧАЕМ ПО ДЕЛУ</span>
+        <h2 id="sr-faq-title">Частые вопросы о протечках кровли</h2>
+        <p>Если причина неочевидна или следы влаги повторяются, важно рассмотреть состояние кровли в целом, а не выбирать материал для ремонта только по виду пятна.</p>
+        <div class="sr-faq-contact"><?= $icon('clipboard') ?><div><strong>Нужна консультация?</strong><span>Обсудим ситуацию и исходные данные</span><a href="tel:+79152925564">Позвонить нам <?= $icon('arrow') ?></a></div></div>
+      </div>
+      <div class="sr-faq-list">
+        <?php foreach ($faqs as $index => $faq): ?>
+          <details class="sr-faq-item" <?= $index===0?'open':'' ?>>
+            <summary><span><?= str_pad((string)($index+1),2,'0',STR_PAD_LEFT) ?></span><strong><?= $e($faq['q']) ?></strong><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M12 5v14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></summary>
+            <div class="sr-faq-answer"><p><?= $e($faq['a']) ?></p></div>
+          </details>
+        <?php endforeach; ?>
+      </div>
+    </div>
+  </section>
+
+  <section class="sr-related-section" aria-labelledby="sr-related-title">
+    <div class="wrap">
+      <div class="sr-related-head">
+        <div><span class="sr-kicker">СВЯЗАННЫЕ УСЛУГИ</span><h2 id="sr-related-title">Другие кровельные работы</h2></div>
+        <a href="/uslugi/krovelnye-raboty/">Все кровельные работы <?= $icon('arrow') ?></a>
+      </div>
+      <div class="sr-related-grid">
+        <?php foreach ($related as $item): ?>
+          <a class="sr-related-card" href="<?= $e($item['url']) ?>"><span><strong><?= $e($item['title']) ?></strong><small><?= $e($item['text']) ?></small></span><?= $icon('arrow') ?></a>
+        <?php endforeach; ?>
+      </div>
+      <div class="sr-bottom-cta">
+        <div><span class="sr-kicker">ЕСЛИ НА КРЫШЕ ПОЯВИЛАСЬ ВЛАГА</span><h2>Начните с диагностики и понятного плана</h2><p>Обсудим симптомы, доступ к участку и необходимый состав работ.</p></div>
+        <a class="sr-button sr-button-yellow" href="#contacts">Оставить заявку <?= $icon('arrow') ?></a>
+      </div>
+    </div>
+  </section>
+</main>
+<?php require APP_ROOT . '/includes/footer.php'; ?>
+<?php require APP_ROOT . '/includes/after-footer.php'; ?>
+<script src="/assets/js/service-remont-protechek.js" defer></script>
+</body>
+</html>

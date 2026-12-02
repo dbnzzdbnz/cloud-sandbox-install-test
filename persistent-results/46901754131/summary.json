@@ -1,0 +1,46 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-02T14:22:41.217420+00:00",
+  "finished_at_utc": "2026-12-02T14:22:52.392205+00:00",
+  "total_duration_seconds": 11.175,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "inspect-broken-roof-image",
+      "name": "Read-only inspection of roof leak route, page template and missing image node",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 240,
+      "duration_seconds": 11.162,
+      "started_at_utc": "2026-12-02T14:22:41.228741+00:00",
+      "finished_at_utc": "2026-12-02T14:22:52.392205+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\inspect-broken-roof-image\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/inspect-broken-roof-image/workspace",
+      "stdout": "tasks/inspect-broken-roof-image/stdout.log",
+      "stderr": "tasks/inspect-broken-roof-image/stderr.log",
+      "artifacts": [
+        "tasks/inspect-broken-roof-image/artifacts/assets__css__service-remont-protechek.css.txt",
+        "tasks/inspect-broken-roof-image/artifacts/pages__service-remont-protechek.php.txt",
+        "tasks/inspect-broken-roof-image/artifacts/target-page-image-context.json",
+        "tasks/inspect-broken-roof-image/artifacts/target-page-source-inventory.json",
+        "tasks/inspect-broken-roof-image/artifacts/uslugi__krovelnye-raboty__remont-protechek__index.php.txt"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

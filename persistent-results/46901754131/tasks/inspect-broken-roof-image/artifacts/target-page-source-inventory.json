@@ -1,0 +1,133 @@
+[
+  {
+    "path": "uslugi/krovelnye-raboty/remont-protechek/index.php",
+    "size": 151,
+    "sha256": "b5c5f1d73fe89cdcf90f5065c1c5bc21fa60df334b9a02e3cd2554b98a382b62",
+    "artifact": "uslugi__krovelnye-raboty__remont-protechek__index.php.txt",
+    "matching_lines": []
+  },
+  {
+    "path": "pages/service-remont-protechek.php",
+    "size": 49346,
+    "sha256": "e1ba9f8854a792e9a7ae92e637d9cd4f223effe160f8f9b6b8dae4f5d79adcbd",
+    "artifact": "pages__service-remont-protechek.php.txt",
+    "matching_lines": [
+      {
+        "line": 66,
+        "text": "    ['id'=>68,'src'=>'/assets/images/portfolio/our-works/thumbs/photo-068.webp','full'=>'/assets/images/portfolio/our-works/full/photo-068.webp','alt'=>'Фото-пример металлического кровельного покрытия на скате дома','title'=>'Металлическое покрытие','caption'=>'Фото-пример кровельного ската','width'=>1205,'height'=>1600],"
+      },
+      {
+        "line": 67,
+        "text": "    ['id'=>174,'src'=>'/assets/images/portfolio/our-works/thumbs/photo-174.webp','full'=>'/assets/images/portfolio/our-works/full/photo-174.webp','alt'=>'Фото-пример конструкции кровельного ската с обрешёткой','title'=>'Обрешётка кровли','caption'=>'Фото-пример конструкции ската','width'=>960,'height'=>1280],"
+      },
+      {
+        "line": 68,
+        "text": "    ['id'=>179,'src'=>'/assets/images/portfolio/our-works/thumbs/photo-179.webp','full'=>'/assets/images/portfolio/our-works/full/photo-179.webp','alt'=>'Фото-пример крупного плана кровельного покрытия','title'=>'Детали покрытия','caption'=>'Фото-пример поверхности кровли','width'=>720,'height'=>1280],"
+      },
+      {
+        "line": 69,
+        "text": "    ['id'=>249,'src'=>'/assets/images/portfolio/our-works/thumbs/photo-249.webp','full'=>'/assets/images/portfolio/our-works/full/photo-249.webp','alt'=>'Фото-пример работ на скате металлической кровли','title'=>'Работа на скате','caption'=>'Фото-пример кровельных работ','width'=>1280,'height'=>960],"
+      },
+      {
+        "line": 70,
+        "text": "    ['id'=>252,'src'=>'/assets/images/portfolio/our-works/thumbs/photo-252.webp','full'=>'/assets/images/portfolio/our-works/full/photo-252.webp','alt'=>'Фото-пример подкровельного слоя и элементов конструкции','title'=>'Подкровельный слой','caption'=>'Фото-пример кровельного узла','width'=>960,'height'=>1280],"
+      },
+      {
+        "line": 198,
+        "text": "        <img src=\"/assets/images/portfolio/our-works/full/photo-027.webp\" alt=\"Фото-пример осмотра металлического кровельного покрытия на скате\" width=\"1200\" height=\"1600\" loading=\"lazy\" decoding=\"async\">"
+      },
+      {
+        "line": 200,
+        "text": "        <span class=\"sr-photo-number\" aria-hidden=\"true\">01</span>"
+      },
+      {
+        "line": 272,
+        "text": "        <img src=\"/assets/images/portfolio/our-works/full/photo-240.webp\" alt=\"Фото-пример работ с подкровельным слоем и утеплением кровли\" width=\"1599\" height=\"899\" loading=\"lazy\" decoding=\"async\">"
+      },
+      {
+        "line": 274,
+        "text": "        <span class=\"sr-photo-number\" aria-hidden=\"true\">02</span>"
+      },
+      {
+        "line": 307,
+        "text": "      <img src=\"/assets/images/portfolio/our-works/full/photo-249.webp\" alt=\"Фото-пример работ на поверхности кровельного ската\" width=\"1280\" height=\"960\" loading=\"lazy\" decoding=\"async\">"
+      },
+      {
+        "line": 350,
+        "text": "          <?php foreach ($gallery as $index => $photo): ?>"
+      },
+      {
+        "line": 352,
+        "text": "              <button type=\"button\" class=\"sr-gallery-open\" data-sr-open=\"<?= (int)$index ?>\" data-full=\"<?= $e($photo['full']) ?>\" data-alt=\"<?= $e($photo['alt']) ?>\" data-title=\"<?= $e($photo['title']) ?>\" data-caption=\"<?= $e($photo['caption']) ?>\" aria-label=\"Открыть фото-пример: <?= $e($photo['title']) ?>\">"
+      },
+      {
+        "line": 353,
+        "text": "                <span class=\"sr-gallery-image\"><img src=\"<?= $e($photo['src']) ?>\" alt=\"<?= $e($photo['alt']) ?>\" width=\"<?= (int)$photo['width'] ?>\" height=\"<?= (int)$photo['height'] ?>\" loading=\"lazy\" decoding=\"async\"><span class=\"sr-gallery-zoom\" aria-hidden=\"true\"><?= $icon('search') ?></span></span>"
+      },
+      {
+        "line": 354,
+        "text": "                <span class=\"sr-gallery-copy\"><small>ФОТО-ПРИМЕР · <?= str_pad((string)($index+1),2,'0',STR_PAD_LEFT) ?></small><strong><?= $e($photo['title']) ?></strong><span><?= $e($photo['caption']) ?></span></span>"
+      },
+      {
+        "line": 370,
+        "text": "      <img src=\"\" alt=\"\" data-sr-light-image>"
+      },
+      {
+        "line": 440,
+        "text": "<script src=\"/assets/js/service-remont-protechek.js\" defer></script>"
+      }
+    ]
+  },
+  {
+    "path": "assets/css/service-remont-protechek.css",
+    "size": 34334,
+    "sha256": "f03a9e28873927cd918359c768626c7ad326d1027dfe18ce8b55f41908a797ce",
+    "artifact": "assets__css__service-remont-protechek.css.txt",
+    "matching_lines": [
+      {
+        "line": 104,
+        "text": ".sr-page .sr-editorial-visual img{display:block;width:100%;height:clamp(300px,38vw,470px);border-radius:17px;object-fit:cover;background:#edf0e8}"
+      },
+      {
+        "line": 105,
+        "text": ".sr-page .sr-editorial-inspection .sr-editorial-visual img{object-position:center 55%}"
+      },
+      {
+        "line": 106,
+        "text": ".sr-page .sr-editorial-underroof .sr-editorial-visual img{height:clamp(260px,31vw,390px);object-position:center}"
+      },
+      {
+        "line": 110,
+        "text": ".sr-page .sr-photo-number{position:absolute;right:26px;top:24px;display:grid;width:41px;height:41px;place-items:center;border:1px solid rgba(255,255,255,.7);border-radius:13px;background:rgba(38,70,25,.82);color:#fff;font-size:13px;font-weight:900}"
+      },
+      {
+        "line": 147,
+        "text": ".sr-page .sr-banner-image img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}"
+      },
+      {
+        "line": 185,
+        "text": ".sr-page .sr-gallery-image img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .4s}"
+      },
+      {
+        "line": 186,
+        "text": ".sr-page .sr-gallery-open:hover .sr-gallery-image img{transform:scale(1.035)}"
+      },
+      {
+        "line": 208,
+        "text": ".sr-page .sr-lightbox-stage img{display:block;flex:1;min-width:0;width:calc(100% - 112px);max-width:calc(100% - 112px);height:min(76vh,870px);object-fit:contain;touch-action:pan-y;user-select:none;-webkit-user-drag:none}"
+      },
+      {
+        "line": 289,
+        "text": " .sr-page .sr-editorial-visual img{height:clamp(250px,65vw,390px)}"
+      },
+      {
+        "line": 323,
+        "text": " .sr-page .sr-lightbox-stage img{width:calc(100% - 82px);max-width:calc(100% - 82px);height:min(70vh,760px)}"
+      },
+      {
+        "line": 338,
+        "text": " .sr-page .sr-button,.sr-page .sr-advantage-card,.sr-page .sr-method-card,.sr-page .sr-related-card,.sr-page .sr-gallery-open,.sr-page .sr-gallery-image img,.sr-page .sr-gallery-zoom,.sr-page .sr-faq-item summary>svg{transition:none!important}"
+      }
+    ]
+  }
+]

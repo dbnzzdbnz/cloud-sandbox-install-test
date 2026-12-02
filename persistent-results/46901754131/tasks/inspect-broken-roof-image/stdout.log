@@ -1,0 +1,187 @@
+{
+  "files": [
+    {
+      "path": "uslugi/krovelnye-raboty/remont-protechek/index.php",
+      "size": 151,
+      "sha256": "b5c5f1d73fe89cdcf90f5065c1c5bc21fa60df334b9a02e3cd2554b98a382b62",
+      "artifact": "uslugi__krovelnye-raboty__remont-protechek__index.php.txt",
+      "matching_lines": []
+    },
+    {
+      "path": "pages/service-remont-protechek.php",
+      "size": 49346,
+      "sha256": "e1ba9f8854a792e9a7ae92e637d9cd4f223effe160f8f9b6b8dae4f5d79adcbd",
+      "artifact": "pages__service-remont-protechek.php.txt",
+      "matching_lines": [
+        {
+          "line": 66,
+          "text": "    ['id'=>68,'src'=>'/assets/images/portfolio/our-works/thumbs/photo-068.webp','full'=>'/assets/images/portfolio/our-works/full/photo-068.webp','alt'=>'Фото-пример металлического кровельного покрытия на скате дома','title'=>'Металлическое покрытие','caption'=>'Фото-пример кровельного ската','width'=>1205,'height'=>1600],"
+        },
+        {
+          "line": 67,
+          "text": "    ['id'=>174,'src'=>'/assets/images/portfolio/our-works/thumbs/photo-174.webp','full'=>'/assets/images/portfolio/our-works/full/photo-174.webp','alt'=>'Фото-пример конструкции кровельного ската с обрешёткой','title'=>'Обрешётка кровли','caption'=>'Фото-пример конструкции ската','width'=>960,'height'=>1280],"
+        },
+        {
+          "line": 68,
+          "text": "    ['id'=>179,'src'=>'/assets/images/portfolio/our-works/thumbs/photo-179.webp','full'=>'/assets/images/portfolio/our-works/full/photo-179.webp','alt'=>'Фото-пример крупного плана кровельного покрытия','title'=>'Детали покрытия','caption'=>'Фото-пример поверхности кровли','width'=>720,'height'=>1280],"
+        },
+        {
+          "line": 69,
+          "text": "    ['id'=>249,'src'=>'/assets/images/portfolio/our-works/thumbs/photo-249.webp','full'=>'/assets/images/portfolio/our-works/full/photo-249.webp','alt'=>'Фото-пример работ на скате металлической кровли','title'=>'Работа на скате','caption'=>'Фото-пример кровельных работ','width'=>1280,'height'=>960],"
+        },
+        {
+          "line": 70,
+          "text": "    ['id'=>252,'src'=>'/assets/images/portfolio/our-works/thumbs/photo-252.webp','full'=>'/assets/images/portfolio/our-works/full/photo-252.webp','alt'=>'Фото-пример подкровельного слоя и элементов конструкции','title'=>'Подкровельный слой','caption'=>'Фото-пример кровельного узла','width'=>960,'height'=>1280],"
+        },
+        {
+          "line": 198,
+          "text": "        <img src=\"/assets/images/portfolio/our-works/full/photo-027.webp\" alt=\"Фото-пример осмотра металлического кровельного покрытия на скате\" width=\"1200\" height=\"1600\" loading=\"lazy\" decoding=\"async\">"
+        },
+        {
+          "line": 200,
+          "text": "        <span class=\"sr-photo-number\" aria-hidden=\"true\">01</span>"
+        },
+        {
+          "line": 272,
+          "text": "        <img src=\"/assets/images/portfolio/our-works/full/photo-240.webp\" alt=\"Фото-пример работ с подкровельным слоем и утеплением кровли\" width=\"1599\" height=\"899\" loading=\"lazy\" decoding=\"async\">"
+        },
+        {
+          "line": 274,
+          "text": "        <span class=\"sr-photo-number\" aria-hidden=\"true\">02</span>"
+        },
+        {
+          "line": 307,
+          "text": "      <img src=\"/assets/images/portfolio/our-works/full/photo-249.webp\" alt=\"Фото-пример работ на поверхности кровельного ската\" width=\"1280\" height=\"960\" loading=\"lazy\" decoding=\"async\">"
+        },
+        {
+          "line": 350,
+          "text": "          <?php foreach ($gallery as $index => $photo): ?>"
+        },
+        {
+          "line": 352,
+          "text": "              <button type=\"button\" class=\"sr-gallery-open\" data-sr-open=\"<?= (int)$index ?>\" data-full=\"<?= $e($photo['full']) ?>\" data-alt=\"<?= $e($photo['alt']) ?>\" data-title=\"<?= $e($photo['title']) ?>\" data-caption=\"<?= $e($photo['caption']) ?>\" aria-label=\"Открыть фото-пример: <?= $e($photo['title']) ?>\">"
+        },
+        {
+          "line": 353,
+          "text": "                <span class=\"sr-gallery-image\"><img src=\"<?= $e($photo['src']) ?>\" alt=\"<?= $e($photo['alt']) ?>\" width=\"<?= (int)$photo['width'] ?>\" height=\"<?= (int)$photo['height'] ?>\" loading=\"lazy\" decoding=\"async\"><span class=\"sr-gallery-zoom\" aria-hidden=\"true\"><?= $icon('search') ?></span></span>"
+        },
+        {
+          "line": 354,
+          "text": "                <span class=\"sr-gallery-copy\"><small>ФОТО-ПРИМЕР · <?= str_pad((string)($index+1),2,'0',STR_PAD_LEFT) ?></small><strong><?= $e($photo['title']) ?></strong><span><?= $e($photo['caption']) ?></span></span>"
+        },
+        {
+          "line": 370,
+          "text": "      <img src=\"\" alt=\"\" data-sr-light-image>"
+        },
+        {
+          "line": 440,
+          "text": "<script src=\"/assets/js/service-remont-protechek.js\" defer></script>"
+        }
+      ]
+    },
+    {
+      "path": "assets/css/service-remont-protechek.css",
+      "size": 34334,
+      "sha256": "f03a9e28873927cd918359c768626c7ad326d1027dfe18ce8b55f41908a797ce",
+      "artifact": "assets__css__service-remont-protechek.css.txt",
+      "matching_lines": [
+        {
+          "line": 104,
+          "text": ".sr-page .sr-editorial-visual img{display:block;width:100%;height:clamp(300px,38vw,470px);border-radius:17px;object-fit:cover;background:#edf0e8}"
+        },
+        {
+          "line": 105,
+          "text": ".sr-page .sr-editorial-inspection .sr-editorial-visual img{object-position:center 55%}"
+        },
+        {
+          "line": 106,
+          "text": ".sr-page .sr-editorial-underroof .sr-editorial-visual img{height:clamp(260px,31vw,390px);object-position:center}"
+        },
+        {
+          "line": 110,
+          "text": ".sr-page .sr-photo-number{position:absolute;right:26px;top:24px;display:grid;width:41px;height:41px;place-items:center;border:1px solid rgba(255,255,255,.7);border-radius:13px;background:rgba(38,70,25,.82);color:#fff;font-size:13px;font-weight:900}"
+        },
+        {
+          "line": 147,
+          "text": ".sr-page .sr-banner-image img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}"
+        },
+        {
+          "line": 185,
+          "text": ".sr-page .sr-gallery-image img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .4s}"
+        },
+        {
+          "line": 186,
+          "text": ".sr-page .sr-gallery-open:hover .sr-gallery-image img{transform:scale(1.035)}"
+        },
+        {
+          "line": 208,
+          "text": ".sr-page .sr-lightbox-stage img{display:block;flex:1;min-width:0;width:calc(100% - 112px);max-width:calc(100% - 112px);height:min(76vh,870px);object-fit:contain;touch-action:pan-y;user-select:none;-webkit-user-drag:none}"
+        },
+        {
+          "line": 289,
+          "text": " .sr-page .sr-editorial-visual img{height:clamp(250px,65vw,390px)}"
+        },
+        {
+          "line": 323,
+          "text": " .sr-page .sr-lightbox-stage img{width:calc(100% - 82px);max-width:calc(100% - 82px);height:min(70vh,760px)}"
+        },
+        {
+          "line": 338,
+          "text": " .sr-page .sr-button,.sr-page .sr-advantage-card,.sr-page .sr-method-card,.sr-page .sr-related-card,.sr-page .sr-gallery-open,.sr-page .sr-gallery-image img,.sr-page .sr-gallery-zoom,.sr-page .sr-faq-item summary>svg{transition:none!important}"
+        }
+      ]
+    }
+  ],
+  "img_context": [
+    {
+      "i": 0,
+      "outer": "<img src=\"/assets/images/portfolio/our-works/full/photo-027.webp\" alt=\"Фото-пример осмотра металлического кровельного покрытия на скате\" width=\"1200\" height=\"1600\" loading=\"lazy\" decoding=\"async\">",
+      "parent": "<figure class=\"sr-editorial-visual\">\n        <img src=\"/assets/images/portfolio/our-works/full/photo-027.webp\" alt=\"Фото-пример осмотра металлического кровельного покрытия на скате\" width=\"1200\" height=\"1600\" loading=\"lazy\" decoding=\"async\">\n        <figcaption><span>ФОТО-ПРИМЕР</span><strong>Осмотр покрытия и деталей ската</strong></figcaption>\n        <span class=\"sr-photo-number\" aria-hidden=\"true\">01</span>\n      </figure>",
+      "grandparent": "<div class=\"wrap sr-editorial-grid\">\n      <figure class=\"sr-editorial-visual\">\n        <img src=\"/assets/images/portfolio/our-works/full/photo-027.webp\" alt=\"Фото-пример осмотра металлического кровельного покрытия на скате\" width=\"1200\" height=\"1600\" loading=\"lazy\" decoding=\"async\">\n        <figcaption><span>ФОТО-ПРИМЕР</span><strong>Осмотр покрытия и деталей ската</strong></figcaption>\n        <span class=\"sr-photo-number\" aria-hidden=\"true\">01</span>\n      </figure>\n      <div class=\"sr-editorial-copy\">\n        <span class=\"sr-kicker\">ПОИСК ИСТОЧНИКА ВОДЫ</span>\n        <h2 id=\"sr-inspection-title\">Протечка может начинаться в незаметном узле</h2>\n        <p>При осмотре обращают внимание не только на видимые повреждения листа или черепицы. Важны состояние крепежа и уплотнительных шайб, правильность нахлёстов, стыки покрытия, примыкания к дымоходу и стенам, проходы вентиляции, ендовы и коньковые элементы.</p>\n        <p>На внутренней стороне крыши ищут следы потёков, намокания утеплителя, древесины и подкровельного слоя. Путь воды иногда проходит вдоль конструкции, поэтому полезно сопоставить наружные дефекты с местом появления влаги внутри дома.</p>\n        <div class=\"sr-note\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" focusable=\"false\"><circle cx=\"10.8\" cy=\"10.8\" r=\"6.8\"></circle><path d=\"m16 16 5 5\"></path></svg><p><strong>Не ориентируемся только на пятно</strong><span>Место проявления влаги — подсказка для осмотра, но не всегда точка входа воды.</span></p></div>\n      </div>\n    </div>"
+    },
+    {
+      "i": 1,
+      "outer": "<img src=\"/assets/images/portfolio/our-works/full/photo-240.webp\" alt=\"Фото-пример работ с подкровельным слоем и утеплением кровли\" width=\"1599\" height=\"899\" loading=\"lazy\" decoding=\"async\">",
+      "parent": "<figure class=\"sr-editorial-visual\">\n        <img src=\"/assets/images/portfolio/our-works/full/photo-240.webp\" alt=\"Фото-пример работ с подкровельным слоем и утеплением кровли\" width=\"1599\" height=\"899\" loading=\"lazy\" decoding=\"async\">\n        <figcaption><span>ФОТО-ПРИМЕР</span><strong>Подкровельные слои и узлы крыши</strong></figcaption>\n        <span class=\"sr-photo-number\" aria-hidden=\"true\">02</span>\n      </figure>",
+      "grandparent": "<div class=\"wrap sr-editorial-grid\">\n      <figure class=\"sr-editorial-visual\">\n        <img src=\"/assets/images/portfolio/our-works/full/photo-240.webp\" alt=\"Фото-пример работ с подкровельным слоем и утеплением кровли\" width=\"1599\" height=\"899\" loading=\"lazy\" decoding=\"async\">\n        <figcaption><span>ФОТО-ПРИМЕР</span><strong>Подкровельные слои и узлы крыши</strong></figcaption>\n        <span class=\"sr-photo-number\" aria-hidden=\"true\">02</span>\n      </figure>\n      <div class=\"sr-editorial-copy\">\n        <span class=\"sr-kicker\">НЕ ВСЯ ВЛАГА ПРИХОДИТ СНАРУЖИ</span>\n        <h2 id=\"sr-underroof-title\">Учитываем состояние слоёв под покрытием</h2>\n        <p>Если вода попала под наружный материал, важно понять, куда она затем направляется. Подкровельная мембрана, утеплитель, обрешётка и стропильные элементы могут скрывать последствия намокания, даже если снаружи дефект кажется небольшим.</p>\n        <p>При доступе осматриваем соседние участки и отмечаем, что требует отдельного внимания. Замена намокшего утеплителя или ремонт деревянного основания не должны незаметно добавляться к локальному ремонту: эти операции согласуются отдельно после оценки их состояния.</p>\n        <div class=\"sr-note\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" focusable=\"false\"><path d=\"m12 3 9 5-9 5-9-5 9-5Z\"></path><path d=\"m3 12 9 5 9-5M3 16l9 5 9-5\"></path></svg><p><strong>Проверяем не только верхний слой</strong><span>Видимое устранение следа воды не заменяет оценку повреждений внутри кровельной конструкции.</span></p></div>\n      </div>\n    </div>"
+    },
+    {
+      "i": 2,
+      "outer": "<img src=\"/assets/images/portfolio/our-works/full/photo-249.webp\" alt=\"Фото-пример работ на поверхности кровельного ската\" width=\"1280\" height=\"960\" loading=\"lazy\" decoding=\"async\">",
+      "parent": "<div class=\"sr-banner-image\">\n      <img src=\"/assets/images/portfolio/our-works/full/photo-249.webp\" alt=\"Фото-пример работ на поверхности кровельного ската\" width=\"1280\" height=\"960\" loading=\"lazy\" decoding=\"async\">\n      <span>ФОТО-ПРИМЕР · КРОВЕЛЬНЫЕ РАБОТЫ</span>\n    </div>",
+      "grandparent": "<section class=\"sr-editorial-banner\" aria-labelledby=\"sr-banner-title\">\n    <div class=\"sr-banner-image\">\n      <img src=\"/assets/images/portfolio/our-works/full/photo-249.webp\" alt=\"Фото-пример работ на поверхности кровельного ската\" width=\"1280\" height=\"960\" loading=\"lazy\" decoding=\"async\">\n      <span>ФОТО-ПРИМЕР · КРОВЕЛЬНЫЕ РАБОТЫ</span>\n    </div>\n    <div class=\"sr-banner-copy\">\n      <span class=\"sr-kicker\">НЕ ЗАКРЫВАТЬ СИМПТОМ</span>\n      <h2 id=\"sr-banner-title\">Ремонт должен устранять причину, а не только след воды</h2>\n      <p>Если повреждён крепёж, восстановить нужно крепёжный узел. Если вода проходит через примыкание, важно разобраться с самим соединением. Поверхностная герметизация без диагностики может скрыть симптом, оставив исходную проблему.</p>\n      <a href=\"/uslugi/krovelnye-raboty/remont-protechek/#contacts\" class=\"sr-inline-link\">Обсудить осмотр кровли <svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M4 12h16M13 5l7 7-7 7\"></path></svg></a>\n    </div>\n  </section>"
+    },
+    {
+      "i": 3,
+      "outer": "<img src=\"/assets/images/portfolio/our-works/thumbs/photo-068.webp\" alt=\"Фото-пример металлического кровельного покрытия на скате дома\" width=\"1205\" height=\"1600\" loading=\"lazy\" decoding=\"async\">",
+      "parent": "<span class=\"sr-gallery-image\"><img src=\"/assets/images/portfolio/our-works/thumbs/photo-068.webp\" alt=\"Фото-пример металлического кровельного покрытия на скате дома\" width=\"1205\" height=\"1600\" loading=\"lazy\" decoding=\"async\"><span class=\"sr-gallery-zoom\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" focusable=\"false\"><circle cx=\"10.8\" cy=\"10.8\" r=\"6.8\"></circle><path d=\"m16 16 5 5\"></path></svg></span></span>",
+      "grandparent": "<button type=\"button\" class=\"sr-gallery-open button-sheen-position button-sheen-target\" data-sr-open=\"0\" data-full=\"/assets/images/portfolio/our-works/full/photo-068.webp\" data-alt=\"Фото-пример металлического кровельного покрытия на скате дома\" data-title=\"Металлическое покрытие\" data-caption=\"Фото-пример кровельного ската\" aria-label=\"Открыть фото-пример: Металлическое покрытие\" data-button-sheen-ready=\"true\">\n                <span class=\"sr-gallery-image\"><img src=\"/assets/images/portfolio/our-works/thumbs/photo-068.webp\" alt=\"Фото-пример металлического кровельного покрытия на скате дома\" width=\"1205\" height=\"1600\" loading=\"lazy\" decoding=\"async\"><span class=\"sr-gallery-zoom\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" focusable=\"false\"><circle cx=\"10.8\" cy=\"10.8\" r=\"6.8\"></circle><path d=\"m16 16 5 5\"></path></svg></span></span>\n                <span class=\"sr-gallery-copy\"><small>ФОТО-ПРИМЕР · 01</small><strong>Металлическое покрытие</strong><span>Фото-пример кровельного ската</span></span>\n              </button>"
+    },
+    {
+      "i": 4,
+      "outer": "<img src=\"/assets/images/portfolio/our-works/thumbs/photo-174.webp\" alt=\"Фото-пример конструкции кровельного ската с обрешёткой\" width=\"960\" height=\"1280\" loading=\"lazy\" decoding=\"async\">",
+      "parent": "<span class=\"sr-gallery-image\"><img src=\"/assets/images/portfolio/our-works/thumbs/photo-174.webp\" alt=\"Фото-пример конструкции кровельного ската с обрешёткой\" width=\"960\" height=\"1280\" loading=\"lazy\" decoding=\"async\"><span class=\"sr-gallery-zoom\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" focusable=\"false\"><circle cx=\"10.8\" cy=\"10.8\" r=\"6.8\"></circle><path d=\"m16 16 5 5\"></path></svg></span></span>",
+      "grandparent": "<button type=\"button\" class=\"sr-gallery-open button-sheen-position button-sheen-target\" data-sr-open=\"1\" data-full=\"/assets/images/portfolio/our-works/full/photo-174.webp\" data-alt=\"Фото-пример конструкции кровельного ската с обрешёткой\" data-title=\"Обрешётка кровли\" data-caption=\"Фото-пример конструкции ската\" aria-label=\"Открыть фото-пример: Обрешётка кровли\" data-button-sheen-ready=\"true\">\n                <span class=\"sr-gallery-image\"><img src=\"/assets/images/portfolio/our-works/thumbs/photo-174.webp\" alt=\"Фото-пример конструкции кровельного ската с обрешёткой\" width=\"960\" height=\"1280\" loading=\"lazy\" decoding=\"async\"><span class=\"sr-gallery-zoom\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" focusable=\"false\"><circle cx=\"10.8\" cy=\"10.8\" r=\"6.8\"></circle><path d=\"m16 16 5 5\"></path></svg></span></span>\n                <span class=\"sr-gallery-copy\"><small>ФОТО-ПРИМЕР · 02</small><strong>Обрешётка кровли</strong><span>Фото-пример конструкции ската</span></span>\n              </button>"
+    },
+    {
+      "i": 5,
+      "outer": "<img src=\"/assets/images/portfolio/our-works/thumbs/photo-179.webp\" alt=\"Фото-пример крупного плана кровельного покрытия\" width=\"720\" height=\"1280\" loading=\"lazy\" decoding=\"async\">",
+      "parent": "<span class=\"sr-gallery-image\"><img src=\"/assets/images/portfolio/our-works/thumbs/photo-179.webp\" alt=\"Фото-пример крупного плана кровельного покрытия\" width=\"720\" height=\"1280\" loading=\"lazy\" decoding=\"async\"><span class=\"sr-gallery-zoom\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" focusable=\"false\"><circle cx=\"10.8\" cy=\"10.8\" r=\"6.8\"></circle><path d=\"m16 16 5 5\"></path></svg></span></span>",
+      "grandparent": "<button type=\"button\" class=\"sr-gallery-open button-sheen-position button-sheen-target\" data-sr-open=\"2\" data-full=\"/assets/images/portfolio/our-works/full/photo-179.webp\" data-alt=\"Фото-пример крупного плана кровельного покрытия\" data-title=\"Детали покрытия\" data-caption=\"Фото-пример поверхности кровли\" aria-label=\"Открыть фото-пример: Детали покрытия\" data-button-sheen-ready=\"true\">\n                <span class=\"sr-gallery-image\"><img src=\"/assets/images/portfolio/our-works/thumbs/photo-179.webp\" alt=\"Фото-пример крупного плана кровельного покрытия\" width=\"720\" height=\"1280\" loading=\"lazy\" decoding=\"async\"><span class=\"sr-gallery-zoom\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" focusable=\"false\"><circle cx=\"10.8\" cy=\"10.8\" r=\"6.8\"></circle><path d=\"m16 16 5 5\"></path></svg></span></span>\n                <span class=\"sr-gallery-copy\"><small>ФОТО-ПРИМЕР · 03</small><strong>Детали покрытия</strong><span>Фото-пример поверхности кровли</span></span>\n              </button>"
+    },
+    {
+      "i": 6,
+      "outer": "<img src=\"/assets/images/portfolio/our-works/thumbs/photo-249.webp\" alt=\"Фото-пример работ на скате металлической кровли\" width=\"1280\" height=\"960\" loading=\"lazy\" decoding=\"async\">",
+      "parent": "<span class=\"sr-gallery-image\"><img src=\"/assets/images/portfolio/our-works/thumbs/photo-249.webp\" alt=\"Фото-пример работ на скате металлической кровли\" width=\"1280\" height=\"960\" loading=\"lazy\" decoding=\"async\"><span class=\"sr-gallery-zoom\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" focusable=\"false\"><circle cx=\"10.8\" cy=\"10.8\" r=\"6.8\"></circle><path d=\"m16 16 5 5\"></path></svg></span></span>",
+      "grandparent": "<button type=\"button\" class=\"sr-gallery-open button-sheen-position button-sheen-target\" data-sr-open=\"3\" data-full=\"/assets/images/portfolio/our-works/full/photo-249.webp\" data-alt=\"Фото-пример работ на скате металлической кровли\" data-title=\"Работа на скате\" data-caption=\"Фото-пример кровельных работ\" aria-label=\"Открыть фото-пример: Работа на скате\" data-button-sheen-ready=\"true\">\n                <span class=\"sr-gallery-image\"><img src=\"/assets/images/portfolio/our-works/thumbs/photo-249.webp\" alt=\"Фото-пример работ на скате металлической кровли\" width=\"1280\" height=\"960\" loading=\"lazy\" decoding=\"async\"><span class=\"sr-gallery-zoom\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" focusable=\"false\"><circle cx=\"10.8\" cy=\"10.8\" r=\"6.8\"></circle><path d=\"m16 16 5 5\"></path></svg></span></span>\n                <span class=\"sr-gallery-copy\"><small>ФОТО-ПРИМЕР · 04</small><strong>Работа на скате</strong><span>Фото-пример кровельных работ</span></span>\n              </button>"
+    },
+    {
+      "i": 7,
+      "outer": "<img src=\"/assets/images/portfolio/our-works/thumbs/photo-252.webp\" alt=\"Фото-пример подкровельного слоя и элементов конструкции\" width=\"960\" height=\"1280\" loading=\"lazy\" decoding=\"async\">",
+      "parent": "<span class=\"sr-gallery-image\"><img src=\"/assets/images/portfolio/our-works/thumbs/photo-252.webp\" alt=\"Фото-пример подкровельного слоя и элементов конструкции\" width=\"960\" height=\"1280\" loading=\"lazy\" decoding=\"async\"><span class=\"sr-gallery-zoom\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" focusable=\"false\"><circle cx=\"10.8\" cy=\"10.8\" r=\"6.8\"></circle><path d=\"m16 16 5 5\"></path></svg></span></span>",
+      "grandparent": "<button type=\"button\" class=\"sr-gallery-open button-sheen-position button-sheen-target\" data-sr-open=\"4\" data-full=\"/assets/images/portfolio/our-works/full/photo-252.webp\" data-alt=\"Фото-пример подкровельного слоя и элементов конструкции\" data-title=\"Подкровельный слой\" data-caption=\"Фото-пример кровельного узла\" aria-label=\"Открыть фото-пример: Подкровельный слой\" data-button-sheen-ready=\"true\">\n                <span class=\"sr-gallery-image\"><img src=\"/assets/images/portfolio/our-works/thumbs/photo-252.webp\" alt=\"Фото-пример подкровельного слоя и элементов конструкции\" width=\"960\" height=\"1280\" loading=\"lazy\" decoding=\"async\"><span class=\"sr-gallery-zoom\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" focusable=\"false\"><circle cx=\"10.8\" cy=\"10.8\" r=\"6.8\"></circle><path d=\"m16 16 5 5\"></path></svg></span></span>\n                <span class=\"sr-gallery-copy\"><small>ФОТО-ПРИМЕР · 05</small><strong>Подкровельный слой</strong><span>Фото-пример кровельного узла</span></span>\n              </button>"
+    },
+    {
+      "i": 8,
+      "outer": "<img src=\"\" alt=\"\" data-sr-light-image=\"\">",
+      "parent": "<div class=\"sr-lightbox-stage\">\n      <button type=\"button\" data-sr-light-prev=\"\" aria-label=\"Предыдущее фото\" class=\"button-sheen-position button-sheen-target\" data-button-sheen-ready=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\" aria-hidden=\"true\"><path d=\"m15 5-7 7 7 7\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path></svg></button>\n      <img src=\"\" alt=\"\" data-sr-light-image=\"\">\n      <button type=\"button\" data-sr-light-next=\"\" aria-label=\"Следующее фото\" class=\"button-sheen-position bu

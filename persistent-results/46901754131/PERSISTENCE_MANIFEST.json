@@ -1,0 +1,80 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/cloud-sandbox-install-test",
+  "run_id": "46901754131",
+  "run_attempt": 1,
+  "source_commit": "a0cfb7c56d17dd5450e20370422d2c8efadb5d36",
+  "results_branch": "sandbox-results/run-46901754131-attempt-1",
+  "published_at_utc": "2026-12-02T14:22:54.044632+00:00",
+  "persisted_file_count": 12,
+  "persisted_bytes": 150983,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 507,
+      "sha256": "cf9026a548c14c89b06a80f5e72bc29c76bbb0a4e6b798d169e1f17b25a21993"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 1844,
+      "sha256": "7916f29e7c6bab362553674c22051b5c2316b7fbc57ce4cdbeee33266ad4f024"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 1136,
+      "sha256": "f45d9d86ca12f61fcc67652e27ac5eacc1f16151c591b676644e0521d7468b72"
+    },
+    {
+      "path": "tasks/inspect-broken-roof-image/artifacts/assets__css__service-remont-protechek.css.txt",
+      "size_bytes": 34334,
+      "sha256": "f03a9e28873927cd918359c768626c7ad326d1027dfe18ce8b55f41908a797ce"
+    },
+    {
+      "path": "tasks/inspect-broken-roof-image/artifacts/pages__service-remont-protechek.php.txt",
+      "size_bytes": 49346,
+      "sha256": "e1ba9f8854a792e9a7ae92e637d9cd4f223effe160f8f9b6b8dae4f5d79adcbd"
+    },
+    {
+      "path": "tasks/inspect-broken-roof-image/artifacts/target-page-image-context.json",
+      "size_bytes": 23055,
+      "sha256": "a7adee030d28f5293a70f3c82f92f21cf959a92d6aad04178ed0d6ec71058d66"
+    },
+    {
+      "path": "tasks/inspect-broken-roof-image/artifacts/target-page-source-inventory.json",
+      "size_bytes": 7949,
+      "sha256": "c0425e86bb98dc5e6f7ac2fbfffe599af2b95c27965610528defed3fefceb4e1"
+    },
+    {
+      "path": "tasks/inspect-broken-roof-image/artifacts/uslugi__krovelnye-raboty__remont-protechek__index.php.txt",
+      "size_bytes": 151,
+      "sha256": "b5c5f1d73fe89cdcf90f5065c1c5bc21fa60df334b9a02e3cd2554b98a382b62"
+    },
+    {
+      "path": "tasks/inspect-broken-roof-image/result.json",
+      "size_bytes": 1324,
+      "sha256": "a9ec9c104e1ac6e4d2dc52f7b3d0266078840bd4407d845f9a8c3d3e1bd06407"
+    },
+    {
+      "path": "tasks/inspect-broken-roof-image/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/inspect-broken-roof-image/stdout.log",
+      "size_bytes": 29493,
+      "sha256": "53f9aa91af2763998e06b315606aa862f968688b38ee0bd55398df57d8035076"
+    },
+    {
+      "path": "tasks/inspect-broken-roof-image/workspace/_cloud_task.py",
+      "size_bytes": 1844,
+      "sha256": "38154c1e1e830ac0a2c2e9dd2393916c2590dce520f6ffdfd044f642ffe3f9a4"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-46901754131"
+}
