@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "name": "Inspect shared head and page hero metadata slots for dedicated directory templates",
+  "workers": 1,
+  "timeout_seconds": 300,
+  "tasks": [
+    {
+      "id": "inspect-shared-layout",
+      "name": "Read-only inspection of shared head, page hero and existing CSS files",
+      "timeout_seconds": 240,
+      "max_retries": 0,
+      "code": "import os,sys,json,hashlib\nfrom pathlib import Path\nsys.path.insert(0,os.environ['CLOUD_SANDBOX_HELPERS'])\nfrom site_handler import SiteFilesApiClient\napi=SiteFilesApiClient.from_environment()\nout=Path(os.environ['CLOUD_TASK_ARTIFACTS']); out.mkdir(parents=True,exist_ok=True)\npaths=['includes/head.php','includes/page-hero.php','includes/header.php','includes/footer.php','includes/after-footer.php','assets/css/style.css','assets/css/main.css','assets/css/site.css','assets/css/global.css']\nreport=[]\nfor path in paths:\n try:\n  raw=api.read_bytes(path); dest=out/(path.replace('/','__')+'.txt'); dest.write_bytes(raw)\n  report.append({'path':path,'size':len(raw),'sha256':hashlib.sha256(raw).hexdigest(),'artifact':dest.name})\n except Exception as e: report.append({'path':path,'error':str(e)[:200]})\ntry:\n files=api.walk_all('assets/css',limit=500,max_depth=2,max_entries=2000,include_hidden=False)\n css=sorted(x['path'] for x in files if x.get('type')=='file' and str(x.get('path','')).lower().endswith('.css'))\n report.append({'path':'assets/css','files':css})\nexcept Exception as e: report.append({'path':'assets/css','error':str(e)[:200]})\n(out/'shared-layout-and-styles.json').write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding='utf-8')\nprint(json.dumps(report,ensure_ascii=False,indent=2))"
+    }
+  ]
+}
