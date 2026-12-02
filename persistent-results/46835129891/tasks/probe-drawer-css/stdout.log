@@ -1,0 +1,92 @@
+
+FILE includes/head.php 3620c8701a5e88835565cbd8d398879758e15d23a81509fdd0e6e934dcd5d716
+1602: 
+1603: 
+1604: .contact-drawer{position:fixed;top:0;right:0;bottom:0;z-index:2101;width:min(470px,100vw);display:flex;flex-direction:column;overflow:hidden;background:#fffdf7;box-shadow:-22px 0 70px rgba(14,32,8,.25);transform:translateX(105%);visibility:hidden;transition:transform .36s cubic-bezier(.2,.8,.2,1),visibility .36s}
+1605: 
+1606: 
+1607: 
+1611: 
+1612: 
+1613: .contact-drawer.is-open{transform:translateX(0);visibility:visible}
+1614: 
+1615: 
+1616: 
+1656: 
+1657: 
+1658: .drawer-close,.callback-close{display:grid;place-items:center;width:40px;height:40px;border:1px solid rgba(255,255,255,.32);border-radius:50%;background:rgba(255,255,255,.12);color:#fff;font:300 30px/1 Arial,sans-serif;cursor:pointer;flex:none}
+1659: 
+1660: 
+1661: 
+1665: 
+1666: 
+1667: .drawer-close:hover{background:rgba(255,255,255,.24)}
+1668: 
+1669: 
+1670: 
+1674: 
+1675: 
+1676: .drawer-body{overflow-y:auto;overscroll-behavior:contain;padding:22px 30px 30px}
+1677: 
+1678: 
+1679: 
+1683: 
+1684: 
+1685: .drawer-phone-card{display:flex;flex-direction:column;gap:5px;padding:18px 20px;border:1px solid #e5ebd9;border-radius:18px;background:linear-gradient(130deg,#f5f8ee,#fff);box-shadow:0 6px 20px rgba(44,76,21,.06)}
+1686: 
+1687: 
+1688: 
+2538: 
+2539: 
+2540:   .drawer-body{padding:18px 20px 24px}
+2541: 
+2542: 
+2543: 
+2763: 
+2764: 
+2765:   .site-header,.contact-drawer,.header-contact-trigger,.header-social,.floating-action,.callback-submit{transition:none!important}
+2766: 
+2767: 
+2768: 
+
+FILE includes/after-footer.php bbeb23d3475a2cd1f0ef5a180df54833f0194c7a5523c6e200f18e3c44aedf75
+512: 
+513: 
+514: <aside class="contact-drawer" id="contact-drawer" role="dialog" aria-modal="true" aria-label="Контакты Servis-Remstroi" aria-hidden="true">
+515: 
+516: 
+517: 
+539: 
+540: 
+541:     <button class="drawer-close" type="button" data-close-contacts aria-label="Закрыть контакты">×</button>
+542: 
+543: 
+544: 
+1189: 
+1190: 
+1191:   const drawer=document.getElementById('contact-drawer');
+1192: 
+1193: 
+1194: 
+
+FILE includes/header.php 8bbdca2dbf17535fd1a8313c5d89ba399e342ece491bcbafe968269e4cb98428
+202: 
+203: 
+204:   <button class="header-contact-trigger" type="button" data-open-contacts aria-haspopup="dialog" aria-controls="contact-drawer" aria-expanded="false">
+205: 
+206: 
+207: 
+
+INJECTION_TEST
+{"url": "https://servis-remstroi.ru/", "width": 1280, "before": {"html": 1384, "body": 1280}, "clip": {"html": 1384, "body": 1280, "overflow": "clip"}, "opened": {"html": 1384, "body": 1280, "drawer": {"left": 1304, "right": 1774, "width": 470}}}
+{"url": "https://servis-remstroi.ru/", "width": 1200, "before": {"html": 1265, "body": 1200}, "clip": {"html": 1265, "body": 1200, "overflow": "clip"}, "opened": {"html": 1265, "body": 1200, "drawer": {"left": 1224, "right": 1694, "width": 470}}}
+{"url": "https://servis-remstroi.ru/", "width": 1180, "before": {"html": 1265, "body": 1180}, "clip": {"html": 1265, "body": 1180, "overflow": "clip"}, "opened": {"html": 1265, "body": 1180, "drawer": {"left": 1204, "right": 1674, "width": 470}}}
+{"url": "https://servis-remstroi.ru/", "width": 1100, "before": {"html": 1100, "body": 1100}, "clip": {"html": 1100, "body": 1100, "overflow": "clip"}, "opened": {"html": 1100, "body": 1100, "drawer": {"left": 1124, "right": 1594, "width": 470}}}
+{"url": "https://servis-remstroi.ru/uslugi/fundamentnye-raboty/zalivka-fundamentov/", "width": 1280, "before": {"html": 1384, "body": 1280}, "clip": {"html": 1384, "body": 1280, "overflow": "clip"}, "opened": {"html": 1384, "body": 1280, "drawer": {"left": 1121, "right": 1591, "width": 470}}}
+{"url": "https://servis-remstroi.ru/uslugi/fundamentnye-raboty/zalivka-fundamentov/", "width": 1200, "before": {"html": 1265, "body": 1200}, "clip": {"html": 1265, "body": 1200, "overflow": "clip"}, "opened": {"html": 1265, "body": 1200, "drawer": {"left": 1224, "right": 1694, "width": 470}}}
+{"url": "https://servis-remstroi.ru/uslugi/fundamentnye-raboty/zalivka-fundamentov/", "width": 1180, "before": {"html": 1265, "body": 1180}, "clip": {"html": 1265, "body": 1180, "overflow": "clip"}, "opened": {"html": 1265, "body": 1180, "drawer": {"left": 1204, "right": 1674, "width": 470}}}
+{"url": "https://servis-remstroi.ru/uslugi/fundamentnye-raboty/zalivka-fundamentov/", "width": 1100, "before": {"html": 1100, "body": 1100}, "clip": {"html": 1100, "body": 1100, "overflow": "clip"}, "opened": {"html": 1100, "body": 1100, "drawer": {"left": 1124, "right": 1594, "width": 470}}}
+{"url": "https://servis-remstroi.ru/uslugi/krovelnye-raboty/montazh-krovli-s-nulya/", "width": 1280, "before": {"html": 1384, "body": 1280}, "clip": {"html": 1384, "body": 1280, "overflow": "clip"}, "opened": {"html": 1384, "body": 1280, "drawer": {"left": 1304, "right": 1774, "width": 470}}}
+{"url": "https://servis-remstroi.ru/uslugi/krovelnye-raboty/montazh-krovli-s-nulya/", "width": 1200, "before": {"html": 1265, "body": 1200}, "clip": {"html": 1265, "body": 1200, "overflow": "clip"}, "opened": {"html": 1265, "body": 1200, "drawer": {"left": 1224, "right": 1694, "width": 470}}}
+{"url": "https://servis-remstroi.ru/uslugi/krovelnye-raboty/montazh-krovli-s-nulya/", "width": 1180, "before": {"html": 1265, "body": 1180}, "clip": {"html": 1265, "body": 1180, "overflow": "clip"}, "opened": {"html": 1265, "body": 1180, "drawer": {"left": 1204, "right": 1674, "width": 470}}}
+{"url": "https://servis-remstroi.ru/uslugi/krovelnye-raboty/montazh-krovli-s-nulya/", "width": 1100, "before": {"html": 1100, "body": 1100}, "clip": {"html": 1100, "body": 1100, "overflow": "clip"}, "opened": {"html": 1100, "body": 1100, "drawer": {"left": 1124, "right": 1594, "width": 470}}}

@@ -1,0 +1,24 @@
+{
+  "id": "probe-drawer-css",
+  "name": "Inspect exact shared drawer CSS/markup and test root overflow-x clip while closed/open",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 840,
+  "duration_seconds": 22.876,
+  "started_at_utc": "2026-12-02T07:44:53.173946+00:00",
+  "finished_at_utc": "2026-12-02T07:45:16.050011+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\probe-drawer-css\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/probe-drawer-css/workspace",
+  "stdout": "tasks/probe-drawer-css/stdout.log",
+  "stderr": "tasks/probe-drawer-css/stderr.log",
+  "artifacts": [
+    "tasks/probe-drawer-css/artifacts/drawer-overflow-css-probe.json"
+  ],
+  "error": null
+}

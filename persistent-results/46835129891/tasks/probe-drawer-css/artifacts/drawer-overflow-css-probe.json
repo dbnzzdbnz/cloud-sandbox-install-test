@@ -1,0 +1,336 @@
+{
+  "files": {
+    "includes/head.php": {
+      "size": 118391,
+      "sha256": "3620c8701a5e88835565cbd8d398879758e15d23a81509fdd0e6e934dcd5d716",
+      "matches": [
+        {
+          "line": 1604,
+          "text": "1602: \n1603: \n1604: .contact-drawer{position:fixed;top:0;right:0;bottom:0;z-index:2101;width:min(470px,100vw);display:flex;flex-direction:column;overflow:hidden;background:#fffdf7;box-shadow:-22px 0 70px rgba(14,32,8,.25);transform:translateX(105%);visibility:hidden;transition:transform .36s cubic-bezier(.2,.8,.2,1),visibility .36s}\n1605: \n1606: \n1607: "
+        },
+        {
+          "line": 1613,
+          "text": "1611: \n1612: \n1613: .contact-drawer.is-open{transform:translateX(0);visibility:visible}\n1614: \n1615: \n1616: "
+        },
+        {
+          "line": 1658,
+          "text": "1656: \n1657: \n1658: .drawer-close,.callback-close{display:grid;place-items:center;width:40px;height:40px;border:1px solid rgba(255,255,255,.32);border-radius:50%;background:rgba(255,255,255,.12);color:#fff;font:300 30px/1 Arial,sans-serif;cursor:pointer;flex:none}\n1659: \n1660: \n1661: "
+        },
+        {
+          "line": 1667,
+          "text": "1665: \n1666: \n1667: .drawer-close:hover{background:rgba(255,255,255,.24)}\n1668: \n1669: \n1670: "
+        },
+        {
+          "line": 1676,
+          "text": "1674: \n1675: \n1676: .drawer-body{overflow-y:auto;overscroll-behavior:contain;padding:22px 30px 30px}\n1677: \n1678: \n1679: "
+        },
+        {
+          "line": 1685,
+          "text": "1683: \n1684: \n1685: .drawer-phone-card{display:flex;flex-direction:column;gap:5px;padding:18px 20px;border:1px solid #e5ebd9;border-radius:18px;background:linear-gradient(130deg,#f5f8ee,#fff);box-shadow:0 6px 20px rgba(44,76,21,.06)}\n1686: \n1687: \n1688: "
+        },
+        {
+          "line": 2540,
+          "text": "2538: \n2539: \n2540:   .drawer-body{padding:18px 20px 24px}\n2541: \n2542: \n2543: "
+        },
+        {
+          "line": 2765,
+          "text": "2763: \n2764: \n2765:   .site-header,.contact-drawer,.header-contact-trigger,.header-social,.floating-action,.callback-submit{transition:none!important}\n2766: \n2767: \n2768: "
+        }
+      ]
+    },
+    "includes/after-footer.php": {
+      "size": 44293,
+      "sha256": "bbeb23d3475a2cd1f0ef5a180df54833f0194c7a5523c6e200f18e3c44aedf75",
+      "matches": [
+        {
+          "line": 514,
+          "text": "512: \n513: \n514: <aside class=\"contact-drawer\" id=\"contact-drawer\" role=\"dialog\" aria-modal=\"true\" aria-label=\"Контакты Servis-Remstroi\" aria-hidden=\"true\">\n515: \n516: \n517: "
+        },
+        {
+          "line": 541,
+          "text": "539: \n540: \n541:     <button class=\"drawer-close\" type=\"button\" data-close-contacts aria-label=\"Закрыть контакты\">×</button>\n542: \n543: \n544: "
+        },
+        {
+          "line": 1191,
+          "text": "1189: \n1190: \n1191:   const drawer=document.getElementById('contact-drawer');\n1192: \n1193: \n1194: "
+        }
+      ]
+    },
+    "includes/header.php": {
+      "size": 5856,
+      "sha256": "8bbdca2dbf17535fd1a8313c5d89ba399e342ece491bcbafe968269e4cb98428",
+      "matches": [
+        {
+          "line": 204,
+          "text": "202: \n203: \n204:   <button class=\"header-contact-trigger\" type=\"button\" data-open-contacts aria-haspopup=\"dialog\" aria-controls=\"contact-drawer\" aria-expanded=\"false\">\n205: \n206: \n207: "
+        }
+      ]
+    }
+  },
+  "tests": [
+    {
+      "url": "https://servis-remstroi.ru/",
+      "width": 1280,
+      "before": {
+        "html": 1384,
+        "body": 1280
+      },
+      "clip": {
+        "html": 1384,
+        "body": 1280,
+        "overflow": "clip"
+      },
+      "opened": {
+        "html": 1384,
+        "body": 1280,
+        "drawer": {
+          "left": 1304,
+          "right": 1774,
+          "width": 470
+        }
+      }
+    },
+    {
+      "url": "https://servis-remstroi.ru/",
+      "width": 1200,
+      "before": {
+        "html": 1265,
+        "body": 1200
+      },
+      "clip": {
+        "html": 1265,
+        "body": 1200,
+        "overflow": "clip"
+      },
+      "opened": {
+        "html": 1265,
+        "body": 1200,
+        "drawer": {
+          "left": 1224,
+          "right": 1694,
+          "width": 470
+        }
+      }
+    },
+    {
+      "url": "https://servis-remstroi.ru/",
+      "width": 1180,
+      "before": {
+        "html": 1265,
+        "body": 1180
+      },
+      "clip": {
+        "html": 1265,
+        "body": 1180,
+        "overflow": "clip"
+      },
+      "opened": {
+        "html": 1265,
+        "body": 1180,
+        "drawer": {
+          "left": 1204,
+          "right": 1674,
+          "width": 470
+        }
+      }
+    },
+    {
+      "url": "https://servis-remstroi.ru/",
+      "width": 1100,
+      "before": {
+        "html": 1100,
+        "body": 1100
+      },
+      "clip": {
+        "html": 1100,
+        "body": 1100,
+        "overflow": "clip"
+      },
+      "opened": {
+        "html": 1100,
+        "body": 1100,
+        "drawer": {
+          "left": 1124,
+          "right": 1594,
+          "width": 470
+        }
+      }
+    },
+    {
+      "url": "https://servis-remstroi.ru/uslugi/fundamentnye-raboty/zalivka-fundamentov/",
+      "width": 1280,
+      "before": {
+        "html": 1384,
+        "body": 1280
+      },
+      "clip": {
+        "html": 1384,
+        "body": 1280,
+        "overflow": "clip"
+      },
+      "opened": {
+        "html": 1384,
+        "body": 1280,
+        "drawer": {
+          "left": 1121,
+          "right": 1591,
+          "width": 470
+        }
+      }
+    },
+    {
+      "url": "https://servis-remstroi.ru/uslugi/fundamentnye-raboty/zalivka-fundamentov/",
+      "width": 1200,
+      "before": {
+        "html": 1265,
+        "body": 1200
+      },
+      "clip": {
+        "html": 1265,
+        "body": 1200,
+        "overflow": "clip"
+      },
+      "opened": {
+        "html": 1265,
+        "body": 1200,
+        "drawer": {
+          "left": 1224,
+          "right": 1694,
+          "width": 470
+        }
+      }
+    },
+    {
+      "url": "https://servis-remstroi.ru/uslugi/fundamentnye-raboty/zalivka-fundamentov/",
+      "width": 1180,
+      "before": {
+        "html": 1265,
+        "body": 1180
+      },
+      "clip": {
+        "html": 1265,
+        "body": 1180,
+        "overflow": "clip"
+      },
+      "opened": {
+        "html": 1265,
+        "body": 1180,
+        "drawer": {
+          "left": 1204,
+          "right": 1674,
+          "width": 470
+        }
+      }
+    },
+    {
+      "url": "https://servis-remstroi.ru/uslugi/fundamentnye-raboty/zalivka-fundamentov/",
+      "width": 1100,
+      "before": {
+        "html": 1100,
+        "body": 1100
+      },
+      "clip": {
+        "html": 1100,
+        "body": 1100,
+        "overflow": "clip"
+      },
+      "opened": {
+        "html": 1100,
+        "body": 1100,
+        "drawer": {
+          "left": 1124,
+          "right": 1594,
+          "width": 470
+        }
+      }
+    },
+    {
+      "url": "https://servis-remstroi.ru/uslugi/krovelnye-raboty/montazh-krovli-s-nulya/",
+      "width": 1280,
+      "before": {
+        "html": 1384,
+        "body": 1280
+      },
+      "clip": {
+        "html": 1384,
+        "body": 1280,
+        "overflow": "clip"
+      },
+      "opened": {
+        "html": 1384,
+        "body": 1280,
+        "drawer": {
+          "left": 1304,
+          "right": 1774,
+          "width": 470
+        }
+      }
+    },
+    {
+      "url": "https://servis-remstroi.ru/uslugi/krovelnye-raboty/montazh-krovli-s-nulya/",
+      "width": 1200,
+      "before": {
+        "html": 1265,
+        "body": 1200
+      },
+      "clip": {
+        "html": 1265,
+        "body": 1200,
+        "overflow": "clip"
+      },
+      "opened": {
+        "html": 1265,
+        "body": 1200,
+        "drawer": {
+          "left": 1224,
+          "right": 1694,
+          "width": 470
+        }
+      }
+    },
+    {
+      "url": "https://servis-remstroi.ru/uslugi/krovelnye-raboty/montazh-krovli-s-nulya/",
+      "width": 1180,
+      "before": {
+        "html": 1265,
+        "body": 1180
+      },
+      "clip": {
+        "html": 1265,
+        "body": 1180,
+        "overflow": "clip"
+      },
+      "opened": {
+        "html": 1265,
+        "body": 1180,
+        "drawer": {
+          "left": 1204,
+          "right": 1674,
+          "width": 470
+        }
+      }
+    },
+    {
+      "url": "https://servis-remstroi.ru/uslugi/krovelnye-raboty/montazh-krovli-s-nulya/",
+      "width": 1100,
+      "before": {
+        "html": 1100,
+        "body": 1100
+      },
+      "clip": {
+        "html": 1100,
+        "body": 1100,
+        "overflow": "clip"
+      },
+      "opened": {
+        "html": 1100,
+        "body": 1100,
+        "drawer": {
+          "left": 1124,
+          "right": 1594,
+          "width": 470
+        }
+      }
+    }
+  ]
+}
