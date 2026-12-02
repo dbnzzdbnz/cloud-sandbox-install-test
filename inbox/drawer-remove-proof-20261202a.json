@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "name": "Confirm whether contact drawer alone causes root overflow",
+  "workers": 1,
+  "timeout_seconds": 900,
+  "tasks": [
+    {
+      "id": "drawer-remove-proof",
+      "name": "Temporarily remove/hide contact drawer to verify exact cause of document root horizontal overflow",
+      "timeout_seconds": 840,
+      "code": "from pathlib import Path\nimport os,sys,json\nfrom playwright.sync_api import sync_playwright\nsys.path.insert(0,os.environ[\"CLOUD_SANDBOX_HELPERS\"])\nfrom site_handler import SiteFilesApiClient\napi=SiteFilesApiClient.from_environment()\nart=Path(os.environ[\"CLOUD_TASK_ARTIFACTS\"]);art.mkdir(parents=True,exist_ok=True)\nurls=[\"https://servis-remstroi.ru/\",\"https://servis-remstroi.ru/uslugi/krovelnye-raboty/montazh-krovli-s-nulya/\"]\nresults=[]\nwith sync_playwright() as p:\n b=p.chromium.launch(headless=True,channel=\"chrome\"); page=b.new_page()\n for url in urls:\n  for w in [1280,1200,1180]:\n   page.goto(url,wait_until=\"domcontentloaded\",timeout=60000);page.set_viewport_size({\"width\":w,\"height\":900})\n   base=page.evaluate(\"\"\"()=>({html:document.documentElement.scrollWidth,body:document.body.scrollWidth,client:innerWidth,scrollX:window.scrollX})\"\"\")\n   cases={}\n   for mode,js in [\n    (\"display_none\",\"document.querySelector('#contact-drawer').style.display='none'\"),\n    (\"remove_node\",\"document.querySelector('#contact-drawer').remove()\"),\n    (\"visibility_hidden\",\"document.querySelector('#contact-drawer').style.visibility='hidden'\"),\n    (\"position_static\",\"document.querySelector('#contact-drawer').style.position='static'\"),\n    (\"transform_none\",\"document.querySelector('#contact-drawer').style.transform='none'\"),\n    (\"absolute_outside\",\"Object.assign(document.querySelector('#contact-drawer').style,{position:'absolute',left:'100%',right:'auto',transform:'none'})\")\n   ]:\n    page.goto(url,wait_until=\"domcontentloaded\",timeout=60000);page.set_viewport_size({\"width\":w,\"height\":900})\n    before=page.evaluate(\"() => ({html:document.documentElement.scrollWidth,body:document.body.scrollWidth})\")\n    page.evaluate(js)\n    after=page.evaluate(\"() => ({html:document.documentElement.scrollWidth,body:document.body.scrollWidth,scrollX:window.scrollX})\")\n    cases[mode]={\"before\":before,\"after\":after}\n   results.append({\"url\":url,\"width\":w,\"base\":base,\"cases\":cases})\n b.close()\n(art/\"drawer-overflow-remove-proof.json\").write_text(json.dumps(results,ensure_ascii=False,indent=2),encoding=\"utf-8\")\nfor q in results: print(json.dumps(q,ensure_ascii=False))\n"
+    }
+  ]
+}
