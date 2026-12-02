@@ -1,0 +1,28 @@
+{
+  "status": "failed_rolled_back",
+  "target_url": "https://servis-remstroi.ru/uslugi/naruzhnaya-otdelka/obshivka-saydingom/",
+  "route_sha_before": "64450ecc1e1c12d6dd63c3cd8406e508c6203ed67321b4a5f5a90952320a0d8a",
+  "credentials_emitted": false,
+  "database_modified": false,
+  "site_files_modified": false,
+  "form_delivery_tested": false,
+  "files": {
+    "pages/service-obshivka-saydingom.php": {
+      "size": 49024,
+      "sha256": "266399d1481758bf127fc91052ecc0b7f17335e6093aca5692832957ee341ac5"
+    },
+    "assets/css/service-obshivka-saydingom.css": {
+      "size": 22587,
+      "sha256": "6a4e44da6d776c63ea3159e56a9a3483f91ae2e5bea511c347a577569a9c8393"
+    },
+    "assets/js/service-obshivka-saydingom.js": {
+      "size": 1720,
+      "sha256": "0d83eb078296263cae5188a1ee5dbfbc7187fad939855defa1b0ecb5994f3e5c"
+    },
+    "uslugi/naruzhnaya-otdelka/obshivka-saydingom/index.php": {
+      "size": 153,
+      "sha256": "460e6fd22ae1d16a91a3c1c1e1610149f64948dc557096fe8629d3935be0c094"
+    }
+  },
+  "rollback_attempted": true
+}

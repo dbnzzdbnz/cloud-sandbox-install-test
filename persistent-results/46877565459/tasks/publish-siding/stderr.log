@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "D:\a\cloud-sandbox-install-test\cloud-sandbox-install-test\cloud-sandbox-output\tasks\publish-siding\workspace\_cloud_task.py", line 86, in <module>
+    if browser_report['bad_anchors']: raise RuntimeError('One or more local page anchors do not exist.')
+                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: One or more local page anchors do not exist.
