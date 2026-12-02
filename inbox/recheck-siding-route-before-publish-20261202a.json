@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "name": "Read current siding target route hash and check for partial deployment files",
+  "workers": 1,
+  "timeout_seconds": 180,
+  "tasks": [
+    {
+      "id": "recheck-siding",
+      "name": "Verify current target wrapper and whether page-specific files exist without modifying site",
+      "timeout_seconds": 150,
+      "max_retries": 0,
+      "code": "import hashlib,json,os,sys\nfrom pathlib import Path\nsys.path.insert(0,os.environ['CLOUD_SANDBOX_HELPERS'])\nfrom site_handler import SiteFilesApiClient\napi=SiteFilesApiClient.from_environment()\npaths=['uslugi/naruzhnaya-otdelka/obshivka-saydingom/index.php','pages/service-obshivka-saydingom.php','assets/css/service-obshivka-saydingom.css','assets/js/service-obshivka-saydingom.js']\nresult={'status':'success','files':{},'credentials_emitted':False,'site_files_modified':False,'database_modified':False}\nfor p in paths:\n  if api.exists(p):\n    raw=api.read_bytes(p)\n    result['files'][p]={'exists':True,'size':len(raw),'sha256':hashlib.sha256(raw).hexdigest(),'content':raw.decode('utf-8-sig') if p.endswith('.php') and p.endswith('index.php') else None}\n  else: result['files'][p]={'exists':False}\nout=Path(os.environ['CLOUD_TASK_ARTIFACTS']); out.mkdir(parents=True,exist_ok=True)\n(out/'siding-current-route.json').write_text(json.dumps(result,ensure_ascii=False,indent=2),encoding='utf-8')\nprint(json.dumps({p:{k:v for k,v in x.items() if k!='content'} for p,x in result['files'].items()},ensure_ascii=True))"
+    }
+  ]
+}
