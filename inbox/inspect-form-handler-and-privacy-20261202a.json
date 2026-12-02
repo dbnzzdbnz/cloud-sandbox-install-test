@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "name": "Inspect form handler and privacy notice before any safe endpoint check",
+  "workers": 1,
+  "timeout_seconds": 300,
+  "tasks": [
+    {
+      "id": "inspect-form-handler-and-privacy",
+      "name": "Read-only inspect form POST validation and delivery flow and check the published privacy page; do not send a lead",
+      "timeout_seconds": 240,
+      "max_retries": 0,
+      "code": "import os,sys,json,hashlib,re\nfrom pathlib import Path\nsys.path.insert(0,os.environ['CLOUD_SANDBOX_HELPERS'])\nfrom site_handler import SiteFilesApiClient\nfrom playwright.sync_api import sync_playwright\napi=SiteFilesApiClient.from_environment()\nout=Path(os.environ['CLOUD_TASK_ARTIFACTS']);out.mkdir(parents=True,exist_ok=True)\npaths=['submit-application.php','privacy/index.php','privacy.php','pages/privacy.php']\nfiles=[]\nfor path in paths:\n try:\n  raw=api.read_bytes(path); text=raw.decode('utf-8-sig',errors='replace')\n  (out/(path.replace('/','__')+'.txt')).write_text(text,encoding='utf-8')\n  lines=text.splitlines()\n  matches=[]\n  for i,line in enumerate(lines):\n   if re.search(r'REQUEST_METHOD|filter_input|filter_var|validate|validation|http_response_code|mail\\s*\\(|smtp|PHPMailer|sendmail|submit|privacy|consent|honeypot|trap|curl_init',line,re.I):\n    # Keep only safe code context, redact email-like strings and any inline secret-looking assignments.\n    snippet=' '.join(lines[max(0,i-1):min(len(lines),i+2)])[:900]\n    snippet=re.sub(r'[A-Z0-9._%+-]+@[A-Z0-9.-]+\\.[A-Z]{2,}', '[email redacted]',snippet,flags=re.I)\n    snippet=re.sub(r'(?i)(api[_-]?key|token|secret|password|smtp_pass|authorization)(\\s*[=:]\\s*).{1,100}',r'\\1\\2[redacted]',snippet)\n    matches.append({'line':i+1,'context':snippet})\n  files.append({'path':path,'exists':True,'size':len(raw),'sha256':hashlib.sha256(raw).hexdigest(),'matches':matches[:80]})\n except Exception as e:files.append({'path':path,'exists':False,'error':str(e)[:200]})\nprivacy={}\nwith sync_playwright() as p:\n browser=p.chromium.launch(channel='chrome',headless=True)\n page=browser.new_page(viewport={'width':1365,'height':900})\n res=page.goto('https://servis-remstroi.ru/privacy/',wait_until='domcontentloaded',timeout=25000)\n privacy={'http':res.status if res else None,'title':page.title(),'h1':page.locator('h1').all_inner_texts(),'body':page.locator('body').inner_text()[:9000],'links':page.locator('main a').evaluate_all('(xs)=>xs.map(x=>({text:(x.innerText||\"\").trim(),href:x.getAttribute(\"href\")}))')}\n browser.close()\n(out/'form-and-privacy-inspection.json').write_text(json.dumps({'files':files,'privacy_page':privacy,'secrets_emitted':False,'no_form_post_sent':True},ensure_ascii=False,indent=2),encoding='utf-8')\nprint(json.dumps({'files':files,'privacy_page':{k:v for k,v in privacy.items() if k!='body'}|{'body_excerpt':privacy.get('body','')[:5000]},'secrets_emitted':False,'no_form_post_sent':True},ensure_ascii=False,indent=2))"
+    }
+  ]
+}
