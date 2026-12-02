@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "f767ede43d6d8d30d7706f465dcd1a6a1fd56687",
+  "run_id": "46895700534",
+  "manifests": [
+    {
+      "path": "inbox/publish-service-category-pages-20261202a.json",
+      "name": "Publish six rich category landing pages and the main services catalogue",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 1800,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}

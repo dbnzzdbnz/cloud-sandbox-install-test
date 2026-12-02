@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "D:\a\cloud-sandbox-install-test\cloud-sandbox-install-test\cloud-sandbox-output\tasks\publish-category-directory\workspace\_cloud_task.py", line 17, in <module>
+    if hashlib.sha256(catalog_raw).hexdigest()!="5b078f6dace84444475906b375fbfc0f701f70fb0cce94403d1658b1d27d18": raise RuntimeError("The live service catalogue changed; refusing to build links against unexpected content.")
+                                                                                                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: The live service catalogue changed; refusing to build links against unexpected content.
