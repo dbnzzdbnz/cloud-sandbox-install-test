@@ -1,0 +1,24 @@
+{
+  "id": "inspect_templates_http",
+  "name": "Inspect common PHP includes and current public page source",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 280,
+  "duration_seconds": 11.654,
+  "started_at_utc": "2026-12-02T17:02:55.340767+00:00",
+  "finished_at_utc": "2026-12-02T17:03:06.994222+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\inspect_templates_http\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/inspect_templates_http/workspace",
+  "stdout": "tasks/inspect_templates_http/stdout.log",
+  "stderr": "tasks/inspect_templates_http/stderr.log",
+  "artifacts": [
+    "tasks/inspect_templates_http/artifacts/preinstall_audit.json"
+  ],
+  "error": null
+}
