@@ -1,0 +1,470 @@
+[
+  {
+    "url": "https://servis-remstroi.ru/",
+    "width": 1280,
+    "base": {
+      "html": 1384,
+      "body": 1280,
+      "client": 1280,
+      "scrollX": 0
+    },
+    "cases": {
+      "display_none": {
+        "before": {
+          "html": 1384,
+          "body": 1280
+        },
+        "after": {
+          "html": 1384,
+          "body": 1280,
+          "scrollX": 0
+        }
+      },
+      "remove_node": {
+        "before": {
+          "html": 1384,
+          "body": 1280
+        },
+        "after": {
+          "html": 1384,
+          "body": 1280,
+          "scrollX": 0
+        }
+      },
+      "visibility_hidden": {
+        "before": {
+          "html": 1384,
+          "body": 1280
+        },
+        "after": {
+          "html": 1384,
+          "body": 1280,
+          "scrollX": 0
+        }
+      },
+      "position_static": {
+        "before": {
+          "html": 1384,
+          "body": 1280
+        },
+        "after": {
+          "html": 1384,
+          "body": 1280,
+          "scrollX": 0
+        }
+      },
+      "transform_none": {
+        "before": {
+          "html": 1384,
+          "body": 1280
+        },
+        "after": {
+          "html": 1384,
+          "body": 1280,
+          "scrollX": 0
+        }
+      },
+      "absolute_outside": {
+        "before": {
+          "html": 1384,
+          "body": 1280
+        },
+        "after": {
+          "html": 2244,
+          "body": 1280,
+          "scrollX": 0
+        }
+      }
+    }
+  },
+  {
+    "url": "https://servis-remstroi.ru/",
+    "width": 1200,
+    "base": {
+      "html": 1265,
+      "body": 1200,
+      "client": 1200,
+      "scrollX": 0
+    },
+    "cases": {
+      "display_none": {
+        "before": {
+          "html": 1265,
+          "body": 1200
+        },
+        "after": {
+          "html": 1265,
+          "body": 1200,
+          "scrollX": 0
+        }
+      },
+      "remove_node": {
+        "before": {
+          "html": 1265,
+          "body": 1200
+        },
+        "after": {
+          "html": 1265,
+          "body": 1200,
+          "scrollX": 0
+        }
+      },
+      "visibility_hidden": {
+        "before": {
+          "html": 1265,
+          "body": 1200
+        },
+        "after": {
+          "html": 1265,
+          "body": 1200,
+          "scrollX": 0
+        }
+      },
+      "position_static": {
+        "before": {
+          "html": 1265,
+          "body": 1200
+        },
+        "after": {
+          "html": 1265,
+          "body": 1200,
+          "scrollX": 0
+        }
+      },
+      "transform_none": {
+        "before": {
+          "html": 1265,
+          "body": 1200
+        },
+        "after": {
+          "html": 1265,
+          "body": 1200,
+          "scrollX": 0
+        }
+      },
+      "absolute_outside": {
+        "before": {
+          "html": 1265,
+          "body": 1200
+        },
+        "after": {
+          "html": 2164,
+          "body": 1200,
+          "scrollX": 0
+        }
+      }
+    }
+  },
+  {
+    "url": "https://servis-remstroi.ru/",
+    "width": 1180,
+    "base": {
+      "html": 1265,
+      "body": 1180,
+      "client": 1180,
+      "scrollX": 0
+    },
+    "cases": {
+      "display_none": {
+        "before": {
+          "html": 1265,
+          "body": 1180
+        },
+        "after": {
+          "html": 1265,
+          "body": 1180,
+          "scrollX": 0
+        }
+      },
+      "remove_node": {
+        "before": {
+          "html": 1265,
+          "body": 1180
+        },
+        "after": {
+          "html": 1265,
+          "body": 1180,
+          "scrollX": 0
+        }
+      },
+      "visibility_hidden": {
+        "before": {
+          "html": 1265,
+          "body": 1180
+        },
+        "after": {
+          "html": 1265,
+          "body": 1180,
+          "scrollX": 0
+        }
+      },
+      "position_static": {
+        "before": {
+          "html": 1265,
+          "body": 1180
+        },
+        "after": {
+          "html": 1265,
+          "body": 1180,
+          "scrollX": 0
+        }
+      },
+      "transform_none": {
+        "before": {
+          "html": 1265,
+          "body": 1180
+        },
+        "after": {
+          "html": 1265,
+          "body": 1180,
+          "scrollX": 0
+        }
+      },
+      "absolute_outside": {
+        "before": {
+          "html": 1265,
+          "body": 1180
+        },
+        "after": {
+          "html": 2144,
+          "body": 1180,
+          "scrollX": 0
+        }
+      }
+    }
+  },
+  {
+    "url": "https://servis-remstroi.ru/uslugi/krovelnye-raboty/montazh-krovli-s-nulya/",
+    "width": 1280,
+    "base": {
+      "html": 1384,
+      "body": 1280,
+      "client": 1280,
+      "scrollX": 0
+    },
+    "cases": {
+      "display_none": {
+        "before": {
+          "html": 1384,
+          "body": 1280
+        },
+        "after": {
+          "html": 1384,
+          "body": 1280,
+          "scrollX": 0
+        }
+      },
+      "remove_node": {
+        "before": {
+          "html": 1384,
+          "body": 1280
+        },
+        "after": {
+          "html": 1384,
+          "body": 1280,
+          "scrollX": 0
+        }
+      },
+      "visibility_hidden": {
+        "before": {
+          "html": 1384,
+          "body": 1280
+        },
+        "after": {
+          "html": 1384,
+          "body": 1280,
+          "scrollX": 0
+        }
+      },
+      "position_static": {
+        "before": {
+          "html": 1384,
+          "body": 1280
+        },
+        "after": {
+          "html": 1384,
+          "body": 1280,
+          "scrollX": 0
+        }
+      },
+      "transform_none": {
+        "before": {
+          "html": 1384,
+          "body": 1280
+        },
+        "after": {
+          "html": 1384,
+          "body": 1280,
+          "scrollX": 0
+        }
+      },
+      "absolute_outside": {
+        "before": {
+          "html": 1384,
+          "body": 1280
+        },
+        "after": {
+          "html": 2244,
+          "body": 1280,
+          "scrollX": 0
+        }
+      }
+    }
+  },
+  {
+    "url": "https://servis-remstroi.ru/uslugi/krovelnye-raboty/montazh-krovli-s-nulya/",
+    "width": 1200,
+    "base": {
+      "html": 1265,
+      "body": 1200,
+      "client": 1200,
+      "scrollX": 0
+    },
+    "cases": {
+      "display_none": {
+        "before": {
+          "html": 1265,
+          "body": 1200
+        },
+        "after": {
+          "html": 1265,
+          "body": 1200,
+          "scrollX": 0
+        }
+      },
+      "remove_node": {
+        "before": {
+          "html": 1265,
+          "body": 1200
+        },
+        "after": {
+          "html": 1265,
+          "body": 1200,
+          "scrollX": 0
+        }
+      },
+      "visibility_hidden": {
+        "before": {
+          "html": 1265,
+          "body": 1200
+        },
+        "after": {
+          "html": 1265,
+          "body": 1200,
+          "scrollX": 0
+        }
+      },
+      "position_static": {
+        "before": {
+          "html": 1265,
+          "body": 1200
+        },
+        "after": {
+          "html": 1265,
+          "body": 1200,
+          "scrollX": 0
+        }
+      },
+      "transform_none": {
+        "before": {
+          "html": 1265,
+          "body": 1200
+        },
+        "after": {
+          "html": 1265,
+          "body": 1200,
+          "scrollX": 0
+        }
+      },
+      "absolute_outside": {
+        "before": {
+          "html": 1265,
+          "body": 1200
+        },
+        "after": {
+          "html": 2164,
+          "body": 1200,
+          "scrollX": 0
+        }
+      }
+    }
+  },
+  {
+    "url": "https://servis-remstroi.ru/uslugi/krovelnye-raboty/montazh-krovli-s-nulya/",
+    "width": 1180,
+    "base": {
+      "html": 1265,
+      "body": 1180,
+      "client": 1180,
+      "scrollX": 0
+    },
+    "cases": {
+      "display_none": {
+        "before": {
+          "html": 1265,
+          "body": 1180
+        },
+        "after": {
+          "html": 1265,
+          "body": 1180,
+          "scrollX": 0
+        }
+      },
+      "remove_node": {
+        "before": {
+          "html": 1265,
+          "body": 1180
+        },
+        "after": {
+          "html": 1265,
+          "body": 1180,
+          "scrollX": 0
+        }
+      },
+      "visibility_hidden": {
+        "before": {
+          "html": 1265,
+          "body": 1180
+        },
+        "after": {
+          "html": 1265,
+          "body": 1180,
+          "scrollX": 0
+        }
+      },
+      "position_static": {
+        "before": {
+          "html": 1265,
+          "body": 1180
+        },
+        "after": {
+          "html": 1265,
+          "body": 1180,
+          "scrollX": 0
+        }
+      },
+      "transform_none": {
+        "before": {
+          "html": 1265,
+          "body": 1180
+        },
+        "after": {
+          "html": 1265,
+          "body": 1180,
+          "scrollX": 0
+        }
+      },
+      "absolute_outside": {
+        "before": {
+          "html": 1265,
+          "body": 1180
+        },
+        "after": {
+          "html": 2144,
+          "body": 1180,
+          "scrollX": 0
+        }
+      }
+    }
+  }
+]

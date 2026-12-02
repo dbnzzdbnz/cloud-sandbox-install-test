@@ -1,0 +1,42 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-02T07:50:29.882846+00:00",
+  "finished_at_utc": "2026-12-02T07:50:52.432303+00:00",
+  "total_duration_seconds": 22.55,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "drawer-remove-proof",
+      "name": "Temporarily remove/hide contact drawer to verify exact cause of document root horizontal overflow",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 840,
+      "duration_seconds": 22.542,
+      "started_at_utc": "2026-12-02T07:50:29.888386+00:00",
+      "finished_at_utc": "2026-12-02T07:50:52.430287+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\drawer-remove-proof\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/drawer-remove-proof/workspace",
+      "stdout": "tasks/drawer-remove-proof/stdout.log",
+      "stderr": "tasks/drawer-remove-proof/stderr.log",
+      "artifacts": [
+        "tasks/drawer-remove-proof/artifacts/drawer-overflow-remove-proof.json"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
