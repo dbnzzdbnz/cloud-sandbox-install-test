@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "name": "Inspect available full-size portfolio gallery files",
+  "workers": 1,
+  "timeout_seconds": 300,
+  "tasks": [
+    {
+      "id": "portfolio-full-inventory",
+      "name": "Read-only comparison of gallery full-size images and thumbnail filenames",
+      "timeout_seconds": 240,
+      "max_retries": 0,
+      "code": "import os,sys,json\nfrom pathlib import Path\nsys.path.insert(0,os.environ['CLOUD_SANDBOX_HELPERS'])\nfrom site_handler import SiteFilesApiClient\napi=SiteFilesApiClient.from_environment()\nout=Path(os.environ['CLOUD_TASK_ARTIFACTS']); out.mkdir(parents=True,exist_ok=True)\nfull=api.walk_all('assets/images/portfolio/our-works/full',limit=500,max_depth=2,max_entries=10000,include_hidden=False)\nthumb=api.walk_all('assets/images/portfolio/our-works/thumbs',limit=500,max_depth=2,max_entries=10000,include_hidden=False)\nfiles=lambda xs: sorted(x['path'] for x in xs if x.get('type')=='file' and str(x.get('path','')).lower().endswith(('.jpg','.jpeg','.png','.webp','.avif')))\nf,t=files(full),files(thumb)\nmissing=[p for p in t if p.replace('/thumbs/','/full/') not in f]\npayload={'full_count':len(f),'thumb_count':len(t),'full_files':f,'thumbnail_without_matching_full':[p.rsplit('/',1)[-1] for p in missing],'credentials_emitted':False,'site_files_modified':False,'database_modified':False}\n(out/'portfolio-full-inventory.json').write_text(json.dumps(payload,ensure_ascii=False,indent=2),encoding='utf-8')\nprint(json.dumps({'full_count':len(f),'thumbnail_count':len(t),'matching_thumb_full_count':len(t)-len(missing),'sample_full':f[:20],'thumbs_missing_full':[p.rsplit('/',1)[-1] for p in missing[:60]],'no_changes':True},ensure_ascii=False,indent=2))"
+    }
+  ]
+}
