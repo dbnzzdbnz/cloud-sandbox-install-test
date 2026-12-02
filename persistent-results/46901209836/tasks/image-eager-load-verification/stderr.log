@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "D:\a\cloud-sandbox-install-test\cloud-sandbox-install-test\cloud-sandbox-output\tasks\image-eager-load-verification\workspace\_cloud_task.py", line 52, in <module>
+    if result['status']!='success':raise RuntimeError('Image eager-load verification found actual missing or failed images.')
+                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Image eager-load verification found actual missing or failed images.

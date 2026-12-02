@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "250d2c07048e3dbf7208532a61fc55325269bf5d",
+  "run_id": "46901209836",
+  "manifests": [
+    {
+      "path": "inbox/verify-service-page-images-20261202a.json",
+      "name": "Verify all service page images after forcing lazy-loaded assets to load",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 1800,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}

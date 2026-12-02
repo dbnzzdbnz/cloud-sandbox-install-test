@@ -1,0 +1,32 @@
+{
+  "status": "failed",
+  "routes_tested": 46,
+  "pages_failed_count": 1,
+  "pages_failed": [
+    {
+      "url": "https://servis-remstroi.ru/uslugi/krovelnye-raboty/remont-protechek/",
+      "http": 200,
+      "broken_images": [
+        {
+          "i": 8,
+          "src": "https://servis-remstroi.ru/",
+          "loading": "eager",
+          "alt": "",
+          "complete": true,
+          "naturalWidth": 0,
+          "naturalHeight": 0
+        }
+      ],
+      "error": null
+    }
+  ],
+  "unique_image_sources": 45,
+  "missing_files": [
+    {
+      "src": "https://servis-remstroi.ru/",
+      "count": 1,
+      "local_file": false,
+      "reason": "empty path or site root"
+    }
+  ]
+}

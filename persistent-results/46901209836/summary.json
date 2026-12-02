@@ -1,0 +1,42 @@
+{
+  "status": "failed",
+  "started_at_utc": "2026-12-02T14:19:46.803922+00:00",
+  "finished_at_utc": "2026-12-02T14:20:57.893043+00:00",
+  "total_duration_seconds": 71.088,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 0,
+    "failed": 1,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "image-eager-load-verification",
+      "name": "Force lazy-loaded main images to load and verify every local image path against Site Handler",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": 1,
+      "timed_out": false,
+      "timeout_seconds": 1700,
+      "duration_seconds": 71.075,
+      "started_at_utc": "2026-12-02T14:19:46.815804+00:00",
+      "finished_at_utc": "2026-12-02T14:20:57.891019+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\image-eager-load-verification\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/image-eager-load-verification/workspace",
+      "stdout": "tasks/image-eager-load-verification/stdout.log",
+      "stderr": "tasks/image-eager-load-verification/stderr.log",
+      "artifacts": [
+        "tasks/image-eager-load-verification/artifacts/image-eager-load-verification.json"
+      ],
+      "error": "Task process exited with code 1.",
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

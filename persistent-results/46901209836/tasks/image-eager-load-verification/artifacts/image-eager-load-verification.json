@@ -1,0 +1,1598 @@
+{
+  "status": "failed",
+  "routes_tested": 46,
+  "pages": [
+    {
+      "url": "https://servis-remstroi.ru/uslugi/fundamentnye-raboty/lentochnye-fundamenty/",
+      "http": 200,
+      "images": [
+        {
+          "i": 0,
+          "src": "https://servis-remstroi.ru/assets/images/fundament/foundation-pages/strip-finished.webp",
+          "loading": "eager",
+          "alt": "Фото-пример ленточного бетонного основания",
+          "complete": true,
+          "naturalWidth": 1440,
+          "naturalHeight": 1080
+        },
+        {
+          "i": 1,
+          "src": "https://servis-remstroi.ru/assets/images/fundament/foundation-pages/fresh-belt.webp",
+          "loading": "eager",
+          "alt": "Фото-пример бетонной ленты после укладки смеси",
+          "complete": true,
+          "naturalWidth": 989,
+          "naturalHeight": 606
+        }
+      ],
+      "broken_images": [],
+      "valid": true
+    },
+    {
+      "url": "https://servis-remstroi.ru/uslugi/fundamentnye-raboty/monolitnye-osnovaniya/",
+      "http": 200,
+      "images": [
+        {
+          "i": 0,
+          "src": "https://servis-remstroi.ru/assets/images/fundament/foundation-pages/slab-rebar.webp",
+          "loading": "eager",
+          "alt": "Фото-пример арматурной сетки монолитной плиты",
+          "complete": true,
+          "naturalWidth": 1440,
+          "naturalHeight": 810
+        },
+        {
+          "i": 1,
+          "src": "https://servis-remstroi.ru/assets/images/fundament/foundation-pages/slab-poured.webp",
+          "loading": "eager",
+          "alt": "Фото-пример готовой поверхности монолитной плиты",
+          "complete": true,
+          "naturalWidth": 1113,
+          "naturalHeight": 630
+        }
+      ],
+      "broken_images": [],
+      "valid": true
+    },
+    {
+      "url": "https://servis-remstroi.ru/uslugi/fundamentnye-raboty/remont-staryh-fundamentov/",
+      "http": 200,
+      "images": [
+        {
+          "i": 0,
+          "src": "https://servis-remstroi.ru/assets/images/fundament/foundation-pages/foundation-formwork.webp",
+          "loading": "eager",
+          "alt": "Фото-пример бетонного основания и подготовленного участка",
+          "complete": true,
+          "naturalWidth": 1080,
+          "naturalHeight": 1440
+        },
+        {
+          "i": 1,
+          "src": "https://servis-remstroi.ru/assets/images/fundament/foundation-pages/strip-finished.webp",
+          "loading": "eager",
+          "alt": "Фото-пример бетонного фундамента",
+          "complete": true,
+          "naturalWidth": 1440,
+          "naturalHeight": 1080
+        }
+      ],
+      "broken_images": [],
+      "valid": true
+    },
+    {
+      "url": "https://servis-remstroi.ru/uslugi/fundamentnye-raboty/usilenie-i-ukreplenie/",
+      "http": 200,
+      "images": [
+        {
+          "i": 0,
+          "src": "https://servis-remstroi.ru/assets/images/fundament/foundation-pages/worker-rebar.webp",
+          "loading": "eager",
+          "alt": "Фото-пример арматурного каркаса перед бетонированием",
+          "complete": true,
+          "naturalWidth": 1143,
+          "naturalHeight": 599
+        },
+        {
+          "i": 1,
+          "src": "https://servis-remstroi.ru/assets/images/fundament/foundation-pages/slab-edge.webp",
+          "loading": "eager",
+          "alt": "Фото-пример железобетонного элемента основания",
+          "complete": true,
+          "naturalWidth": 1142,
+          "naturalHeight": 600
+        }
+      ],
+      "broken_images": [],
+      "valid": true
+    },
+    {
+      "url": "https://servis-remstroi.ru/uslugi/fundamentnye-raboty/gidroizolyatsiya-fundamenta/",
+      "http": 200,
+      "images": [
+        {
+          "i": 0,
+          "src": "https://servis-remstroi.ru/assets/images/fundament/foundation-pages/foundation-formwork.webp",
+          "loading": "eager",
+          "alt": "Фото-пример поверхности бетонного основания",
+          "complete": true,
+          "naturalWidth": 1080,
+          "naturalHeight": 1440
+        },
+        {
+          "i": 1,
+          "src": "https://servis-remstroi.ru/assets/images/fundament/foundation-pages/insulated-strip.webp",
+          "loading": "eager",
+          "alt": "Фото-пример наружного слоя на фундаментной конструкции",
+          "complete": true,
+          "naturalWidth": 1018,
+          "naturalHeight": 595
+        }
+      ],
+      "broken_images": [],
+      "valid": true
+    },
+    {
+      "url": "https://servis-remstroi.ru/uslugi/fundamentnye-raboty/uteplenie-tsokolya/",
+      "http": 200,
+      "images": [
+        {
+          "i": 0,
+          "src": "https://servis-remstroi.ru/assets/images/fundament/foundation-pages/insulated-strip.webp",
+          "loading": "eager",
+          "alt": "Фото-пример теплоизоляционных элементов у фундамента",
+          "complete": true,
+          "naturalWidth": 1018,
+          "naturalHeight": 595
+        },
+        {
+          "i": 1,
+          "src": "https://servis-remstroi.ru/assets/images/fundament/foundation-pages/slab-edge.webp",
+          "loading": "eager",
+          "alt": "Фото-пример бетонного узла у основания здания",
+          "complete": true,
+          "naturalWidth": 1142,
+          "naturalHeight": 600
+        }
+      ],
+      "broken_images": [],
+      "valid": true
+    },
+    {
+      "url": "https://servis-remstroi.ru/uslugi/fundamentnye-raboty/otmostka-vokrug-doma/",
+      "http": 200,
+      "images": [
+        {
+          "i": 0,
+          "src": "https://servis-remstroi.ru/assets/images/fundament/foundation-pages/slab-edge.webp",
+          "loading": "eager",
+          "alt": "Фото-пример бетонного элемента у основания здания",
+          "complete": true,
+          "naturalWidth": 1142,
+          "naturalHeight": 600
+        },
+        {
+          "i": 1,
+          "src": "https://servis-remstroi.ru/assets/images/fundament/foundation-pages/fresh-belt.webp",
+          "loading": "eager",
+          "alt": "Фото-пример бетонной поверхности после укладки смеси",
+          "complete": true,
+          "naturalWidth": 989,
+          "naturalHeight": 606
+        }
+      ],
+      "broken_images": [],
+      "valid": true
+    },
+    {
+      "url": "https://servis-remstroi.ru/uslugi/krovelnye-raboty/montazh-krovli-s-nulya/",
+      "http": 200,
+      "images": [
+        {
+          "i": 0,
+          "src": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-055.webp",
+          "loading": "eager",
+          "alt": "Фото-пример деревянного каркаса скатной кровли с установленными стропильными элементами",
+          "complete": true,
+          "naturalWidth": 1280,
+          "naturalHeight": 960
+        },
+        {
+          "i": 1,
+          "src": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-059.webp",
+          "loading": "eager",
+          "alt": "Фото-пример кровельной обрешётки на скате перед устройством наружного покрытия",
+          "complete": true,
+          "naturalWidth": 1280,
+          "naturalHeight": 960
+        }
+      ],
+      "broken_images": [],
+      "valid": true
+    },
+    {
+      "url": "https://servis-remstroi.ru/uslugi/krovelnye-raboty/polnaya-zamena-krovli/",
+      "http": 200,
+      "images": [
+        {
+          "i": 0,
+          "src": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-027.webp",
+          "loading": "eager",
+          "alt": "Фото-пример кровельного ската и участка покрытия при выполнении работ",
+          "complete": true,
+          "naturalWidth": 1200,
+          "naturalHeight": 1600
+        },
+        {
+          "i": 1,
+          "src": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-176.webp",
+          "loading": "eager",
+          "alt": "Фото-пример монтажа кровельного покрытия на скате крыши",
+          "complete": true,
+          "naturalWidth": 1280,
+          "naturalHeight": 720
+        }
+      ],
+      "broken_images": [],
+      "valid": true
+    },
+    {
+      "url": "https://servis-remstroi.ru/uslugi/krovelnye-raboty/remont-protechek/",
+      "http": 200,
+      "images": [
+        {
+          "i": 0,
+          "src": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-027.webp",
+          "loading": "eager",
+          "alt": "Фото-пример осмотра металлического кровельного покрытия на скате",
+          "complete": true,
+          "naturalWidth": 1200,
+          "naturalHeight": 1600
+        },
+        {
+          "i": 1,
+          "src": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-240.webp",
+          "loading": "eager",
+          "alt": "Фото-пример работ с подкровельным слоем и утеплением кровли",
+          "complete": true,
+          "naturalWidth": 1599,
+          "naturalHeight": 899
+        },
+        {
+          "i": 2,
+          "src": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-249.webp",
+          "loading": "eager",
+          "alt": "Фото-пример работ на поверхности кровельного ската",
+          "complete": true,
+          "naturalWidth": 1280,
+          "naturalHeight": 960
+        },
+        {
+          "i": 3,
+          "src": "https://servis-remstroi.ru/assets/images/portfolio/our-works/thumbs/photo-068.webp",
+          "loading": "eager",
+          "alt": "Фото-пример металлического кровельного покрытия на скате дома",
+          "complete": true,
+          "naturalWidth": 482,
+          "naturalHeight": 640
+        },
+        {
+          "i": 4,
+          "src": "https://servis-remstroi.ru/assets/images/portfolio/our-works/thumbs/photo-174.webp",
+          "loading": "eager",
+          "alt": "Фото-пример конструкции кровельного ската с обрешёткой",
+          "complete": true,
+          "naturalWidth": 480,
+          "naturalHeight": 640
+        },
+        {
+          "i": 5,
+          "src": "https://servis-remstroi.ru/assets/images/portfolio/our-works/thumbs/photo-179.webp",
+          "loading": "eager",
+          "alt": "Фото-пример крупного плана кровельного покрытия",
+          "complete": true,
+          "naturalWidth": 360,
+          "naturalHeight": 640
+        },
+        {
+          "i": 6,
+          "src": "https://servis-remstroi.ru/assets/images/portfolio/our-works/thumbs/photo-249.webp",
+          "loading": "eager",
+          "alt": "Фото-пример работ на скате металлической кровли",
+          "complete": true,
+          "naturalWidth": 640,
+          "naturalHeight": 480
+        },
+        {
+          "i": 7,
+          "src": "https://servis-remstroi.ru/assets/images/portfolio/our-works/thumbs/photo-252.webp",
+          "loading": "eager",
+          "alt": "Фото-пример подкровельного слоя и элементов конструкции",
+          "complete": true,
+          "naturalWidth": 480,
+          "naturalHeight": 640
+        },
+        {
+          "i": 8,
+          "src": "https://servis-remstroi.ru/",
+          "loading": "eager",
+          "alt": "",
+          "complete": true,
+          "naturalWidth": 0,
+          "naturalHeight": 0
+        }
+      ],
+      "broken_images": [
+        {
+          "i": 8,
+          "src": "https://servis-remstroi.ru/",
+          "loading": "eager",
+          "alt": "",
+          "complete": true,
+          "naturalWidth": 0,
+          "naturalHeight": 0
+        }
+      ],
+      "valid": false
+    },
+    {
+      "url": "https://servis-remstroi.ru/uslugi/krovelnye-raboty/metallocherepitsa-i-profnastil/",
+      "http": 200,
+      "images": [
+        {
+          "i": 0,
+          "src": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-175.webp",
+          "loading": "eager",
+          "alt": "Фото-пример металлического кровельного покрытия на скате частного дома",
+          "complete": true,
+          "naturalWidth": 1280,
+          "naturalHeight": 960
+        },
+        {
+          "i": 1,
+          "src": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-179.webp",
+          "loading": "eager",
+          "alt": "Фото-пример крупного плана металлочерепицы на скате кровли",
+          "complete": true,
+          "naturalWidth": 720,
+          "naturalHeight": 1280
+        }
+      ],
+      "broken_images": [],
+      "valid": true
+    },
+    {
+      "url": "https://servis-remstroi.ru/uslugi/krovelnye-raboty/montazh-myagkoy-krovli/",
+      "http": 200,
+      "images": [
+        {
+          "i": 0,
+          "src": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-251.webp",
+          "loading": "eager",
+          "alt": "Фото-пример подготовки подкровельного основания и защитного слоя",
+          "complete": true,
+          "naturalWidth": 960,
+          "naturalHeight": 1280
+        },
+        {
+          "i": 1,
+          "src": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-253.webp",
+          "loading": "eager",
+          "alt": "Фото-пример укладки подкровельного рулонного материала на поверхности крыши",
+          "complete": true,
+          "naturalWidth": 720,
+          "naturalHeight": 1280
+        }
+      ],
+      "broken_images": [],
+      "valid": true
+    },
+    {
+      "url": "https://servis-remstroi.ru/uslugi/krovelnye-raboty/remont-stropilnoy-sistemy/",
+      "http": 200,
+      "images": [
+        {
+          "i": 0,
+          "src": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-055.webp",
+          "loading": "eager",
+          "alt": "Фото-пример открытой деревянной стропильной системы скатной крыши",
+          "complete": true,
+          "naturalWidth": 1280,
+          "naturalHeight": 960
+        },
+        {
+          "i": 1,
+          "src": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-107.webp",
+          "loading": "eager",
+          "alt": "Фото-пример деревянного каркаса крыши с элементами стропильной конструкции",
+          "complete": true,
+          "naturalWidth": 719,
+          "naturalHeight": 1280
+        }
+      ],
+      "broken_images": [],
+      "valid": true
+    },
+    {
+      "url": "https://servis-remstroi.ru/uslugi/krovelnye-raboty/uteplenie-i-gidroizolyatsiya-kryshi/",
+      "http": 200,
+      "images": [
+        {
+          "i": 0,
+          "src": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-239.webp",
+          "loading": "eager",
+          "alt": "Фото-пример укладки теплоизоляционного материала на кровельной конструкции",
+          "complete": true,
+          "naturalWidth": 1200,
+          "naturalHeight": 1600
+        },
+        {
+          "i": 1,
+          "src": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-240.webp",
+          "loading": "eager",
+          "alt": "Фото-пример работы с подкровельными слоями и теплоизоляцией на скате",
+          "complete": true,
+          "naturalWidth": 1599,
+          "naturalHeight": 899
+        }
+      ],
+      "broken_images": [],
+      "valid": true
+    },
+    {
+      "url": "https://servis-remstroi.ru/uslugi/krovelnye-raboty/vodostoki-i-krovelnye-elementy/",
+      "http": 200,
+      "images": [
+        {
+          "i": 0,
+          "src": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-027.webp",
+          "loading": "eager",
+          "alt": "Фото-пример карнизного края скатной кровли при выполнении кровельных работ",
+          "complete": true,
+          "naturalWidth": 1200,
+          "naturalHeight": 1600
+        },
+        {
+          "i": 1,
+          "src": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-132.webp",
+          "loading": "eager",
+          "alt": "Фото-пример работ на скатной крыше и кровельных сопряжений",
+          "complete": true,
+          "naturalWidth": 1200,
+          "naturalHeight": 1600
+        }
+      ],
+      "broken_images": [],
+      "valid": true
+    },
+    {
+      "url": "https://servis-remstroi.ru/uslugi/naruzhnaya-otdelka/kompleksnaya-otdelka-fasada/",
+      "http": 200,
+      "images": [
+        {
+          "i": 0,
+          "src": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-109.webp",
+          "loading": "eager",
+          "alt": "Фото из галереи: фасад дома с подготовкой наружной стены и отделочными слоями",
+          "complete": true,
+          "naturalWidth": 1600,
+          "naturalHeight": 1200
+        },
+        {
+          "i": 1,
+          "src": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-115.webp",
+          "loading": "eager",
+          "alt": "Фото из галереи: завершённая наружная облицовка фасада частного дома",
+          "complete": true,
+          "naturalWidth": 1280,
+          "naturalHeight": 960
+        }
+      ],
+      "broken_images": [],
+      "valid": true
+    },
+    {
+      "url": "https://servis-remstroi.ru/uslugi/naruzhnaya-otdelka/obshivka-saydingom/",
+      "http": 200,
+      "images": [],
+      "broken_images": [],
+      "valid": true
+    },
+    {
+      "url": "https://servis-remstroi.ru/uslugi/naruzhnaya-otdelka/otdelka-blok-hausom-i-derevom/",
+      "http": 200,
+      "images": [
+        {
+          "i": 0,
+          "src": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-060.webp",
+          "loading": "eager",
+          "alt": "Фото из галереи: деревянный фасад загородного дома среди деревьев",
+          "complete": true,
+          "naturalWidth": 1600,
+          "naturalHeight": 1200
+        },
+        {
+          "i": 1,
+          "src": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-080.webp",
+          "loading": "eager",
+          "alt": "Фото из галереи: деревянный дом с наружной отделкой и фасадными деталями",
+          "complete": true,
+          "naturalWidth": 1200,
+          "naturalHeight": 1600
+        }
+      ],
+      "broken_images": [],
+      "valid": true
+    },
+    {
+      "url": "https://servis-remstroi.ru/uslugi/naruzhnaya-otdelka/uteplenie-fasada/",
+      "http": 200,
+      "images": [
+        {
+          "i": 0,
+          "src": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-109.webp",
+          "loading": "eager",
+          "alt": "Фото из галереи: наружная стена частного дома на этапе подготовки к облицовке",
+          "complete": true,
+          "naturalWidth": 1600,
+          "naturalHeight": 1200
+        },
+        {
+          "i": 1,
+          "src": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-110.webp",
+          "loading": "eager",
+          "alt": "Фото из галереи: наружная отделка стены и оконного узла частного дома",
+          "complete": true,
+          "naturalWidth": 719,
+          "naturalHeight": 1280
+        }
+      ],
+      "broken_images": [],
+      "valid": true
+    },
+    {
+      "url": "https://servis-remstroi.ru/uslugi/naruzhnaya-otdelka/remont-i-vosstanovlenie-fasada/",
+      "http": 200,
+      "images": [
+        {
+          "i": 0,
+          "src": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-097.webp",
+          "loading": "eager",
+          "alt": "Фото из галереи: фасад частного дома на этапе ремонта и наружных отделочных работ",
+          "complete": true,
+          "naturalWidth": 960,
+          "naturalHeight": 1280
+        },
+        {
+          "i": 1,
+          "src": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-098.webp",
+          "loading": "eager",
+          "alt": "Фото из галереи: специалист выполняет наружные фасадные работы на частном доме",
+          "complete": true,
+          "naturalWidth": 1000,
+          "naturalHeight": 750
+        }
+      ],
+      "broken_images": [],
+      "valid": true
+    },
+    {
+      "url": "https://servis-remstroi.ru/uslugi/naruzhnaya-otdelka/otdelka-tsokolya/",
+      "http": 200,
+      "images": [
+        {
+          "i": 0,
+          "src": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-235.webp",
+          "loading": "eager",
+          "alt": "Фото из галереи: нижняя часть фасада частного дома с отделкой цоколя",
+          "complete": true,
+          "naturalWidth": 1599,
+          "naturalHeight": 1200
+        },
+        {
+          "i": 1,
+          "src": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-233.webp",
+          "loading": "eager",
+          "alt": "Фото из галереи: фасад частного дома с заметной нижней цокольной частью",
+          "complete": true,
+          "naturalWidth": 1200,
+          "naturalHeight": 1599
+        }
+      ],
+      "broken_images": [],
+      "valid": true
+    },
+    {
+      "url": "https://servis-remstroi.ru/uslugi/naruzhnaya-otdelka/pokraska-i-zaschita-dereva/",
+      "http": 200,
+      "images": [
+        {
+          "i": 0,
+          "src": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-061.webp",
+          "loading": "eager",
+          "alt": "Фото из галереи: деревянный фасад дома, требующий ухода и защиты поверхности",
+          "complete": true,
+          "naturalWidth": 1280,
+          "naturalHeight": 960
+        },
+        {
+          "i": 1,
+          "src": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-262.webp",
+          "loading": "eager",
+          "alt": "Фото из галереи: деревянный дом с наружной отделкой и видимой текстурой древесины",
+          "complete": true,
+          "naturalWidth": 1200,
+          "naturalHeight": 1600
+        }
+      ],
+      "broken_images": [],
+      "valid": true
+    },
+    {
+      "url": "https://servis-remstroi.ru/uslugi/naruzhnaya-otdelka/obnovlenie-vneshnego-vida-doma/",
+      "http": 200,
+      "images": [
+        {
+          "i": 0,
+          "src": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-098.webp",
+          "loading": "eager",
+          "alt": "Фото из галереи: частный дом на этапе обновления наружного фасада",
+          "complete": true,
+          "naturalWidth": 1000,
+          "naturalHeight": 750
+        },
+        {
+          "i": 1,
+          "src": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-115.webp",
+          "loading": "eager",
+          "alt": "Фото из галереи: обновлённый фасад частного дома с наружной отделкой",
+          "complete": true,
+          "naturalWidth": 1280,
+          "naturalHeight": 960
+        }
+      ],
+      "broken_images": [],
+      "valid": true
+    },
+    {
+      "url": "https://servis-remstroi.ru/uslugi/vnutrennyaya-otdelka/chernovaya-i-chistovaya-otdelka/",
+      "http": 200,
+      "images": [
+        {
+          "i": 0,
+          "src": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-010.webp",
+          "loading": "eager",
+          "alt": "Фото из галереи: помещение на этапе внутренней отделки с открытыми поверхностями",
+          "complete": true,
+          "naturalWidth": 720,
+          "naturalHeight": 1280
+        },
+        {
+          "i": 1,
+          "src": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-050.webp",
+          "loading": "eager",
+          "alt": "Фото из галереи: внутренние отделочные работы в комнате",
+          "complete": true,
+          "naturalWidth": 1280,
+          "naturalHeight": 720
+        }
+      ],
+      "broken_images": [],
+      "valid": true
+    },
+    {
+      "url": "https://servis-remstroi.ru/uslugi/vnutrennyaya-otdelka/shtukaturka-i-shpaklyovka/",
+      "http": 200,
+      "images": [
+        {
+          "i": 0,
+          "src": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-050.webp",
+          "loading": "eager",
+          "alt": "Фото из галереи: мастер выполняет внутренние отделочные работы в комнате",
+          "complete": true,
+          "naturalWidth": 1280,
+          "naturalHeight": 720
+        },
+        {
+          "i": 1,
+          "src": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-125.webp",
+          "loading": "eager",
+          "alt": "Фото из галереи: помещение с подготовленными внутренними стенами",
+          "complete": true,
+          "naturalWidth": 1599,
+          "naturalHeight": 899
+        }
+      ],
+      "broken_images": [],
+      "valid": true
+    },
+    {
+      "url": "https://servis-remstroi.ru/uslugi/vnutrennyaya-otdelka/montazh-gipsokartona/",
+      "http": 200,
+      "images": [
+        {
+          "i": 0,
+          "src": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-010.webp",
+          "loading": "eager",
+          "alt": "Фото из галереи: помещение на этапе подготовки внутренних поверхностей",
+          "complete": true,
+          "naturalWidth": 720,
+          "naturalHeight": 1280
+        },
+        {
+          "i": 1,
+          "src": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-211.webp",
+          "loading": "eager",
+          "alt": "Фото из галереи: внутренняя отделка комнаты с листовыми и потолочными поверхностями",
+          "complete": true,
+          "naturalWidth": 960,
+          "naturalHeight": 1280
+        }
+      ],
+      "broken_images": [],
+      "valid": true
+    },
+    {
+      "url": "https://servis-remstroi.ru/uslugi/vnutrennyaya-otdelka/pokraska-sten-i-potolkov/",
+      "http": 200,
+      "images": [
+        {
+          "i": 0,
+          "src": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-050.webp",
+          "loading": "eager",
+          "alt": "Фото из галереи: специалист работает с внутренней поверхностью комнаты",
+          "complete": true,
+          "naturalWidth": 1280,
+          "naturalHeight": 720
+        },
+        {
+          "i": 1,
+          "src": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-125.webp",
+          "loading": "eager",
+          "alt": "Фото из галереи: интерьер комнаты с отделанными стенами и потолком",
+          "complete": true,
+          "naturalWidth": 1599,
+          "naturalHeight": 899
+        }
+      ],
+      "broken_images": [],
+      "valid": true
+    },
+    {
+      "url": "https://servis-remstroi.ru/uslugi/vnutrennyaya-otdelka/otdelka-potolkov/",
+      "http": 200,
+      "images": [
+        {
+          "i": 0,
+          "src": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-211.webp",
+          "loading": "eager",
+          "alt": "Фото из галереи: отделка потолка внутри помещения деревянными панелями",
+          "complete": true,
+          "naturalWidth": 960,
+          "naturalHeight": 1280
+        },
+        {
+          "i": 1,
+          "src": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-215.webp",
+          "loading": "eager",
+          "alt": "Фото из галереи: внутренняя отделка потолочной поверхности и комнаты",
+          "complete": true,
+          "naturalWidth": 960,
+          "naturalHeight": 1280
+        }
+      ],
+      "broken_images": [],
+      "valid": true
+    },
+    {
+      "url": "https://servis-remstroi.ru/uslugi/vnutrennyaya-otdelka/ukladka-laminata-i-napolnyh-pokrytiy/",
+      "http": 200,
+      "images": [
+        {
+          "i": 0,
+          "src": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-010.webp",
+          "loading": "eager",
+          "alt": "Фото из галереи: пол внутри помещения на этапе внутренней отделки",
+          "complete": true,
+          "naturalWidth": 720,
+          "naturalHeight": 1280
+        },
+        {
+          "i": 1,
+          "src": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-212.webp",
+          "loading": "eager",
+          "alt": "Фото из галереи: помещение с внутренней деревянной отделкой и напольной поверхностью",
+          "complete": true,
+          "naturalWidth": 960,
+          "naturalHeight": 1280
+        }
+      ],
+      "broken_images": [],
+      "valid": true
+    },
+    {
+      "url": "https://servis-remstroi.ru/uslugi/vnutrennyaya-otdelka/ukladka-plitki/",
+      "http": 200,
+      "images": [
+        {
+          "i": 0,
+          "src": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-125.webp",
+          "loading": "eager",
+          "alt": "Фото из галереи: внутреннее помещение на этапе отделки",
+          "complete": true,
+          "naturalWidth": 1599,
+          "naturalHeight": 899
+        },
+        {
+          "i": 1,
+          "src": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-214.webp",
+          "loading": "eager",
+          "alt": "Фото из галереи: внутренняя отделка помещения с отделанными поверхностями",
+          "complete": true,
+          "naturalWidth": 960,
+          "naturalHeight": 1280
+        }
+      ],
+      "broken_images": [],
+      "valid": true
+    },
+    {
+      "url": "https://servis-remstroi.ru/uslugi/vnutrennyaya-otdelka/otdelka-panelyami-i-derevom/",
+      "http": 200,
+      "images": [
+        {
+          "i": 0,
+          "src": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-211.webp",
+          "loading": "eager",
+          "alt": "Фото из галереи: внутренняя деревянная панельная отделка стены и потолка",
+          "complete": true,
+          "naturalWidth": 960,
+          "naturalHeight": 1280
+        },
+        {
+          "i": 1,
+          "src": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-214.webp",
+          "loading": "eager",
+          "alt": "Фото из галереи: деревянная внутренняя отделка комнаты",
+          "complete": true,
+          "naturalWidth": 960,
+          "naturalHeight": 1280
+        }
+      ],
+      "broken_images": [],
+      "valid": true
+    },
+    {
+      "url": "https://servis-remstroi.ru/uslugi/remont-i-rekonstrukciya/kompleksnyy-remont-domov/",
+      "http": 200,
+      "images": [
+        {
+          "i": 0,
+          "src": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-098.webp",
+          "loading": "eager",
+          "alt": "Фото из галереи: частный дом с наружными отделочными работами",
+          "complete": true,
+          "naturalWidth": 1000,
+          "naturalHeight": 750
+        },
+        {
+          "i": 1,
+          "src": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-050.webp",
+          "loading": "eager",
+          "alt": "Фото из галереи: внутренние работы в помещении частного дома",
+          "complete": true,
+          "naturalWidth": 1280,
+          "naturalHeight": 720
+        }
+      ],
+      "broken_images": [],
+      "valid": true
+    },
+    {
+      "url": "https://servis-remstroi.ru/uslugi/remont-i-rekonstrukciya/kapitalnyy-remont/",
+      "http": 200,
+      "images": [
+        {
+          "i": 0,
+          "src": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-097.webp",
+          "loading": "eager",
+          "alt": "Фото из галереи: частный дом на этапе ремонта наружных элементов",
+          "complete": true,
+          "naturalWidth": 960,
+          "naturalHeight": 1280
+        },
+        {
+          "i": 1,
+          "src": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-050.webp",
+          "loading": "eager",
+          "alt": "Фото из галереи: внутренние помещения на этапе ремонтных работ",
+          "complete": true,
+          "naturalWidth": 1280,
+          "naturalHeight": 720
+        }
+      ],
+      "broken_images": [],
+      "valid": true
+    },
+    {
+      "url": "https://servis-remstroi.ru/uslugi/remont-i-rekonstrukciya/remont-derevyannyh-domov/",
+      "http": 200,
+      "images": [
+        {
+          "i": 0,
+          "src": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-060.webp",
+          "loading": "eager",
+          "alt": "Фото из галереи: деревянный дом с фасадной облицовкой",
+          "complete": true,
+          "naturalWidth": 1600,
+          "naturalHeight": 1200
+        },
+        {
+          "i": 1,
+          "src": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-080.webp",
+          "loading": "eager",
+          "alt": "Фото из галереи: загородный деревянный дом среди деревьев",
+          "complete": true,
+          "naturalWidth": 1200,
+          "naturalHeight": 1600
+        }
+      ],
+      "broken_images": [],
+      "valid": true
+    },
+    {
+      "url": "https://servis-remstroi.ru/uslugi/remont-i-rekonstrukciya/rekonstruktsiya-zdaniy/",
+      "http": 200,
+      "images": [
+        {
+          "i": 0,
+          "src": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-098.webp",
+          "loading": "eager",
+          "alt": "Фото из галереи: частный дом с наружными ремонтными работами",
+          "complete": true,
+          "naturalWidth": 1000,
+          "naturalHeight": 750
+        },
+        {
+          "i": 1,
+          "src": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-050.webp",
+          "loading": "eager",
+          "alt": "Фото из галереи: интерьерное помещение после внутренних строительных работ",
+          "complete": true,
+          "naturalWidth": 1280,
+          "naturalHeight": 720
+        }
+      ],
+      "broken_images": [],
+      "valid": true
+    },
+    {
+      "url": "https://servis-remstroi.ru/uslugi/remont-i-rekonstrukciya/vosstanovlenie-konstruktsiy/",
+      "http": 200,
+      "images": [
+        {
+          "i": 0,
+          "src": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-097.webp",
+          "loading": "eager",
+          "alt": "Фото из галереи: строительный объект с наружными ремонтными работами",
+          "complete": true,
+          "naturalWidth": 960,
+          "naturalHeight": 1280
+        },
+        {
+          "i": 1,
+          "src": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-098.webp",
+          "loading": "eager",
+          "alt": "Фото из галереи: дом с наружной отделкой после ремонтных работ",
+          "complete": true,
+          "naturalWidth": 1000,
+          "naturalHeight": 750
+        }
+      ],
+      "broken_images": [],
+      "valid": true
+    },
+    {
+      "url": "https://servis-remstroi.ru/uslugi/remont-i-rekonstrukciya/zamena-povrezhdyonnyh-elementov/",
+      "http": 200,
+      "images": [
+        {
+          "i": 0,
+          "src": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-097.webp",
+          "loading": "eager",
+          "alt": "Фото из галереи: наружные строительные элементы дома в процессе ремонта",
+          "complete": true,
+          "naturalWidth": 960,
+          "naturalHeight": 1280
+        },
+        {
+          "i": 1,
+          "src": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-098.webp",
+          "loading": "eager",
+          "alt": "Фото из галереи: частный дом после ремонта внешних элементов",
+          "complete": true,
+          "naturalWidth": 1000,
+          "naturalHeight": 750
+        }
+      ],
+      "broken_images": [],
+      "valid": true
+    },
+    {
+      "url": "https://servis-remstroi.ru/uslugi/remont-i-rekonstrukciya/remont-pristroek/",
+      "http": 200,
+      "images": [
+        {
+          "i": 0,
+          "src": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-098.webp",
+          "loading": "eager",
+          "alt": "Фото из галереи: частный дом с наружными пристроенными элементами",
+          "complete": true,
+          "naturalWidth": 1000,
+          "naturalHeight": 750
+        },
+        {
+          "i": 1,
+          "src": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-115.webp",
+          "loading": "eager",
+          "alt": "Фото из галереи: наружная отделка дома и кровельные элементы",
+          "complete": true,
+          "naturalWidth": 1280,
+          "naturalHeight": 960
+        }
+      ],
+      "broken_images": [],
+      "valid": true
+    },
+    {
+      "url": "https://servis-remstroi.ru/uslugi/remont-i-rekonstrukciya/remont-otdelnyh-pomescheniy/",
+      "http": 200,
+      "images": [
+        {
+          "i": 0,
+          "src": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-010.webp",
+          "loading": "eager",
+          "alt": "Фото из галереи: помещение с внутренними строительными работами",
+          "complete": true,
+          "naturalWidth": 720,
+          "naturalHeight": 1280
+        },
+        {
+          "i": 1,
+          "src": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-125.webp",
+          "loading": "eager",
+          "alt": "Фото из галереи: интерьер комнаты после внутренней отделки",
+          "complete": true,
+          "naturalWidth": 1599,
+          "naturalHeight": 899
+        }
+      ],
+      "broken_images": [],
+      "valid": true
+    },
+    {
+      "url": "https://servis-remstroi.ru/uslugi/pristroiki-i-dop-raboty/stroitelstvo-pristroek/",
+      "http": 200,
+      "images": [
+        {
+          "i": 0,
+          "src": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-098.webp",
+          "loading": "eager",
+          "alt": "Фото из галереи сайта: частный дом с наружными строительными элементами",
+          "complete": true,
+          "naturalWidth": 1000,
+          "naturalHeight": 750
+        },
+        {
+          "i": 1,
+          "src": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-115.webp",
+          "loading": "eager",
+          "alt": "Фото из галереи сайта: наружная отделка и кровельные элементы дома",
+          "complete": true,
+          "naturalWidth": 1280,
+          "naturalHeight": 960
+        }
+      ],
+      "broken_images": [],
+      "valid": true
+    },
+    {
+      "url": "https://servis-remstroi.ru/uslugi/pristroiki-i-dop-raboty/terrasy-i-verandy/",
+      "http": 200,
+      "images": [
+        {
+          "i": 0,
+          "src": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-060.webp",
+          "loading": "eager",
+          "alt": "Фото из галереи сайта: деревянная наружная конструкция у загородного дома",
+          "complete": true,
+          "naturalWidth": 1600,
+          "naturalHeight": 1200
+        },
+        {
+          "i": 1,
+          "src": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-080.webp",
+          "loading": "eager",
+          "alt": "Фото из галереи сайта: деревянная облицовка загородного дома",
+          "complete": true,
+          "naturalWidth": 1200,
+          "naturalHeight": 1600
+        }
+      ],
+      "broken_images": [],
+      "valid": true
+    },
+    {
+      "url": "https://servis-remstroi.ru/uslugi/pristroiki-i-dop-raboty/remont-kryltsa-i-vhodnoy-gruppy/",
+      "http": 200,
+      "images": [
+        {
+          "i": 0,
+          "src": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-097.webp",
+          "loading": "eager",
+          "alt": "Фото из галереи сайта: наружные строительные работы у частного дома",
+          "complete": true,
+          "naturalWidth": 960,
+          "naturalHeight": 1280
+        },
+        {
+          "i": 1,
+          "src": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-098.webp",
+          "loading": "eager",
+          "alt": "Фото из галереи сайта: входная зона частного дома и наружная отделка",
+          "complete": true,
+          "naturalWidth": 1000,
+          "naturalHeight": 750
+        }
+      ],
+      "broken_images": [],
+      "valid": true
+    },
+    {
+      "url": "https://servis-remstroi.ru/uslugi/pristroiki-i-dop-raboty/navesy/",
+      "http": 200,
+      "images": [
+        {
+          "i": 0,
+          "src": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-109.webp",
+          "loading": "eager",
+          "alt": "Фото из галереи сайта: наружные конструкции и частный дом",
+          "complete": true,
+          "naturalWidth": 1600,
+          "naturalHeight": 1200
+        },
+        {
+          "i": 1,
+          "src": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-115.webp",
+          "loading": "eager",
+          "alt": "Фото из галереи сайта: наружная кровля и отделка дома",
+          "complete": true,
+          "naturalWidth": 1280,
+          "naturalHeight": 960
+        }
+      ],
+      "broken_images": [],
+      "valid": true
+    },
+    {
+      "url": "https://servis-remstroi.ru/uslugi/pristroiki-i-dop-raboty/naruzhnye-lestnitsy/",
+      "http": 200,
+      "images": [
+        {
+          "i": 0,
+          "src": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-097.webp",
+          "loading": "eager",
+          "alt": "Фото из галереи сайта: наружные строительные элементы частного дома",
+          "complete": true,
+          "naturalWidth": 960,
+          "naturalHeight": 1280
+        },
+        {
+          "i": 1,
+          "src": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-098.webp",
+          "loading": "eager",
+          "alt": "Фото из галереи сайта: дом с наружными конструктивными элементами и входной зоной",
+          "complete": true,
+          "naturalWidth": 1000,
+          "naturalHeight": 750
+        }
+      ],
+      "broken_images": [],
+      "valid": true
+    },
+    {
+      "url": "https://servis-remstroi.ru/uslugi/pristroiki-i-dop-raboty/betonnye-raboty/",
+      "http": 200,
+      "images": [
+        {
+          "i": 0,
+          "src": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-109.webp",
+          "loading": "eager",
+          "alt": "Фото из галереи сайта: участок наружных строительных работ у частного дома",
+          "complete": true,
+          "naturalWidth": 1600,
+          "naturalHeight": 1200
+        },
+        {
+          "i": 1,
+          "src": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-115.webp",
+          "loading": "eager",
+          "alt": "Фото из галереи сайта: наружные бетонные и строительные работы",
+          "complete": true,
+          "naturalWidth": 1280,
+          "naturalHeight": 960
+        }
+      ],
+      "broken_images": [],
+      "valid": true
+    },
+    {
+      "url": "https://servis-remstroi.ru/uslugi/pristroiki-i-dop-raboty/podgotovka-osnovaniya/",
+      "http": 200,
+      "images": [
+        {
+          "i": 0,
+          "src": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-097.webp",
+          "loading": "eager",
+          "alt": "Фото из галереи сайта: площадка и наружные строительные работы у частного дома",
+          "complete": true,
+          "naturalWidth": 960,
+          "naturalHeight": 1280
+        },
+        {
+          "i": 1,
+          "src": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-109.webp",
+          "loading": "eager",
+          "alt": "Фото из галереи сайта: наружные работы на строительной площадке",
+          "complete": true,
+          "naturalWidth": 1600,
+          "naturalHeight": 1200
+        }
+      ],
+      "broken_images": [],
+      "valid": true
+    }
+  ],
+  "unique_image_sources": [
+    {
+      "src": "https://servis-remstroi.ru/assets/images/fundament/foundation-pages/strip-finished.webp",
+      "count": 2,
+      "path": "assets/images/fundament/foundation-pages/strip-finished.webp",
+      "local_file": true,
+      "size": 405930
+    },
+    {
+      "src": "https://servis-remstroi.ru/assets/images/fundament/foundation-pages/fresh-belt.webp",
+      "count": 2,
+      "path": "assets/images/fundament/foundation-pages/fresh-belt.webp",
+      "local_file": true,
+      "size": 129024
+    },
+    {
+      "src": "https://servis-remstroi.ru/assets/images/fundament/foundation-pages/slab-rebar.webp",
+      "count": 1,
+      "path": "assets/images/fundament/foundation-pages/slab-rebar.webp",
+      "local_file": true,
+      "size": 286738
+    },
+    {
+      "src": "https://servis-remstroi.ru/assets/images/fundament/foundation-pages/slab-poured.webp",
+      "count": 1,
+      "path": "assets/images/fundament/foundation-pages/slab-poured.webp",
+      "local_file": true,
+      "size": 60134
+    },
+    {
+      "src": "https://servis-remstroi.ru/assets/images/fundament/foundation-pages/foundation-formwork.webp",
+      "count": 2,
+      "path": "assets/images/fundament/foundation-pages/foundation-formwork.webp",
+      "local_file": true,
+      "size": 468438
+    },
+    {
+      "src": "https://servis-remstroi.ru/assets/images/fundament/foundation-pages/worker-rebar.webp",
+      "count": 1,
+      "path": "assets/images/fundament/foundation-pages/worker-rebar.webp",
+      "local_file": true,
+      "size": 68764
+    },
+    {
+      "src": "https://servis-remstroi.ru/assets/images/fundament/foundation-pages/slab-edge.webp",
+      "count": 3,
+      "path": "assets/images/fundament/foundation-pages/slab-edge.webp",
+      "local_file": true,
+      "size": 91892
+    },
+    {
+      "src": "https://servis-remstroi.ru/assets/images/fundament/foundation-pages/insulated-strip.webp",
+      "count": 2,
+      "path": "assets/images/fundament/foundation-pages/insulated-strip.webp",
+      "local_file": true,
+      "size": 107592
+    },
+    {
+      "src": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-055.webp",
+      "count": 2,
+      "path": "assets/images/portfolio/our-works/full/photo-055.webp",
+      "local_file": true,
+      "size": 158210
+    },
+    {
+      "src": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-059.webp",
+      "count": 1,
+      "path": "assets/images/portfolio/our-works/full/photo-059.webp",
+      "local_file": true,
+      "size": 177598
+    },
+    {
+      "src": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-027.webp",
+      "count": 3,
+      "path": "assets/images/portfolio/our-works/full/photo-027.webp",
+      "local_file": true,
+      "size": 160234
+    },
+    {
+      "src": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-176.webp",
+      "count": 1,
+      "path": "assets/images/portfolio/our-works/full/photo-176.webp",
+      "local_file": true,
+      "size": 163810
+    },
+    {
+      "src": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-240.webp",
+      "count": 2,
+      "path": "assets/images/portfolio/our-works/full/photo-240.webp",
+      "local_file": true,
+      "size": 198676
+    },
+    {
+      "src": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-249.webp",
+      "count": 1,
+      "path": "assets/images/portfolio/our-works/full/photo-249.webp",
+      "local_file": true,
+      "size": 246244
+    },
+    {
+      "src": "https://servis-remstroi.ru/assets/images/portfolio/our-works/thumbs/photo-068.webp",
+      "count": 1,
+      "path": "assets/images/portfolio/our-works/thumbs/photo-068.webp",
+      "local_file": true,
+      "size": 41082
+    },
+    {
+      "src": "https://servis-remstroi.ru/assets/images/portfolio/our-works/thumbs/photo-174.webp",
+      "count": 1,
+      "path": "assets/images/portfolio/our-works/thumbs/photo-174.webp",
+      "local_file": true,
+      "size": 51370
+    },
+    {
+      "src": "https://servis-remstroi.ru/assets/images/portfolio/our-works/thumbs/photo-179.webp",
+      "count": 1,
+      "path": "assets/images/portfolio/our-works/thumbs/photo-179.webp",
+      "local_file": true,
+      "size": 34596
+    },
+    {
+      "src": "https://servis-remstroi.ru/assets/images/portfolio/our-works/thumbs/photo-249.webp",
+      "count": 1,
+      "path": "assets/images/portfolio/our-works/thumbs/photo-249.webp",
+      "local_file": true,
+      "size": 51506
+    },
+    {
+      "src": "https://servis-remstroi.ru/assets/images/portfolio/our-works/thumbs/photo-252.webp",
+      "count": 1,
+      "path": "assets/images/portfolio/our-works/thumbs/photo-252.webp",
+      "local_file": true,
+      "size": 58392
+    },
+    {
+      "src": "https://servis-remstroi.ru/",
+      "count": 1,
+      "local_file": false,
+      "reason": "empty path or site root"
+    },
+    {
+      "src": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-175.webp",
+      "count": 1,
+      "path": "assets/images/portfolio/our-works/full/photo-175.webp",
+      "local_file": true,
+      "size": 257780
+    },
+    {
+      "src": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-179.webp",
+      "count": 1,
+      "path": "assets/images/portfolio/our-works/full/photo-179.webp",
+      "local_file": true,
+      "size": 162476
+    },
+    {
+      "src": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-251.webp",
+      "count": 1,
+      "path": "assets/images/portfolio/our-works/full/photo-251.webp",
+      "local_file": true,
+      "size": 242170
+    },
+    {
+      "src": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-253.webp",
+      "count": 1,
+      "path": "assets/images/portfolio/our-works/full/photo-253.webp",
+      "local_file": true,
+      "size": 215512
+    },
+    {
+      "src": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-107.webp",
+      "count": 1,
+      "path": "assets/images/portfolio/our-works/full/photo-107.webp",
+      "local_file": true,
+      "size": 142100
+    },
+    {
+      "src": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-239.webp",
+      "count": 1,
+      "path": "assets/images/portfolio/our-works/full/photo-239.webp",
+      "local_file": true,
+      "size": 154122
+    },
+    {
+      "src": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-132.webp",
+      "count": 1,
+      "path": "assets/images/portfolio/our-works/full/photo-132.webp",
+      "local_file": true,
+      "size": 204428
+    },
+    {
+      "src": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-109.webp",
+      "count": 5,
+      "path": "assets/images/portfolio/our-works/full/photo-109.webp",
+      "local_file": true,
+      "size": 500220
+    },
+    {
+      "src": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-115.webp",
+      "count": 6,
+      "path": "assets/images/portfolio/our-works/full/photo-115.webp",
+      "local_file": true,
+      "size": 257286
+    },
+    {
+      "src": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-060.webp",
+      "count": 3,
+      "path": "assets/images/portfolio/our-works/full/photo-060.webp",
+      "local_file": true,
+      "size": 643282
+    },
+    {
+      "src": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-080.webp",
+      "count": 3,
+      "path": "assets/images/portfolio/our-works/full/photo-080.webp",
+      "local_file": true,
+      "size": 464534
+    },
+    {
+      "src": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-110.webp",
+      "count": 1,
+      "path": "assets/images/portfolio/our-works/full/photo-110.webp",
+      "local_file": true,
+      "size": 128024
+    },
+    {
+      "src": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-097.webp",
+      "count": 7,
+      "path": "assets/images/portfolio/our-works/full/photo-097.webp",
+      "local_file": true,
+      "size": 217096
+    },
+    {
+      "src": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-098.webp",
+      "count": 10,
+      "path": "assets/images/portfolio/our-works/full/photo-098.webp",
+      "local_file": true,
+      "size": 99926
+    },
+    {
+      "src": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-235.webp",
+      "count": 1,
+      "path": "assets/images/portfolio/our-works/full/photo-235.webp",
+      "local_file": true,
+      "size": 188648
+    },
+    {
+      "src": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-233.webp",
+      "count": 1,
+      "path": "assets/images/portfolio/our-works/full/photo-233.webp",
+      "local_file": true,
+      "size": 279068
+    },
+    {
+      "src": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-061.webp",
+      "count": 1,
+      "path": "assets/images/portfolio/our-works/full/photo-061.webp",
+      "local_file": true,
+      "size": 188190
+    },
+    {
+      "src": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-262.webp",
+      "count": 1,
+      "path": "assets/images/portfolio/our-works/full/photo-262.webp",
+      "local_file": true,
+      "size": 279452
+    },
+    {
+      "src": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-010.webp",
+      "count": 4,
+      "path": "assets/images/portfolio/our-works/full/photo-010.webp",
+      "local_file": true,
+      "size": 123430
+    },
+    {
+      "src": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-050.webp",
+      "count": 6,
+      "path": "assets/images/portfolio/our-works/full/photo-050.webp",
+      "local_file": true,
+      "size": 83678
+    },
+    {
+      "src": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-125.webp",
+      "count": 4,
+      "path": "assets/images/portfolio/our-works/full/photo-125.webp",
+      "local_file": true,
+      "size": 91980
+    },
+    {
+      "src": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-211.webp",
+      "count": 3,
+      "path": "assets/images/portfolio/our-works/full/photo-211.webp",
+      "local_file": true,
+      "size": 116838
+    },
+    {
+      "src": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-215.webp",
+      "count": 1,
+      "path": "assets/images/portfolio/our-works/full/photo-215.webp",
+      "local_file": true,
+      "size": 159980
+    },
+    {
+      "src": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-212.webp",
+      "count": 1,
+      "path": "assets/images/portfolio/our-works/full/photo-212.webp",
+      "local_file": true,
+      "size": 149830
+    },
+    {
+      "src": "https://servis-remstroi.ru/assets/images/portfolio/our-works/full/photo-214.webp",
+      "count": 2,
+      "path": "assets/images/portfolio/our-works/full/photo-214.webp",
+      "local_file": true,
+      "size": 119892
+    }
+  ],
+  "pages_failed": [
+    {
+      "url": "https://servis-remstroi.ru/uslugi/krovelnye-raboty/remont-protechek/",
+      "http": 200,
+      "broken_images": [
+        {
+          "i": 8,
+          "src": "https://servis-remstroi.ru/",
+          "loading": "eager",
+          "alt": "",
+          "complete": true,
+          "naturalWidth": 0,
+          "naturalHeight": 0
+        }
+      ],
+      "error": null
+    }
+  ],
+  "missing_files": [
+    {
+      "src": "https://servis-remstroi.ru/",
+      "count": 1,
+      "local_file": false,
+      "reason": "empty path or site root"
+    }
+  ]
+}
