@@ -1,0 +1,159 @@
+{
+  "status": "verification_incomplete",
+  "module_path": "includes/service-gallery-slider.php",
+  "footer_path": "includes/footer.php",
+  "files_changed": [
+    "includes/service-gallery-slider.php",
+    "includes/footer.php"
+  ],
+  "gallery_cards": 20,
+  "uses_existing_homepage_css": true,
+  "uses_existing_homepage_carousel_controller": true,
+  "placement": "after the third direct section inside main (fourth block, counting hero)",
+  "service_routes_checked_http": [
+    {
+      "url": "https://servis-remstroi.ru/",
+      "http_status": 200,
+      "gallery_present": false,
+      "gallery_nodes": 0,
+      "is_service_route": false,
+      "ok": true
+    },
+    {
+      "url": "https://servis-remstroi.ru/kontakty/",
+      "http_status": 200,
+      "gallery_present": false,
+      "gallery_nodes": 0,
+      "is_service_route": false,
+      "ok": true
+    },
+    {
+      "url": "https://servis-remstroi.ru/uslugi/",
+      "http_status": 200,
+      "gallery_present": true,
+      "gallery_nodes": 1,
+      "is_service_route": true,
+      "ok": true
+    },
+    {
+      "url": "https://servis-remstroi.ru/uslugi/fundamentnye-raboty/zalivka-fundamentov/",
+      "http_status": 200,
+      "gallery_present": true,
+      "gallery_nodes": 1,
+      "is_service_route": true,
+      "ok": true
+    },
+    {
+      "url": "https://servis-remstroi.ru/uslugi/krovelnye-raboty/remont-protechek/",
+      "http_status": 200,
+      "gallery_present": true,
+      "gallery_nodes": 1,
+      "is_service_route": true,
+      "ok": true
+    },
+    {
+      "url": "https://servis-remstroi.ru/uslugi/naruzhnaya-otdelka/obshivka-saydingom/",
+      "http_status": 200,
+      "gallery_present": true,
+      "gallery_nodes": 1,
+      "is_service_route": true,
+      "ok": true
+    }
+  ],
+  "browser_checks": [
+    {
+      "url": "https://servis-remstroi.ru/uslugi/fundamentnye-raboty/zalivka-fundamentov/",
+      "viewport": {
+        "width": 1365,
+        "height": 900
+      },
+      "galleryCount": 1,
+      "cardCount": 20,
+      "positioned": true,
+      "precedingSections": 3,
+      "legacyGalleryCount": 0,
+      "interactiveInit": true,
+      "visible": true,
+      "trackWidth": 1256,
+      "trackScrollWidth": 8446,
+      "ok": false,
+      "arrow_scrolls": true,
+      "lightbox_opens": true,
+      "error": "TimeoutError: Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"[data-works-lightbox-close]\").first\n    - locator resolved to <div data-works-lightbox-close=\"\" class=\"works-lightbox-backdrop\"></div>\n  - attempting click action\n    2 × waiting for element to be visible, enabled and stable\n      - element is visible, enabled and stable\n      - scrolling into view if needed\n      - done scrolling\n      - <div class=\"works-lightbox-stage\" data-works-lightbox-stage=\"\">…</div> from <section role=\"dialog\" tabindex=\"-1\" aria-modal=\"true\" class=\"works-lightbox-panel\" aria-label=\"Просмотр примера работы\">…</section> subtree intercepts pointer events\n    - retrying click action\n    - waiting 20ms\n    2 × waiting for element to be visible, enabled and stable\n      - element is visible, enabled and stable\n      - scrolling into view if needed\n      - done scrolling\n      - <div class=\"works-lightbox-stage\" data-works-lightbox-stage=\"\">…</div> from <section role=\"dialog\" tabindex=\"-1\" aria-modal=\"true\" class=\"works-lightbox-panel\" aria-label=\"Просмотр примера работы\">…</section> subtree intercepts pointer events\n    - retrying click action\n      - waiting 100ms\n    55 × waiting for element to be visible, enabled and stable\n       - element is visible, enabled and stable\n       - scrolling into view if needed\n       - done scrolling\n       - <div class=\"works-lightbox-stage\" data-works-lightbox-stage=\"\">…</div> from <section role=\"dialog\" tabindex=\"-1\" aria-modal=\"true\" class=\"works-lightbox-panel\" aria-label=\"Просмотр примера работы\">…</section> subtree intercepts pointer events\n     - retrying click action\n       - waiting 500ms\n"
+    },
+    {
+      "url": "https://servis-remstroi.ru/uslugi/krovelnye-raboty/remont-protechek/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "galleryCount": 1,
+      "cardCount": 20,
+      "positioned": true,
+      "precedingSections": 3,
+      "legacyGalleryCount": 0,
+      "interactiveInit": true,
+      "visible": true,
+      "trackWidth": 354,
+      "trackScrollWidth": 6099,
+      "ok": false,
+      "arrow_scrolls": true,
+      "lightbox_opens": true,
+      "error": "TimeoutError: Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"[data-works-lightbox-close]\").first\n    - locator resolved to <div data-works-lightbox-close=\"\" class=\"works-lightbox-backdrop\"></div>\n  - attempting click action\n    2 × waiting for element to be visible, enabled and stable\n      - element is visible, enabled and stable\n      - scrolling into view if needed\n      - done scrolling\n      - <div class=\"works-lightbox-stage\" data-works-lightbox-stage=\"\">…</div> from <section role=\"dialog\" tabindex=\"-1\" aria-modal=\"true\" class=\"works-lightbox-panel\" aria-label=\"Просмотр примера работы\">…</section> subtree intercepts pointer events\n    - retrying click action\n    - waiting 20ms\n    2 × waiting for element to be visible, enabled and stable\n      - element is visible, enabled and stable\n      - scrolling into view if needed\n      - done scrolling\n      - <div class=\"works-lightbox-stage\" data-works-lightbox-stage=\"\">…</div> from <section role=\"dialog\" tabindex=\"-1\" aria-modal=\"true\" class=\"works-lightbox-panel\" aria-label=\"Просмотр примера работы\">…</section> subtree intercepts pointer events\n    - retrying click action\n      - waiting 100ms\n    58 × waiting for element to be visible, enabled and stable\n       - element is visible, enabled and stable\n       - scrolling into view if needed\n       - done scrolling\n       - <div class=\"works-lightbox-stage\" data-works-lightbox-stage=\"\">…</div> from <section role=\"dialog\" tabindex=\"-1\" aria-modal=\"true\" class=\"works-lightbox-panel\" aria-label=\"Просмотр примера работы\">…</section> subtree intercepts pointer events\n     - retrying click action\n       - waiting 500ms\n"
+    },
+    {
+      "url": "https://servis-remstroi.ru/uslugi/naruzhnaya-otdelka/obshivka-saydingom/",
+      "viewport": {
+        "width": 1365,
+        "height": 900
+      },
+      "galleryCount": 1,
+      "cardCount": 20,
+      "positioned": true,
+      "precedingSections": 3,
+      "legacyGalleryCount": 0,
+      "interactiveInit": true,
+      "visible": true,
+      "trackWidth": 1256,
+      "trackScrollWidth": 8446,
+      "ok": false,
+      "arrow_scrolls": true,
+      "lightbox_opens": true,
+      "error": "TimeoutError: Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"[data-works-lightbox-close]\").first\n    - locator resolved to <div data-works-lightbox-close=\"\" class=\"works-lightbox-backdrop\"></div>\n  - attempting click action\n    2 × waiting for element to be visible, enabled and stable\n      - element is visible, enabled and stable\n      - scrolling into view if needed\n      - done scrolling\n      - <div class=\"works-lightbox-stage\" data-works-lightbox-stage=\"\">…</div> from <section role=\"dialog\" tabindex=\"-1\" aria-modal=\"true\" class=\"works-lightbox-panel\" aria-label=\"Просмотр примера работы\">…</section> subtree intercepts pointer events\n    - retrying click action\n    - waiting 20ms\n    2 × waiting for element to be visible, enabled and stable\n      - element is visible, enabled and stable\n      - scrolling into view if needed\n      - done scrolling\n      - <div class=\"works-lightbox-stage\" data-works-lightbox-stage=\"\">…</div> from <section role=\"dialog\" tabindex=\"-1\" aria-modal=\"true\" class=\"works-lightbox-panel\" aria-label=\"Просмотр примера работы\">…</section> subtree intercepts pointer events\n    - retrying click action\n      - waiting 100ms\n    56 × waiting for element to be visible, enabled and stable\n       - element is visible, enabled and stable\n       - scrolling into view if needed\n       - done scrolling\n       - <div class=\"works-lightbox-stage\" data-works-lightbox-stage=\"\">…</div> from <section role=\"dialog\" tabindex=\"-1\" aria-modal=\"true\" class=\"works-lightbox-panel\" aria-label=\"Просмотр примера работы\">…</section> subtree intercepts pointer events\n     - retrying click action\n       - waiting 500ms\n"
+    },
+    {
+      "url": "https://servis-remstroi.ru/uslugi/remont-i-rekonstrukciya/remont-derevyannyh-domov/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "galleryCount": 1,
+      "cardCount": 20,
+      "positioned": true,
+      "precedingSections": 3,
+      "legacyGalleryCount": 0,
+      "interactiveInit": true,
+      "visible": true,
+      "trackWidth": 354,
+      "trackScrollWidth": 6099,
+      "ok": false,
+      "arrow_scrolls": true,
+      "lightbox_opens": true,
+      "error": "TimeoutError: Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"[data-works-lightbox-close]\").first\n    - locator resolved to <div data-works-lightbox-close=\"\" class=\"works-lightbox-backdrop\"></div>\n  - attempting click action\n    2 × waiting for element to be visible, enabled and stable\n      - element is visible, enabled and stable\n      - scrolling into view if needed\n      - done scrolling\n      - <div class=\"works-lightbox-stage\" data-works-lightbox-stage=\"\">…</div> from <section role=\"dialog\" tabindex=\"-1\" aria-modal=\"true\" class=\"works-lightbox-panel\" aria-label=\"Просмотр примера работы\">…</section> subtree intercepts pointer events\n    - retrying click action\n    - waiting 20ms\n    2 × waiting for element to be visible, enabled and stable\n      - element is visible, enabled and stable\n      - scrolling into view if needed\n      - done scrolling\n      - <div class=\"works-lightbox-stage\" data-works-lightbox-stage=\"\">…</div> from <section role=\"dialog\" tabindex=\"-1\" aria-modal=\"true\" class=\"works-lightbox-panel\" aria-label=\"Просмотр примера работы\">…</section> subtree intercepts pointer events\n    - retrying click action\n      - waiting 100ms\n    56 × waiting for element to be visible, enabled and stable\n       - element is visible, enabled and stable\n       - scrolling into view if needed\n       - done scrolling\n       - <div class=\"works-lightbox-stage\" data-works-lightbox-stage=\"\">…</div> from <section role=\"dialog\" tabindex=\"-1\" aria-modal=\"true\" class=\"works-lightbox-panel\" aria-label=\"Просмотр примера работы\">…</section> subtree intercepts pointer events\n     - retrying click action\n       - waiting 500ms\n"
+    },
+    {
+      "url": "https://servis-remstroi.ru/uslugi/vnutrennyaya-otделка/ukladka-laminata-i-napolnyh-pokrytiy/",
+      "viewport": {
+        "width": 1365,
+        "height": 900
+      },
+      "ok": false,
+      "error": "TimeoutError: Locator.wait_for: Timeout 8000ms exceeded.\nCall log:\n  - waiting for locator(\"[data-service-works-gallery]\") to be visible\n"
+    }
+  ],
+  "footer_sha256_before": "a51562438407c4cc5133411d47ee7ebe60153062458240ead84a4bd6699fec28",
+  "footer_sha256_after": "698bb5f4d6fcbddcc030f20efa977d8952b32b5122d779a3f16728a4917bce92",
+  "module_sha256": "1c087edf69f1d71bc480e9b4c47fb060b9917f59d79e443baf8165d6327422a2",
+  "database_accessed": false,
+  "database_modified": false
+}

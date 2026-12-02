@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "D:\a\cloud-sandbox-install-test\cloud-sandbox-install-test\cloud-sandbox-output\tasks\install_service_gallery_slider_verified\workspace\_cloud_task.py", line 295, in <module>
+    raise RuntimeError("Service gallery installed, but one or more live/browser checks failed; inspect service_gallery_install_report.json.")
+RuntimeError: Service gallery installed, but one or more live/browser checks failed; inspect service_gallery_install_report.json.

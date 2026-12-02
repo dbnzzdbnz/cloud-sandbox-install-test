@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "b0e6a98a32b6d2f8c6677f0c9254c38e3b048a08",
+  "run_id": "46933148359",
+  "manifests": [
+    {
+      "path": "inbox/install-service-gallery-slider-verified-20261202.json",
+      "name": "Install verified homepage-style service gallery slider",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 1500,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}
