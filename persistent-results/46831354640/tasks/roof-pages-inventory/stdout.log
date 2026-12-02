@@ -1,0 +1,218 @@
+{
+  "status": "success",
+  "file_states": {
+    "includes/service-catalog.php": {
+      "size": 6906,
+      "sha256": "5b078f6dace84444475906b375fbfbfc0f701f70fb0cce94403d1658b1d27d18"
+    },
+    "includes/page-hero.php": {
+      "size": 3794,
+      "sha256": "4536061cf6b5425607272db3a1dab411bdc5e0893662d8ec3881f8e23e762164"
+    },
+    "includes/head.php": {
+      "size": 118391,
+      "sha256": "3620c8701a5e88835565cbd8d398879758e15d23a81509fdd0e6e934dcd5d716"
+    },
+    "includes/footer.php": {
+      "size": 4055,
+      "sha256": "a67975d5ac94bc167e63de62d618021b2a1733b425165a5bc33549c9ed42ee0d"
+    },
+    "pages/service-remont-protechek.php": {
+      "size": 49346,
+      "sha256": "e1ba9f8854a792e9a7ae92e637d9cd4f223effe160f8f9b6b8dae4f5d79adcbd"
+    },
+    "pages/service-placeholder.php": {
+      "size": 7182,
+      "sha256": "c91e151d2e2bc7bae048de9cd443faacdf4ce78a7f229f854ccef4f736cbedb1"
+    },
+    "assets/css/service-remont-protechek.css": {
+      "size": 34334,
+      "sha256": "f03a9e28873927cd918359c768626c7ad326d1027dfe18ce8b55f41908a797ce"
+    },
+    "assets/js/service-remont-protechek.js": {
+      "size": 6682,
+      "sha256": "64cff81dc8b4928114b508275eb84b261885eb939a68826990f7ed85e4facb4c"
+    },
+    "uslugi/krovelnye-raboty/index.php": {
+      "size": 239,
+      "sha256": "e6243f9f6a82d6d9b36d2657ddb6afad40c01d1d212f5b4b823c62dc93b0c952"
+    },
+    "uslugi/fundamentnye-raboty/index.php": {
+      "size": 242,
+      "sha256": "c09e68f835514baea34efcf7fd1860834dc828136c62f2efdd3a915371119904"
+    },
+    "uslugi/fundamentnye-raboty/foundation-service-template.php": {
+      "size": 29187,
+      "sha256": "60199d019ebc3e958fa8ae3debd7987132f02063e2a21647867a76ad41ec5979"
+    },
+    "uslugi/fundamentnye-raboty/foundation-services-data.php": {
+      "size": 117689,
+      "sha256": "aecd5b33cd2055fd6c185e14d7103a58daf8f93409dcb9a73311b8d080b0e29a"
+    },
+    "assets/css/service-foundation-pages-v2.css": {
+      "size": 42285,
+      "sha256": "34a57e15741c895cafaa12b4ac69080c78ea82595108353730e603955e5856ee"
+    }
+  },
+  "category_root_items": [
+    {
+      "name": "index.php",
+      "path": "uslugi/krovelnye-raboty/index.php",
+      "type": "file",
+      "size": 239,
+      "modified": 1796138041
+    },
+    {
+      "name": "metallocherepitsa-i-profnastil",
+      "path": "uslugi/krovelnye-raboty/metallocherepitsa-i-profnastil",
+      "type": "directory",
+      "size": null,
+      "modified": 1796138045
+    },
+    {
+      "name": "montazh-krovli-s-nulya",
+      "path": "uslugi/krovelnye-raboty/montazh-krovli-s-nulya",
+      "type": "directory",
+      "size": null,
+      "modified": 1796138042
+    },
+    {
+      "name": "montazh-myagkoy-krovli",
+      "path": "uslugi/krovelnye-raboty/montazh-myagkoy-krovli",
+      "type": "directory",
+      "size": null,
+      "modified": 1796138046
+    },
+    {
+      "name": "polnaya-zamena-krovli",
+      "path": "uslugi/krovelnye-raboty/polnaya-zamena-krovli",
+      "type": "directory",
+      "size": null,
+      "modified": 1796138043
+    },
+    {
+      "name": "remont-protechek",
+      "path": "uslugi/krovelnye-raboty/remont-protechek",
+      "type": "directory",
+      "size": null,
+      "modified": 1796172383
+    },
+    {
+      "name": "remont-stropilnoy-sistemy",
+      "path": "uslugi/krovelnye-raboty/remont-stropilnoy-sistemy",
+      "type": "directory",
+      "size": null,
+      "modified": 1796138047
+    },
+    {
+      "name": "uteplenie-i-gidroizolyatsiya-kryshi",
+      "path": "uslugi/krovelnye-raboty/uteplenie-i-gidroizolyatsiya-kryshi",
+      "type": "directory",
+      "size": null,
+      "modified": 1796138048
+    },
+    {
+      "name": "vodostoki-i-krovelnye-elementy",
+      "path": "uslugi/krovelnye-raboty/vodostoki-i-krovelnye-elementy",
+      "type": "directory",
+      "size": null,
+      "modified": 1796138049
+    }
+  ],
+  "service_dirs": [
+    "uslugi/krovelnye-raboty/metallocherepitsa-i-profnastil",
+    "uslugi/krovelnye-raboty/montazh-krovli-s-nulya",
+    "uslugi/krovelnye-raboty/montazh-myagkoy-krovli",
+    "uslugi/krovelnye-raboty/polnaya-zamena-krovli",
+    "uslugi/krovelnye-raboty/remont-protechek",
+    "uslugi/krovelnye-raboty/remont-stropilnoy-sistemy",
+    "uslugi/krovelnye-raboty/uteplenie-i-gidroizolyatsiya-kryshi",
+    "uslugi/krovelnye-raboty/vodostoki-i-krovelnye-elementy"
+  ],
+  "image_count": 642,
+  "image_sample": [
+    "assets/images/about/servis-about-house-sunburst.jpg",
+    "assets/images/about/servis-about-house.png",
+    "assets/images/branding/servis-logo-6-transparent.png",
+    "assets/images/branding/servis-logo-6.png",
+    "assets/images/cta/servis-cta-house.png",
+    "assets/images/footer/servis-footer-wood-sunburst.jpg",
+    "assets/images/footer/servis-footer-wood.png",
+    "assets/images/fundament/foundation-pages/foundation-formwork.webp",
+    "assets/images/fundament/foundation-pages/fresh-belt.webp",
+    "assets/images/fundament/foundation-pages/insulated-strip.webp",
+    "assets/images/fundament/foundation-pages/slab-edge.webp",
+    "assets/images/fundament/foundation-pages/slab-poured.webp",
+    "assets/images/fundament/foundation-pages/slab-rebar.webp",
+    "assets/images/fundament/foundation-pages/strip-finished.webp",
+    "assets/images/fundament/foundation-pages/worker-rebar.webp",
+    "assets/images/fundament/zalivka-gallery/foundation_formwork.jpg",
+    "assets/images/fundament/zalivka-gallery/fresh_belt.png",
+    "assets/images/fundament/zalivka-gallery/insulated_strip.png",
+    "assets/images/fundament/zalivka-gallery/pouring_concrete.jpg",
+    "assets/images/fundament/zalivka-gallery/slab_edge.png",
+    "assets/images/fundament/zalivka-gallery/slab_poured.png",
+    "assets/images/fundament/zalivka-gallery/slab_rebar.jpg",
+    "assets/images/fundament/zalivka-gallery/strip_finished.jpg",
+    "assets/images/fundament/zalivka-gallery/worker_rebar.png",
+    "assets/images/hero/servis-hero-house-hq.png",
+    "assets/images/hero/servis-hero-house.png",
+    "assets/images/portfolio/our-works/full/photo-001.webp",
+    "assets/images/portfolio/our-works/full/photo-002.webp",
+    "assets/images/portfolio/our-works/full/photo-003.webp",
+    "assets/images/portfolio/our-works/full/photo-004.webp",
+    "assets/images/portfolio/our-works/full/photo-005.webp",
+    "assets/images/portfolio/our-works/full/photo-006.webp",
+    "assets/images/portfolio/our-works/full/photo-007.webp",
+    "assets/images/portfolio/our-works/full/photo-008.webp",
+    "assets/images/portfolio/our-works/full/photo-009.webp",
+    "assets/images/portfolio/our-works/full/photo-010.webp",
+    "assets/images/portfolio/our-works/full/photo-011.webp",
+    "assets/images/portfolio/our-works/full/photo-012.webp",
+    "assets/images/portfolio/our-works/full/photo-013.webp",
+    "assets/images/portfolio/our-works/full/photo-014.webp",
+    "assets/images/portfolio/our-works/full/photo-015.webp",
+    "assets/images/portfolio/our-works/full/photo-016.webp",
+    "assets/images/portfolio/our-works/full/photo-017.webp",
+    "assets/images/portfolio/our-works/full/photo-018.webp",
+    "assets/images/portfolio/our-works/full/photo-019.webp",
+    "assets/images/portfolio/our-works/full/photo-020.webp",
+    "assets/images/portfolio/our-works/full/photo-021.webp",
+    "assets/images/portfolio/our-works/full/photo-022.webp",
+    "assets/images/portfolio/our-works/full/photo-023.webp",
+    "assets/images/portfolio/our-works/full/photo-024.webp",
+    "assets/images/portfolio/our-works/full/photo-025.webp",
+    "assets/images/portfolio/our-works/full/photo-026.webp",
+    "assets/images/portfolio/our-works/full/photo-027.webp",
+    "assets/images/portfolio/our-works/full/photo-028.webp",
+    "assets/images/portfolio/our-works/full/photo-029.webp",
+    "assets/images/portfolio/our-works/full/photo-030.webp",
+    "assets/images/portfolio/our-works/full/photo-031.webp",
+    "assets/images/portfolio/our-works/full/photo-032.webp",
+    "assets/images/portfolio/our-works/full/photo-033.webp",
+    "assets/images/portfolio/our-works/full/photo-034.webp",
+    "assets/images/portfolio/our-works/full/photo-035.webp",
+    "assets/images/portfolio/our-works/full/photo-036.webp",
+    "assets/images/portfolio/our-works/full/photo-037.webp",
+    "assets/images/portfolio/our-works/full/photo-038.webp",
+    "assets/images/portfolio/our-works/full/photo-039.webp",
+    "assets/images/portfolio/our-works/full/photo-040.webp",
+    "assets/images/portfolio/our-works/full/photo-041.webp",
+    "assets/images/portfolio/our-works/full/photo-042.webp",
+    "assets/images/portfolio/our-works/full/photo-043.webp",
+    "assets/images/portfolio/our-works/full/photo-044.webp",
+    "assets/images/portfolio/our-works/full/photo-045.webp",
+    "assets/images/portfolio/our-works/full/photo-046.webp",
+    "assets/images/portfolio/our-works/full/photo-047.webp",
+    "assets/images/portfolio/our-works/full/photo-048.webp",
+    "assets/images/portfolio/our-works/full/photo-049.webp",
+    "assets/images/portfolio/our-works/full/photo-050.webp",
+    "assets/images/portfolio/our-works/full/photo-051.webp",
+    "assets/images/portfolio/our-works/full/photo-052.webp",
+    "assets/images/portfolio/our-works/full/photo-053.webp",
+    "assets/images/portfolio/our-works/full/photo-054.webp"
+  ],
+  "site_files_modified": false,
+  "database_modified": false,
+  "credentials_emitted": false
+}

@@ -1,0 +1,42 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-02T07:17:18.273603+00:00",
+  "finished_at_utc": "2026-12-02T07:17:35.430585+00:00",
+  "total_duration_seconds": 17.158,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "roof-pages-inventory",
+      "name": "Inspect roofing category, existing service structures and relevant image assets",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 540,
+      "duration_seconds": 17.147,
+      "started_at_utc": "2026-12-02T07:17:18.283679+00:00",
+      "finished_at_utc": "2026-12-02T07:17:35.430585+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\roof-pages-inventory\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/roof-pages-inventory/workspace",
+      "stdout": "tasks/roof-pages-inventory/stdout.log",
+      "stderr": "tasks/roof-pages-inventory/stderr.log",
+      "artifacts": [
+        "tasks/roof-pages-inventory/artifacts/roof-pages-next-inventory.json"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
