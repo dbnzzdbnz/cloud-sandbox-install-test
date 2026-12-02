@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "e342d4b9b813dc1af00779ec3c9a7d828adc51f4",
+  "run_id": "46905798553",
+  "manifests": [
+    {
+      "path": "inbox/inspect-contacts-reviews-20261202b.json",
+      "name": "Read-only inspection of existing contacts and text reviews pages (corrected runtime)",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 900,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 0,
+  "finished": true
+}

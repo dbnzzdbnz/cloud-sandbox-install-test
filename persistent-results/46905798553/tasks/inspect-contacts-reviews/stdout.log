@@ -1,0 +1,45 @@
+CONTACTS_REVIEWS_READ_ONLY_INVENTORY=SUCCESS
+{
+  "homepage_http": 200,
+  "homepage_review_heading_count": 2,
+  "homepage_review_blocks": 55,
+  "routes": {
+    "/kontakty/": {
+      "http_status": 404,
+      "h1": [
+        "Not Found"
+      ]
+    },
+    "/contacts/": {
+      "http_status": 404,
+      "h1": [
+        "Not Found"
+      ]
+    },
+    "/otzyvy/": {
+      "http_status": 200,
+      "h1": [
+        "Отзывы"
+      ]
+    },
+    "/video-otzyvy/": {
+      "http_status": 200,
+      "h1": [
+        "Видеоотзывы"
+      ]
+    }
+  },
+  "relevant_file_count": 41,
+  "browser_errors": [],
+  "same_site_http_errors": [
+    {
+      "url": "https://servis-remstroi.ru/kontakty/",
+      "status": 404
+    },
+    {
+      "url": "https://servis-remstroi.ru/contacts/",
+      "status": 404
+    }
+  ],
+  "read_only": true
+}

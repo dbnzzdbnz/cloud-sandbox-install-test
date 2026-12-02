@@ -1,0 +1,42 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-02T14:43:22.975670+00:00",
+  "finished_at_utc": "2026-12-02T14:43:54.675284+00:00",
+  "total_duration_seconds": 31.699,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "inspect-contacts-reviews",
+      "name": "Extract all homepage text reviews, current contact/reviews routes and relevant source files",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 840,
+      "duration_seconds": 31.689,
+      "started_at_utc": "2026-12-02T14:43:22.983239+00:00",
+      "finished_at_utc": "2026-12-02T14:43:54.673257+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\inspect-contacts-reviews\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/inspect-contacts-reviews/workspace",
+      "stdout": "tasks/inspect-contacts-reviews/stdout.log",
+      "stderr": "tasks/inspect-contacts-reviews/stderr.log",
+      "artifacts": [
+        "tasks/inspect-contacts-reviews/artifacts/contacts-reviews-readonly-inventory.json"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
