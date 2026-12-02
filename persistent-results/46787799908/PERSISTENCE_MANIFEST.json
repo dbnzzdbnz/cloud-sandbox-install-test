@@ -1,0 +1,100 @@
+{
+  "status": "published",
+  "execution_status": "failed",
+  "execute_step_outcome": "failure",
+  "repository": "dbnzzdbnz/cloud-sandbox-install-test",
+  "run_id": "46787799908",
+  "run_attempt": 1,
+  "source_commit": "1b4b26efd7801e794fe4db991c8cd48e66d4b6dd",
+  "results_branch": "sandbox-results/run-46787799908-attempt-1",
+  "published_at_utc": "2026-12-02T01:31:29.843431+00:00",
+  "persisted_file_count": 16,
+  "persisted_bytes": 172372,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 531,
+      "sha256": "90acb050aa4442d503ad003e1dd556a9cdaa5be87a4e39ab1b7913a26132915a"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 2395,
+      "sha256": "9ac12b77ec00f0295b24872f24e8a01b96a13c59a1711ce9042b8a03c0df20f3"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 1671,
+      "sha256": "4785c3cabb7cc10208f11816cbb7a377cd9c192f8edeec1701c2375fcc7686f3"
+    },
+    {
+      "path": "tasks/publish-foundation-service-pages/artifacts/pre-change-backup/uslugi/fundamentnye-raboty/gidroizolyatsiya-fundamenta/index.php",
+      "size_bytes": 268,
+      "sha256": "561738708af058fbc285bc5b0b7dc9e5ffa30f4a175800bc19e20221f9f17e3b"
+    },
+    {
+      "path": "tasks/publish-foundation-service-pages/artifacts/pre-change-backup/uslugi/fundamentnye-raboty/lentochnye-fundamenty/index.php",
+      "size_bytes": 262,
+      "sha256": "46638b91e760bde3f103d969049bbce303fdce4af714b538a80afd850619896d"
+    },
+    {
+      "path": "tasks/publish-foundation-service-pages/artifacts/pre-change-backup/uslugi/fundamentnye-raboty/monolitnye-osnovaniya/index.php",
+      "size_bytes": 262,
+      "sha256": "902dcef3fd12071c5f94401a7a05a87517a3a10d19e89603e57e4835c616cc43"
+    },
+    {
+      "path": "tasks/publish-foundation-service-pages/artifacts/pre-change-backup/uslugi/fundamentnye-raboty/otmostka-vokrug-doma/index.php",
+      "size_bytes": 261,
+      "sha256": "8bc5e5971624d0c245611521ad62fab6a16dfa2c2da488433bcd12d57b92c61c"
+    },
+    {
+      "path": "tasks/publish-foundation-service-pages/artifacts/pre-change-backup/uslugi/fundamentnye-raboty/remont-staryh-fundamentov/index.php",
+      "size_bytes": 266,
+      "sha256": "6d37a406bfa65291b0ef40276e8f4b4d1251cec68e080cf11e727c03cfa99e78"
+    },
+    {
+      "path": "tasks/publish-foundation-service-pages/artifacts/pre-change-backup/uslugi/fundamentnye-raboty/usilenie-i-ukreplenie/index.php",
+      "size_bytes": 262,
+      "sha256": "3b56e72d63e915eee0134235f5531257cf21b2692881db30280811eb6307be4b"
+    },
+    {
+      "path": "tasks/publish-foundation-service-pages/artifacts/pre-change-backup/uslugi/fundamentnye-raboty/uteplenie-tsokolya/index.php",
+      "size_bytes": 259,
+      "sha256": "5475db2df3885bac76964c97bcc349a43b220b8723254a320ce64deae3664476"
+    },
+    {
+      "path": "tasks/publish-foundation-service-pages/result.json",
+      "size_bytes": 1868,
+      "sha256": "adea433812961c4ce0f633472970c33b7d21313e415b24fd17dd11ff83a346a1"
+    },
+    {
+      "path": "tasks/publish-foundation-service-pages/stderr.log",
+      "size_bytes": 1202,
+      "sha256": "f2932439390d06a60b9c452c41d6cc10bb2095f4b85458f12bd4d4bc2c0a3be4"
+    },
+    {
+      "path": "tasks/publish-foundation-service-pages/stdout.log",
+      "size_bytes": 306,
+      "sha256": "8c6e8449a728672afe12938e6f94221e33e14abefca8b58ba07f83d526c25f54"
+    },
+    {
+      "path": "tasks/publish-foundation-service-pages/workspace/_cloud_task.py",
+      "size_bytes": 15673,
+      "sha256": "d4ff761d674a04b23bdcf1097dde49198615a2962a8bb20a5ad953e61ec290d6"
+    },
+    {
+      "path": "tasks/publish-foundation-service-pages/workspace/input/foundation-service-template.php",
+      "size_bytes": 29197,
+      "sha256": "39a87bdda2a79bef16726cb134aebb65524cbbde48c6b331a23d161d4c3b7b3d"
+    },
+    {
+      "path": "tasks/publish-foundation-service-pages/workspace/input/foundation-services-data.php",
+      "size_bytes": 117689,
+      "sha256": "aecd5b33cd2055fd6c185e14d7103a58daf8f93409dcb9a73311b8d080b0e29a"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-46787799908"
+}
