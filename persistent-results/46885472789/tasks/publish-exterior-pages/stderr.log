@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "D:\a\cloud-sandbox-install-test\cloud-sandbox-install-test\cloud-sandbox-output\tasks\publish-exterior-pages\workspace\_cloud_task.py", line 60, in <module>
+    raise RuntimeError("Foundation-specific references remain in the exterior template.")
+RuntimeError: Foundation-specific references remain in the exterior template.

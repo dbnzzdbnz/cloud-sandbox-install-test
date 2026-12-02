@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "ce289d55ff96258630017994f85f5ffb6057ff57",
+  "run_id": "46885472789",
+  "manifests": [
+    {
+      "path": "inbox/publish-exterior-service-pages-20261202c.json",
+      "name": "Retry: publish exterior service pages after eliminating overlapping form marker replacement",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 1800,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}

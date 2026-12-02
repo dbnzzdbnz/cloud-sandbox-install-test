@@ -1,0 +1,22 @@
+{
+  "id": "publish-exterior-pages",
+  "name": "Deploy seven exterior service pages and run browser QA after template cleanup",
+  "attempt": 1,
+  "status": "failed",
+  "exit_code": 1,
+  "timed_out": false,
+  "timeout_seconds": 1700,
+  "duration_seconds": 2.017,
+  "started_at_utc": "2026-12-02T12:52:41.018685+00:00",
+  "finished_at_utc": "2026-12-02T12:52:43.035611+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\publish-exterior-pages\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/publish-exterior-pages/workspace",
+  "stdout": "tasks/publish-exterior-pages/stdout.log",
+  "stderr": "tasks/publish-exterior-pages/stderr.log",
+  "artifacts": [],
+  "error": "Task process exited with code 1."
+}
