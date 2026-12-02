@@ -1,0 +1,65 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/cloud-sandbox-install-test",
+  "run_id": "46833920661",
+  "run_attempt": 1,
+  "source_commit": "83375c8aada3a5b57839851d7d6b4dd932979d20",
+  "results_branch": "sandbox-results/run-46833920661-attempt-1",
+  "published_at_utc": "2026-12-02T07:36:14.125034+00:00",
+  "persisted_file_count": 9,
+  "persisted_bytes": 934510,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 507,
+      "sha256": "e12a9534527c8dc097f3fc390e0cedd43d431f32807755e0e84884848f6281d9"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 1526,
+      "sha256": "8c18758a730cb073e3819ebaf143e48b28202b554b79751575a26c3cfb6e632a"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 850,
+      "sha256": "109b14a3ce0057d701566d7251383a2b98e6a78ada99ef88d32e1b48af2c136e"
+    },
+    {
+      "path": "tasks/roof-cta-layout-diagnostic/artifacts/cta-layout-diagnostic.json",
+      "size_bytes": 21459,
+      "sha256": "633d36f85a2e32eed00e2968afabdc626d7c61c0a09c590fa31146ef306fd052"
+    },
+    {
+      "path": "tasks/roof-cta-layout-diagnostic/artifacts/cta-layout-diagnostic.png",
+      "size_bytes": 884916,
+      "sha256": "78e1f7267d1f59480c48c3e39eebdd1ca8b3d7f67715d0946d375f75fbcb83d0"
+    },
+    {
+      "path": "tasks/roof-cta-layout-diagnostic/result.json",
+      "size_bytes": 1018,
+      "sha256": "bc2aa39abab19d7cebb4723a295d925470c36c4c87d0d7e837a9ac5af48b806e"
+    },
+    {
+      "path": "tasks/roof-cta-layout-diagnostic/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/roof-cta-layout-diagnostic/stdout.log",
+      "size_bytes": 21461,
+      "sha256": "c56fa6e84cdb3569e2d82f107b9d4002664ba29108fd1ee5cba241d23d96d58c"
+    },
+    {
+      "path": "tasks/roof-cta-layout-diagnostic/workspace/_cloud_task.py",
+      "size_bytes": 2773,
+      "sha256": "125737a8c6bcca8cca712554f3543cccbb90673e986bb00b2b594ea852f20e99"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-46833920661"
+}

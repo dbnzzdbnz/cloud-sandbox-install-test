@@ -1,0 +1,25 @@
+{
+  "id": "roof-cta-layout-diagnostic",
+  "name": "Measure CTA grid and form-card visibility at desktop and mobile widths",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 540,
+  "duration_seconds": 11.723,
+  "started_at_utc": "2026-12-02T07:36:00.705087+00:00",
+  "finished_at_utc": "2026-12-02T07:36:12.429418+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\roof-cta-layout-diagnostic\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/roof-cta-layout-diagnostic/workspace",
+  "stdout": "tasks/roof-cta-layout-diagnostic/stdout.log",
+  "stderr": "tasks/roof-cta-layout-diagnostic/stderr.log",
+  "artifacts": [
+    "tasks/roof-cta-layout-diagnostic/artifacts/cta-layout-diagnostic.json",
+    "tasks/roof-cta-layout-diagnostic/artifacts/cta-layout-diagnostic.png"
+  ],
+  "error": null
+}

@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "83375c8aada3a5b57839851d7d6b4dd932979d20",
+  "run_id": "46833920661",
+  "manifests": [
+    {
+      "path": "inbox/roof-cta-layout-diagnostic-20261202a.json",
+      "name": "Read-only diagnostic of desktop CTA overlap in roofing page",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 600,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 0,
+  "finished": true
+}
