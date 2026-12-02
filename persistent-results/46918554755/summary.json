@@ -1,0 +1,42 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-02T15:46:16.616431+00:00",
+  "finished_at_utc": "2026-12-02T15:50:51.939942+00:00",
+  "total_duration_seconds": 275.326,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "site-global-phone-mask-background-audit-20261202a",
+      "name": "Inventory source, test phone fields on all service pages, compare computed backgrounds",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1500,
+      "duration_seconds": 275.314,
+      "started_at_utc": "2026-12-02T15:46:16.626567+00:00",
+      "finished_at_utc": "2026-12-02T15:50:51.937911+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\site-global-phone-mask-background-audit-20261202a\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/site-global-phone-mask-background-audit-20261202a/workspace",
+      "stdout": "tasks/site-global-phone-mask-background-audit-20261202a/stdout.log",
+      "stderr": "tasks/site-global-phone-mask-background-audit-20261202a/stderr.log",
+      "artifacts": [
+        "tasks/site-global-phone-mask-background-audit-20261202a/artifacts/site-global-phone-background-audit.json"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

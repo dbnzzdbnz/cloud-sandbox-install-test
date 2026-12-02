@@ -1,0 +1,60 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/cloud-sandbox-install-test",
+  "run_id": "46918554755",
+  "run_attempt": 1,
+  "source_commit": "115ebef89157f6630ea01a602ae30ab5d6691bdf",
+  "results_branch": "sandbox-results/run-46918554755-attempt-1",
+  "published_at_utc": "2026-12-02T15:50:53.800542+00:00",
+  "persisted_file_count": 8,
+  "persisted_bytes": 1810562,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 514,
+      "sha256": "f01365a9a13ce57c31f70d07d93493214916170944e1d7cb6c3e5adc71407744"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 1615,
+      "sha256": "ebf298f19e6c91b80566cfd1a7e7792da81b509045548f8dbc071a8fbc37dd0c"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 926,
+      "sha256": "d288f75894332140e5cb1f77e6bab14cca93fd93df7d1fdf64d4a72314ff7b1b"
+    },
+    {
+      "path": "tasks/site-global-phone-mask-background-audit-20261202a/artifacts/site-global-phone-background-audit.json",
+      "size_bytes": 896730,
+      "sha256": "fc1189d21e50cc45183cf0d538593caef4b91794957005fb4caa7ab7ec8332ce"
+    },
+    {
+      "path": "tasks/site-global-phone-mask-background-audit-20261202a/result.json",
+      "size_bytes": 1110,
+      "sha256": "203a31c3d6460634bad2dbb2d1d34131b8c29b7ae42ad68aa682547a2e00f398"
+    },
+    {
+      "path": "tasks/site-global-phone-mask-background-audit-20261202a/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/site-global-phone-mask-background-audit-20261202a/stdout.log",
+      "size_bytes": 896776,
+      "sha256": "61d79d528b283c753b4acce1b99eb552f2c16bad3992c024f6606c9c4f6dcbe9"
+    },
+    {
+      "path": "tasks/site-global-phone-mask-background-audit-20261202a/workspace/_cloud_task.py",
+      "size_bytes": 12891,
+      "sha256": "2630c9b28bb6bad5a7a0dded68916d1c9afe7a183241c49f0aad83933b2fa327"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-46918554755"
+}
