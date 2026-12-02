@@ -1,0 +1,65 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/cloud-sandbox-install-test",
+  "run_id": "46779856430",
+  "run_attempt": 1,
+  "source_commit": "96838e9c989f4894a259e351feba508a217115b9",
+  "results_branch": "sandbox-results/run-46779856430-attempt-1",
+  "published_at_utc": "2026-12-02T00:33:48.429533+00:00",
+  "persisted_file_count": 9,
+  "persisted_bytes": 472936,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 508,
+      "sha256": "5e29237c3452bad0cb89a49a4986ffa4e74af4ed01682aef15880c3edd89d5a1"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 1585,
+      "sha256": "ebf9b0ecf40e0d2ade23fef3ae24d1cfb8d5d696fcc0634933549dc1a840e99d"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 904,
+      "sha256": "9f833f890de8f3bbbd58208831d2158e3f83e986955321e39a93f47f54c536cf"
+    },
+    {
+      "path": "tasks/inspect-roof-gallery-candidates/artifacts/roof-photo-selection.jpg",
+      "size_bytes": 465662,
+      "sha256": "f1469a60e1eb10b695f9e879b63d5a9310cce476e0f6688e3580ac16399bf2e8"
+    },
+    {
+      "path": "tasks/inspect-roof-gallery-candidates/artifacts/roof-photo-selection.json",
+      "size_bytes": 359,
+      "sha256": "3df8b7f2feb397d32dcc45c25368c540b9ce07f22c911eec140d15b987f4ba16"
+    },
+    {
+      "path": "tasks/inspect-roof-gallery-candidates/result.json",
+      "size_bytes": 1077,
+      "sha256": "fd69fd5655014e085abbc0c8f3a9a18b64fefed5b620e8c87205b948e58d47d8"
+    },
+    {
+      "path": "tasks/inspect-roof-gallery-candidates/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/inspect-roof-gallery-candidates/stdout.log",
+      "size_bytes": 361,
+      "sha256": "1216fc4fa02bcdf070df0e4633274d0dac080e80246ae2cc318b1b9aa4da3fd8"
+    },
+    {
+      "path": "tasks/inspect-roof-gallery-candidates/workspace/_cloud_task.py",
+      "size_bytes": 2480,
+      "sha256": "faa1d7e54a1b8335938a667b162baa7df31abb1f195c917ef95de020966afba1"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-46779856430"
+}

@@ -1,0 +1,43 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-02T00:33:36.231433+00:00",
+  "finished_at_utc": "2026-12-02T00:33:46.772608+00:00",
+  "total_duration_seconds": 10.541,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "inspect-roof-gallery-candidates",
+      "name": "Prepare enlarged contact sheet of selected portfolio photo candidates for roof leak landing page",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 120,
+      "duration_seconds": 10.531,
+      "started_at_utc": "2026-12-02T00:33:36.241288+00:00",
+      "finished_at_utc": "2026-12-02T00:33:46.772608+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\inspect-roof-gallery-candidates\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/inspect-roof-gallery-candidates/workspace",
+      "stdout": "tasks/inspect-roof-gallery-candidates/stdout.log",
+      "stderr": "tasks/inspect-roof-gallery-candidates/stderr.log",
+      "artifacts": [
+        "tasks/inspect-roof-gallery-candidates/artifacts/roof-photo-selection.jpg",
+        "tasks/inspect-roof-gallery-candidates/artifacts/roof-photo-selection.json"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
