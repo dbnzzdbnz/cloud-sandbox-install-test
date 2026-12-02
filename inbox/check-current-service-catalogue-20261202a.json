@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "name": "Read current service catalogue fingerprint after safety guard",
+  "workers": 1,
+  "timeout_seconds": 300,
+  "tasks": [
+    {
+      "id": "current-catalog-fingerprint",
+      "name": "Read-only current service catalogue hash and excerpt",
+      "timeout_seconds": 240,
+      "max_retries": 0,
+      "code": "import os,sys,json,hashlib\nfrom pathlib import Path\nsys.path.insert(0,os.environ['CLOUD_SANDBOX_HELPERS'])\nfrom site_handler import SiteFilesApiClient\napi=SiteFilesApiClient.from_environment()\npath='includes/service-catalog.php'\nraw=api.read_bytes(path)\nout=Path(os.environ['CLOUD_TASK_ARTIFACTS']);out.mkdir(parents=True,exist_ok=True)\n(out/'current-service-catalog.php.txt').write_bytes(raw)\nprint(json.dumps({'size':len(raw),'hashlib_sha256':hashlib.sha256(raw).hexdigest(),'api_hash':api.hash(path),'first_300':raw[:300].decode('utf-8-sig',errors='replace'),'credentials_emitted':False,'site_files_modified':False,'database_modified':False},ensure_ascii=False,indent=2))"
+    }
+  ]
+}
