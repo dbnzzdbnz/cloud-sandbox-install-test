@@ -1,0 +1,55 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/cloud-sandbox-install-test",
+  "run_id": "46776649930",
+  "run_attempt": 1,
+  "source_commit": "d3f1a06ad28ba99205828851315c1138b2b73881",
+  "results_branch": "sandbox-results/run-46776649930-attempt-1",
+  "published_at_utc": "2026-12-02T00:12:05.230068+00:00",
+  "persisted_file_count": 7,
+  "persisted_bytes": 7567,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 494,
+      "sha256": "0e20452c8d60d9f47bccc30316192488889082567316e95e9aca5bd7ce5e65f3"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 1413,
+      "sha256": "3f38221de669f95a1840393647cde312449bcdb6addda0248d3553112b11199a"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 747,
+      "sha256": "e1ac382e8dada74431bf13508e13a52de51627a214d85d08360edb2d86cbdea1"
+    },
+    {
+      "path": "tasks/trace-video-modal-network-errors/result.json",
+      "size_bytes": 917,
+      "sha256": "90496a5598c32963fa7fb804b3342009d991541c921c0b18c0d9719a67564069"
+    },
+    {
+      "path": "tasks/trace-video-modal-network-errors/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/trace-video-modal-network-errors/stdout.log",
+      "size_bytes": 2006,
+      "sha256": "c2056051de1be56faabf6ad60a69563a47bbe2ba332c10ee1202fd63ff572292"
+    },
+    {
+      "path": "tasks/trace-video-modal-network-errors/workspace/_cloud_task.py",
+      "size_bytes": 1990,
+      "sha256": "38ed45b604f81b2c75fe3cdec253e592072b3177044216050a8a4e443e61a51a"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-46776649930"
+}

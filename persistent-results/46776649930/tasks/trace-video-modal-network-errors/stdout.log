@@ -1,0 +1,81 @@
+{
+  "desktop": {
+    "requests": [],
+    "responses": [
+      {
+        "url": "https://servis-remstroi.ru/favicon.ico",
+        "status": 404,
+        "type": "Other"
+      },
+      {
+        "url": "https://servis-remstroi.ru/favicon.ico",
+        "status": 404,
+        "type": "Other"
+      }
+    ],
+    "failures": [
+      {
+        "request": {
+          "url": "https://servis-remstroi.ru/assets/videos/testimonials/video-001.mp4",
+          "type": "Media"
+        },
+        "error": "net::ERR_ABORTED",
+        "canceled": true
+      }
+    ],
+    "console": [
+      {
+        "text": "Failed to load resource: the server responded with a status of 404 ()",
+        "location": {
+          "url": "https://servis-remstroi.ru/favicon.ico",
+          "line": 0,
+          "column": 0,
+          "lineNumber": 0,
+          "columnNumber": 0
+        }
+      },
+      {
+        "text": "Failed to load resource: the server responded with a status of 404 ()",
+        "location": {
+          "url": "https://servis-remstroi.ru/favicon.ico",
+          "line": 0,
+          "column": 0,
+          "lineNumber": 0,
+          "columnNumber": 0
+        }
+      }
+    ]
+  },
+  "mobile": {
+    "requests": [],
+    "responses": [
+      {
+        "url": "https://servis-remstroi.ru/favicon.ico",
+        "status": 404,
+        "type": "Other"
+      }
+    ],
+    "failures": [
+      {
+        "request": {
+          "url": "https://servis-remstroi.ru/assets/videos/testimonials/video-001.mp4",
+          "type": "Media"
+        },
+        "error": "net::ERR_ABORTED",
+        "canceled": true
+      }
+    ],
+    "console": [
+      {
+        "text": "Failed to load resource: the server responded with a status of 404 ()",
+        "location": {
+          "url": "https://servis-remstroi.ru/favicon.ico",
+          "line": 0,
+          "column": 0,
+          "lineNumber": 0,
+          "columnNumber": 0
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "d3f1a06ad28ba99205828851315c1138b2b73881",
+  "run_id": "46776649930",
+  "manifests": [
+    {
+      "path": "inbox/trace_video_modal_404s_20261202.json",
+      "name": "Inspect Chrome network 404 sources from video modal",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 180,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 0,
+  "finished": true
+}
