@@ -1,0 +1,22 @@
+{
+  "id": "publish-siding",
+  "name": "Replace the siding placeholder with unique content, local CSS/JS, accessible diagrams and a catalog-validated form",
+  "attempt": 1,
+  "status": "failed",
+  "exit_code": 1,
+  "timed_out": false,
+  "timeout_seconds": 840,
+  "duration_seconds": 1.769,
+  "started_at_utc": "2026-12-02T12:00:46.645654+00:00",
+  "finished_at_utc": "2026-12-02T12:00:48.414820+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\publish-siding\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/publish-siding/workspace",
+  "stdout": "tasks/publish-siding/stdout.log",
+  "stderr": "tasks/publish-siding/stderr.log",
+  "artifacts": [],
+  "error": "Task process exited with code 1."
+}

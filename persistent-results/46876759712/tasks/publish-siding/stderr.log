@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "D:\a\cloud-sandbox-install-test\cloud-sandbox-install-test\cloud-sandbox-output\tasks\publish-siding\workspace\_cloud_task.py", line 27, in <module>
+    if actual != expected_route_sha: raise RuntimeError('Target route changed since inspection; deployment aborted.')
+                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Target route changed since inspection; deployment aborted.
