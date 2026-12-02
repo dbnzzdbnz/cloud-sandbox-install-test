@@ -1,0 +1,100 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/cloud-sandbox-install-test",
+  "run_id": "46880410698",
+  "run_attempt": 1,
+  "source_commit": "9e9059c1bc56a3985793f2fc525dcf144f6a1fa9",
+  "results_branch": "sandbox-results/run-46880410698-attempt-1",
+  "published_at_utc": "2026-12-02T12:26:05.220549+00:00",
+  "persisted_file_count": 16,
+  "persisted_bytes": 7439084,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 532,
+      "sha256": "47529280c90c224189d33e81c8e54cfb621ee432d6146975a30b18c5ea842fcf"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 1984,
+      "sha256": "c2b6834f0bb4a5076f63291383176f5786791d77f7ab5fed7893d6d381a0bf22"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 1242,
+      "sha256": "90bd85e7c3076788e7016735844d75ada028f480259f959f956d2d76abf792ad"
+    },
+    {
+      "path": "tasks/gallery-visuals/artifacts/gallery-contact-sheet-01.png",
+      "size_bytes": 922152,
+      "sha256": "efed5f1515060f34d72ecf9998d4455c1e78f01464c34a796eac5b0bafb9155e"
+    },
+    {
+      "path": "tasks/gallery-visuals/artifacts/gallery-contact-sheet-02.png",
+      "size_bytes": 1010817,
+      "sha256": "6846a8ac8b1efe045416849795f132d0a87b1013ac9267214e70137b0b7adae8"
+    },
+    {
+      "path": "tasks/gallery-visuals/artifacts/gallery-contact-sheet-03.png",
+      "size_bytes": 814538,
+      "sha256": "b8b4224cf6202dc6288abb568991c4d2f9131535c25251dbad1a43aa065ae9e6"
+    },
+    {
+      "path": "tasks/gallery-visuals/artifacts/gallery-contact-sheet-04.png",
+      "size_bytes": 906978,
+      "sha256": "61dc812cc7820ee6d6f38a3e094cb17f809dcef58ca1c7e49bad428c5339d3c2"
+    },
+    {
+      "path": "tasks/gallery-visuals/artifacts/gallery-contact-sheet-05.png",
+      "size_bytes": 905635,
+      "sha256": "d438dbd908793187f20b66e68269983c7870ba8a845aa993c516142d4e3fccff"
+    },
+    {
+      "path": "tasks/gallery-visuals/artifacts/gallery-contact-sheet-06.png",
+      "size_bytes": 913833,
+      "sha256": "70b2204714649af2a85eef3d0ad2bb3d8f05951431e07058f9d0ae436fd97f73"
+    },
+    {
+      "path": "tasks/gallery-visuals/artifacts/gallery-contact-sheet-07.png",
+      "size_bytes": 904050,
+      "sha256": "6464a4257a847d87f9b2024b0ad869e27b1c24fedfc552edd3dcdd0028b1724c"
+    },
+    {
+      "path": "tasks/gallery-visuals/artifacts/gallery-contact-sheet-08.png",
+      "size_bytes": 1019304,
+      "sha256": "ea9919ce281fbd208735d79a882fc5308300da84c26fc2eb6fb49cde2ebab8ad"
+    },
+    {
+      "path": "tasks/gallery-visuals/artifacts/gallery-visual-inventory.json",
+      "size_bytes": 31865,
+      "sha256": "03f60a2a503b581dbbe9b4a75a942654ed0efc9660a9da0085daa4d7b49e17a1"
+    },
+    {
+      "path": "tasks/gallery-visuals/result.json",
+      "size_bytes": 1447,
+      "sha256": "8987806b35791faa8e40aefdbf85bed877fc11b91cfd44a2ea1847ba5ee0aafd"
+    },
+    {
+      "path": "tasks/gallery-visuals/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/gallery-visuals/stdout.log",
+      "size_bytes": 1274,
+      "sha256": "8938f6c7b9a6386e09aa8d5049895a994eb1adc7412cb7bc3919bbab2799c611"
+    },
+    {
+      "path": "tasks/gallery-visuals/workspace/_cloud_task.py",
+      "size_bytes": 3433,
+      "sha256": "014cbe2afe0a0867f4640ce1b12d763ed2993b7ddf74f14070e671d323956e96"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-46880410698"
+}
