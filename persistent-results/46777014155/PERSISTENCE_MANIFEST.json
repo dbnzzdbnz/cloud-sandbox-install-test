@@ -1,0 +1,65 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/cloud-sandbox-install-test",
+  "run_id": "46777014155",
+  "run_attempt": 1,
+  "source_commit": "2d2945d618e63880d080b44656fe97d3bc41083a",
+  "results_branch": "sandbox-results/run-46777014155-attempt-1",
+  "published_at_utc": "2026-12-02T00:14:24.415477+00:00",
+  "persisted_file_count": 9,
+  "persisted_bytes": 125044,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 512,
+      "sha256": "77c48c6933e1b3f30feccc3ee54cc0bf1c54d0e7032a0ea9e40020ef0191bbfb"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 1479,
+      "sha256": "0154e000e99c032d502e4204a47b8a8c95334b647b518c2b00a0ca5cf44edc78"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 810,
+      "sha256": "13fdf67ee1d32fc289d3a518466f163138ac5d46a4e0a474e078aff5d42bda49"
+    },
+    {
+      "path": "tasks/add-branded-favicon/artifacts/favicon-deployment-report.json",
+      "size_bytes": 224,
+      "sha256": "44ab65d8c8ebd5a49ef370f00fe97092d8f3bcb06258d2c0d21d85c2958deabb"
+    },
+    {
+      "path": "tasks/add-branded-favicon/artifacts/pre-change-backup/includes-head.php",
+      "size_bytes": 118112,
+      "sha256": "5f96abf9bbc8f0efc3cf16e871d886d517e2d958bc1d800d5575bf2694d23ec3"
+    },
+    {
+      "path": "tasks/add-branded-favicon/result.json",
+      "size_bytes": 972,
+      "sha256": "7eb43c24681389ac8051d7530de258bc52b690baa3daf6bc48c0ff494ea96706"
+    },
+    {
+      "path": "tasks/add-branded-favicon/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/add-branded-favicon/stdout.log",
+      "size_bytes": 226,
+      "sha256": "122d2ae9b4ea6af9981d115f7267d103af3b948f73ee9ed2d61fc72d164c169c"
+    },
+    {
+      "path": "tasks/add-branded-favicon/workspace/_cloud_task.py",
+      "size_bytes": 2709,
+      "sha256": "cbd465ee7827e857e7f2ef144e131c67b16ad4e89262fc9c79ba15b1983c8e05"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-46777014155"
+}

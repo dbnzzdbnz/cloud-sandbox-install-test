@@ -1,0 +1,8 @@
+{
+  "status": "success",
+  "favicon_path": "/favicon.ico",
+  "favicon_bytes": 9384,
+  "favicon_format": "ICO (16, 32, 48, 64 pixel variants)",
+  "head_linked": true,
+  "backup": "pre-change-backup/includes-head.php"
+}
