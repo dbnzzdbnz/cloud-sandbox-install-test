@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "name": "Inspect Chrome network 404 sources from video modal",
+  "workers": 1,
+  "timeout_seconds": 180,
+  "tasks": [
+    {
+      "id": "trace-video-modal-network-errors",
+      "name": "Trace Chrome Network 404 and canceled resource URLs plus console locations during video modal use",
+      "timeout_seconds": 150,
+      "code": "import os,sys,shutil,json\nfrom pathlib import Path\nfrom playwright.sync_api import sync_playwright\nbase=\"https://servis-remstroi.ru\"\nchrome=shutil.which(\"chrome\") or shutil.which(\"chrome.exe\")\nif not chrome:\n    for x in [r\"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\",r\"C:\\Program Files (x86)\\Google\\Chrome\\Application\\chrome.exe\"]:\n        if Path(x).exists():chrome=x;break\nreport={\"desktop\":{},\"mobile\":{}}\nwith sync_playwright() as p:\n    browser=p.chromium.launch(headless=True,executable_path=chrome)\n    for name,vp in [(\"desktop\",{\"width\":1440,\"height\":900}),(\"mobile\",{\"width\":390,\"height\":844})]:\n        page=browser.new_page(viewport=vp)\n        cdp=page.context.new_cdp_session(page)\n        cdp.send(\"Network.enable\")\n        pending={}\n        events={\"requests\":[],\"responses\":[],\"failures\":[],\"console\":[]}\n        cdp.on(\"Network.requestWillBeSent\",lambda e:pending.__setitem__(e[\"requestId\"],{\"url\":e[\"request\"][\"url\"],\"type\":e[\"type\"]}))\n        cdp.on(\"Network.responseReceived\",lambda e:events[\"responses\"].append({\"url\":e[\"response\"][\"url\"],\"status\":e[\"response\"][\"status\"],\"type\":e[\"type\"]}) if e[\"response\"][\"status\"]>=400 else None)\n        cdp.on(\"Network.loadingFailed\",lambda e:events[\"failures\"].append({\"request\":pending.get(e[\"requestId\"]), \"error\":e.get(\"errorText\"),\"canceled\":e.get(\"canceled\")}))\n        page.on(\"console\",lambda m:events[\"console\"].append({\"text\":m.text,\"location\":m.location}))\n        page.goto(base+\"/video-otzyvy/\",wait_until=\"networkidle\",timeout=60000)\n        page.locator(\"[data-vt-open]\").first.click()\n        page.wait_for_function(\"() => {let v=document.querySelector('[data-vt-player]');return v&&(v.readyState>=2||v.error)}\",timeout=45000)\n        page.wait_for_timeout(900)\n        page.locator(\"[data-vt-close]\").click()\n        page.wait_for_timeout(400)\n        report[name]=events\n        page.close()\n    browser.close()\nprint(json.dumps(report,ensure_ascii=False,indent=2))\n"
+    }
+  ]
+}
