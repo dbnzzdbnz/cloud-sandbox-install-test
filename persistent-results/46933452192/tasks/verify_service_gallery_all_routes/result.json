@@ -1,0 +1,29 @@
+{
+  "id": "verify_service_gallery_all_routes",
+  "name": "Check every /uslugi/ sitemap URL and desktop/mobile gallery interactions",
+  "attempt": 1,
+  "status": "failed",
+  "exit_code": 1,
+  "timed_out": false,
+  "timeout_seconds": 1450,
+  "duration_seconds": 111.823,
+  "started_at_utc": "2026-12-02T17:29:19.610050+00:00",
+  "finished_at_utc": "2026-12-02T17:31:11.434136+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\verify_service_gallery_all_routes\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/verify_service_gallery_all_routes/workspace",
+  "stdout": "tasks/verify_service_gallery_all_routes/stdout.log",
+  "stderr": "tasks/verify_service_gallery_all_routes/stderr.log",
+  "artifacts": [
+    "tasks/verify_service_gallery_all_routes/artifacts/service-gallery-desktop-1.png",
+    "tasks/verify_service_gallery_all_routes/artifacts/service-gallery-desktop-3.png",
+    "tasks/verify_service_gallery_all_routes/artifacts/service-gallery-desktop-5.png",
+    "tasks/verify_service_gallery_all_routes/artifacts/service-gallery-mobile-2.png",
+    "tasks/verify_service_gallery_all_routes/artifacts/service-gallery-mobile-4.png",
+    "tasks/verify_service_gallery_all_routes/artifacts/service_gallery_full_verification.json"
+  ],
+  "error": "Task process exited with code 1."
+}

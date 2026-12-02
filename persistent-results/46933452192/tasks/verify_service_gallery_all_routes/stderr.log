@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "D:\a\cloud-sandbox-install-test\cloud-sandbox-install-test\cloud-sandbox-output\tasks\verify_service_gallery_all_routes\workspace\_cloud_task.py", line 137, in <module>
+    raise RuntimeError("Full service gallery verification had failures; see service_gallery_full_verification.json.")
+RuntimeError: Full service gallery verification had failures; see service_gallery_full_verification.json.

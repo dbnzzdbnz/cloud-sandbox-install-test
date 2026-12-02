@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "4a5aa845697543315c8fbe515460c47296a20ef4",
+  "run_id": "46933452192",
+  "manifests": [
+    {
+      "path": "inbox/verify-service-gallery-all-routes-20261202.json",
+      "name": "Verify shared service gallery on all service routes",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 1500,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}

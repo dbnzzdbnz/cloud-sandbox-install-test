@@ -1,0 +1,161 @@
+{
+  "status": "verification_incomplete",
+  "module_sha256": "1c087edf69f1d71bc480e9b4c47fb060b9917f59d79e443baf8165d6327422a2",
+  "footer_sha256": "698bb5f4d6fcbddcc030f20efa977d8952b32b5122d779a3f16728a4917bce92",
+  "module_bytes": 20971,
+  "service_urls_in_sitemap": 54,
+  "service_http_passed": 51,
+  "service_http_failed": [
+    {
+      "url": "https://servis-remstroi.ru/uslugi/fundamentnye-raboty/zalivka-fundamentov/",
+      "status": 200,
+      "gallery_count": 1,
+      "legacy_source_gallery_count": 1,
+      "ok": false
+    },
+    {
+      "url": "https://servis-remstroi.ru/uslugi/krovelnye-raboty/montazh-krovli-s-nulya/",
+      "error": "URLError: <urlopen error timed out>",
+      "ok": false
+    },
+    {
+      "url": "https://servis-remstroi.ru/uslugi/krovelnye-raboty/remont-protechek/",
+      "error": "URLError: <urlopen error timed out>",
+      "ok": false
+    }
+  ],
+  "nonservice_page_checks": [
+    {
+      "url": "https://servis-remstroi.ru/",
+      "status": 200,
+      "service_gallery_count": 0,
+      "ok": true
+    },
+    {
+      "url": "https://servis-remstroi.ru/kontakty/",
+      "status": 200,
+      "service_gallery_count": 0,
+      "ok": true
+    },
+    {
+      "url": "https://servis-remstroi.ru/otzyvy/",
+      "status": 200,
+      "service_gallery_count": 0,
+      "ok": true
+    }
+  ],
+  "browser_checks": [
+    {
+      "url": "https://servis-remstroi.ru/uslugi/fundamentnye-raboty/zalivka-fundamentov/",
+      "viewport": {
+        "width": 1365,
+        "height": 900
+      },
+      "galleryCount": 1,
+      "cards": 20,
+      "positioned": true,
+      "precedingSections": 3,
+      "legacyGalleryCount": 0,
+      "interactiveInit": true,
+      "visible": true,
+      "trackWidth": 1256,
+      "trackScrollWidth": 8446,
+      "http_status": 200,
+      "arrow_scrolls": true,
+      "lightbox_opens": true,
+      "close_button_works": true,
+      "escape_closes": true,
+      "ok": true
+    },
+    {
+      "url": "https://servis-remstroi.ru/uslugi/krovelnye-raboty/remont-protechek/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "galleryCount": 1,
+      "cards": 20,
+      "positioned": true,
+      "precedingSections": 3,
+      "legacyGalleryCount": 0,
+      "interactiveInit": true,
+      "visible": true,
+      "trackWidth": 354,
+      "trackScrollWidth": 6099,
+      "http_status": 200,
+      "arrow_scrolls": true,
+      "lightbox_opens": true,
+      "close_button_works": true,
+      "escape_closes": true,
+      "ok": true
+    },
+    {
+      "url": "https://servis-remstroi.ru/uslugi/naruzhnaya-otdelka/obshivka-saydingom/",
+      "viewport": {
+        "width": 1365,
+        "height": 900
+      },
+      "galleryCount": 1,
+      "cards": 20,
+      "positioned": true,
+      "precedingSections": 3,
+      "legacyGalleryCount": 0,
+      "interactiveInit": true,
+      "visible": true,
+      "trackWidth": 1256,
+      "trackScrollWidth": 8446,
+      "http_status": 200,
+      "arrow_scrolls": true,
+      "lightbox_opens": true,
+      "close_button_works": true,
+      "escape_closes": true,
+      "ok": true
+    },
+    {
+      "url": "https://servis-remstroi.ru/uslugi/remont-i-rekonstrukciya/remont-derevyannyh-domov/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "galleryCount": 1,
+      "cards": 20,
+      "positioned": true,
+      "precedingSections": 3,
+      "legacyGalleryCount": 0,
+      "interactiveInit": true,
+      "visible": true,
+      "trackWidth": 354,
+      "trackScrollWidth": 6099,
+      "http_status": 200,
+      "arrow_scrolls": true,
+      "lightbox_opens": true,
+      "close_button_works": true,
+      "escape_closes": true,
+      "ok": true
+    },
+    {
+      "url": "https://servis-remstroi.ru/uslugi/vnutrennyaya-otdelka/ukladka-plitki/",
+      "viewport": {
+        "width": 1365,
+        "height": 900
+      },
+      "galleryCount": 1,
+      "cards": 20,
+      "positioned": true,
+      "precedingSections": 3,
+      "legacyGalleryCount": 0,
+      "interactiveInit": true,
+      "visible": true,
+      "trackWidth": 1256,
+      "trackScrollWidth": 8446,
+      "http_status": 200,
+      "arrow_scrolls": true,
+      "lightbox_opens": true,
+      "close_button_works": true,
+      "escape_closes": true,
+      "ok": true
+    }
+  ],
+  "database_accessed": false,
+  "database_modified": false
+}
