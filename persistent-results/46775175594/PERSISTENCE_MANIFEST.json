@@ -1,0 +1,70 @@
+{
+  "status": "published",
+  "execution_status": "failed",
+  "execute_step_outcome": "failure",
+  "repository": "dbnzzdbnz/cloud-sandbox-install-test",
+  "run_id": "46775175594",
+  "run_attempt": 1,
+  "source_commit": "b97a126e75485c89c5bf90403d71670b16d0d4be",
+  "results_branch": "sandbox-results/run-46775175594-attempt-1",
+  "published_at_utc": "2026-12-02T00:01:56.319489+00:00",
+  "persisted_file_count": 10,
+  "persisted_bytes": 180717,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 518,
+      "sha256": "1a4fd27027065ae57b9f8c188500a52d336905463623ad4c423bfa5aae3bbcff"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 1739,
+      "sha256": "eb15df149b9bfb2a78dfe063d04bdcffc00c5528b63625adfeefd3117bf79179"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 1059,
+      "sha256": "b183bf961e601b9609ff8f39edbd9754c32baabbc3f49401687d386fa25b532f"
+    },
+    {
+      "path": "tasks/publish-reviews-and-video-gallery/artifacts/pre-change-backup/includes__footer.php",
+      "size_bytes": 4004,
+      "sha256": "eb7428df023d27a9d52c0fa1c160b92b047c0c8a4fdeb6c75160ffa24e3719c8"
+    },
+    {
+      "path": "tasks/publish-reviews-and-video-gallery/artifacts/pre-change-backup/includes__head.php",
+      "size_bytes": 118046,
+      "sha256": "d2b8b37abb483e22b39ceed1162bf2bd53158121927f4d79ac60268a569ea85d"
+    },
+    {
+      "path": "tasks/publish-reviews-and-video-gallery/artifacts/pre-change-backup/includes__header.php",
+      "size_bytes": 5331,
+      "sha256": "0b749781c482831715d55d287185ab9dd77105d61ae508a96d762028286bc7e4"
+    },
+    {
+      "path": "tasks/publish-reviews-and-video-gallery/result.json",
+      "size_bytes": 1229,
+      "sha256": "760fedaf93bef057d9edd63184168f002b166bc6927d3fc73b69b6e986041c98"
+    },
+    {
+      "path": "tasks/publish-reviews-and-video-gallery/stderr.log",
+      "size_bytes": 1207,
+      "sha256": "455ca5ecaf3959e80d82c9497d03690bdaab354ef17919827f54605dc0ba192c"
+    },
+    {
+      "path": "tasks/publish-reviews-and-video-gallery/stdout.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/publish-reviews-and-video-gallery/workspace/_cloud_task.py",
+      "size_bytes": 47584,
+      "sha256": "070be31d6770f156fd90947bc2fdc87c2897dcbe130fb1f2a96ef13ab2a5a81b"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-46775175594"
+}

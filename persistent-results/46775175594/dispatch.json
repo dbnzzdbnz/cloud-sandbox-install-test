@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "b97a126e75485c89c5bf90403d71670b16d0d4be",
+  "run_id": "46775175594",
+  "manifests": [
+    {
+      "path": "inbox/publish_reviews_video_testimonials_20261202.json",
+      "name": "Publish reviews and video reviews pages with real MP4 thumbnails",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 900,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}
