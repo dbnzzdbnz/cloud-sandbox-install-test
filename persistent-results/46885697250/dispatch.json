@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "8a249aa9251fe9d65aa18a7b97efe45adcb5bf65",
+  "run_id": "46885697250",
+  "manifests": [
+    {
+      "path": "inbox/publish-exterior-service-pages-20261202d.json",
+      "name": "Retry: replace all foundation-specific labels in the exterior template",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 1800,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}
