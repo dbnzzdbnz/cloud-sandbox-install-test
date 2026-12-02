@@ -1,0 +1,155 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/cloud-sandbox-install-test",
+  "run_id": "46788310678",
+  "run_attempt": 1,
+  "source_commit": "5968f80b0a14183c68f9d1bd9077a80578a8354f",
+  "results_branch": "sandbox-results/run-46788310678-attempt-1",
+  "published_at_utc": "2026-12-02T01:36:22.117175+00:00",
+  "persisted_file_count": 27,
+  "persisted_bytes": 7217785,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 516,
+      "sha256": "4e99aae207876eaa9cb3777d992adcb2489d8056a2e209d165abeab7377167c7"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 2660,
+      "sha256": "a9cfb383681fcc528a591390d4e8c1c6b056fc820e2c32b6242332af34c23815"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 1890,
+      "sha256": "ff7eb939b7d7d5a0df0f047246b59a9262884c6b58d2bda5fbcac535a7970ced"
+    },
+    {
+      "path": "tasks/publish-foundation-service-pages/artifacts/foundation-services-deployment-report.json",
+      "size_bytes": 11339,
+      "sha256": "c1f6aa396a7b9c8e3e7b9c5986fc24ca908709a57b112aa6644bb27d5b9d1979"
+    },
+    {
+      "path": "tasks/publish-foundation-service-pages/artifacts/foundation-services-desktop.png",
+      "size_bytes": 2703610,
+      "sha256": "1bbe86a6a116a4eef44cbeba6f75303a442bcc6e9df5d5f187a17da8727d877e"
+    },
+    {
+      "path": "tasks/publish-foundation-service-pages/artifacts/foundation-services-mobile.png",
+      "size_bytes": 2700370,
+      "sha256": "76007da39ae0f9b9673ace3b7e354fe42b4973d33def4245f99e8ab2cd9772aa"
+    },
+    {
+      "path": "tasks/publish-foundation-service-pages/artifacts/pre-change-backup/uslugi/fundamentnye-raboty/gidroizolyatsiya-fundamenta/index.php",
+      "size_bytes": 268,
+      "sha256": "561738708af058fbc285bc5b0b7dc9e5ffa30f4a175800bc19e20221f9f17e3b"
+    },
+    {
+      "path": "tasks/publish-foundation-service-pages/artifacts/pre-change-backup/uslugi/fundamentnye-raboty/lentochnye-fundamenty/index.php",
+      "size_bytes": 262,
+      "sha256": "46638b91e760bde3f103d969049bbce303fdce4af714b538a80afd850619896d"
+    },
+    {
+      "path": "tasks/publish-foundation-service-pages/artifacts/pre-change-backup/uslugi/fundamentnye-raboty/monolitnye-osnovaniya/index.php",
+      "size_bytes": 262,
+      "sha256": "902dcef3fd12071c5f94401a7a05a87517a3a10d19e89603e57e4835c616cc43"
+    },
+    {
+      "path": "tasks/publish-foundation-service-pages/artifacts/pre-change-backup/uslugi/fundamentnye-raboty/otmostka-vokrug-doma/index.php",
+      "size_bytes": 261,
+      "sha256": "8bc5e5971624d0c245611521ad62fab6a16dfa2c2da488433bcd12d57b92c61c"
+    },
+    {
+      "path": "tasks/publish-foundation-service-pages/artifacts/pre-change-backup/uslugi/fundamentnye-raboty/remont-staryh-fundamentov/index.php",
+      "size_bytes": 266,
+      "sha256": "6d37a406bfa65291b0ef40276e8f4b4d1251cec68e080cf11e727c03cfa99e78"
+    },
+    {
+      "path": "tasks/publish-foundation-service-pages/artifacts/pre-change-backup/uslugi/fundamentnye-raboty/usilenie-i-ukreplenie/index.php",
+      "size_bytes": 262,
+      "sha256": "3b56e72d63e915eee0134235f5531257cf21b2692881db30280811eb6307be4b"
+    },
+    {
+      "path": "tasks/publish-foundation-service-pages/artifacts/pre-change-backup/uslugi/fundamentnye-raboty/uteplenie-tsokolya/index.php",
+      "size_bytes": 259,
+      "sha256": "5475db2df3885bac76964c97bcc349a43b220b8723254a320ce64deae3664476"
+    },
+    {
+      "path": "tasks/publish-foundation-service-pages/result.json",
+      "size_bytes": 2120,
+      "sha256": "0880b7a0949b76fd7e7f839726280319f8bd01411d983247c4b4e27613ab85f5"
+    },
+    {
+      "path": "tasks/publish-foundation-service-pages/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/publish-foundation-service-pages/stdout.log",
+      "size_bytes": 11687,
+      "sha256": "15691544f577bd486ee534e67fd25ebc3bf58e501593c2717fc9b8c5d85e7598"
+    },
+    {
+      "path": "tasks/publish-foundation-service-pages/workspace/_cloud_task.py",
+      "size_bytes": 16365,
+      "sha256": "8c351b736bfdb2bde7ee3b554670c6d4736ee8795d281be106b551d12d018598"
+    },
+    {
+      "path": "tasks/publish-foundation-service-pages/workspace/input/foundation-service-template.php",
+      "size_bytes": 29187,
+      "sha256": "b0dae72949b41e12dae1b5c900bdc41faaaddd9d5396558acb69da4460e4f580"
+    },
+    {
+      "path": "tasks/publish-foundation-service-pages/workspace/input/foundation-services-data.php",
+      "size_bytes": 117689,
+      "sha256": "aecd5b33cd2055fd6c185e14d7103a58daf8f93409dcb9a73311b8d080b0e29a"
+    },
+    {
+      "path": "tasks/publish-foundation-service-pages/workspace/prepared-foundation-formwork.webp",
+      "size_bytes": 468438,
+      "sha256": "5c2c1b1c202a0e746b98cd082a8d331027577625cefb41d3b800777cad7c5b49"
+    },
+    {
+      "path": "tasks/publish-foundation-service-pages/workspace/prepared-fresh-belt.webp",
+      "size_bytes": 129024,
+      "sha256": "00211418d497538fa6b3cd98687b02a2d27c0e97bf1b07535202688e74762020"
+    },
+    {
+      "path": "tasks/publish-foundation-service-pages/workspace/prepared-insulated-strip.webp",
+      "size_bytes": 107592,
+      "sha256": "3278fa12cbd4b1d86951e6f4bad91ab40250d2be3d3b8980e9aa31c2b6a486dd"
+    },
+    {
+      "path": "tasks/publish-foundation-service-pages/workspace/prepared-slab-edge.webp",
+      "size_bytes": 91892,
+      "sha256": "d93082ccc8c6ff3a51bce0fa62c0a659f532a790fb7b28ab434dc44ffc98a7e3"
+    },
+    {
+      "path": "tasks/publish-foundation-service-pages/workspace/prepared-slab-poured.webp",
+      "size_bytes": 60134,
+      "sha256": "ba3be22b346605103e195c32f728ccc55afe44e0a8f391d2a7646ec502f66c1f"
+    },
+    {
+      "path": "tasks/publish-foundation-service-pages/workspace/prepared-slab-rebar.webp",
+      "size_bytes": 286738,
+      "sha256": "b36cf7003d8072eaca11db6c3b5d6b31362e66bb95e5ea5839df8b17696b5611"
+    },
+    {
+      "path": "tasks/publish-foundation-service-pages/workspace/prepared-strip-finished.webp",
+      "size_bytes": 405930,
+      "sha256": "a82c1bb8d95e0541efb68df59dcee6d6a6ea3e8bfa1cadaad83b3fed73b07b6a"
+    },
+    {
+      "path": "tasks/publish-foundation-service-pages/workspace/prepared-worker-rebar.webp",
+      "size_bytes": 68764,
+      "sha256": "ec2b88806bd4cbde7b3416f683563cb35603babcec9f3383ed91242961926de9"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-46788310678"
+}

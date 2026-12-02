@@ -1,0 +1,293 @@
+Collecting pillow
+  Downloading pillow-13.0.0-cp312-cp312-win_amd64.whl.metadata (9.3 kB)
+Downloading pillow-13.0.0-cp312-cp312-win_amd64.whl (7.3 MB)
+   ---------------------------------------- 7.3/7.3 MB 19.5 MB/s  0:00:00
+Installing collected packages: pillow
+Successfully installed pillow-13.0.0
+FOUNDATION_SERVICES_DEPLOYMENT=SUCCESS
+{
+  "status": "success",
+  "service_pages": 7,
+  "pages": [
+    {
+      "slug": "lentochnye-fundamenty",
+      "url": "https://servis-remstroi.ru/uslugi/fundamentnye-raboty/lentochnye-fundamenty/",
+      "http_status": 200,
+      "title": "Ленточный фундамент под дом в Москве и области — Servis-Remstroi",
+      "h1": "Ленточные фундаменты",
+      "h2_count": 11,
+      "section_count": 12,
+      "faq_count": 8,
+      "image_count": 2,
+      "images_loaded": 2,
+      "form_slug": "lentochnye-fundamenty",
+      "canonical": "https://servis-remstroi.ru/uslugi/fundamentnye-raboty/lentochnye-fundamenty/",
+      "image_responses": [
+        {
+          "url": "https://servis-remstroi.ru/assets/images/fundament/foundation-pages/strip-finished.webp",
+          "status": 200
+        },
+        {
+          "url": "https://servis-remstroi.ru/assets/images/fundament/foundation-pages/fresh-belt.webp",
+          "status": 200
+        }
+      ],
+      "mobile_scroll_width": 390,
+      "mobile_width": 390,
+      "js_errors": []
+    },
+    {
+      "slug": "monolitnye-osnovaniya",
+      "url": "https://servis-remstroi.ru/uslugi/fundamentnye-raboty/monolitnye-osnovaniya/",
+      "http_status": 200,
+      "title": "Монолитные основания и плиты в Москве и области — Servis-Remstroi",
+      "h1": "Монолитные основания",
+      "h2_count": 11,
+      "section_count": 12,
+      "faq_count": 8,
+      "image_count": 2,
+      "images_loaded": 2,
+      "form_slug": "monolitnye-osnovaniya",
+      "canonical": "https://servis-remstroi.ru/uslugi/fundamentnye-raboty/monolitnye-osnovaniya/",
+      "image_responses": [
+        {
+          "url": "https://servis-remstroi.ru/assets/images/fundament/foundation-pages/slab-rebar.webp",
+          "status": 200
+        },
+        {
+          "url": "https://servis-remstroi.ru/assets/images/fundament/foundation-pages/slab-poured.webp",
+          "status": 200
+        }
+      ],
+      "mobile_scroll_width": 390,
+      "mobile_width": 390,
+      "js_errors": []
+    },
+    {
+      "slug": "remont-staryh-fundamentov",
+      "url": "https://servis-remstroi.ru/uslugi/fundamentnye-raboty/remont-staryh-fundamentov/",
+      "http_status": 200,
+      "title": "Ремонт старого фундамента дома в Москве и области — Servis-Remstroi",
+      "h1": "Ремонт старых фундаментов",
+      "h2_count": 11,
+      "section_count": 12,
+      "faq_count": 8,
+      "image_count": 2,
+      "images_loaded": 2,
+      "form_slug": "remont-staryh-fundamentov",
+      "canonical": "https://servis-remstroi.ru/uslugi/fundamentnye-raboty/remont-staryh-fundamentov/",
+      "image_responses": [
+        {
+          "url": "https://servis-remstroi.ru/assets/images/fundament/foundation-pages/strip-finished.webp",
+          "status": 200
+        },
+        {
+          "url": "https://servis-remstroi.ru/assets/images/fundament/foundation-pages/foundation-formwork.webp",
+          "status": 200
+        }
+      ],
+      "mobile_scroll_width": 390,
+      "mobile_width": 390,
+      "js_errors": []
+    },
+    {
+      "slug": "usilenie-i-ukreplenie",
+      "url": "https://servis-remstroi.ru/uslugi/fundamentnye-raboty/usilenie-i-ukreplenie/",
+      "http_status": 200,
+      "title": "Усиление и укрепление фундамента в Москве и области — Servis-Remstroi",
+      "h1": "Усиление и укрепление фундамента",
+      "h2_count": 11,
+      "section_count": 12,
+      "faq_count": 8,
+      "image_count": 2,
+      "images_loaded": 2,
+      "form_slug": "usilenie-i-ukreplenie",
+      "canonical": "https://servis-remstroi.ru/uslugi/fundamentnye-raboty/usilenie-i-ukreplenie/",
+      "image_responses": [
+        {
+          "url": "https://servis-remstroi.ru/assets/images/fundament/foundation-pages/worker-rebar.webp",
+          "status": 200
+        },
+        {
+          "url": "https://servis-remstroi.ru/assets/images/fundament/foundation-pages/slab-edge.webp",
+          "status": 200
+        }
+      ],
+      "mobile_scroll_width": 390,
+      "mobile_width": 390,
+      "js_errors": []
+    },
+    {
+      "slug": "gidroizolyatsiya-fundamenta",
+      "url": "https://servis-remstroi.ru/uslugi/fundamentnye-raboty/gidroizolyatsiya-fundamenta/",
+      "http_status": 200,
+      "title": "Гидроизоляция фундамента дома в Москве и области — Servis-Remstroi",
+      "h1": "Гидроизоляция фундамента",
+      "h2_count": 11,
+      "section_count": 12,
+      "faq_count": 8,
+      "image_count": 2,
+      "images_loaded": 2,
+      "form_slug": "gidroizolyatsiya-fundamenta",
+      "canonical": "https://servis-remstroi.ru/uslugi/fundamentnye-raboty/gidroizolyatsiya-fundamenta/",
+      "image_responses": [
+        {
+          "url": "https://servis-remstroi.ru/assets/images/fundament/foundation-pages/foundation-formwork.webp",
+          "status": 200
+        },
+        {
+          "url": "https://servis-remstroi.ru/assets/images/fundament/foundation-pages/insulated-strip.webp",
+          "status": 200
+        }
+      ],
+      "mobile_scroll_width": 390,
+      "mobile_width": 390,
+      "js_errors": []
+    },
+    {
+      "slug": "uteplenie-tsokolya",
+      "url": "https://servis-remstroi.ru/uslugi/fundamentnye-raboty/uteplenie-tsokolya/",
+      "http_status": 200,
+      "title": "Утепление цоколя дома в Москве и области — Servis-Remstroi",
+      "h1": "Утепление цоколя",
+      "h2_count": 11,
+      "section_count": 12,
+      "faq_count": 8,
+      "image_count": 2,
+      "images_loaded": 2,
+      "form_slug": "uteplenie-tsokolya",
+      "canonical": "https://servis-remstroi.ru/uslugi/fundamentnye-raboty/uteplenie-tsokolya/",
+      "image_responses": [
+        {
+          "url": "https://servis-remstroi.ru/assets/images/fundament/foundation-pages/insulated-strip.webp",
+          "status": 200
+        },
+        {
+          "url": "https://servis-remstroi.ru/assets/images/fundament/foundation-pages/slab-edge.webp",
+          "status": 200
+        }
+      ],
+      "mobile_scroll_width": 390,
+      "mobile_width": 390,
+      "js_errors": []
+    },
+    {
+      "slug": "otmostka-vokrug-doma",
+      "url": "https://servis-remstroi.ru/uslugi/fundamentnye-raboty/otmostka-vokrug-doma/",
+      "http_status": 200,
+      "title": "Отмостка вокруг дома в Москве и области — Servis-Remstroi",
+      "h1": "Отмостка вокруг дома",
+      "h2_count": 11,
+      "section_count": 12,
+      "faq_count": 8,
+      "image_count": 2,
+      "images_loaded": 2,
+      "form_slug": "otmostka-vokrug-doma",
+      "canonical": "https://servis-remstroi.ru/uslugi/fundamentnye-raboty/otmostka-vokrug-doma/",
+      "image_responses": [
+        {
+          "url": "https://servis-remstroi.ru/assets/images/fundament/foundation-pages/slab-edge.webp",
+          "status": 200
+        },
+        {
+          "url": "https://servis-remstroi.ru/assets/images/fundament/foundation-pages/fresh-belt.webp",
+          "status": 200
+        }
+      ],
+      "mobile_scroll_width": 390,
+      "mobile_width": 390,
+      "js_errors": []
+    }
+  ],
+  "images": [
+    {
+      "source": "assets/images/fundament/zalivka-gallery/strip_finished.jpg",
+      "target": "assets/images/fundament/foundation-pages/strip-finished.webp",
+      "width": 1440,
+      "height": 1080,
+      "source_bytes": 543848,
+      "webp_bytes": 405930,
+      "sha256": "a82c1bb8d95e0541efb68df59dcee6d6a6ea3e8bfa1cadaad83b3fed73b07b6a"
+    },
+    {
+      "source": "assets/images/fundament/zalivka-gallery/slab_rebar.jpg",
+      "target": "assets/images/fundament/foundation-pages/slab-rebar.webp",
+      "width": 1440,
+      "height": 810,
+      "source_bytes": 394987,
+      "webp_bytes": 286738,
+      "sha256": "b36cf7003d8072eaca11db6c3b5d6b31362e66bb95e5ea5839df8b17696b5611"
+    },
+    {
+      "source": "assets/images/fundament/zalivka-gallery/foundation_formwork.jpg",
+      "target": "assets/images/fundament/foundation-pages/foundation-formwork.webp",
+      "width": 1080,
+      "height": 1440,
+      "source_bytes": 616111,
+      "webp_bytes": 468438,
+      "sha256": "5c2c1b1c202a0e746b98cd082a8d331027577625cefb41d3b800777cad7c5b49"
+    },
+    {
+      "source": "assets/images/fundament/zalivka-gallery/fresh_belt.png",
+      "target": "assets/images/fundament/foundation-pages/fresh-belt.webp",
+      "width": 989,
+      "height": 606,
+      "source_bytes": 1092812,
+      "webp_bytes": 129024,
+      "sha256": "00211418d497538fa6b3cd98687b02a2d27c0e97bf1b07535202688e74762020"
+    },
+    {
+      "source": "assets/images/fundament/zalivka-gallery/slab_poured.png",
+      "target": "assets/images/fundament/foundation-pages/slab-poured.webp",
+      "width": 1113,
+      "height": 630,
+      "source_bytes": 804576,
+      "webp_bytes": 60134,
+      "sha256": "ba3be22b346605103e195c32f728ccc55afe44e0a8f391d2a7646ec502f66c1f"
+    },
+    {
+      "source": "assets/images/fundament/zalivka-gallery/worker_rebar.png",
+      "target": "assets/images/fundament/foundation-pages/worker-rebar.webp",
+      "width": 1143,
+      "height": 599,
+      "source_bytes": 802001,
+      "webp_bytes": 68764,
+      "sha256": "ec2b88806bd4cbde7b3416f683563cb35603babcec9f3383ed91242961926de9"
+    },
+    {
+      "source": "assets/images/fundament/zalivka-gallery/slab_edge.png",
+      "target": "assets/images/fundament/foundation-pages/slab-edge.webp",
+      "width": 1142,
+      "height": 600,
+      "source_bytes": 918456,
+      "webp_bytes": 91892,
+      "sha256": "d93082ccc8c6ff3a51bce0fa62c0a659f532a790fb7b28ab434dc44ffc98a7e3"
+    },
+    {
+      "source": "assets/images/fundament/zalivka-gallery/insulated_strip.png",
+      "target": "assets/images/fundament/foundation-pages/insulated-strip.webp",
+      "width": 1018,
+      "height": 595,
+      "source_bytes": 988342,
+      "webp_bytes": 107592,
+      "sha256": "3278fa12cbd4b1d86951e6f4bad91ab40250d2be3d3b8980e9aa31c2b6a486dd"
+    }
+  ],
+  "new_files": [
+    "uslugi/fundamentnye-raboty/foundation-service-template.php",
+    "uslugi/fundamentnye-raboty/foundation-services-data.php",
+    "assets/images/fundament/foundation-pages/strip-finished.webp",
+    "assets/images/fundament/foundation-pages/slab-rebar.webp",
+    "assets/images/fundament/foundation-pages/foundation-formwork.webp",
+    "assets/images/fundament/foundation-pages/fresh-belt.webp",
+    "assets/images/fundament/foundation-pages/slab-poured.webp",
+    "assets/images/fundament/foundation-pages/worker-rebar.webp",
+    "assets/images/fundament/foundation-pages/slab-edge.webp",
+    "assets/images/fundament/foundation-pages/insulated-strip.webp"
+  ],
+  "protected_paths_modified": [],
+  "database_modified": false,
+  "original_route_wrappers_backed_up": 7,
+  "images_total_source_bytes": 6161133,
+  "images_total_webp_bytes": 1618512
+}

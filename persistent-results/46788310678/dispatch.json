@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "5968f80b0a14183c68f9d1bd9077a80578a8354f",
+  "run_id": "46788310678",
+  "manifests": [
+    {
+      "path": "inbox/foundation-services-batch-20261202d.json",
+      "name": "Deploy foundation service pages with lazy-image browser verification",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 1800,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 0,
+  "finished": true
+}
