@@ -1,0 +1,131 @@
+{
+  "status": "deployed_pending_browser_qa",
+  "service_count": 7,
+  "slugs": [
+    "montazh-krovli-s-nulya",
+    "polnaya-zamena-krovli",
+    "metallocherepitsa-i-profnastil",
+    "montazh-myagkoy-krovli",
+    "remont-stropilnoy-sistemy",
+    "uteplenie-i-gidroizolyatsiya-kryshi",
+    "vodostoki-i-krovelnye-elementy"
+  ],
+  "paths": {
+    "montazh-krovli-s-nulya": "/uslugi/krovelnye-raboty/montazh-krovli-s-nulya/",
+    "polnaya-zamena-krovli": "/uslugi/krovelnye-raboty/polnaya-zamena-krovli/",
+    "metallocherepitsa-i-profnastil": "/uslugi/krovelnye-raboty/metallocherepitsa-i-profnastil/",
+    "montazh-myagkoy-krovli": "/uslugi/krovelnye-raboty/montazh-myagkoy-krovli/",
+    "remont-stropilnoy-sistemy": "/uslugi/krovelnye-raboty/remont-stropilnoy-sistemy/",
+    "uteplenie-i-gidroizolyatsiya-kryshi": "/uslugi/krovelnye-raboty/uteplenie-i-gidroizolyatsiya-kryshi/",
+    "vodostoki-i-krovelnye-elementy": "/uslugi/krovelnye-raboty/vodostoki-i-krovelnye-elementy/"
+  },
+  "template_path": "uslugi/krovelnye-raboty/roof-service-template.php",
+  "data_path": "uslugi/krovelnye-raboty/roof-services-data.php",
+  "template_sha256": "39084074c8740dd441707b63f52e8fef009856c0fee006ca7d60f83aa569e6e6",
+  "data_sha256": "7105b5c9c9551b65b60da79ab3fe595276cb12946769f36f94ca896599293f0c",
+  "route_wrappers": [
+    {
+      "slug": "montazh-krovli-s-nulya",
+      "path": "uslugi/krovelnye-raboty/montazh-krovli-s-nulya/index.php",
+      "sha256": "5a4f56a23346c1ba4f3a4c162b4c75443da7217e8ea24a1e1028425d4294763b"
+    },
+    {
+      "slug": "polnaya-zamena-krovli",
+      "path": "uslugi/krovelnye-raboty/polnaya-zamena-krovli/index.php",
+      "sha256": "01859068593ea0bf62510a171e4a73011ef2995ed351e26561d52b5633957d67"
+    },
+    {
+      "slug": "metallocherepitsa-i-profnastil",
+      "path": "uslugi/krovelnye-raboty/metallocherepitsa-i-profnastil/index.php",
+      "sha256": "59539afb41eeab893d58ec6ff38c434a9c10cf3d59bd019a7e6f54c4e0c2d5f2"
+    },
+    {
+      "slug": "montazh-myagkoy-krovli",
+      "path": "uslugi/krovelnye-raboty/montazh-myagkoy-krovli/index.php",
+      "sha256": "7c83d614d4ee83234dbcf61b4f5f5f809fc7af8ff456d32131c12e747296e9f5"
+    },
+    {
+      "slug": "remont-stropilnoy-sistemy",
+      "path": "uslugi/krovelnye-raboty/remont-stropilnoy-sistemy/index.php",
+      "sha256": "8fd253466edb173a44869140451f650746ddf4a656be06ed3bef6e1b5e274104"
+    },
+    {
+      "slug": "uteplenie-i-gidroizolyatsiya-kryshi",
+      "path": "uslugi/krovelnye-raboty/uteplenie-i-gidroizolyatsiya-kryshi/index.php",
+      "sha256": "2269d0fc9f34f9d00cc1ab977fd0f72311ec22c8203249d23e935219a4b06e79"
+    },
+    {
+      "slug": "vodostoki-i-krovelnye-elementy",
+      "path": "uslugi/krovelnye-raboty/vodostoki-i-krovelnye-elementy/index.php",
+      "sha256": "5e81830aeea75d8bfdfef803441e775932f7e5820802ffd331b29ed4da45623c"
+    }
+  ],
+  "backups": [
+    "uslugi/krovelnye-raboty/montazh-krovli-s-nulya/index.php",
+    "uslugi/krovelnye-raboty/polnaya-zamena-krovli/index.php",
+    "uslugi/krovelnye-raboty/metallocherepitsa-i-profnastil/index.php",
+    "uslugi/krovelnye-raboty/montazh-myagkoy-krovli/index.php",
+    "uslugi/krovelnye-raboty/remont-stropilnoy-sistemy/index.php",
+    "uslugi/krovelnye-raboty/uteplenie-i-gidroizolyatsiya-kryshi/index.php",
+    "uslugi/krovelnye-raboty/vodostoki-i-krovelnye-elementy/index.php"
+  ],
+  "images": {
+    "/assets/images/portfolio/our-works/full/photo-027.webp": {
+      "size": 160234,
+      "sha256": "2b5a7b54dbeda98198ac53c9425e8d8439e78f29faaeda03d73356ebf1232c58"
+    },
+    "/assets/images/portfolio/our-works/full/photo-055.webp": {
+      "size": 158210,
+      "sha256": "3fe1fed4cd5a5b19058cc0e926a1ac7a2d3c488b127dd5087f91f47c3ad95558"
+    },
+    "/assets/images/portfolio/our-works/full/photo-059.webp": {
+      "size": 177598,
+      "sha256": "ffde06fb40bda5961aaeb3f8313239e10cb141700e6a02aacf079b19ec2805ac"
+    },
+    "/assets/images/portfolio/our-works/full/photo-107.webp": {
+      "size": 142100,
+      "sha256": "dd13ec807e5ed7dba13cf540451fab69e0a9e58b378d50a7404d60467cb485ba"
+    },
+    "/assets/images/portfolio/our-works/full/photo-132.webp": {
+      "size": 204428,
+      "sha256": "05e9c3f78b980d501d3147fcc4ce9442b4e9e159d7ef20ba28061eabcce96c51"
+    },
+    "/assets/images/portfolio/our-works/full/photo-175.webp": {
+      "size": 257780,
+      "sha256": "de22a3bfffdd426644c1bc967cd851f25832776ff6e831c306240d981083bee6"
+    },
+    "/assets/images/portfolio/our-works/full/photo-176.webp": {
+      "size": 163810,
+      "sha256": "11202b6fb339f97a057406387e87b5a6654ecdb3900a7553af592cbbe924675d"
+    },
+    "/assets/images/portfolio/our-works/full/photo-179.webp": {
+      "size": 162476,
+      "sha256": "8adc455ee08c61be59560eca4f51707f172aea78c40ab7f9b586b827b1a52ee5"
+    },
+    "/assets/images/portfolio/our-works/full/photo-239.webp": {
+      "size": 154122,
+      "sha256": "9c12278ffdf62df965dd634aa57cf2256d67e42f8e9f776b8f013afe4bbdd102"
+    },
+    "/assets/images/portfolio/our-works/full/photo-240.webp": {
+      "size": 198676,
+      "sha256": "fc992b08abe6a7f63ad15a8e63ca45eabc8b8e3e0acc78a47d858019fb5cd826"
+    },
+    "/assets/images/portfolio/our-works/full/photo-251.webp": {
+      "size": 242170,
+      "sha256": "1bf93dd9dd66394161e3feeab04f64e6c33fe0ecf547b843c9521a8a0fb7c8ce"
+    },
+    "/assets/images/portfolio/our-works/full/photo-253.webp": {
+      "size": 215512,
+      "sha256": "de4cf97b80305555f027ff83791462422d5ee4e438b032d6e64c90cf141c4be4"
+    }
+  },
+  "checks": {
+    "database_modified": false,
+    "shared_includes_modified": false,
+    "shared_form_endpoint_modified": false,
+    "foundation_pages_modified": false,
+    "roof_pilot_modified": false,
+    "foundation_css_modified": false,
+    "credentials_emitted": false
+  }
+}

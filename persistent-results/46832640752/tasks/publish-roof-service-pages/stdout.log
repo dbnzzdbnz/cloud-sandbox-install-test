@@ -1,0 +1,56 @@
+{
+  "status": "deployed_pending_browser_qa",
+  "service_count": 7,
+  "routes": {
+    "montazh-krovli-s-nulya": "/uslugi/krovelnye-raboty/montazh-krovli-s-nulya/",
+    "polnaya-zamena-krovli": "/uslugi/krovelnye-raboty/polnaya-zamena-krovli/",
+    "metallocherepitsa-i-profnastil": "/uslugi/krovelnye-raboty/metallocherepitsa-i-profnastil/",
+    "montazh-myagkoy-krovli": "/uslugi/krovelnye-raboty/montazh-myagkoy-krovli/",
+    "remont-stropilnoy-sistemy": "/uslugi/krovelnye-raboty/remont-stropilnoy-sistemy/",
+    "uteplenie-i-gidroizolyatsiya-kryshi": "/uslugi/krovelnye-raboty/uteplenie-i-gidroizolyatsiya-kryshi/",
+    "vodostoki-i-krovelnye-elementy": "/uslugi/krovelnye-raboty/vodostoki-i-krovelnye-elementy/"
+  },
+  "faqs": {
+    "montazh-krovli-s-nulya": 7,
+    "polnaya-zamena-krovli": 7,
+    "metallocherepitsa-i-profnastil": 7,
+    "montazh-myagkoy-krovli": 7,
+    "remont-stropilnoy-sistemy": 7,
+    "uteplenie-i-gidroizolyatsiya-kryshi": 7,
+    "vodostoki-i-krovelnye-elementy": 7
+  },
+  "editorial_images": {
+    "montazh-krovli-s-nulya": [
+      "/assets/images/portfolio/our-works/full/photo-055.webp",
+      "/assets/images/portfolio/our-works/full/photo-059.webp"
+    ],
+    "polnaya-zamena-krovli": [
+      "/assets/images/portfolio/our-works/full/photo-027.webp",
+      "/assets/images/portfolio/our-works/full/photo-176.webp"
+    ],
+    "metallocherepitsa-i-profnastil": [
+      "/assets/images/portfolio/our-works/full/photo-175.webp",
+      "/assets/images/portfolio/our-works/full/photo-179.webp"
+    ],
+    "montazh-myagkoy-krovli": [
+      "/assets/images/portfolio/our-works/full/photo-251.webp",
+      "/assets/images/portfolio/our-works/full/photo-253.webp"
+    ],
+    "remont-stropilnoy-sistemy": [
+      "/assets/images/portfolio/our-works/full/photo-055.webp",
+      "/assets/images/portfolio/our-works/full/photo-107.webp"
+    ],
+    "uteplenie-i-gidroizolyatsiya-kryshi": [
+      "/assets/images/portfolio/our-works/full/photo-239.webp",
+      "/assets/images/portfolio/our-works/full/photo-240.webp"
+    ],
+    "vodostoki-i-krovelnye-elementy": [
+      "/assets/images/portfolio/our-works/full/photo-027.webp",
+      "/assets/images/portfolio/our-works/full/photo-132.webp"
+    ]
+  },
+  "template_sha256": "39084074c8740dd441707b63f52e8fef009856c0fee006ca7d60f83aa569e6e6",
+  "data_sha256": "7105b5c9c9551b65b60da79ab3fe595276cb12946769f36f94ca896599293f0c",
+  "shared_files_modified": false,
+  "database_modified": false
+}

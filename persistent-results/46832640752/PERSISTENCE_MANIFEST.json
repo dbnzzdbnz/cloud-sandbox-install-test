@@ -1,0 +1,95 @@
+{
+  "status": "published",
+  "execution_status": "failed",
+  "execute_step_outcome": "failure",
+  "repository": "dbnzzdbnz/cloud-sandbox-install-test",
+  "run_id": "46832640752",
+  "run_attempt": 1,
+  "source_commit": "285618e784d458e7f06d2d6ab4d152c596d61a5a",
+  "results_branch": "sandbox-results/run-46832640752-attempt-1",
+  "published_at_utc": "2026-12-02T07:27:16.050403+00:00",
+  "persisted_file_count": 15,
+  "persisted_bytes": 165313,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 546,
+      "sha256": "1cab0ae8f50651a6ff2c80b89bd276d9c9b9984bdc7cb9fc1b9ae6f04d7c3590"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 2468,
+      "sha256": "20554205d768c05709587510ab6de83310e2dabbcb147463eee57bf1b0e98a30"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 1739,
+      "sha256": "c6f27a54e41915cf5b4443a4fb856b8d05134c4bc1413fd147d9b19c7646eb75"
+    },
+    {
+      "path": "tasks/publish-roof-service-pages/artifacts/pre-change-backup/uslugi__krovelnye-raboty__metallocherepitsa-i-profnastil__index.php",
+      "size_bytes": 268,
+      "sha256": "538f848a5685553912440301af4fc581d494c4597a7621118923d15e0b40de6a"
+    },
+    {
+      "path": "tasks/publish-roof-service-pages/artifacts/pre-change-backup/uslugi__krovelnye-raboty__montazh-krovli-s-nulya__index.php",
+      "size_bytes": 260,
+      "sha256": "76d03e77bbeeb8a9dc1b211201bb69ebfafd4453761e4acd2702668deb43ced9"
+    },
+    {
+      "path": "tasks/publish-roof-service-pages/artifacts/pre-change-backup/uslugi__krovelnye-raboty__montazh-myagkoy-krovli__index.php",
+      "size_bytes": 260,
+      "sha256": "acb24115d2c86f9359ec462877e74b2ef06d624a5a697be3b82feb43eec5e9b8"
+    },
+    {
+      "path": "tasks/publish-roof-service-pages/artifacts/pre-change-backup/uslugi__krovelnye-raboty__polnaya-zamena-krovli__index.php",
+      "size_bytes": 259,
+      "sha256": "6260f8fd2cda42b235382dbcb5efebf78823ec870a8152380bfebfe06f2777e4"
+    },
+    {
+      "path": "tasks/publish-roof-service-pages/artifacts/pre-change-backup/uslugi__krovelnye-raboty__remont-stropilnoy-sistemy__index.php",
+      "size_bytes": 263,
+      "sha256": "c91ad79abb021e3dc996069e58aeb6f22fb403cd5c27106e64b34e685a2b9b71"
+    },
+    {
+      "path": "tasks/publish-roof-service-pages/artifacts/pre-change-backup/uslugi__krovelnye-raboty__uteplenie-i-gidroizolyatsiya-kryshi__index.php",
+      "size_bytes": 273,
+      "sha256": "f7e0784e9f9c4f44f60e73a888a97980607a4bdc3d78813488028f7dd9dacb8e"
+    },
+    {
+      "path": "tasks/publish-roof-service-pages/artifacts/pre-change-backup/uslugi__krovelnye-raboty__vodostoki-i-krovelnye-elementy__index.php",
+      "size_bytes": 268,
+      "sha256": "666960b1440cc914ecb79314de245ef41da45173c095e56fc915e9a586f63a39"
+    },
+    {
+      "path": "tasks/publish-roof-service-pages/artifacts/roof-pages-deployment-report.json",
+      "size_bytes": 5884,
+      "sha256": "8ce15b2955228a9b27dd53e52b50246a0a924e35fa3596dec2223e1f26ee2323"
+    },
+    {
+      "path": "tasks/publish-roof-service-pages/result.json",
+      "size_bytes": 1937,
+      "sha256": "72a1ed6b431748ed06ec4fc417955ac64d5121f6e4e181c4d2f79703518a1a0d"
+    },
+    {
+      "path": "tasks/publish-roof-service-pages/stderr.log",
+      "size_bytes": 2550,
+      "sha256": "74acf5601d61526f1661fb187339250b5496b75f1235fd9c41c493b7bbc902cf"
+    },
+    {
+      "path": "tasks/publish-roof-service-pages/stdout.log",
+      "size_bytes": 2515,
+      "sha256": "28e73be8f0f660857f8c858072aa532f4e1e036124c60452b0b787af9a1accd8"
+    },
+    {
+      "path": "tasks/publish-roof-service-pages/workspace/_cloud_task.py",
+      "size_bytes": 145823,
+      "sha256": "0efc3324abb5e49c8483a59830a02176002732946956def11e84415d1533c4fa"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-46832640752"
+}
