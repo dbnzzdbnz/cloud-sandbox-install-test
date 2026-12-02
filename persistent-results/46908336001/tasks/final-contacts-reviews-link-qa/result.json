@@ -1,0 +1,22 @@
+{
+  "id": "final-contacts-reviews-link-qa",
+  "name": "Verify published Contacts and Reviews routes and all same-site links with transient-network retries",
+  "attempt": 1,
+  "status": "failed",
+  "exit_code": 1,
+  "timed_out": false,
+  "timeout_seconds": 1440,
+  "duration_seconds": 15.024,
+  "started_at_utc": "2026-12-02T14:56:04.078817+00:00",
+  "finished_at_utc": "2026-12-02T14:56:19.102639+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\final-contacts-reviews-link-qa\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/final-contacts-reviews-link-qa/workspace",
+  "stdout": "tasks/final-contacts-reviews-link-qa/stdout.log",
+  "stderr": "tasks/final-contacts-reviews-link-qa/stderr.log",
+  "artifacts": [],
+  "error": "Task process exited with code 1."
+}

@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "f715825cb6935c1ef0ea8cfd6c1ba74ae703d008",
+  "run_id": "46908336001",
+  "manifests": [
+    {
+      "path": "inbox/final-contacts-reviews-qa-20261202a.json",
+      "name": "Read-only final link and responsive QA for Contacts and text Reviews",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 1500,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}
