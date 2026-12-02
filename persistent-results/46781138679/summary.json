@@ -1,0 +1,44 @@
+{
+  "status": "failed",
+  "started_at_utc": "2026-12-02T00:42:44.515563+00:00",
+  "finished_at_utc": "2026-12-02T00:42:47.919700+00:00",
+  "total_duration_seconds": 3.403,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 0,
+    "failed": 1,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "publish-roof-leak-repair-pilot",
+      "name": "Build and publish detailed roof leak repair landing page; normalize PHP line endings and defer shared writes until all checks pass",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": 1,
+      "timed_out": false,
+      "timeout_seconds": 270,
+      "duration_seconds": 3.392,
+      "started_at_utc": "2026-12-02T00:42:44.525629+00:00",
+      "finished_at_utc": "2026-12-02T00:42:47.917684+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\publish-roof-leak-repair-pilot\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/publish-roof-leak-repair-pilot/workspace",
+      "stdout": "tasks/publish-roof-leak-repair-pilot/stdout.log",
+      "stderr": "tasks/publish-roof-leak-repair-pilot/stderr.log",
+      "artifacts": [
+        "tasks/publish-roof-leak-repair-pilot/artifacts/pre-change-backup/includes__head.php",
+        "tasks/publish-roof-leak-repair-pilot/artifacts/pre-change-backup/submit-application.php",
+        "tasks/publish-roof-leak-repair-pilot/artifacts/pre-change-backup/uslugi__krovelnye-raboty__remont-protechek__index.php"
+      ],
+      "error": "Task process exited with code 1.",
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
