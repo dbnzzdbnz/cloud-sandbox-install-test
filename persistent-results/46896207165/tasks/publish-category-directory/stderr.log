@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "D:\a\cloud-sandbox-install-test\cloud-sandbox-install-test\cloud-sandbox-output\tasks\publish-category-directory\workspace\_cloud_task.py", line 24, in <module>
+    if ("'slug' => '"+service_slug+"'") not in catalog_text: raise RuntimeError("Unknown service summary key: "+service_slug)
+                                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Unknown service summary key: Подготовка, опалубка, армирование, бетонирование и уход за бетоном.
