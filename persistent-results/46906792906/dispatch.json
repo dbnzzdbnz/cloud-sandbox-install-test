@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "1625ed446caec6a3d7369efe68f5a621beae5cbf",
+  "run_id": "46906792906",
+  "manifests": [
+    {
+      "path": "inbox/inspect-page-meta-contact-20261202a.json",
+      "name": "Inspect shared metadata and reusable contact/review page templates",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 480,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 0,
+  "finished": true
+}

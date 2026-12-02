@@ -1,0 +1,96 @@
+{
+  "includes/head.php": {
+    "bytes": 118391,
+    "line_count": 4664,
+    "matches": [
+      {
+        "line": 1,
+        "text": "1: <head><meta charset=\"utf-8\">\n2: <base href=\"/\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><meta name=\"theme-color\" content=\"#245c12\"><meta name=\"description\" content=\"<?= htmlspecialchars(isset($pageMetaDescription) ? (string) $pageMetaDescription : 'Ремонт и строительство деревянных домов: фундамент, отделка, кровля и пристройки.', ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8') ?>\"><title><?= htmlspecialchars(isset($pageMetaTitle) ? (string) $pageMetaTitle : 'Servis-Remstroi — ремонт и строительство от фундамента до кровли', ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8') ?></title><link rel=\"preload\" as=\"image\" href=\"assets/images/hero/servis-hero-house-hq.png\"><style>@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Caveat:wght@600;700&display=swap');\n3: \n4: "
+      },
+      {
+        "line": 4654,
+        "text": "4652: \n4653: \n4654: <?php /* page-stylesheet-hook: optional page-level CSS, limited to local assets/css files */ if (isset($pageStylesheet) && is_string($pageStylesheet) && preg_match('~^/assets/css/[A-Za-z0-9._/-]+$~', $pageStylesheet) === 1 && strpos($pageStylesheet, '..') === false): ?>\n4655: <link rel=\"stylesheet\" href=\"<?= htmlspecialchars($pageStylesheet, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8') ?>\">\n4656: <?php endif; ?>\n4657: "
+      },
+      {
+        "line": 4655,
+        "text": "4653: \n4654: <?php /* page-stylesheet-hook: optional page-level CSS, limited to local assets/css files */ if (isset($pageStylesheet) && is_string($pageStylesheet) && preg_match('~^/assets/css/[A-Za-z0-9._/-]+$~', $pageStylesheet) === 1 && strpos($pageStylesheet, '..') === false): ?>\n4655: <link rel=\"stylesheet\" href=\"<?= htmlspecialchars($pageStylesheet, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8') ?>\">\n4656: <?php endif; ?>\n4657: \n4658: <link rel=\"stylesheet\" href=\"/assets/css/reviews-navigation.css\">"
+      },
+      {
+        "line": 4658,
+        "text": "4656: <?php endif; ?>\n4657: \n4658: <link rel=\"stylesheet\" href=\"/assets/css/reviews-navigation.css\">\n4659: <link rel=\"icon\" href=\"/favicon.ico\" sizes=\"any\">\n4660: \n4661: <?php if (isset($pageCanonicalUrl) && is_string($pageCanonicalUrl) && $pageCanonicalUrl !== ''): ?>"
+      },
+      {
+        "line": 4661,
+        "text": "4659: <link rel=\"icon\" href=\"/favicon.ico\" sizes=\"any\">\n4660: \n4661: <?php if (isset($pageCanonicalUrl) && is_string($pageCanonicalUrl) && $pageCanonicalUrl !== ''): ?>\n4662: <link rel=\"canonical\" href=\"<?= htmlspecialchars($pageCanonicalUrl, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8') ?>\">\n4663: <?php endif; ?>\n4664: </head>"
+      },
+      {
+        "line": 4662,
+        "text": "4660: \n4661: <?php if (isset($pageCanonicalUrl) && is_string($pageCanonicalUrl) && $pageCanonicalUrl !== ''): ?>\n4662: <link rel=\"canonical\" href=\"<?= htmlspecialchars($pageCanonicalUrl, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8') ?>\">\n4663: <?php endif; ?>\n4664: </head>"
+      },
+      {
+        "line": 4664,
+        "text": "4662: <link rel=\"canonical\" href=\"<?= htmlspecialchars($pageCanonicalUrl, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8') ?>\">\n4663: <?php endif; ?>\n4664: </head>"
+      }
+    ],
+    "start": null
+  },
+  "pages/services-index-rich.php": {
+    "bytes": 3889,
+    "line_count": 40,
+    "matches": [
+      {
+        "line": 6,
+        "text": "4: $pageMetaTitle = 'Услуги по ремонту и строительству домов в Москве и области — Servis-Remstroi';\n5: $pageMetaDescription = 'Каталог услуг Servis-Remstroi: фундамент, кровля, фасадная и внутренняя отделка, ремонт и реконструкция, пристройки и дополнительные работы.';\n6: $pageCanonicalUrl = 'https://servis-remstroi.ru/uslugi/';\n7: $pageHeroTitle = 'Каталог услуг';\n8: $pageHeroBreadcrumbs = [];\n9: $pageStylesheet = '/assets/css/service-directory-rich.css';"
+      },
+      {
+        "line": 9,
+        "text": "7: $pageHeroTitle = 'Каталог услуг';\n8: $pageHeroBreadcrumbs = [];\n9: $pageStylesheet = '/assets/css/service-directory-rich.css';\n10: $esc = static function ($value): string { return htmlspecialchars((string)$value, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8'); };\n11: $totalServices = 0;\n12: foreach ($catalog as $category) { $totalServices += count($category['services']); }"
+      }
+    ],
+    "start": "<?php\ndeclare(strict_types=1);\n$catalog = require APP_ROOT . '/includes/service-catalog.php';\n$pageMetaTitle = 'Услуги по ремонту и строительству домов в Москве и области — Servis-Remstroi';\n$pageMetaDescription = 'Каталог услуг Servis-Remstroi: фундамент, кровля, фасадная и внутренняя отделка, ремонт и реконструкция, пристройки и дополнительные работы.';\n$pageCanonicalUrl = 'https://servis-remstroi.ru/uslugi/';\n$pageHeroTitle = 'Каталог услуг';\n$pageHeroBreadcrumbs = [];\n$pageStylesheet = '/assets/css/service-directory-rich.css';\n$esc = static function ($value): string { return htmlspecialchars((string)$value, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8'); };\n$totalServices = 0;\nforeach ($catalog as $category) { $totalServices += count($category['services']); }\n?>\n<!doctype html>\n<html lang=\"ru\">\n<?php require APP_ROOT . '/includes/head.php'; ?>\n<body>\n<?php require APP_ROOT . '/includes/header.php'; ?>\n<main id=\"top\" class=\"sdi\">\n  <?php require APP_ROOT . '/includes/page-hero.php'; ?>\n  <section class=\"sdi-intro wrap\">\n    <div><span class=\"sdr-kicker\">SERVIS-REMSTROI · МОСКВА И МОСКОВСКАЯ ОБЛАСТЬ</span><h2>Работы по дому — от основания до завершающей отделки</h2><p>Выберите направление, чтобы посмотреть отдельные услуги. На страницах работ описаны состав, возможные варианты, этапы, контрольные точки и факторы стоимости.</p></div>\n    <div class=\"sdi-count\"><strong><?= $totalServices ?></strong><span>видов работ<br>в <?= count($catalog) ?> направлениях</span></div>\n  </section>\n  <section class=\"sdi-catalog wrap\" aria-labelledby=\"sdi-catalog-title\">\n    <div class=\"sdr-section-head\"><span class=\"sdr-kicker\">НАПРАВЛЕНИЯ</span><h2 id=\"sdi-catalog-title\">Выберите нужный раздел</h2><p>Список сгруппирован по характеру работ. Если задача затрагивает несколько направлений, их последовательность можно обсудить отдельно.</p></div>\n    <div class=\"sdi-grid\">\n    <?php foreach ($catalog as $i=>$category): ?>\n      <a class=\"sdi-card\" href=\"/uslugi/<?= rawurlencode($category['slug']) ?>/\">\n        <div class=\"sdi-card-media\"><img src=\"<?= $esc($category['image']) ?>\" alt=\"\" loading=\"lazy\" decoding=\"async\"><span><?= str_pad((string)($i+1),2,'0',STR_PAD_LEFT) ?></span></div>\n        <div class=\"sdi-card-copy\"><h3><?= $esc($category['title']) ?></h3><p><?= $esc($category['description']) ?></p><small><?= count($category['services']) ?> услуг в разделе</small><em>Перейти к услугам <b aria-hidden=\"true\">→</b></em></div>\n      </a>\n    <?php endforeach; ?>\n    </div>\n  </section>\n  <section class=\"sdi-how\" id=\"process\"><div class=\"wrap sdi-how-inner\"><div><span class=\"sdr-kicker\">КАК НАЧАТЬ</span><h2>Сначала задача и состояние объекта — затем состав работ</h2><p>По фотографиям и исходным данным можно обсудить направление и подготовить вопросы для осмотра. Точная смета зависит от размеров, материалов, состояния и доступности объекта.</p></div><button class=\"btn\" type=\"button\" data-open-callback>Обсудить задачу →</button></div></section>\n</main>\n<?php require APP_ROOT . '/includes/footer.php'; ?>\n<?php require APP_ROOT . '/includes/after-footer.php'; ?>\n</body></html>"
+  },
+  "pages/service-obshivka-saydingom.php": {
+    "bytes": 49024,
+    "line_count": 474,
+    "matches": [
+      {
+        "line": 6,
+        "text": "4: $pageMetaTitle = 'Обшивка фасада сайдингом в Москве и области — Servis-Remstroi';\n5: $pageMetaDescription = 'Обшивка дома сайдингом: осмотр основания, подбор облицовки, подсистема, оформление углов и проёмов, вентиляционный зазор и водоотвод. Состав работ и стоимость определяем по объекту.';\n6: $pageCanonicalUrl = 'https://servis-remstroi.ru/uslugi/naruzhnaya-otdelka/obshivka-saydingom/';\n7: $pageStylesheet = '/assets/css/service-obshivka-saydingom.css';\n8: $pageHeroTitle = 'Обшивка сайдингом';\n9: $pageHeroBreadcrumbs = ["
+      },
+      {
+        "line": 7,
+        "text": "5: $pageMetaDescription = 'Обшивка дома сайдингом: осмотр основания, подбор облицовки, подсистема, оформление углов и проёмов, вентиляционный зазор и водоотвод. Состав работ и стоимость определяем по объекту.';\n6: $pageCanonicalUrl = 'https://servis-remstroi.ru/uslugi/naruzhnaya-otdelka/obshivka-saydingom/';\n7: $pageStylesheet = '/assets/css/service-obshivka-saydingom.css';\n8: $pageHeroTitle = 'Обшивка сайдингом';\n9: $pageHeroBreadcrumbs = [\n10:     ['label' => 'Услуги', 'url' => '/uslugi/'],"
+      }
+    ],
+    "start": "<?php\ndeclare(strict_types=1);\n\n$pageMetaTitle = 'Обшивка фасада сайдингом в Москве и области — Servis-Remstroi';\n$pageMetaDescription = 'Обшивка дома сайдингом: осмотр основания, подбор облицовки, подсистема, оформление углов и проёмов, вентиляционный зазор и водоотвод. Состав работ и стоимость определяем по объекту.';\n$pageCanonicalUrl = 'https://servis-remstroi.ru/uslugi/naruzhnaya-otdelka/obshivka-saydingom/';\n$pageStylesheet = '/assets/css/service-obshivka-saydingom.css';\n$pageHeroTitle = 'Обшивка сайдингом';\n$pageHeroBreadcrumbs = [\n    ['label' => 'Услуги', 'url' => '/uslugi/'],\n    ['label' => 'Наружная отделка', 'url' => '/uslugi/naruzhnaya-otdelka/'],\n];\n$pagePath = '/uslugi/naruzhnaya-otdelka/obshivka-saydingom/';\n\n$e = static function ($value): string {\n    return htmlspecialchars((string) $value, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8');\n};\n\n$icon = static function (string $name): string {\n    $paths = [\n        'search' => '<circle cx=\"10.8\" cy=\"10.8\" r=\"6.8\"/><path d=\"m16 16 5 5\"/>',\n        'shield' => '<path d=\"M12 3 20 6v5.5c0 5-3.4 8.2-8 10.5-4.6-2.3-8-5.5-8-10.5V6l8-3Z\"/><path d=\"m8.5 12 2.2 2.2 4.8-5\"/>',\n        'layers' => '<path d=\"m12 3 9 5-9 5-9-5 9-5Z\"/><path d=\"m3 12 9 5 9-5M3 16l9 5 9-5\"/>',\n        'ruler' => '<path d=\"m4 16 12-12 5 5L9 21l-5-5Z\"/><path d=\"m13 7 3 3M10 10l2 2M7 13l3 3\"/>',\n        'clipboard' => '<rect x=\"5\" y=\"5\" width=\"14\" height=\"16\" rx=\"2\"/><path d=\"M9 5V4a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v1M8 11h8M8 15h8\"/>',\n        'wrench' => '<path d=\"M14.5 6.5a5 5 0 0 0-6.7 6.7L3 18l3 3 4.8-4.8a5 5 0 0 0 6.7-6.7l-3 3-3-3 3-3Z\"/>',\n        'wallet' => '<rect x=\"3\" y=\"6\" width=\"18\" height=\"15\" rx=\"2\"/><path d=\"M3 9V7a2 2 0 0 1 2-2h13M15 14h6M16.5 14h.1\"/>',\n        'check' => '<path d=\"m5 12 4.2 4.2L19 6.5\"/>',\n        'arrow' => '<path d=\"M4 12h16M13 5l7 7-7 7\"/>',\n        'home' => '<path d=\"m3 11 9-8 9 8M5 10v11h14V10M9 21v-7h6v7\"/>',\n        'panel' => '<path d=\"M4 4h16v16H4zM4 10h16M4 16h16M9 4v16M15 4v16\"/>',\n    ];\n    $content = $paths[$name] ?? $paths['check'];\n    return '<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" focusable=\"false\">'.$content.'</svg>';\n};\n\n$advantages = [\n    ['icon'=>'search','title'=>'Проверяем основание до обшивки','text'=>'Осматриваем стену, старую отделку и доступные деревянные элементы. Важно не закрыть панелями намокание, гниль или подвижные участки.'],\n    ['icon'=>'layers','title'=>'Подбираем состав фасадной системы','text'=>'Учитываем материал стен, выбранный сайдинг, необходимость утепления и условия проветривания за облицовкой.'],\n    ['icon'=>'ruler','title'=>'Продумываем узлы заранее','text'=>'Отдельно рассматриваем углы, откосы, цоколь, карнизы, водостоки и места примыкания к другим материалам.'],\n    ['icon'=>'clipboard','title'=>'Согласуем объём до начала','text'=>'Разделяем монтаж облицовки и дополнительные операции: демонтаж, ремонт основания, утепление, замену повреждённых элементов.'],\n];\n\n$stages = [\n    ['title'=>'Уточняем задачу','text'=>'Обсуждаем материал стен, состояние старой отделки, желаемый внешний вид и причины, по которым рассматривается сайдинг. Фотографии фасада помогают подготовить первичную консультацию.'],"
+  },
+  "pages/video-testimonials.php": {
+    "bytes": 5507,
+    "line_count": 110,
+    "matches": [
+      {
+        "line": 6,
+        "text": "4: $pageMetaTitle = 'Видеоотзывы клиентов — Servis-Remstroi';\n5: $pageMetaDescription = 'Посмотрите видеоотзывы клиентов Servis-Remstroi. Реальные видеоролики, которые можно открыть прямо на странице.';\n6: $pageStylesheet = '/assets/css/video-testimonials.css';\n7: $pageHeroTitle = 'Видеоотзывы';\n8: $pageHeroBreadcrumbs = [\n9:     ['label' => 'Отзывы', 'url' => '/otzyvy/'],"
+      }
+    ],
+    "start": "<?php\ndeclare(strict_types=1);\n\n$pageMetaTitle = 'Видеоотзывы клиентов — Servis-Remstroi';\n$pageMetaDescription = 'Посмотрите видеоотзывы клиентов Servis-Remstroi. Реальные видеоролики, которые можно открыть прямо на странице.';\n$pageStylesheet = '/assets/css/video-testimonials.css';\n$pageHeroTitle = 'Видеоотзывы';\n$pageHeroBreadcrumbs = [\n    ['label' => 'Отзывы', 'url' => '/otzyvy/'],\n];\n\n$e = static function ($value): string {\n    return htmlspecialchars((string) $value, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8');\n};\n$videoTestimonials = require APP_ROOT . '/includes/video-testimonials.php';\n$videoTestimonials = is_array($videoTestimonials) ? $videoTestimonials : [];\n$videoJson = json_encode(\n    $videoTestimonials,\n    JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_HEX_TAG | JSON_HEX_AMP | JSON_HEX_APOS | JSON_HEX_QUOT\n);\nif (!is_string($videoJson)) {\n    $videoJson = '[]';\n}\n?>\n<!doctype html>\n<html lang=\"ru\">\n<?php require APP_ROOT . '/includes/head.php'; ?>\n<body>\n<?php require APP_ROOT . '/includes/header.php'; ?>\n<main id=\"top\" class=\"vt-page\">\n    <?php require APP_ROOT . '/includes/page-hero.php'; ?>\n\n    <section class=\"vt-intro\">\n        <div class=\"wrap vt-intro-inner\">\n            <div>\n                <span class=\"vt-kicker\">ВИДЕО ОТ НАШИХ КЛИЕНТОВ</span>\n                <h2>Посмотрите видеоотзывы</h2>\n                <p>Короткий путь узнать впечатления из первых уст. Нажмите на кадр — ролик откроется в удобном плеере поверх страницы.</p>\n            </div>\n            <div class=\"vt-total\">\n                <strong><?= number_format(count($videoTestimonials), 0, ',', ' ') ?></strong>\n                <span>видеороликов</span>\n            </div>\n        </div>\n    </section>"
+  },
+  "includes/reviews-content.php": {
+    "bytes": 3507,
+    "line_count": 54,
+    "matches": [],
+    "start": null
+  },
+  "assets/css/reviews.css": {
+    "bytes": 6544,
+    "line_count": 50,
+    "matches": [],
+    "start": null
+  },
+  "includes/bootstrap.php": {
+    "bytes": 172,
+    "line_count": 7,
+    "matches": [],
+    "start": "<?php\ndeclare(strict_types=1);\n\n/** Общая точка инициализации сайта. */\nif (!defined('APP_ROOT')) {\n    define('APP_ROOT', dirname(__DIR__));\n}"
+  }
+}
