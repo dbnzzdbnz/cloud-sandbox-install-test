@@ -1,0 +1,22 @@
+{
+  "id": "publish-roof-leak-repair-pilot",
+  "name": "Create a fully detailed, unique, responsive 'Ремонт протечек' service page following the technical brief and reference design; wire the existing server-validated form, local photos, canonical and gallery",
+  "attempt": 1,
+  "status": "failed",
+  "exit_code": null,
+  "timed_out": false,
+  "timeout_seconds": 270,
+  "duration_seconds": 0.003,
+  "started_at_utc": "2026-12-02T00:39:41.858307+00:00",
+  "finished_at_utc": "2026-12-02T00:39:41.860329+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\publish-roof-leak-repair-pilot\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/publish-roof-leak-repair-pilot/workspace",
+  "stdout": "tasks/publish-roof-leak-repair-pilot/stdout.log",
+  "stderr": "tasks/publish-roof-leak-repair-pilot/stderr.log",
+  "artifacts": [],
+  "error": "UnicodeEncodeError: 'charmap' codec can't encode characters in position 85-90: character maps to <undefined>"
+}
