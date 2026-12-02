@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "c4f894b826a40cb9be4b9707757eafd3e7e57607",
+  "run_id": "46834296876",
+  "manifests": [
+    {
+      "path": "inbox/roof-cta-overlap-inspect-20261202a.json",
+      "name": "Inspect actual CTA overlap after scrolling into view",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 600,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 0,
+  "finished": true
+}

@@ -1,0 +1,25 @@
+{
+  "id": "roof-cta-overlap-inspect",
+  "name": "Find overlay element covering the white request form card at desktop width",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 540,
+  "duration_seconds": 9.85,
+  "started_at_utc": "2026-12-02T07:38:44.570379+00:00",
+  "finished_at_utc": "2026-12-02T07:38:54.418856+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\roof-cta-overlap-inspect\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/roof-cta-overlap-inspect/workspace",
+  "stdout": "tasks/roof-cta-overlap-inspect/stdout.log",
+  "stderr": "tasks/roof-cta-overlap-inspect/stderr.log",
+  "artifacts": [
+    "tasks/roof-cta-overlap-inspect/artifacts/cta-overlap-diagnostic.json",
+    "tasks/roof-cta-overlap-inspect/artifacts/cta-overlap-viewport.png"
+  ],
+  "error": null
+}

@@ -1,0 +1,65 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/cloud-sandbox-install-test",
+  "run_id": "46834296876",
+  "run_attempt": 1,
+  "source_commit": "c4f894b826a40cb9be4b9707757eafd3e7e57607",
+  "results_branch": "sandbox-results/run-46834296876-attempt-1",
+  "published_at_utc": "2026-12-02T07:38:56.158249+00:00",
+  "persisted_file_count": 9,
+  "persisted_bytes": 806879,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 498,
+      "sha256": "509d5f4f0212e94acde6d5a28c0306146472ac9dcc4225e28a13d47573eeb8e7"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 1512,
+      "sha256": "ea15be0ca7e840346314cd47d143a6c4cbe44eafcaacfc01e7d613a332785190"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 838,
+      "sha256": "c221cc9ff7dae5821537159beb3f0885c942a1a27344a2dd4bef90407733dca2"
+    },
+    {
+      "path": "tasks/roof-cta-overlap-inspect/artifacts/cta-overlap-diagnostic.json",
+      "size_bytes": 9102,
+      "sha256": "e2345ed54a7523cc273400e0ed517c7b44d1c4eb7bdd141ed1391fb470a25980"
+    },
+    {
+      "path": "tasks/roof-cta-overlap-inspect/artifacts/cta-overlap-viewport.png",
+      "size_bytes": 782185,
+      "sha256": "4d3ee4af6a28fad724e48f72b9d2a0abdf68bfee98231a35e967763df9b8cde1"
+    },
+    {
+      "path": "tasks/roof-cta-overlap-inspect/result.json",
+      "size_bytes": 1006,
+      "sha256": "a90947b73b3da75e3cf279abf957bcb861e104bc71fc90f91f8a0f2e8812bfa0"
+    },
+    {
+      "path": "tasks/roof-cta-overlap-inspect/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/roof-cta-overlap-inspect/stdout.log",
+      "size_bytes": 9104,
+      "sha256": "26e0edb0b078db4e06fc171d93ae4bedf51f07bb276c8bb2621342d29c3e5d0a"
+    },
+    {
+      "path": "tasks/roof-cta-overlap-inspect/workspace/_cloud_task.py",
+      "size_bytes": 2634,
+      "sha256": "589df1d1b2b05a0b8a004fb530583d99b5c2977362c621edb729615ae24ed0e0"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-46834296876"
+}
