@@ -1,0 +1,24 @@
+{
+  "id": "contacts-review-source-audit-20261202d",
+  "name": "Inspect exact review text and SEO root files using HTTP client only",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 300,
+  "duration_seconds": 8.737,
+  "started_at_utc": "2026-12-02T15:27:39.097416+00:00",
+  "finished_at_utc": "2026-12-02T15:27:47.834415+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\contacts-review-source-audit-20261202d\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/contacts-review-source-audit-20261202d/workspace",
+  "stdout": "tasks/contacts-review-source-audit-20261202d/stdout.log",
+  "stderr": "tasks/contacts-review-source-audit-20261202d/stderr.log",
+  "artifacts": [
+    "tasks/contacts-review-source-audit-20261202d/artifacts/contacts-review-source-audit.json"
+  ],
+  "error": null
+}
