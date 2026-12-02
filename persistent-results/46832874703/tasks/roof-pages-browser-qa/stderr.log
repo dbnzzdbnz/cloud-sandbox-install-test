@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "D:\a\cloud-sandbox-install-test\cloud-sandbox-install-test\cloud-sandbox-output\tasks\roof-pages-browser-qa\workspace\_cloud_task.py", line 96, in <module>
+    rr=context.request.get(urljoin(base,im["src"]))
+                           ^^^^^^^
+NameError: name 'urljoin' is not defined

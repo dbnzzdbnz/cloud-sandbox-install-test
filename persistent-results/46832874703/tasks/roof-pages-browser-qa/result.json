@@ -1,0 +1,22 @@
+{
+  "id": "roof-pages-browser-qa",
+  "name": "Verify all seven live roofing pages and regressions at desktop and mobile widths using installed Chrome",
+  "attempt": 1,
+  "status": "failed",
+  "exit_code": 1,
+  "timed_out": false,
+  "timeout_seconds": 840,
+  "duration_seconds": 11.736,
+  "started_at_utc": "2026-12-02T07:28:29.448921+00:00",
+  "finished_at_utc": "2026-12-02T07:28:41.186297+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\roof-pages-browser-qa\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/roof-pages-browser-qa/workspace",
+  "stdout": "tasks/roof-pages-browser-qa/stdout.log",
+  "stderr": "tasks/roof-pages-browser-qa/stderr.log",
+  "artifacts": [],
+  "error": "Task process exited with code 1."
+}

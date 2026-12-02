@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "6be02565325f6004fb23e1b3a1f69a51a5339c29",
+  "run_id": "46832874703",
+  "manifests": [
+    {
+      "path": "inbox/roof-pages-browser-qa-20261202a.json",
+      "name": "Browser QA for the seven deployed roofing service pages in system Chrome",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 900,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}
