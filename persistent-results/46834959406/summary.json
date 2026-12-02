@@ -1,0 +1,42 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-02T07:43:38.864671+00:00",
+  "finished_at_utc": "2026-12-02T07:43:55.894119+00:00",
+  "total_duration_seconds": 17.031,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "find-contact-drawer-source",
+      "name": "Find exact shared site files defining and animating the off-canvas contact drawer",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 540,
+      "duration_seconds": 17.021,
+      "started_at_utc": "2026-12-02T07:43:38.872756+00:00",
+      "finished_at_utc": "2026-12-02T07:43:55.894119+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\find-contact-drawer-source\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/find-contact-drawer-source/workspace",
+      "stdout": "tasks/find-contact-drawer-source/stdout.log",
+      "stderr": "tasks/find-contact-drawer-source/stderr.log",
+      "artifacts": [
+        "tasks/find-contact-drawer-source/artifacts/contact-drawer-source-files.json"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "candidate_files": {
+    "includes/after-footer.php": {
+      "size": 44293,
+      "sha256": "bbeb23d3475a2cd1f0ef5a180df54833f0194c7a5523c6e200f18e3c44aedf75",
+      "positions": {
+        "contact-drawer": [
+          3194,
+          3214,
+          11127
+        ],
+        "id=\"contact-drawer\"": [
+          3210
+        ]
+      }
+    },
+    "includes/head.php": {
+      "size": 118391,
+      "sha256": "3620c8701a5e88835565cbd8d398879758e15d23a81509fdd0e6e934dcd5d716",
+      "positions": {
+        "contact-drawer": [
+          31613,
+          31945,
+          44204
+        ],
+        ".drawer-body": [
+          32920,
+          42737
+        ],
+        ".drawer-phone-card": [
+          33018
+        ]
+      }
+    },
+    "includes/header.php": {
+      "size": 5856,
+      "sha256": "8bbdca2dbf17535fd1a8313c5d89ba399e342ece491bcbafe968269e4cb98428",
+      "positions": {
+        "contact-drawer": [
+          4040
+        ]
+      }
+    }
+  }
+}
