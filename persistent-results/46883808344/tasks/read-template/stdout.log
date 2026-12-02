@@ -1,0 +1,32 @@
+[
+  {
+    "path": "uslugi/fundamentnye-raboty/foundation-service-template.php",
+    "size": 29187,
+    "sha256": "60199d019ebc3e958fa8ae3debd7987132f02063e2a21647867a76ad41ec5979",
+    "artifact": "uslugi__fundamentnye-raboty__foundation-service-template.php.txt"
+  },
+  {
+    "path": "uslugi/fundamentnye-raboty/foundation-services-data.php",
+    "size": 117689,
+    "sha256": "aecd5b33cd2055fd6c185e14d7103a58daf8f93409dcb9a73311b8d080b0e29a",
+    "artifact": "uslugi__fundamentnye-raboty__foundation-services-data.php.txt"
+  },
+  {
+    "path": "assets/css/service-foundation-pages-v2.css",
+    "size": 42285,
+    "sha256": "34a57e15741c895cafaa12b4ac69080c78ea82595108353730e603955e5856ee",
+    "artifact": "assets__css__service-foundation-pages-v2.css.txt"
+  },
+  {
+    "path": "assets/js/foundation-service-form-validation.js",
+    "error": "Запрошенный файл или путь не найден."
+  },
+  {
+    "path": "includes/service-category.php",
+    "error": "Запрошенный файл или путь не найден."
+  },
+  {
+    "path": "pages/service-category.php",
+    "error": "Запрошенный файл или путь не найден."
+  }
+]

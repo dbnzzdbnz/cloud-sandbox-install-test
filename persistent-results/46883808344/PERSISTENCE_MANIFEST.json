@@ -1,0 +1,75 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/cloud-sandbox-install-test",
+  "run_id": "46883808344",
+  "run_attempt": 1,
+  "source_commit": "21b32996d23f94601fc1099992e1ebe82d4354f8",
+  "results_branch": "sandbox-results/run-46883808344-attempt-1",
+  "published_at_utc": "2026-12-02T12:42:56.825231+00:00",
+  "persisted_file_count": 11,
+  "persisted_bytes": 196958,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 553,
+      "sha256": "b990421020c568e210c1c934d427bcbb99a1117e607e2ad3cd7755e5f0a86c32"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 1652,
+      "sha256": "98f55f200de6b4f54a41069511b3749483e1b2a5205c3c37e7e71ef59cce9ca0"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 967,
+      "sha256": "002a8584b451b728974691f3265b76b6a3bfffa3299c25b20bc32ac3639340b0"
+    },
+    {
+      "path": "tasks/read-template/artifacts/assets__css__service-foundation-pages-v2.css.txt",
+      "size_bytes": 42285,
+      "sha256": "34a57e15741c895cafaa12b4ac69080c78ea82595108353730e603955e5856ee"
+    },
+    {
+      "path": "tasks/read-template/artifacts/source-inventory.json",
+      "size_bytes": 1220,
+      "sha256": "3caf1c51a1c1378667fc8a43f741a9d789d6c53cf9a4dc4035df088dcf926d4a"
+    },
+    {
+      "path": "tasks/read-template/artifacts/uslugi__fundamentnye-raboty__foundation-service-template.php.txt",
+      "size_bytes": 29187,
+      "sha256": "60199d019ebc3e958fa8ae3debd7987132f02063e2a21647867a76ad41ec5979"
+    },
+    {
+      "path": "tasks/read-template/artifacts/uslugi__fundamentnye-raboty__foundation-services-data.php.txt",
+      "size_bytes": 117689,
+      "sha256": "aecd5b33cd2055fd6c185e14d7103a58daf8f93409dcb9a73311b8d080b0e29a"
+    },
+    {
+      "path": "tasks/read-template/result.json",
+      "size_bytes": 1137,
+      "sha256": "df31327d604d87c84416b0e8bbdf014aeb9a184afc962dba574e9805210cf60d"
+    },
+    {
+      "path": "tasks/read-template/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/read-template/stdout.log",
+      "size_bytes": 1222,
+      "sha256": "e8a3b8d257ae8c872eb9557a0ce24937429742e04f076e740d082b2b4a591b52"
+    },
+    {
+      "path": "tasks/read-template/workspace/_cloud_task.py",
+      "size_bytes": 1046,
+      "sha256": "dfc27af4c7e84c9eb5fad850e32dd9f46d9e2e6706420fbca8c9f73f1fe45cca"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-46883808344"
+}

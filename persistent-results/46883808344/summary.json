@@ -1,0 +1,45 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-02T12:42:51.088534+00:00",
+  "finished_at_utc": "2026-12-02T12:42:55.776907+00:00",
+  "total_duration_seconds": 4.689,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "read-template",
+      "name": "Read-only inspection of reusable service page template files",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 240,
+      "duration_seconds": 4.681,
+      "started_at_utc": "2026-12-02T12:42:51.093908+00:00",
+      "finished_at_utc": "2026-12-02T12:42:55.776907+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\read-template\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/read-template/workspace",
+      "stdout": "tasks/read-template/stdout.log",
+      "stderr": "tasks/read-template/stderr.log",
+      "artifacts": [
+        "tasks/read-template/artifacts/assets__css__service-foundation-pages-v2.css.txt",
+        "tasks/read-template/artifacts/source-inventory.json",
+        "tasks/read-template/artifacts/uslugi__fundamentnye-raboty__foundation-service-template.php.txt",
+        "tasks/read-template/artifacts/uslugi__fundamentnye-raboty__foundation-services-data.php.txt"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
