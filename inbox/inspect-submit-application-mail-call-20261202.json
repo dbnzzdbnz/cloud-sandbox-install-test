@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "name": "Inspect exact live submit application mail call",
+  "workers": 1,
+  "timeout_seconds": 120,
+  "tasks": [
+    {
+      "id": "inspect_current_mail_call",
+      "name": "Read live handler mail() occurrences and surrounding source",
+      "timeout_seconds": 100,
+      "code": "import os,sys,json,re,hashlib\nfrom pathlib import Path\nsys.path.insert(0,os.environ[\"CLOUD_SANDBOX_HELPERS\"])\nfrom site_handler import SiteFilesApiClient\napi=SiteFilesApiClient.from_environment()\np=\"submit-application.php\"\nraw=api.read_bytes(p)\ns=raw.decode(\"utf-8-sig\",\"replace\")\nlines=s.splitlines()\nmatches=[]\nfor i,line in enumerate(lines):\n if re.search(r\"mail\\\\s*\\\\(\",line,re.I):\n  matches.append({\"line\":i+1,\"context\":\"\\\\n\".join(f\"{n+1}: {lines[n]}\" for n in range(max(0,i-5),min(len(lines),i+7)))})\nreport={\"bytes\":len(raw),\"sha256\":hashlib.sha256(raw).hexdigest(),\"mail_call_occurrences\":len(re.findall(r\"\\\\b@mail\\\\s*\\\\(|\\\\bmail\\\\s*\\\\(\",s,re.I)),\"mail_line_contexts\":matches,\"line_count\":len(lines)}\nout=Path(os.environ[\"CLOUD_TASK_ARTIFACTS\"]); out.mkdir(parents=True,exist_ok=True)\n(out/\"submit_application_mail_context.json\").write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding=\"utf-8\")\nprint(json.dumps(report,ensure_ascii=False,indent=2))\n"
+    }
+  ]
+}
