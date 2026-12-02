@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "D:\a\cloud-sandbox-install-test\cloud-sandbox-install-test\cloud-sandbox-output\tasks\gallery-catalog\workspace\_cloud_task.py", line 13, in <module>
+    php_result=api.execute_php(php_code,request_timeout_seconds=45)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\a\cloud-sandbox-install-test\cloud-sandbox-install-test\sandbox\site_handler.py", line 427, in execute_php
+    return self.transport.execute_php(code, request_timeout_seconds=request_timeout_seconds)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\a\cloud-sandbox-install-test\cloud-sandbox-install-test\sandbox\site_handler.py", line 381, in execute_php
+    response = self._post_form(
+               ^^^^^^^^^^^^^^^^
+  File "D:\a\cloud-sandbox-install-test\cloud-sandbox-install-test\sandbox\site_handler.py", line 304, in _post_form
+    raise SiteHandlerError(
+site_handler.SiteHandlerError: Выполнение завершилось ошибкой; установленный файл удалён.

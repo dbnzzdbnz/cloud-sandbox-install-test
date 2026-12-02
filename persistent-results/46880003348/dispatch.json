@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "61868c9fa7e823ad1c03d3fd3a62a2ed4d32044f",
+  "run_id": "46880003348",
+  "manifests": [
+    {
+      "path": "inbox/inspect-gallery-catalog-next-batch-20261202a.json",
+      "name": "Read current service catalog and visually inventory gallery image thumbnails",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 600,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}
