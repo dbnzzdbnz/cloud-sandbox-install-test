@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "352ce62693adac8687e827afa22e1ac78ef19f0f",
+  "run_id": "46930742786",
+  "manifests": [
+    {
+      "path": "inbox/install-ym-metrika-inspect-20261202.json",
+      "name": "Inspect shared head include and existing analytics before installation",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 300,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}

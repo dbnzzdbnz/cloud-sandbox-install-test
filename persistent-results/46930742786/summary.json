@@ -1,0 +1,40 @@
+{
+  "status": "failed",
+  "started_at_utc": "2026-12-02T17:01:52.574242+00:00",
+  "finished_at_utc": "2026-12-02T17:01:58.988391+00:00",
+  "total_duration_seconds": 6.414,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 0,
+    "failed": 1,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "inspect_templates",
+      "name": "Read common includes and verify live pages before insertion",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": 1,
+      "timed_out": false,
+      "timeout_seconds": 280,
+      "duration_seconds": 6.398,
+      "started_at_utc": "2026-12-02T17:01:52.588102+00:00",
+      "finished_at_utc": "2026-12-02T17:01:58.986355+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\inspect_templates\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/inspect_templates/workspace",
+      "stdout": "tasks/inspect_templates/stdout.log",
+      "stderr": "tasks/inspect_templates/stderr.log",
+      "artifacts": [],
+      "error": "Task process exited with code 1.",
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
