@@ -1,0 +1,40 @@
+{
+  "status": "failed",
+  "started_at_utc": "2026-12-02T12:21:35.813077+00:00",
+  "finished_at_utc": "2026-12-02T12:21:35.930268+00:00",
+  "total_duration_seconds": 0.118,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 0,
+    "failed": 1,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "gallery-visuals",
+      "name": "Read gallery thumbnails visually and generate labeled contact sheets for thematic selection",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": 1,
+      "timed_out": false,
+      "timeout_seconds": 840,
+      "duration_seconds": 0.108,
+      "started_at_utc": "2026-12-02T12:21:35.821118+00:00",
+      "finished_at_utc": "2026-12-02T12:21:35.930268+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\gallery-visuals\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/gallery-visuals/workspace",
+      "stdout": "tasks/gallery-visuals/stdout.log",
+      "stderr": "tasks/gallery-visuals/stderr.log",
+      "artifacts": [],
+      "error": "Task process exited with code 1.",
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

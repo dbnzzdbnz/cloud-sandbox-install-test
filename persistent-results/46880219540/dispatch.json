@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "73c060a2089a3efc6c3836340775e05cb5a33043",
+  "run_id": "46880219540",
+  "manifests": [
+    {
+      "path": "inbox/inspect-gallery-visual-contact-sheets-20261202a.json",
+      "name": "Generate visual contact sheets of company gallery thumbnails",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 900,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}
