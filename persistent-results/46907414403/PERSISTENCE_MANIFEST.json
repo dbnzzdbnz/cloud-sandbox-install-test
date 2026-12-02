@@ -1,0 +1,70 @@
+{
+  "status": "published",
+  "execution_status": "failed",
+  "execute_step_outcome": "failure",
+  "repository": "dbnzzdbnz/cloud-sandbox-install-test",
+  "run_id": "46907414403",
+  "run_attempt": 1,
+  "source_commit": "dd21c16aface434e54a9f98db68177365668f334",
+  "results_branch": "sandbox-results/run-46907414403-attempt-1",
+  "published_at_utc": "2026-12-02T14:51:42.707068+00:00",
+  "persisted_file_count": 10,
+  "persisted_bytes": 53063,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 549,
+      "sha256": "28bde7454b40f8ab8c6d176223bb874d2bfa889eab65e5a9e8fbec1f06b9bb82"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 1779,
+      "sha256": "b0fc81905d9d0cf5fdf5cd1936d56fa93063e11412a3e7ddaecfad23588f927e"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 1096,
+      "sha256": "6f42a4e4a176649cb48cc3a833fbaf384f9e0dfc37daa90c1bb2efcf5a7a5dd0"
+    },
+    {
+      "path": "tasks/publish-contacts-and-finish-reviews/artifacts/pre-change-backup/includes__footer.php",
+      "size_bytes": 4055,
+      "sha256": "a67975d5ac94bc167e63de62d618021b2a1733b425165a5bc33549c9ed42ee0d"
+    },
+    {
+      "path": "tasks/publish-contacts-and-finish-reviews/artifacts/pre-change-backup/includes__header.php",
+      "size_bytes": 5856,
+      "sha256": "8bbdca2dbf17535fd1a8313c5d89ba399e342ece491bcbafe968269e4cb98428"
+    },
+    {
+      "path": "tasks/publish-contacts-and-finish-reviews/artifacts/pre-change-backup/pages__reviews.php",
+      "size_bytes": 6092,
+      "sha256": "886b4afa39bec1366fbd0ec292f58ac7dd078ab5e2c0be8562440dc11f770f3a"
+    },
+    {
+      "path": "tasks/publish-contacts-and-finish-reviews/result.json",
+      "size_bytes": 1269,
+      "sha256": "757b880955a7f5d56907804dd53d55cba3bbfe6e7fe67bb0d5f88a653f264ccd"
+    },
+    {
+      "path": "tasks/publish-contacts-and-finish-reviews/stderr.log",
+      "size_bytes": 1332,
+      "sha256": "506970dbaeb212f3bacfa95f465ff06fad82ef09a22eeb39255e4398bbc6c21a"
+    },
+    {
+      "path": "tasks/publish-contacts-and-finish-reviews/stdout.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/publish-contacts-and-finish-reviews/workspace/_cloud_task.py",
+      "size_bytes": 31035,
+      "sha256": "a61ccd3f1b6c3861bf98cedf9c0819fd5a365fbc55863d43a5e22798e74091dd"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-46907414403"
+}

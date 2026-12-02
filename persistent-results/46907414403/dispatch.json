@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "dd21c16aface434e54a9f98db68177365668f334",
+  "run_id": "46907414403",
+  "manifests": [
+    {
+      "path": "inbox/publish-contacts-reviews-20261202a.json",
+      "name": "Complete the requested Contacts route and existing textual Reviews page; repair shared navigation links",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 1500,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}

@@ -1,0 +1,44 @@
+{
+  "status": "failed",
+  "started_at_utc": "2026-12-02T14:51:35.253259+00:00",
+  "finished_at_utc": "2026-12-02T14:51:40.834223+00:00",
+  "total_duration_seconds": 5.581,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 0,
+    "failed": 1,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "publish-contacts-and-finish-reviews",
+      "name": "Publish one requested Contacts page, verify homepage text reviews, repair nav links and run link/browser QA",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": 1,
+      "timed_out": false,
+      "timeout_seconds": 1440,
+      "duration_seconds": 5.568,
+      "started_at_utc": "2026-12-02T14:51:35.263381+00:00",
+      "finished_at_utc": "2026-12-02T14:51:40.832078+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\publish-contacts-and-finish-reviews\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/publish-contacts-and-finish-reviews/workspace",
+      "stdout": "tasks/publish-contacts-and-finish-reviews/stdout.log",
+      "stderr": "tasks/publish-contacts-and-finish-reviews/stderr.log",
+      "artifacts": [
+        "tasks/publish-contacts-and-finish-reviews/artifacts/pre-change-backup/includes__footer.php",
+        "tasks/publish-contacts-and-finish-reviews/artifacts/pre-change-backup/includes__header.php",
+        "tasks/publish-contacts-and-finish-reviews/artifacts/pre-change-backup/pages__reviews.php"
+      ],
+      "error": "Task process exited with code 1.",
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
