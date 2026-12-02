@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "2bf8f1aa5c0d9e292b9919c818bc1b97d7f32673",
+  "run_id": "46835627871",
+  "manifests": [
+    {
+      "path": "inbox/drawer-position-probe-20261202a.json",
+      "name": "Probe fixed-position animation for contact drawer without transforms",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 900,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 0,
+  "finished": true
+}
