@@ -1,0 +1,774 @@
+{
+  "files": {
+    "assets/css/service-zalivka-fundamentov.css": {
+      "bytes": 40225,
+      "sha256": "dd4c085c0f1f3f1186e6052c7f8cd287a0a2355e9fe7e26cf84c67cdc02ed018"
+    },
+    "uslugi/fundamentnye-raboty/foundation-service-template.php": {
+      "bytes": 29187,
+      "sha256": "b0dae72949b41e12dae1b5c900bdc41faaaddd9d5396558acb69da4460e4f580"
+    },
+    "uslugi/fundamentnye-raboty/foundation-services-data.php": {
+      "bytes": 117689,
+      "sha256": "aecd5b33cd2055fd6c185e14d7103a58daf8f93409dcb9a73311b8d080b0e29a"
+    }
+  },
+  "pages": [
+    {
+      "slug": "lentochnye-fundamenty",
+      "viewport": "desktop",
+      "http": 200,
+      "scrollWidth": 1440,
+      "svgCount": 65,
+      "iconFirst": [
+        {
+          "tag": "svg",
+          "cls": "",
+          "width": 30,
+          "height": 30,
+          "cssWidth": "30px",
+          "cssHeight": "30px",
+          "fontSize": "17px",
+          "display": "block",
+          "position": "static",
+          "overflow": "hidden",
+          "svgCount": 0
+        },
+        {
+          "tag": "svg",
+          "cls": "",
+          "width": 30,
+          "height": 30,
+          "cssWidth": "30px",
+          "cssHeight": "30px",
+          "fontSize": "17px",
+          "display": "block",
+          "position": "static",
+          "overflow": "hidden",
+          "svgCount": 0
+        }
+      ],
+      "jsErrors": []
+    },
+    {
+      "slug": "monolitnye-osnovaniya",
+      "viewport": "desktop",
+      "http": 200,
+      "scrollWidth": 1440,
+      "svgCount": 65,
+      "iconFirst": [
+        {
+          "tag": "svg",
+          "cls": "",
+          "width": 30,
+          "height": 30,
+          "cssWidth": "30px",
+          "cssHeight": "30px",
+          "fontSize": "17px",
+          "display": "block",
+          "position": "static",
+          "overflow": "hidden",
+          "svgCount": 0
+        },
+        {
+          "tag": "svg",
+          "cls": "",
+          "width": 30,
+          "height": 30,
+          "cssWidth": "30px",
+          "cssHeight": "30px",
+          "fontSize": "17px",
+          "display": "block",
+          "position": "static",
+          "overflow": "hidden",
+          "svgCount": 0
+        }
+      ],
+      "jsErrors": []
+    },
+    {
+      "slug": "remont-staryh-fundamentov",
+      "viewport": "desktop",
+      "http": 200,
+      "scrollWidth": 1440,
+      "svgCount": 65,
+      "iconFirst": [
+        {
+          "tag": "svg",
+          "cls": "",
+          "width": 30,
+          "height": 30,
+          "cssWidth": "30px",
+          "cssHeight": "30px",
+          "fontSize": "17px",
+          "display": "block",
+          "position": "static",
+          "overflow": "hidden",
+          "svgCount": 0
+        },
+        {
+          "tag": "svg",
+          "cls": "",
+          "width": 30,
+          "height": 30,
+          "cssWidth": "30px",
+          "cssHeight": "30px",
+          "fontSize": "17px",
+          "display": "block",
+          "position": "static",
+          "overflow": "hidden",
+          "svgCount": 0
+        }
+      ],
+      "jsErrors": []
+    },
+    {
+      "slug": "usilenie-i-ukreplenie",
+      "viewport": "desktop",
+      "http": 200,
+      "scrollWidth": 1440,
+      "svgCount": 65,
+      "iconFirst": [
+        {
+          "tag": "svg",
+          "cls": "",
+          "width": 30,
+          "height": 30,
+          "cssWidth": "30px",
+          "cssHeight": "30px",
+          "fontSize": "17px",
+          "display": "block",
+          "position": "static",
+          "overflow": "hidden",
+          "svgCount": 0
+        },
+        {
+          "tag": "svg",
+          "cls": "",
+          "width": 30,
+          "height": 30,
+          "cssWidth": "30px",
+          "cssHeight": "30px",
+          "fontSize": "17px",
+          "display": "block",
+          "position": "static",
+          "overflow": "hidden",
+          "svgCount": 0
+        }
+      ],
+      "jsErrors": []
+    },
+    {
+      "slug": "gidroizolyatsiya-fundamenta",
+      "viewport": "desktop",
+      "http": 200,
+      "scrollWidth": 1440,
+      "svgCount": 65,
+      "iconFirst": [
+        {
+          "tag": "svg",
+          "cls": "",
+          "width": 30,
+          "height": 30,
+          "cssWidth": "30px",
+          "cssHeight": "30px",
+          "fontSize": "17px",
+          "display": "block",
+          "position": "static",
+          "overflow": "hidden",
+          "svgCount": 0
+        },
+        {
+          "tag": "svg",
+          "cls": "",
+          "width": 30,
+          "height": 30,
+          "cssWidth": "30px",
+          "cssHeight": "30px",
+          "fontSize": "17px",
+          "display": "block",
+          "position": "static",
+          "overflow": "hidden",
+          "svgCount": 0
+        }
+      ],
+      "jsErrors": []
+    },
+    {
+      "slug": "uteplenie-tsokolya",
+      "viewport": "desktop",
+      "http": 200,
+      "scrollWidth": 1440,
+      "svgCount": 65,
+      "iconFirst": [
+        {
+          "tag": "svg",
+          "cls": "",
+          "width": 30,
+          "height": 30,
+          "cssWidth": "30px",
+          "cssHeight": "30px",
+          "fontSize": "17px",
+          "display": "block",
+          "position": "static",
+          "overflow": "hidden",
+          "svgCount": 0
+        },
+        {
+          "tag": "svg",
+          "cls": "",
+          "width": 30,
+          "height": 30,
+          "cssWidth": "30px",
+          "cssHeight": "30px",
+          "fontSize": "17px",
+          "display": "block",
+          "position": "static",
+          "overflow": "hidden",
+          "svgCount": 0
+        }
+      ],
+      "jsErrors": []
+    },
+    {
+      "slug": "otmostka-vokrug-doma",
+      "viewport": "desktop",
+      "http": 200,
+      "scrollWidth": 1440,
+      "svgCount": 65,
+      "iconFirst": [
+        {
+          "tag": "svg",
+          "cls": "",
+          "width": 30,
+          "height": 30,
+          "cssWidth": "30px",
+          "cssHeight": "30px",
+          "fontSize": "17px",
+          "display": "block",
+          "position": "static",
+          "overflow": "hidden",
+          "svgCount": 0
+        },
+        {
+          "tag": "svg",
+          "cls": "",
+          "width": 30,
+          "height": 30,
+          "cssWidth": "30px",
+          "cssHeight": "30px",
+          "fontSize": "17px",
+          "display": "block",
+          "position": "static",
+          "overflow": "hidden",
+          "svgCount": 0
+        }
+      ],
+      "jsErrors": []
+    },
+    {
+      "slug": "lentochnye-fundamenty",
+      "viewport": "tablet",
+      "http": 200,
+      "scrollWidth": 768,
+      "svgCount": 65,
+      "iconFirst": [
+        {
+          "tag": "svg",
+          "cls": "",
+          "width": 30,
+          "height": 30,
+          "cssWidth": "30px",
+          "cssHeight": "30px",
+          "fontSize": "17px",
+          "display": "block",
+          "position": "static",
+          "overflow": "hidden",
+          "svgCount": 0
+        },
+        {
+          "tag": "svg",
+          "cls": "",
+          "width": 30,
+          "height": 30,
+          "cssWidth": "30px",
+          "cssHeight": "30px",
+          "fontSize": "17px",
+          "display": "block",
+          "position": "static",
+          "overflow": "hidden",
+          "svgCount": 0
+        }
+      ],
+      "jsErrors": []
+    },
+    {
+      "slug": "monolitnye-osnovaniya",
+      "viewport": "tablet",
+      "http": 200,
+      "scrollWidth": 768,
+      "svgCount": 65,
+      "iconFirst": [
+        {
+          "tag": "svg",
+          "cls": "",
+          "width": 30,
+          "height": 30,
+          "cssWidth": "30px",
+          "cssHeight": "30px",
+          "fontSize": "17px",
+          "display": "block",
+          "position": "static",
+          "overflow": "hidden",
+          "svgCount": 0
+        },
+        {
+          "tag": "svg",
+          "cls": "",
+          "width": 30,
+          "height": 30,
+          "cssWidth": "30px",
+          "cssHeight": "30px",
+          "fontSize": "17px",
+          "display": "block",
+          "position": "static",
+          "overflow": "hidden",
+          "svgCount": 0
+        }
+      ],
+      "jsErrors": []
+    },
+    {
+      "slug": "remont-staryh-fundamentov",
+      "viewport": "tablet",
+      "http": 200,
+      "scrollWidth": 768,
+      "svgCount": 65,
+      "iconFirst": [
+        {
+          "tag": "svg",
+          "cls": "",
+          "width": 30,
+          "height": 30,
+          "cssWidth": "30px",
+          "cssHeight": "30px",
+          "fontSize": "17px",
+          "display": "block",
+          "position": "static",
+          "overflow": "hidden",
+          "svgCount": 0
+        },
+        {
+          "tag": "svg",
+          "cls": "",
+          "width": 30,
+          "height": 30,
+          "cssWidth": "30px",
+          "cssHeight": "30px",
+          "fontSize": "17px",
+          "display": "block",
+          "position": "static",
+          "overflow": "hidden",
+          "svgCount": 0
+        }
+      ],
+      "jsErrors": []
+    },
+    {
+      "slug": "usilenie-i-ukreplenie",
+      "viewport": "tablet",
+      "http": 200,
+      "scrollWidth": 768,
+      "svgCount": 65,
+      "iconFirst": [
+        {
+          "tag": "svg",
+          "cls": "",
+          "width": 30,
+          "height": 30,
+          "cssWidth": "30px",
+          "cssHeight": "30px",
+          "fontSize": "17px",
+          "display": "block",
+          "position": "static",
+          "overflow": "hidden",
+          "svgCount": 0
+        },
+        {
+          "tag": "svg",
+          "cls": "",
+          "width": 30,
+          "height": 30,
+          "cssWidth": "30px",
+          "cssHeight": "30px",
+          "fontSize": "17px",
+          "display": "block",
+          "position": "static",
+          "overflow": "hidden",
+          "svgCount": 0
+        }
+      ],
+      "jsErrors": []
+    },
+    {
+      "slug": "gidroizolyatsiya-fundamenta",
+      "viewport": "tablet",
+      "http": 200,
+      "scrollWidth": 768,
+      "svgCount": 65,
+      "iconFirst": [
+        {
+          "tag": "svg",
+          "cls": "",
+          "width": 30,
+          "height": 30,
+          "cssWidth": "30px",
+          "cssHeight": "30px",
+          "fontSize": "17px",
+          "display": "block",
+          "position": "static",
+          "overflow": "hidden",
+          "svgCount": 0
+        },
+        {
+          "tag": "svg",
+          "cls": "",
+          "width": 30,
+          "height": 30,
+          "cssWidth": "30px",
+          "cssHeight": "30px",
+          "fontSize": "17px",
+          "display": "block",
+          "position": "static",
+          "overflow": "hidden",
+          "svgCount": 0
+        }
+      ],
+      "jsErrors": []
+    },
+    {
+      "slug": "uteplenie-tsokolya",
+      "viewport": "tablet",
+      "http": 200,
+      "scrollWidth": 768,
+      "svgCount": 65,
+      "iconFirst": [
+        {
+          "tag": "svg",
+          "cls": "",
+          "width": 30,
+          "height": 30,
+          "cssWidth": "30px",
+          "cssHeight": "30px",
+          "fontSize": "17px",
+          "display": "block",
+          "position": "static",
+          "overflow": "hidden",
+          "svgCount": 0
+        },
+        {
+          "tag": "svg",
+          "cls": "",
+          "width": 30,
+          "height": 30,
+          "cssWidth": "30px",
+          "cssHeight": "30px",
+          "fontSize": "17px",
+          "display": "block",
+          "position": "static",
+          "overflow": "hidden",
+          "svgCount": 0
+        }
+      ],
+      "jsErrors": []
+    },
+    {
+      "slug": "otmostka-vokrug-doma",
+      "viewport": "tablet",
+      "http": 200,
+      "scrollWidth": 768,
+      "svgCount": 65,
+      "iconFirst": [
+        {
+          "tag": "svg",
+          "cls": "",
+          "width": 30,
+          "height": 30,
+          "cssWidth": "30px",
+          "cssHeight": "30px",
+          "fontSize": "17px",
+          "display": "block",
+          "position": "static",
+          "overflow": "hidden",
+          "svgCount": 0
+        },
+        {
+          "tag": "svg",
+          "cls": "",
+          "width": 30,
+          "height": 30,
+          "cssWidth": "30px",
+          "cssHeight": "30px",
+          "fontSize": "17px",
+          "display": "block",
+          "position": "static",
+          "overflow": "hidden",
+          "svgCount": 0
+        }
+      ],
+      "jsErrors": []
+    },
+    {
+      "slug": "lentochnye-fundamenty",
+      "viewport": "mobile",
+      "http": 200,
+      "scrollWidth": 390,
+      "svgCount": 65,
+      "iconFirst": [
+        {
+          "tag": "svg",
+          "cls": "",
+          "width": 30,
+          "height": 30,
+          "cssWidth": "30px",
+          "cssHeight": "30px",
+          "fontSize": "17px",
+          "display": "block",
+          "position": "static",
+          "overflow": "hidden",
+          "svgCount": 0
+        },
+        {
+          "tag": "svg",
+          "cls": "",
+          "width": 30,
+          "height": 30,
+          "cssWidth": "30px",
+          "cssHeight": "30px",
+          "fontSize": "17px",
+          "display": "block",
+          "position": "static",
+          "overflow": "hidden",
+          "svgCount": 0
+        }
+      ],
+      "jsErrors": []
+    },
+    {
+      "slug": "monolitnye-osnovaniya",
+      "viewport": "mobile",
+      "http": 200,
+      "scrollWidth": 390,
+      "svgCount": 65,
+      "iconFirst": [
+        {
+          "tag": "svg",
+          "cls": "",
+          "width": 30,
+          "height": 30,
+          "cssWidth": "30px",
+          "cssHeight": "30px",
+          "fontSize": "17px",
+          "display": "block",
+          "position": "static",
+          "overflow": "hidden",
+          "svgCount": 0
+        },
+        {
+          "tag": "svg",
+          "cls": "",
+          "width": 30,
+          "height": 30,
+          "cssWidth": "30px",
+          "cssHeight": "30px",
+          "fontSize": "17px",
+          "display": "block",
+          "position": "static",
+          "overflow": "hidden",
+          "svgCount": 0
+        }
+      ],
+      "jsErrors": []
+    },
+    {
+      "slug": "remont-staryh-fundamentov",
+      "viewport": "mobile",
+      "http": 200,
+      "scrollWidth": 390,
+      "svgCount": 65,
+      "iconFirst": [
+        {
+          "tag": "svg",
+          "cls": "",
+          "width": 30,
+          "height": 30,
+          "cssWidth": "30px",
+          "cssHeight": "30px",
+          "fontSize": "17px",
+          "display": "block",
+          "position": "static",
+          "overflow": "hidden",
+          "svgCount": 0
+        },
+        {
+          "tag": "svg",
+          "cls": "",
+          "width": 30,
+          "height": 30,
+          "cssWidth": "30px",
+          "cssHeight": "30px",
+          "fontSize": "17px",
+          "display": "block",
+          "position": "static",
+          "overflow": "hidden",
+          "svgCount": 0
+        }
+      ],
+      "jsErrors": []
+    },
+    {
+      "slug": "usilenie-i-ukreplenie",
+      "viewport": "mobile",
+      "http": 200,
+      "scrollWidth": 390,
+      "svgCount": 65,
+      "iconFirst": [
+        {
+          "tag": "svg",
+          "cls": "",
+          "width": 30,
+          "height": 30,
+          "cssWidth": "30px",
+          "cssHeight": "30px",
+          "fontSize": "17px",
+          "display": "block",
+          "position": "static",
+          "overflow": "hidden",
+          "svgCount": 0
+        },
+        {
+          "tag": "svg",
+          "cls": "",
+          "width": 30,
+          "height": 30,
+          "cssWidth": "30px",
+          "cssHeight": "30px",
+          "fontSize": "17px",
+          "display": "block",
+          "position": "static",
+          "overflow": "hidden",
+          "svgCount": 0
+        }
+      ],
+      "jsErrors": []
+    },
+    {
+      "slug": "gidroizolyatsiya-fundamenta",
+      "viewport": "mobile",
+      "http": 200,
+      "scrollWidth": 390,
+      "svgCount": 65,
+      "iconFirst": [
+        {
+          "tag": "svg",
+          "cls": "",
+          "width": 30,
+          "height": 30,
+          "cssWidth": "30px",
+          "cssHeight": "30px",
+          "fontSize": "17px",
+          "display": "block",
+          "position": "static",
+          "overflow": "hidden",
+          "svgCount": 0
+        },
+        {
+          "tag": "svg",
+          "cls": "",
+          "width": 30,
+          "height": 30,
+          "cssWidth": "30px",
+          "cssHeight": "30px",
+          "fontSize": "17px",
+          "display": "block",
+          "position": "static",
+          "overflow": "hidden",
+          "svgCount": 0
+        }
+      ],
+      "jsErrors": []
+    },
+    {
+      "slug": "uteplenie-tsokolya",
+      "viewport": "mobile",
+      "http": 200,
+      "scrollWidth": 390,
+      "svgCount": 65,
+      "iconFirst": [
+        {
+          "tag": "svg",
+          "cls": "",
+          "width": 30,
+          "height": 30,
+          "cssWidth": "30px",
+          "cssHeight": "30px",
+          "fontSize": "17px",
+          "display": "block",
+          "position": "static",
+          "overflow": "hidden",
+          "svgCount": 0
+        },
+        {
+          "tag": "svg",
+          "cls": "",
+          "width": 30,
+          "height": 30,
+          "cssWidth": "30px",
+          "cssHeight": "30px",
+          "fontSize": "17px",
+          "display": "block",
+          "position": "static",
+          "overflow": "hidden",
+          "svgCount": 0
+        }
+      ],
+      "jsErrors": []
+    },
+    {
+      "slug": "otmostka-vokrug-doma",
+      "viewport": "mobile",
+      "http": 200,
+      "scrollWidth": 390,
+      "svgCount": 65,
+      "iconFirst": [
+        {
+          "tag": "svg",
+          "cls": "",
+          "width": 30,
+          "height": 30,
+          "cssWidth": "30px",
+          "cssHeight": "30px",
+          "fontSize": "17px",
+          "display": "block",
+          "position": "static",
+          "overflow": "hidden",
+          "svgCount": 0
+        },
+        {
+          "tag": "svg",
+          "cls": "",
+          "width": 30,
+          "height": 30,
+          "cssWidth": "30px",
+          "cssHeight": "30px",
+          "fontSize": "17px",
+          "display": "block",
+          "position": "static",
+          "overflow": "hidden",
+          "svgCount": 0
+        }
+      ],
+      "jsErrors": []
+    }
+  ]
+}

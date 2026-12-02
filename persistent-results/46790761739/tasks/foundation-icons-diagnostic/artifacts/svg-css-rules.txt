@@ -1,0 +1,41 @@
+.sf-phone-link>svg,.sf-phone-link>span:first-child{width:42px;height:42px;padding:8px;border-radius:14px;background:#edf5df;color:#46731e}
+.sf-intro-mark svg{width:32px;height:32px}
+.sf-check-list svg{flex:none;width:19px;height:19px;color:#77a928}
+.sf-intro-card-foot svg{width:25px;height:25px}
+.sf-quick-nav svg{width:18px;height:18px;color:#6c9e22}
+.sf-icon{display:grid;place-items:center;flex:none;width:50px;height:50px;border-radius:16px;background:#edf5df;color:#4d7b1d}
+.sf-icon svg{width:30px;height:30px}
+.sf-type-card .sf-icon{width:56px;height:56px}
+.sf-note>svg{flex:none;width:37px;height:37px;color:#58821f}
+.sf-stage-card .sf-icon{width:51px;height:51px}
+.sf-process-foot-icon{display:grid;place-items:center;flex:none;width:48px;height:48px;border-radius:15px;background:#e4efcf;color:#527d1d}
+.sf-process-foot-icon svg{width:31px;height:31px}
+.sf-quality-item svg{width:27px;height:27px}
+.sf-gallery-controls svg,.sf-lightbox-stage>button svg{width:21px;height:21px}
+.sf-gallery-foot svg{width:17px;height:17px}
+.sf-estimate-list>div>svg{width:37px;height:37px;padding:7px;border-radius:12px;background:#e5efD3;color:#5f8d26}
+.sf-estimate-card-icon{display:grid;place-items:center;width:55px;height:55px;margin-bottom:18px;border-radius:18px;background:#fff1b1;color:#6c941a}
+.sf-estimate-card-icon svg{width:32px;height:32px}
+.sf-estimate-free>svg{width:35px;height:35px;padding:5px;border-radius:11px;background:#f0f5e5;color:#648f24}
+.sf-faq-contact>svg{width:40px;height:40px;padding:7px;border-radius:13px;background:#e7f0d8;color:#638e26}
+.sf-order-points svg{width:18px;height:18px;color:#d4f18e}
+.sf-order-phone>svg{width:40px;height:40px;padding:8px;border-radius:13px;background:#ffffff20;color:#fff}
+.sf-order-side-icon{display:grid;place-items:center;width:52px;height:52px;margin-bottom:16px;border-radius:16px;background:#ffffff1a;color:#f1dc71}
+.sf-order-side-icon svg{width:32px;height:32px}
+ .sf-lightbox-stage>button svg{width:17px;height:17px}
+.sf-estimate-card-icon{position:relative;z-index:2}
+.sf-order-benefit-icon{display:grid;place-items:center;flex:none;width:46px;height:46px;border:1px solid #ffffff24;border-radius:15px;background:#ffffff12;color:#e8f3c9}
+.sf-order-benefit-icon svg{width:27px;height:27px}
+.sf-order-direct-icon{display:grid;place-items:center;width:42px;height:42px;border-radius:14px;background:#ffffff15;color:#f5dc72}
+.sf-order-direct-icon svg{width:25px;height:25px}
+.sf-order-form-badge svg{width:16px;height:16px}
+.sf-order-submit-v2>svg{width:20px;height:20px;flex:none}
+ .sf-order-benefit-icon{width:41px;height:41px;border-radius:13px}
+/* Navigation, gallery interaction, inline SVG controls and readable service copy */
+.sf-page .sf-quick-nav a>svg,.sf-page .sf-quick-nav a>span{position:relative;z-index:1}
+.sf-page .sf-inline-arrow-icon{display:inline-block;width:18px;height:18px;flex:none;vertical-align:middle}
+.sf-page .sf-text-button .sf-inline-arrow-icon,.sf-page .sf-inline-link .sf-inline-arrow-icon{margin-left:4px}
+.sf-page .sf-bottom-links .sf-inline-arrow-icon{width:17px;height:17px}
+.sf-page .sf-gallery-zoom svg{display:block;width:17px;height:17px}
+.sf-page .sf-lightbox-head button svg{display:block;width:18px;height:18px}
+.sf-page .sf-faq-toggle-icon{display:block;flex:none;width:18px;height:18px;color:#719b3a}

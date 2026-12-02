@@ -1,0 +1,49 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-02T01:53:35.582872+00:00",
+  "finished_at_utc": "2026-12-02T01:54:18.858110+00:00",
+  "total_duration_seconds": 43.274,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "foundation-icons-diagnostic",
+      "name": "Inspect SVG icon sizes, styles and screenshots on all foundation service pages",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 900,
+      "duration_seconds": 43.264,
+      "started_at_utc": "2026-12-02T01:53:35.590669+00:00",
+      "finished_at_utc": "2026-12-02T01:54:18.856090+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\foundation-icons-diagnostic\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/foundation-icons-diagnostic/workspace",
+      "stdout": "tasks/foundation-icons-diagnostic/stdout.log",
+      "stderr": "tasks/foundation-icons-diagnostic/stderr.log",
+      "artifacts": [
+        "tasks/foundation-icons-diagnostic/artifacts/foundation-icon-diagnostics.json",
+        "tasks/foundation-icons-diagnostic/artifacts/foundation-icons-desktop.png",
+        "tasks/foundation-icons-diagnostic/artifacts/foundation-icons-mobile.png",
+        "tasks/foundation-icons-diagnostic/artifacts/foundation-icons-tablet.png",
+        "tasks/foundation-icons-diagnostic/artifacts/foundation-service-template.php.txt",
+        "tasks/foundation-icons-diagnostic/artifacts/foundation-services-data.php.txt",
+        "tasks/foundation-icons-diagnostic/artifacts/service-zalivka-fundamentov.css.txt",
+        "tasks/foundation-icons-diagnostic/artifacts/svg-css-rules.txt"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
