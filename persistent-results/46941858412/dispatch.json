@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "7160a1e8b685e62d1f52ffa0a178a6dc41c4bfb1",
+  "run_id": "46941858412",
+  "manifests": [
+    {
+      "path": "inbox/inspect-mail-dns-records-20261202.json",
+      "name": "Inspect SPF DMARC DKIM DNS records on hosting runtime",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 180,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 0,
+  "finished": true
+}

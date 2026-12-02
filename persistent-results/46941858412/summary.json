@@ -1,0 +1,42 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-02T18:35:18.389887+00:00",
+  "finished_at_utc": "2026-12-02T18:35:19.794511+00:00",
+  "total_duration_seconds": 1.404,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "inspect_mail_dns",
+      "name": "Query public SPF DMARC and common DKIM selector records",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 160,
+      "duration_seconds": 1.394,
+      "started_at_utc": "2026-12-02T18:35:18.397891+00:00",
+      "finished_at_utc": "2026-12-02T18:35:19.793510+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\inspect_mail_dns\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/inspect_mail_dns/workspace",
+      "stdout": "tasks/inspect_mail_dns/stdout.log",
+      "stderr": "tasks/inspect_mail_dns/stderr.log",
+      "artifacts": [
+        "tasks/inspect_mail_dns/artifacts/domain_mail_dns.json"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

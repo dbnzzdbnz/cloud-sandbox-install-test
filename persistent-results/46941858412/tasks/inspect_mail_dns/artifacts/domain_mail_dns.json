@@ -1,0 +1,46 @@
+{
+  "php_dns_diagnostic": {
+    "ok": true,
+    "outcome": "success",
+    "request_id": "25aef4dcfd488216afa2d2aefed69a67",
+    "message": "Файл успешно выполнен; временная версия из _sandbox удалена.",
+    "path": "_sandbox/cloud-sandbox-d61a6bd52172d03900f27f00.php",
+    "status": "выполнен и удалён из _sandbox",
+    "bytes": 1157,
+    "size": "1.13 КБ",
+    "backup": null,
+    "lint": {
+      "exit_code": 0,
+      "output": "No syntax errors detected in /home/c/cw398002/public_html/_sandbox/.watcher-stage-e6e1al4jjoml1WIfCuX"
+    },
+    "disk_verification": {
+      "checked": true,
+      "ok": true,
+      "expected_sha256": "0cb41874d6c963e7e0066fb55af502b3b61134dd12a210f4db44e557cce5612b",
+      "actual_sha256": "0cb41874d6c963e7e0066fb55af502b3b61134dd12a210f4db44e557cce5612b",
+      "expected_bytes": 1157,
+      "actual_bytes": 1157
+    },
+    "lock_wait_seconds": 0,
+    "notices": [
+      "Проверка файла на диске пройдена: SHA-256 и размер совпадают.",
+      "Временный файл из _sandbox удалён после успешного выполнения."
+    ],
+    "execution": {
+      "status": "completed",
+      "error": null,
+      "diagnostics_present": false,
+      "executed": true,
+      "success": true,
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "{\"spf_records\":[\"v=spf1 include:_spf.timeweb.ru ~all\"],\"dmarc_records\":[],\"dkim_txt_records\":{\"mail\":[],\"default\":[],\"selector1\":[],\"s1\":[]}}",
+      "stderr": "",
+      "stdout_truncated": false,
+      "stderr_truncated": false,
+      "stdout_total_bytes": 141,
+      "stderr_total_bytes": 0
+    },
+    "sandbox_cleaned": true
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/cloud-sandbox-install-test",
+  "run_id": "46941858412",
+  "run_attempt": 1,
+  "source_commit": "7160a1e8b685e62d1f52ffa0a178a6dc41c4bfb1",
+  "results_branch": "sandbox-results/run-46941858412-attempt-1",
+  "published_at_utc": "2026-12-02T18:35:21.771405+00:00",
+  "persisted_file_count": 8,
+  "persisted_bytes": 8906,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 498,
+      "sha256": "84a1c55713af6f77a3412b298dda13797ea7787202398c862644ba42f2e6c289"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 1362,
+      "sha256": "213bc3bf70ad04179b3f04360152e30cef2d456f5e8a8a8f9431c37341fd37b2"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 707,
+      "sha256": "ffb5cbabd58b46efe5c89bd0809abb63837cc5d7b3632a79121a8239bc16adfb"
+    },
+    {
+      "path": "tasks/inspect_mail_dns/artifacts/domain_mail_dns.json",
+      "size_bytes": 1813,
+      "sha256": "a88222d5dae4978190e192880c269234a245ec9107e552a6ca38de0f7cf09980"
+    },
+    {
+      "path": "tasks/inspect_mail_dns/result.json",
+      "size_bytes": 859,
+      "sha256": "e38388f68f51a77a25dbdc380891fe1cf0d6afb69e3a60104571aff3171c36b4"
+    },
+    {
+      "path": "tasks/inspect_mail_dns/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/inspect_mail_dns/stdout.log",
+      "size_bytes": 1815,
+      "sha256": "3494fe7dc408f2b14d64d36173305b4ca3d3934512cd05dc45f34e2bfdcf24d3"
+    },
+    {
+      "path": "tasks/inspect_mail_dns/workspace/_cloud_task.py",
+      "size_bytes": 1852,
+      "sha256": "0eaf133a24816faea7ca69d2f938093efd896a6a6cc72db5862f656100ee501b"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-46941858412"
+}
