@@ -1,0 +1,100 @@
+{
+  "status": "published",
+  "execution_status": "failed",
+  "execute_step_outcome": "failure",
+  "repository": "dbnzzdbnz/cloud-sandbox-install-test",
+  "run_id": "46778653802",
+  "run_attempt": 1,
+  "source_commit": "7f6cc5fa110e18df2d750d44f0954a1bd63c976c",
+  "results_branch": "sandbox-results/run-46778653802-attempt-1",
+  "published_at_utc": "2026-12-02T00:25:59.135853+00:00",
+  "persisted_file_count": 16,
+  "persisted_bytes": 146729,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 511,
+      "sha256": "407bde70e20e4bbd4d27b14c93bd8c8999de81c205ddc445d5d237baea46c3f1"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 2435,
+      "sha256": "3df1b9655e1de6c88ac77fa110039ac1c0c557f9b72fd1685fc30c953afce092"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 1685,
+      "sha256": "122e43297c703217b11c1020383b6e9321ceeca8bcb040c3c56a29155e0f8bab"
+    },
+    {
+      "path": "tasks/inspect-roof-repair-template-and-form/artifacts/includes__after-footer.php.txt",
+      "size_bytes": 44293,
+      "sha256": "bbeb23d3475a2cd1f0ef5a180df54833f0194c7a5523c6e200f18e3c44aedf75"
+    },
+    {
+      "path": "tasks/inspect-roof-repair-template-and-form/artifacts/includes__bootstrap.php.txt",
+      "size_bytes": 172,
+      "sha256": "2b3cad5fab7b9ff7e3b4b62b0f8c5bfc383f3cd06801904ca652e40e3d5951ef"
+    },
+    {
+      "path": "tasks/inspect-roof-repair-template-and-form/artifacts/includes__page-hero.php.txt",
+      "size_bytes": 3794,
+      "sha256": "4536061cf6b5425607272db3a1dab411bdc5e0893662d8ec3881f8e23e762164"
+    },
+    {
+      "path": "tasks/inspect-roof-repair-template-and-form/artifacts/includes__service-catalog.php.txt",
+      "size_bytes": 6906,
+      "sha256": "5b078f6dace84444475906b375fbfbfc0f701f70fb0cce94403d1658b1d27d18"
+    },
+    {
+      "path": "tasks/inspect-roof-repair-template-and-form/artifacts/pages__service-placeholder.php.txt",
+      "size_bytes": 7182,
+      "sha256": "c91e151d2e2bc7bae048de9cd443faacdf4ce78a7f229f854ccef4f736cbedb1"
+    },
+    {
+      "path": "tasks/inspect-roof-repair-template-and-form/artifacts/pages__service-zalivka-fundamentov.php.txt",
+      "size_bytes": 60615,
+      "sha256": "d4117d46b4e380bb54d646523aed838317ba3fcf075ccb9d345f395e479ee939"
+    },
+    {
+      "path": "tasks/inspect-roof-repair-template-and-form/artifacts/submit-application.php.txt",
+      "size_bytes": 11626,
+      "sha256": "91328f8fbc623774bd5d60c75bbb36b78b8e9e5a62537d3076f754e2abd4d412"
+    },
+    {
+      "path": "tasks/inspect-roof-repair-template-and-form/artifacts/uslugi__krovelnye-raboty__index.php.txt",
+      "size_bytes": 239,
+      "sha256": "e6243f9f6a82d6d9b36d2657ddb6afad40c01d1d212f5b4b823c62dc93b0c952"
+    },
+    {
+      "path": "tasks/inspect-roof-repair-template-and-form/artifacts/uslugi__krovelnye-raboty__remont-protechek__index.php.txt",
+      "size_bytes": 254,
+      "sha256": "adfeaeb2b9f04f62e18c9524bcc007ea40fe0b54a57e45255ba11952f1571bd7"
+    },
+    {
+      "path": "tasks/inspect-roof-repair-template-and-form/result.json",
+      "size_bytes": 1901,
+      "sha256": "3bfc3bcf53be44ae2de24251e457e8358b540caf6e431d5cd58a7a5932878ccf"
+    },
+    {
+      "path": "tasks/inspect-roof-repair-template-and-form/stderr.log",
+      "size_bytes": 2014,
+      "sha256": "45e013b1d4daacd150ff9ffa3503ce9a63003afdc28b0c457aff3110c12b9acc"
+    },
+    {
+      "path": "tasks/inspect-roof-repair-template-and-form/stdout.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/inspect-roof-repair-template-and-form/workspace/_cloud_task.py",
+      "size_bytes": 3102,
+      "sha256": "1194d96dad683008326c2c6f9a7abd76cf93e89d9758b72a37a2efff88821616"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-46778653802"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "inspect-roof-repair-template-and-form",
+  "name": "Read exact target route and its placeholder source, reference implementation, service catalog, shared form endpoint and stylesheet dependencies",
+  "attempt": 1,
+  "status": "failed",
+  "exit_code": 1,
+  "timed_out": false,
+  "timeout_seconds": 220,
+  "duration_seconds": 46.76,
+  "started_at_utc": "2026-12-02T00:25:10.591889+00:00",
+  "finished_at_utc": "2026-12-02T00:25:57.353401+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\inspect-roof-repair-template-and-form\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/inspect-roof-repair-template-and-form/workspace",
+  "stdout": "tasks/inspect-roof-repair-template-and-form/stdout.log",
+  "stderr": "tasks/inspect-roof-repair-template-and-form/stderr.log",
+  "artifacts": [
+    "tasks/inspect-roof-repair-template-and-form/artifacts/includes__after-footer.php.txt",
+    "tasks/inspect-roof-repair-template-and-form/artifacts/includes__bootstrap.php.txt",
+    "tasks/inspect-roof-repair-template-and-form/artifacts/includes__page-hero.php.txt",
+    "tasks/inspect-roof-repair-template-and-form/artifacts/includes__service-catalog.php.txt",
+    "tasks/inspect-roof-repair-template-and-form/artifacts/pages__service-placeholder.php.txt",
+    "tasks/inspect-roof-repair-template-and-form/artifacts/pages__service-zalivka-fundamentov.php.txt",
+    "tasks/inspect-roof-repair-template-and-form/artifacts/submit-application.php.txt",
+    "tasks/inspect-roof-repair-template-and-form/artifacts/uslugi__krovelnye-raboty__index.php.txt",
+    "tasks/inspect-roof-repair-template-and-form/artifacts/uslugi__krovelnye-raboty__remont-protechek__index.php.txt"
+  ],
+  "error": "Task process exited with code 1."
+}

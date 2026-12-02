@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "7f6cc5fa110e18df2d750d44f0954a1bd63c976c",
+  "run_id": "46778653802",
+  "manifests": [
+    {
+      "path": "inbox/inspect_roof_repair_template_20261202.json",
+      "name": "Inspect placeholder, reference page and roof leak service route",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 250,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}
