@@ -1,0 +1,105 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/cloud-sandbox-install-test",
+  "run_id": "46834561886",
+  "run_attempt": 1,
+  "source_commit": "83430d6f93a7b32e7dd0947932ed8530075fa7f6",
+  "results_branch": "sandbox-results/run-46834561886-attempt-1",
+  "published_at_utc": "2026-12-02T07:41:07.427216+00:00",
+  "persisted_file_count": 17,
+  "persisted_bytes": 7205232,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 515,
+      "sha256": "6491cd1d9e63bfe84f755e23e3414f5c091ced2c46b35636079868942866fac1"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 2118,
+      "sha256": "43aed026de8e8739e1691d7cee9fce1a8f67e893e3358999c9bf59dede5d333c"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 1356,
+      "sha256": "5ab7092f9dac36ce125f6dbe9e70bc62d01217faea6e3c40f4a1b45331259e47"
+    },
+    {
+      "path": "tasks/roof-overflow-breakpoints/artifacts/overflow-1180-0.png",
+      "size_bytes": 734325,
+      "sha256": "8b20384c08e635191489e72647f23702a826bb3466817a5e10268498a87a0845"
+    },
+    {
+      "path": "tasks/roof-overflow-breakpoints/artifacts/overflow-1180-1.png",
+      "size_bytes": 740694,
+      "sha256": "a16aad08744dc27dbb1dad8c73814e1c1a093f746472b10ed3d1e557177fcd73"
+    },
+    {
+      "path": "tasks/roof-overflow-breakpoints/artifacts/overflow-1180-2.png",
+      "size_bytes": 733775,
+      "sha256": "511f1e1580535ee8e50e0fadb648479a690093d60b4dc7039a848a73e38eb938"
+    },
+    {
+      "path": "tasks/roof-overflow-breakpoints/artifacts/overflow-1200-0.png",
+      "size_bytes": 743984,
+      "sha256": "dfe78a26b6c6f24e94779175825082942a6e82563d73ceafab6c1047d1579dd0"
+    },
+    {
+      "path": "tasks/roof-overflow-breakpoints/artifacts/overflow-1200-1.png",
+      "size_bytes": 749542,
+      "sha256": "915814cb54ac8e4262f72d2f224bfe7e2b2b386c5bcec23b3541a655ab5c6b20"
+    },
+    {
+      "path": "tasks/roof-overflow-breakpoints/artifacts/overflow-1200-2.png",
+      "size_bytes": 740810,
+      "sha256": "0c3433fd14aa71f194b5f568d69a1472489c30b6b8e70cdf3901cea4774e6d14"
+    },
+    {
+      "path": "tasks/roof-overflow-breakpoints/artifacts/overflow-1280-0.png",
+      "size_bytes": 777274,
+      "sha256": "924aeb204631b25060730b6dbd28adc7644214e50de2e3289eedc68cbd83b966"
+    },
+    {
+      "path": "tasks/roof-overflow-breakpoints/artifacts/overflow-1280-1.png",
+      "size_bytes": 796078,
+      "sha256": "307cfff4abb1d246b2644e28ca4022944f94b5492f541b74550fb7bc63c2ba46"
+    },
+    {
+      "path": "tasks/roof-overflow-breakpoints/artifacts/overflow-1280-2.png",
+      "size_bytes": 852667,
+      "sha256": "dffc1acf93bff5ada23a1ceb1e8aab2928d212537f7afe82eb502d0041bd9293"
+    },
+    {
+      "path": "tasks/roof-overflow-breakpoints/artifacts/roof-overflow-breakpoints.json",
+      "size_bytes": 297914,
+      "sha256": "812466733f9fd23d288a94da6cb56684bba54ca468afd8c27f0cffa3789c04db"
+    },
+    {
+      "path": "tasks/roof-overflow-breakpoints/result.json",
+      "size_bytes": 1578,
+      "sha256": "f1707e3c5cdddc0a3462c029ed425f7c2f793e1abe20406cbbd8a71585e32b81"
+    },
+    {
+      "path": "tasks/roof-overflow-breakpoints/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/roof-overflow-breakpoints/stdout.log",
+      "size_bytes": 30325,
+      "sha256": "e52e256e2cfa441a3212b1367b5429faa757dfa08c51912dab1ae0ca75f98309"
+    },
+    {
+      "path": "tasks/roof-overflow-breakpoints/workspace/_cloud_task.py",
+      "size_bytes": 2277,
+      "sha256": "dbc13960d10d96a402150d4e7cc961c808232060542a54c3c79517f143cfa2e2"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-46834561886"
+}

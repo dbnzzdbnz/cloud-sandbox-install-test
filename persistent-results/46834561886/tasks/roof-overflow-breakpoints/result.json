@@ -1,0 +1,33 @@
+{
+  "id": "roof-overflow-breakpoints",
+  "name": "Find exact elements extending beyond viewport between 1200px and desktop widths",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 840,
+  "duration_seconds": 20.095,
+  "started_at_utc": "2026-12-02T07:40:45.501032+00:00",
+  "finished_at_utc": "2026-12-02T07:41:05.598083+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\roof-overflow-breakpoints\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/roof-overflow-breakpoints/workspace",
+  "stdout": "tasks/roof-overflow-breakpoints/stdout.log",
+  "stderr": "tasks/roof-overflow-breakpoints/stderr.log",
+  "artifacts": [
+    "tasks/roof-overflow-breakpoints/artifacts/overflow-1180-0.png",
+    "tasks/roof-overflow-breakpoints/artifacts/overflow-1180-1.png",
+    "tasks/roof-overflow-breakpoints/artifacts/overflow-1180-2.png",
+    "tasks/roof-overflow-breakpoints/artifacts/overflow-1200-0.png",
+    "tasks/roof-overflow-breakpoints/artifacts/overflow-1200-1.png",
+    "tasks/roof-overflow-breakpoints/artifacts/overflow-1200-2.png",
+    "tasks/roof-overflow-breakpoints/artifacts/overflow-1280-0.png",
+    "tasks/roof-overflow-breakpoints/artifacts/overflow-1280-1.png",
+    "tasks/roof-overflow-breakpoints/artifacts/overflow-1280-2.png",
+    "tasks/roof-overflow-breakpoints/artifacts/roof-overflow-breakpoints.json"
+  ],
+  "error": null
+}
