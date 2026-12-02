@@ -1,0 +1,75 @@
+{
+  "status": "published",
+  "execution_status": "failed",
+  "execute_step_outcome": "failure",
+  "repository": "dbnzzdbnz/cloud-sandbox-install-test",
+  "run_id": "46878048732",
+  "run_attempt": 1,
+  "source_commit": "9fdeb54a49ebd3760cfe622ed50989be9f59c103",
+  "results_branch": "sandbox-results/run-46878048732-attempt-1",
+  "published_at_utc": "2026-12-02T12:09:00.494011+00:00",
+  "persisted_file_count": 11,
+  "persisted_bytes": 7128441,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 510,
+      "sha256": "94c1c932ee615ce3bf7ea64f15f348c89d098a060a58afae5604aab1057176b8"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 1673,
+      "sha256": "b8478584d9422f1cc8a76010233df9759458ea850252f3de4a528ef92624b4a4"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 1001,
+      "sha256": "138e8fe24e5f3153d01429ff30438068c0ca1bf1c5cb233a86dc1c76a13f7ed8"
+    },
+    {
+      "path": "tasks/publish-siding/artifacts/pre-change-backup/obshivka-saydingom-index.php",
+      "size_bytes": 258,
+      "sha256": "64450ecc9e1c12d6dd63c3cd8406e508c6203ed67321b4a5f5a90952320a0d8a"
+    },
+    {
+      "path": "tasks/publish-siding/artifacts/siding-deployment-report.json",
+      "size_bytes": 29328,
+      "sha256": "402986843aafcc2457b165a8cd08b611dc6eeda2834cd56df9ebea30b7efde4c"
+    },
+    {
+      "path": "tasks/publish-siding/artifacts/siding-pilot-desktop.png",
+      "size_bytes": 4463238,
+      "sha256": "9b7306efe3f3143d52599888d321d82122f9176dcea639c9b6859684df753768"
+    },
+    {
+      "path": "tasks/publish-siding/artifacts/siding-pilot-mobile.png",
+      "size_bytes": 2544262,
+      "sha256": "c81f1626064698601240da6fab3d099e455dabaf44f052a05b42832c33ccd067"
+    },
+    {
+      "path": "tasks/publish-siding/result.json",
+      "size_bytes": 1158,
+      "sha256": "91179ecb288f3cf9bd614ebb07c68102253814258d424622468155e0543c7ecb"
+    },
+    {
+      "path": "tasks/publish-siding/stderr.log",
+      "size_bytes": 1393,
+      "sha256": "4126b036c36cf999cf3c5ba5be135be82e1e5f4f687b81b0cd791b055b4b3066"
+    },
+    {
+      "path": "tasks/publish-siding/stdout.log",
+      "size_bytes": 145,
+      "sha256": "18a0347cc6082f5af4e6141899698ba1b77c7551c252bb328429d2a41025fc39"
+    },
+    {
+      "path": "tasks/publish-siding/workspace/_cloud_task.py",
+      "size_bytes": 85475,
+      "sha256": "c63285a74c2d4ab779611b83802d0cc3e0a63998ebce9909eec4a8fa9a7c52a5"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-46878048732"
+}

@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "D:\a\cloud-sandbox-install-test\cloud-sandbox-install-test\cloud-sandbox-output\tasks\publish-siding\workspace\_cloud_task.py", line 112, in <module>
+    print(json.dumps({'status':report['status'],'target_url':report['target_url'],'files':report['files'],'h1':page_info['h1'],'h2_count':len(page.locator('h2').all()),'content_chars':len(page_info['body']),'diagram_count':page_info['diagramCount'],'form':form,'breakpoints':browser_report['breakpoints'],'page_errors':browser_report['page_errors'],'mail_delivery':'not tested','site_files_modified':True,'database_modified':False,'credentials_emitted':False},ensure_ascii=True))
+                                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\playwright\sync_api\_generated.py", line 10622, in all
+    return mapping.from_impl_list(self._sync(self._impl_obj.all()))
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\playwright\_impl\_sync_base.py", line 112, in _sync
+    raise Error("Event loop is closed! Is Playwright already stopped?")
+playwright._impl._errors.Error: Event loop is closed! Is Playwright already stopped?
