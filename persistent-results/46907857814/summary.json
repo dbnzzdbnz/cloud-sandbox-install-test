@@ -1,0 +1,44 @@
+{
+  "status": "failed",
+  "started_at_utc": "2026-12-02T14:53:36.185342+00:00",
+  "finished_at_utc": "2026-12-02T14:54:09.241083+00:00",
+  "total_duration_seconds": 33.055,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 0,
+    "failed": 1,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "publish-contacts-and-finish-reviews-retry",
+      "name": "Publish requested Contacts page, finish textual reviews and verify internal links",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": 1,
+      "timed_out": false,
+      "timeout_seconds": 1440,
+      "duration_seconds": 33.045,
+      "started_at_utc": "2026-12-02T14:53:36.193150+00:00",
+      "finished_at_utc": "2026-12-02T14:54:09.239070+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\publish-contacts-and-finish-reviews-retry\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/publish-contacts-and-finish-reviews-retry/workspace",
+      "stdout": "tasks/publish-contacts-and-finish-reviews-retry/stdout.log",
+      "stderr": "tasks/publish-contacts-and-finish-reviews-retry/stderr.log",
+      "artifacts": [
+        "tasks/publish-contacts-and-finish-reviews-retry/artifacts/pre-change-backup/includes__footer.php",
+        "tasks/publish-contacts-and-finish-reviews-retry/artifacts/pre-change-backup/includes__header.php",
+        "tasks/publish-contacts-and-finish-reviews-retry/artifacts/pre-change-backup/pages__reviews.php"
+      ],
+      "error": "Task process exited with code 1.",
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
