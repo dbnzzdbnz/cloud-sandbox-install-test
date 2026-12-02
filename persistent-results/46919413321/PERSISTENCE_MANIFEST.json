@@ -1,0 +1,60 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/cloud-sandbox-install-test",
+  "run_id": "46919413321",
+  "run_attempt": 1,
+  "source_commit": "d2349e531a9c376a1016501c38880b38cf0c3683",
+  "results_branch": "sandbox-results/run-46919413321-attempt-1",
+  "published_at_utc": "2026-12-02T15:50:47.786831+00:00",
+  "persisted_file_count": 8,
+  "persisted_bytes": 659873,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 518,
+      "sha256": "2fb5bce410896908d2ff8c2e8cccfcbb1c21d034d23f2b17265e5c86804c9155"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 1549,
+      "sha256": "d4592a6c09980bf73d48aec82fb3d8a1311733abaaf2b4d3544b512b9a2ddc83"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 869,
+      "sha256": "e38fab53e71b1e0da484652843e269c4cefcd809a653e654d15d722ef54b9001"
+    },
+    {
+      "path": "tasks/site-source-snapshots-for-fixes-20261202a/artifacts/site-source-snapshots.json",
+      "size_bytes": 650195,
+      "sha256": "fc4f5f9265c9d3e33a06171c4396782f666e49e26b4fb5329e2bbe7999f8195b"
+    },
+    {
+      "path": "tasks/site-source-snapshots-for-fixes-20261202a/result.json",
+      "size_bytes": 1045,
+      "sha256": "e03af47cf03b84ffbbffe364c3d165420b20c5a57078d473dad5c91ed7d8d3f3"
+    },
+    {
+      "path": "tasks/site-source-snapshots-for-fixes-20261202a/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/site-source-snapshots-for-fixes-20261202a/stdout.log",
+      "size_bytes": 3778,
+      "sha256": "315c352b6b82b67cdeef5aa631ae329b7393f507db31b71d09e94ffc9e4cf282"
+    },
+    {
+      "path": "tasks/site-source-snapshots-for-fixes-20261202a/workspace/_cloud_task.py",
+      "size_bytes": 1919,
+      "sha256": "cec5ca48f68c0f908dfb99927d9a350f1189291c834d35c4585e9ffb6c142aaa"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-46919413321"
+}

@@ -1,0 +1,113 @@
+SITE_SOURCE_SNAPSHOTS=SUCCESS
+{
+  "includes/head.php": {
+    "bytes": 118391,
+    "sha256": "3620c8701a5e88835565cbd8d398879758e15d23a81509fdd0e6e934dcd5d716",
+    "error": null
+  },
+  "includes/after-footer.php": {
+    "bytes": 44293,
+    "sha256": "bbeb23d3475a2cd1f0ef5a180df54833f0194c7a5523c6e200f18e3c44aedf75",
+    "error": null
+  },
+  "includes/header.php": {
+    "bytes": 5857,
+    "sha256": "1acd70530d190902bab48c4d94663bccd74481bfa23613d8e2d302c23018fc36",
+    "error": null
+  },
+  "includes/footer.php": {
+    "bytes": 4055,
+    "sha256": "a51562438407c4cc5133411d47ee7ebe60153062458240ead84a4bd6699fec28",
+    "error": null
+  },
+  "pages/contacts.php": {
+    "bytes": 6015,
+    "sha256": "577ab56263fe341efeb10608fdfc16be4548cd5a9423dc3bef4d658b00f66f8a",
+    "error": null
+  },
+  "pages/services-index-rich.php": {
+    "bytes": 3889,
+    "sha256": "4b74c916246942c210ad859954b2554c6b3754db70b50ced6015126de54ace7a",
+    "error": null
+  },
+  "pages/service-category-rich.php": {
+    "bytes": 7418,
+    "sha256": "f4f1eed9755f93223a81743f69852d544d22ac7330cec99b5c35a6b618d521ca",
+    "error": null
+  },
+  "pages/service-category-rich-data.php": {
+    "bytes": 32535,
+    "sha256": "be71c213e9ab5cbe02eee1b616ba2b26e3d83964e59ec6dd7c19e4743a14d65f",
+    "error": null
+  },
+  "pages/service-placeholder.php": {
+    "bytes": 7182,
+    "sha256": "c91e151d2e2bc7bae048de9cd443faacdf4ce78a7f229f854ccef4f736cbedb1",
+    "error": null
+  },
+  "pages/service-zalivka-fundamentov.php": {
+    "bytes": 60615,
+    "sha256": "4a54437fa8aac6aec53d9f54dea589ad4d1cba5db8bf6a772ef0e05902a1bfa1",
+    "error": null
+  },
+  "assets/css/contacts.css": {
+    "bytes": 6104,
+    "sha256": "4371303bba03c7706b7a37c96562ccf5259a2642c276b8001f0c700a08a300b6",
+    "error": null
+  },
+  "assets/css/service-directory-rich.css": {
+    "bytes": 9147,
+    "sha256": "1054ff8dba7921b14f02c74ca8d9e96204d50906b6a2c674b440aaa085e61e7f",
+    "error": null
+  },
+  "assets/css/service-foundation-pages-v2.css": {
+    "bytes": 42285,
+    "sha256": "34a57e15741c895cafaa12b4ac69080c78ea82595108353730e603955e5856ee",
+    "error": null
+  },
+  "assets/css/service-exterior-pages-v2.css": {
+    "bytes": 42285,
+    "sha256": "34a57e15741c895cafaa12b4ac69080c78ea82595108353730e603955e5856ee",
+    "error": null
+  },
+  "assets/css/service-interior-pages-v2.css": {
+    "bytes": 42285,
+    "sha256": "34a57e15741c895cafaa12b4ac69080c78ea82595108353730e603955e5856ee",
+    "error": null
+  },
+  "assets/css/service-repair-pages-v2.css": {
+    "bytes": 42285,
+    "sha256": "34a57e15741c895cafaa12b4ac69080c78ea82595108353730e603955e5856ee",
+    "error": null
+  },
+  "assets/css/service-extra-pages-v2.css": {
+    "bytes": 42285,
+    "sha256": "34a57e15741c895cafaa12b4ac69080c78ea82595108353730e603955e5856ee",
+    "error": null
+  },
+  "assets/css/service-zalivka-fundamentov.css": {
+    "bytes": 40225,
+    "sha256": "dd4c085c0f1f3f1186e6052c7f8cd287a0a2355e9fe7e26cf84c67cdc02ed018",
+    "error": null
+  },
+  "assets/css/service-obshivka-saydingom.css": {
+    "bytes": 22587,
+    "sha256": "6a4e44da6d776c63ea3159e56a9a3483f91ae2e5bea511c347a577569a9c8393",
+    "error": null
+  },
+  "assets/css/service-remont-protechek.css": {
+    "bytes": 34334,
+    "sha256": "f03a9e28873927cd918359c768626c7ad326d1027dfe18ce8b55f41908a797ce",
+    "error": null
+  },
+  "assets/js/service-obshivka-saydingom.js": {
+    "bytes": 1720,
+    "sha256": "0d83eb078296263cae5188a1ee5dbfbc7187fad939855defa1b0ecb5994f3e5c",
+    "error": null
+  },
+  "assets/js/service-remont-protechek.js": {
+    "bytes": 6682,
+    "sha256": "64cff81dc8b4928114b508275eb84b261885eb939a68826990f7ed85e4facb4c",
+    "error": null
+  }
+}
