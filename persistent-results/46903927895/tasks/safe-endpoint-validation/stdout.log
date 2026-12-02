@@ -1,0 +1,15 @@
+{
+  "status": "success",
+  "get": {
+    "status": 405,
+    "allow": "POST",
+    "message_excerpt": "<!doctype html>\n<html lang=\"ru\"><head><meta charset=\"utf-8\">\n<base href=\"/\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><meta name=\"theme-color\" content=\"#245c12\"><meta name=\"description\" content=\"Откройте страницу сайта и заполните одну из форм заявки.\"><title>Нужна отправка формы — Servis-Remstroi</title><link rel=\"preload\" as=\"image\" href=\"assets/images/hero/servis-hero-house-hq.png\"><style>@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;"
+  },
+  "invalid_post": {
+    "status": 422,
+    "message_excerpt": "<!doctype html>\n<html lang=\"ru\"><head><meta charset=\"utf-8\">\n<base href=\"/\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><meta name=\"theme-color\" content=\"#245c12\"><meta name=\"description\" content=\"Укажите имя, корректный номер телефона и подтвердите согласие на обработку персональных данных.\"><title>Проверьте заполнение формы — Servis-Remstroi</title><link rel=\"preload\" as=\"image\" href=\"assets/images/hero/servis-hero-house-hq.png\"><style>@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Caveat:wght@600;700&display=swap');\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n:root{--green:#245c12;--deep:#123d08;--lime:#78b900;--yellow:#ffd400;--cream:#fff9e8;--",
+    "contains_validation_message": true,
+    "contains_mail_delivery_failure": false
+  },
+  "real_lead_sent": false
+}

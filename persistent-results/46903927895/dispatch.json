@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "f8880e57683365887443a2954c9c5f1dc7e9fc27",
+  "run_id": "46903927895",
+  "manifests": [
+    {
+      "path": "inbox/safe-endpoint-validation-20261202b.json",
+      "name": "Safely verify application endpoint validation with synchronous Playwright API",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 300,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 0,
+  "finished": true
+}

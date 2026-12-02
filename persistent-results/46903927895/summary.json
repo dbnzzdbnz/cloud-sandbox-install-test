@@ -1,0 +1,42 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-02T14:33:40.634347+00:00",
+  "finished_at_utc": "2026-12-02T14:33:51.251208+00:00",
+  "total_duration_seconds": 10.617,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "safe-endpoint-validation",
+      "name": "Check POST-only method and invalid-field 422 response using sync Playwright, without sending a valid lead",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 240,
+      "duration_seconds": 10.605,
+      "started_at_utc": "2026-12-02T14:33:40.642438+00:00",
+      "finished_at_utc": "2026-12-02T14:33:51.249717+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\safe-endpoint-validation\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/safe-endpoint-validation/workspace",
+      "stdout": "tasks/safe-endpoint-validation/stdout.log",
+      "stderr": "tasks/safe-endpoint-validation/stderr.log",
+      "artifacts": [
+        "tasks/safe-endpoint-validation/artifacts/safe-endpoint-validation.json"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
