@@ -1,0 +1,42 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-02T12:25:43.424794+00:00",
+  "finished_at_utc": "2026-12-02T12:27:45.888144+00:00",
+  "total_duration_seconds": 122.461,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "route-inventory",
+      "name": "Check all service routes, category pages and existing source files without making site changes",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 840,
+      "duration_seconds": 122.45,
+      "started_at_utc": "2026-12-02T12:25:43.434672+00:00",
+      "finished_at_utc": "2026-12-02T12:27:45.886129+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\route-inventory\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/route-inventory/workspace",
+      "stdout": "tasks/route-inventory/stdout.log",
+      "stderr": "tasks/route-inventory/stderr.log",
+      "artifacts": [
+        "tasks/route-inventory/artifacts/service-route-inventory.json"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

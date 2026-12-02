@@ -1,0 +1,60 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/cloud-sandbox-install-test",
+  "run_id": "46880868274",
+  "run_attempt": 1,
+  "source_commit": "aa5d075d97441a46bf302b88e2d65d02fc0e8cdf",
+  "results_branch": "sandbox-results/run-46880868274-attempt-1",
+  "published_at_utc": "2026-12-02T12:27:47.604145+00:00",
+  "persisted_file_count": 8,
+  "persisted_bytes": 219010,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 524,
+      "sha256": "8c0d87f9a39d17cf317b18f578392558ac74b1f79b159c3858e3d5810693a7e8"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 1406,
+      "sha256": "d32ec790f1722ed61c1793e57e2405b64c4815333ce33079c2d98c6edb2e181c"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 752,
+      "sha256": "d9dc8049f32e7c07404fb4ccaaf39bcdd1248406a72082331c0c6acfd4efe129"
+    },
+    {
+      "path": "tasks/route-inventory/artifacts/service-route-inventory.json",
+      "size_bytes": 203712,
+      "sha256": "a0213e93538b27e0f4d6df478bc0228c0704797654da1d66a830dee41f891416"
+    },
+    {
+      "path": "tasks/route-inventory/result.json",
+      "size_bytes": 901,
+      "sha256": "1f7a943ef3a4d18672c9f4a9f137a4ffdd3e9982cca3fad7ee713dafed2e6c82"
+    },
+    {
+      "path": "tasks/route-inventory/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/route-inventory/stdout.log",
+      "size_bytes": 3142,
+      "sha256": "85a2d9d28043b8bd98531114524a0b0cd5b900a6dd075497c0157ed31f842ccc"
+    },
+    {
+      "path": "tasks/route-inventory/workspace/_cloud_task.py",
+      "size_bytes": 8573,
+      "sha256": "59bfe3069fff490c4392f1f25c509347139b875b5525d696f08bc9338e1b581f"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-46880868274"
+}
