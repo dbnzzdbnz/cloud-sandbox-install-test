@@ -1,0 +1,24 @@
+{
+  "id": "audit-sitemap-route-statuses-20261202f",
+  "name": "Find invalid candidate URLs before sitemap creation",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 300,
+  "duration_seconds": 24.369,
+  "started_at_utc": "2026-12-02T15:32:46.153645+00:00",
+  "finished_at_utc": "2026-12-02T15:33:10.523550+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\audit-sitemap-route-statuses-20261202f\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/audit-sitemap-route-statuses-20261202f/workspace",
+  "stdout": "tasks/audit-sitemap-route-statuses-20261202f/stdout.log",
+  "stderr": "tasks/audit-sitemap-route-statuses-20261202f/stderr.log",
+  "artifacts": [
+    "tasks/audit-sitemap-route-statuses-20261202f/artifacts/sitemap-route-audit.json"
+  ],
+  "error": null
+}
