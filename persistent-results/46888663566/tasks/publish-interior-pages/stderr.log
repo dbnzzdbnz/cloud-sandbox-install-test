@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "D:\a\cloud-sandbox-install-test\cloud-sandbox-install-test\cloud-sandbox-output\tasks\publish-interior-pages\workspace\_cloud_task.py", line 48, in <module>
+    raise RuntimeError("Exterior-specific references remain in the interior template.")
+RuntimeError: Exterior-specific references remain in the interior template.

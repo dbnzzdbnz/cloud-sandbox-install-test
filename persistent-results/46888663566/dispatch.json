@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "9eaad313c35920f8f2a8e409d3acc1e80b117c16",
+  "run_id": "46888663566",
+  "manifests": [
+    {
+      "path": "inbox/publish-interior-service-pages-20261202d.json",
+      "name": "Publish interior pages with category-only wording guard",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 1800,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}
