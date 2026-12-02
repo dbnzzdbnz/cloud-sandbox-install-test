@@ -1,0 +1,42 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-02T15:48:56.149240+00:00",
+  "finished_at_utc": "2026-12-02T15:49:06.096689+00:00",
+  "total_duration_seconds": 9.947,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "site-source-directory-map-20261202a",
+      "name": "List relevant website source directories for precise code updates",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 300,
+      "duration_seconds": 9.929,
+      "started_at_utc": "2026-12-02T15:48:56.166940+00:00",
+      "finished_at_utc": "2026-12-02T15:49:06.095344+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\site-source-directory-map-20261202a\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/site-source-directory-map-20261202a/workspace",
+      "stdout": "tasks/site-source-directory-map-20261202a/stdout.log",
+      "stderr": "tasks/site-source-directory-map-20261202a/stderr.log",
+      "artifacts": [
+        "tasks/site-source-directory-map-20261202a/artifacts/site-source-directory-map.json"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
