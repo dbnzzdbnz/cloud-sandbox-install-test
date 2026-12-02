@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "D:\a\cloud-sandbox-install-test\cloud-sandbox-install-test\cloud-sandbox-output\tasks\full-site-live-audit\workspace\_cloud_task.py", line 102, in <module>
+    if qa['status']!='success': raise RuntimeError('Full-site acceptance audit found one or more issues; see full-site-audit.json')
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Full-site acceptance audit found one or more issues; see full-site-audit.json
