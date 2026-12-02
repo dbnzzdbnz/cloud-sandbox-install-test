@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "name": "Get dimensions for selected roof portfolio images",
+  "workers": 1,
+  "timeout_seconds": 120,
+  "tasks": [
+    {
+      "id": "measure-roof-portfolio-images",
+      "name": "Read browser intrinsic width and height for seven selected roof photo WebP assets",
+      "timeout_seconds": 90,
+      "code": "import os,sys,json,shutil\nfrom pathlib import Path\nfrom playwright.sync_api import sync_playwright\nchrome=shutil.which(\"chrome\") or shutil.which(\"chrome.exe\")\nif not chrome:\n    for x in [r\"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\",r\"C:\\Program Files (x86)\\Google\\Chrome\\Application\\chrome.exe\"]:\n        if Path(x).exists():chrome=x;break\nids=[27,68,174,179,240,249,252]\nwith sync_playwright() as p:\n    browser=p.chromium.launch(headless=True,executable_path=chrome)\n    page=browser.new_page()\n    page.goto(\"https://servis-remstroi.ru/nashi-raboty/\",wait_until=\"domcontentloaded\",timeout=60000)\n    result=page.evaluate(\"\"\"async ids=>Promise.all(ids.map(n=>new Promise(resolve=>{const i=new Image();i.onload=()=>resolve({n,width:i.naturalWidth,height:i.naturalHeight});i.onerror=()=>resolve({n,error:true});i.src='/assets/images/portfolio/our-works/full/photo-'+String(n).padStart(3,'0')+'.webp';})))\"\"\",ids)\n    print(json.dumps(result,ensure_ascii=False,indent=2))\n    browser.close()\n"
+    }
+  ]
+}
