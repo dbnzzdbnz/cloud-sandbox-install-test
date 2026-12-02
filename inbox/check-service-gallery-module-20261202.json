@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "name": "Read back shared service gallery module status",
+  "workers": 1,
+  "timeout_seconds": 180,
+  "tasks": [
+    {
+      "id": "check_gallery_module",
+      "name": "Check whether service gallery include and footer hook were written",
+      "timeout_seconds": 160,
+      "code": "import os,sys,json,hashlib\nfrom pathlib import Path\nsys.path.insert(0,os.environ[\"CLOUD_SANDBOX_HELPERS\"])\nfrom site_handler import SiteFilesApiClient\napi=SiteFilesApiClient.from_environment()\npaths=[\"includes/service-gallery-slider.php\",\"includes/footer.php\"]\nresult={\"exists\":{},\"files\":{}}\nfor p in paths:\n result[\"exists\"][p]=api.exists(p)\n if result[\"exists\"][p]:\n  b=api.read_bytes(p)\n  result[\"files\"][p]={\"bytes\":len(b),\"sha256\":hashlib.sha256(b).hexdigest(),\"preview\":b.decode(\"utf-8-sig\",\"replace\")[:12000]}\nout=Path(os.environ[\"CLOUD_TASK_ARTIFACTS\"]); out.mkdir(parents=True,exist_ok=True)\n(out/\"module_readback.json\").write_text(json.dumps(result,ensure_ascii=False,indent=2),encoding=\"utf-8\")\nprint(json.dumps(result,ensure_ascii=False,indent=2))\n"
+    }
+  ]
+}
