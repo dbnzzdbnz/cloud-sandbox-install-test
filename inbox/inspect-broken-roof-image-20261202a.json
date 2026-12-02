@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "name": "Inspect the single broken image on the roof leak repair page",
+  "workers": 1,
+  "timeout_seconds": 300,
+  "tasks": [
+    {
+      "id": "inspect-broken-roof-image",
+      "name": "Read-only inspection of roof leak route, page template and missing image node",
+      "timeout_seconds": 240,
+      "max_retries": 0,
+      "code": "import os,sys,json,hashlib,re\nfrom pathlib import Path\nsys.path.insert(0,os.environ['CLOUD_SANDBOX_HELPERS'])\nfrom site_handler import SiteFilesApiClient\nfrom playwright.sync_api import sync_playwright\napi=SiteFilesApiClient.from_environment()\nout=Path(os.environ['CLOUD_TASK_ARTIFACTS']);out.mkdir(parents=True,exist_ok=True)\npaths=['uslugi/krovelnye-raboty/remont-protechek/index.php','pages/service-remont-protechek.php','assets/css/service-remont-protechek.css']\nreport=[]\nfor path in paths:\n try:\n  raw=api.read_bytes(path); dest=out/(path.replace('/','__')+'.txt');dest.write_bytes(raw)\n  text=raw.decode('utf-8-sig',errors='replace')\n  report.append({'path':path,'size':len(raw),'sha256':hashlib.sha256(raw).hexdigest(),'artifact':dest.name,'matching_lines':[{'line':i+1,'text':line[:500]} for i,line in enumerate(text.splitlines()) if 'img' in line.lower() or 'src' in line.lower() or 'photo' in line.lower()][:60]})\n except Exception as e:report.append({'path':path,'error':str(e)[:250]})\nwith sync_playwright() as p:\n browser=p.chromium.launch(channel='chrome',headless=True)\n page=browser.new_page(viewport={'width':1365,'height':1000})\n page.goto('https://servis-remstroi.ru/uslugi/krovelnye-raboty/remont-protechek/',wait_until='domcontentloaded',timeout=25000)\n imgs=page.locator('main img').evaluate_all(\"xs=>xs.map((x,i)=>({i,outer:x.outerHTML,parent:x.parentElement?.outerHTML?.slice(0,1800),grandparent:x.parentElement?.parentElement?.outerHTML?.slice(0,2500)}))\")\n browser.close()\n(out/'target-page-image-context.json').write_text(json.dumps(imgs,ensure_ascii=False,indent=2),encoding='utf-8')\n(out/'target-page-source-inventory.json').write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding='utf-8')\nprint(json.dumps({'files':report,'img_context':imgs},ensure_ascii=False,indent=2)[:25000])"
+    }
+  ]
+}
