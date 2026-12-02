@@ -1,0 +1,42 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-02T17:27:14.796500+00:00",
+  "finished_at_utc": "2026-12-02T17:27:17.919179+00:00",
+  "total_duration_seconds": 3.123,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "check_gallery_module",
+      "name": "Check whether service gallery include and footer hook were written",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 160,
+      "duration_seconds": 3.085,
+      "started_at_utc": "2026-12-02T17:27:14.831672+00:00",
+      "finished_at_utc": "2026-12-02T17:27:17.917152+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\check_gallery_module\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/check_gallery_module/workspace",
+      "stdout": "tasks/check_gallery_module/stdout.log",
+      "stderr": "tasks/check_gallery_module/stderr.log",
+      "artifacts": [
+        "tasks/check_gallery_module/artifacts/module_readback.json"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

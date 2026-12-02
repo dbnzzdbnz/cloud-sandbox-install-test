@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "2b0708aacc523f6f3da3e47387a6c40cf35ff49a",
+  "run_id": "46933317777",
+  "manifests": [
+    {
+      "path": "inbox/check-service-gallery-module-20261202.json",
+      "name": "Read back shared service gallery module status",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 180,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 0,
+  "finished": true
+}
