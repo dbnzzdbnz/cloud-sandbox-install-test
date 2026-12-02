@@ -1,0 +1,38 @@
+[
+  {
+    "word": "фасад",
+    "context": "oke-width=\"2.2\" stroke-linecap=\"round\"/></svg>' ]; $icon = static function (string $name) use ($icons): string {     return $icons[$name] ?? $icons['check']; };  $relatedTitles = json_decode(<<<'' {\"kompleksnaya-otdelka-fasada\": \"Комплексная отделка фасада\", \"obshivka-saydingom\": \"Обшивка сайдингом\", \"otdelka-blok-hausom-i-derevom\": \"Отделка блок-хаусом и деревом\", \"uteplenie-fasada\": \"Утепление фасада\", \"remont-i-vosstanovlenie-fasada\": \"Ремонт и восстановление фасада\", \"otdelka-tsokolya\": \"Отделка цоколя\", \"pokraska-i-zaschita-dereva\": \"Покраска и"
+  },
+  {
+    "word": "фасад",
+    "context": "check']; };  $relatedTitles = json_decode(<<<'' {\"kompleksnaya-otdelka-fasada\": \"Комплексная отделка фасада\", \"obshivka-saydingom\": \"Обшивка сайдингом\", \"otdelka-blok-hausom-i-derevom\": \"Отделка блок-хаусом и деревом\", \"uteplenie-fasada\": \"Утепление фасада\", \"remont-i-vosstanovlenie-fasada\": \"Ремонт и восстановление фасада\", \"otdelka-tsokolya\": \"Отделка цоколя\", \"pokraska-i-zaschita-dereva\": \"Покраска и защита дерева\", \"obnovlenie-vneshnego-vida-doma\": \"Обновление внешнего вида дома\"}  , true, 512, JSON_THROW_ON_ERROR); $relatedDescriptions = json_d"
+  },
+  {
+    "word": "фасад",
+    "context": "ka-fasada\": \"Комплексная отделка фасада\", \"obshivka-saydingom\": \"Обшивка сайдингом\", \"otdelka-blok-hausom-i-derevom\": \"Отделка блок-хаусом и деревом\", \"uteplenie-fasada\": \"Утепление фасада\", \"remont-i-vosstanovlenie-fasada\": \"Ремонт и восстановление фасада\", \"otdelka-tsokolya\": \"Отделка цоколя\", \"pokraska-i-zaschita-dereva\": \"Покраска и защита дерева\", \"obnovlenie-vneshnego-vida-doma\": \"Обновление внешнего вида дома\"}  , true, 512, JSON_THROW_ON_ERROR); $relatedDescriptions = json_decode(<<<'' {\"kompleksnaya-otdelka-fasada\": \"Подготовка стен, ремонт"
+  },
+  {
+    "word": "фасад",
+    "context": "reva\": \"Покраска и защита дерева\", \"obnovlenie-vneshnego-vida-doma\": \"Обновление внешнего вида дома\"}  , true, 512, JSON_THROW_ON_ERROR); $relatedDescriptions = json_decode(<<<'' {\"kompleksnaya-otdelka-fasada\": \"Подготовка стен, ремонт и комплексная фасадная система.\", \"obshivka-saydingom\": \"Монтаж сайдинга, подсистемы и доборных элементов.\", \"otdelka-blok-hausom-i-derevom\": \"Деревянная фасадная облицовка и защита древесины.\", \"uteplenie-fasada\": \"Наружная теплоизоляция и защита фасадных слоёв.\", \"remont-i-vosstanovlenie-fasada\": \"Диагностика повреж"
+  },
+  {
+    "word": "фасад",
+    "context": "elatedDescriptions = json_decode(<<<'' {\"kompleksnaya-otdelka-fasada\": \"Подготовка стен, ремонт и комплексная фасадная система.\", \"obshivka-saydingom\": \"Монтаж сайдинга, подсистемы и доборных элементов.\", \"otdelka-blok-hausom-i-derevom\": \"Деревянная фасадная облицовка и защита древесины.\", \"uteplenie-fasada\": \"Наружная теплоизоляция и защита фасадных слоёв.\", \"remont-i-vosstanovlenie-fasada\": \"Диагностика повреждений и восстановление покрытия.\", \"otdelka-tsokolya\": \"Отделка и защита нижней части фасада.\", \"pokraska-i-zaschita-dereva\": \"Очистка, подг"
+  },
+  {
+    "word": "Наружн",
+    "context": "fasada\": \"Подготовка стен, ремонт и комплексная фасадная система.\", \"obshivka-saydingom\": \"Монтаж сайдинга, подсистемы и доборных элементов.\", \"otdelka-blok-hausom-i-derevom\": \"Деревянная фасадная облицовка и защита древесины.\", \"uteplenie-fasada\": \"Наружная теплоизоляция и защита фасадных слоёв.\", \"remont-i-vosstanovlenie-fasada\": \"Диагностика повреждений и восстановление покрытия.\", \"otdelka-tsokolya\": \"Отделка и защита нижней части фасада.\", \"pokraska-i-zaschita-dereva\": \"Очистка, подготовка и наружная обработка древесины.\", \"obnovlenie-vneshnego-"
+  },
+  {
+    "word": "фасад",
+    "context": "т и комплексная фасадная система.\", \"obshivka-saydingom\": \"Монтаж сайдинга, подсистемы и доборных элементов.\", \"otdelka-blok-hausom-i-derevom\": \"Деревянная фасадная облицовка и защита древесины.\", \"uteplenie-fasada\": \"Наружная теплоизоляция и защита фасадных слоёв.\", \"remont-i-vosstanovlenie-fasada\": \"Диагностика повреждений и восстановление покрытия.\", \"otdelka-tsokolya\": \"Отделка и защита нижней части фасада.\", \"pokraska-i-zaschita-dereva\": \"Очистка, подготовка и наружная обработка древесины.\", \"obnovlenie-vneshnego-vida-doma\": \"Комплексное или ло"
+  },
+  {
+    "word": "фасад",
+    "context": "асадная облицовка и защита древесины.\", \"uteplenie-fasada\": \"Наружная теплоизоляция и защита фасадных слоёв.\", \"remont-i-vosstanovlenie-fasada\": \"Диагностика повреждений и восстановление покрытия.\", \"otdelka-tsokolya\": \"Отделка и защита нижней части фасада.\", \"pokraska-i-zaschita-dereva\": \"Очистка, подготовка и наружная обработка древесины.\", \"obnovlenie-vneshnego-vida-doma\": \"Комплексное или локальное обновление внешнего вида дома.\"}  , true, 512, JSON_THROW_ON_ERROR);  ?> <!doctype html> <html lang=\"ru\"> <?php require APP_ROOT . '/includes/head.ph"
+  },
+  {
+    "word": "наружн",
+    "context": "ружная теплоизоляция и защита фасадных слоёв.\", \"remont-i-vosstanovlenie-fasada\": \"Диагностика повреждений и восстановление покрытия.\", \"otdelka-tsokolya\": \"Отделка и защита нижней части фасада.\", \"pokraska-i-zaschita-dereva\": \"Очистка, подготовка и наружная обработка древесины.\", \"obnovlenie-vneshnego-vida-doma\": \"Комплексное или локальное обновление внешнего вида дома.\"}  , true, 512, JSON_THROW_ON_ERROR);  ?> <!doctype html> <html lang=\"ru\"> <?php require APP_ROOT . '/includes/head.php'; ?> <body> <?php require APP_ROOT . '/includes/header.php'; ?"
+  }
+]

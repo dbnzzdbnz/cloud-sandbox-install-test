@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "22f00128f0a10a2e93c34b8e29b4ad6b764a47df",
+  "run_id": "46892110991",
+  "manifests": [
+    {
+      "path": "inbox/inspect-interior-transform-exact-20261202a.json",
+      "name": "Inspect exact interior template transformation and remaining external wording",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 300,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 0,
+  "finished": true
+}
