@@ -1,0 +1,142 @@
+{
+  "files": [
+    {
+      "path": "submit-application.php",
+      "exists": true,
+      "size": 12813,
+      "sha256": "a349cb3fac50299b5904397cef4cd89d2bd290d32f6ae02e01a28c01cb5215ee",
+      "matches": [
+        {
+          "line": 3,
+          "context": "declare(strict_types=1); require_once __DIR__ . '/includes/bootstrap.php'; "
+        },
+        {
+          "line": 13,
+          "context": "{     http_response_code($statusCode);     header('Content-Type: text/html; charset=UTF-8');"
+        },
+        {
+          "line": 77,
+          "context": "} if(($_SERVER['REQUEST_METHOD']??'')!=='POST'){     header('Allow: POST');"
+        },
+        {
+          "line": 84,
+          "context": "} $honeypot=clean_application_value($_POST['website']??'',200); if($honeypot!==''){"
+        },
+        {
+          "line": 85,
+          "context": "$honeypot=clean_application_value($_POST['website']??'',200); if($honeypot!==''){     header('Location: /spasibo/',true,303);"
+        },
+        {
+          "line": 89,
+          "context": "} $last=(int)($_SESSION['application_last_submit']??0); if($last>0&&(time()-$last)<20){"
+        },
+        {
+          "line": 115,
+          "context": "}elseif($formType==='service'){     $submittedCategorySlug=clean_application_value($_POST['service_category']??'',80);     $submittedServiceSlug=clean_application_value($_POST['service_slug']??'',80);"
+        },
+        {
+          "line": 116,
+          "context": "    $submittedCategorySlug=clean_application_value($_POST['service_category']??'',80);     $submittedServiceSlug=clean_application_value($_POST['service_slug']??'',80);     $catalog=require APP_ROOT.'/includes/service-catalog.php';"
+        },
+        {
+          "line": 121,
+          "context": "    foreach($catalog as $catalogCategory){         if(($catalogCategory['slug']??'')!==$submittedCategorySlug) continue;         $matchedCategory=$catalogCategory;"
+        },
+        {
+          "line": 124,
+          "context": "        foreach(($catalogCategory['services']??[]) as $catalogService){             if(($catalogService['slug']??'')===$submittedServiceSlug){                 $matchedService=$catalogService;"
+        },
+        {
+          "line": 143,
+          "context": "} $submittedAt=(new DateTimeImmutable('now',new DateTimeZone('Europe/Moscow')))->format('d.m.Y H:i').' (МСК)'; $values=['Имя'=>$name,'Телефон'=>$phone,$typeLabel=>$typeValue,'Регион'=>'Москва и Московская область','Дата и время'=>$submittedAt];"
+        },
+        {
+          "line": 144,
+          "context": "$submittedAt=(new DateTimeImmutable('now',new DateTimeZone('Europe/Moscow')))->format('d.m.Y H:i').' (МСК)'; $values=['Имя'=>$name,'Телефон'=>$phone,$typeLabel=>$typeValue,'Регион'=>'Москва и Московская область','Дата и время'=>$submittedAt]; if($details!=='') $values['Комментарий']=$details;"
+        },
+        {
+          "line": 175,
+          "context": "try{     $sent=mail('[email redacted]',$subject,$mailBody,implode(\"\\r\\n\",$headers)); }catch(Throwable $e){"
+        },
+        {
+          "line": 182,
+          "context": "} $_SESSION['application_last_submit']=time(); session_write_close();"
+        }
+      ]
+    },
+    {
+      "path": "privacy/index.php",
+      "exists": true,
+      "size": 7714,
+      "sha256": "76a47112f697972f635a7ea45f22fb16abcbd51f446c0e257aa2a13854eb68e3",
+      "matches": [
+        {
+          "line": 3,
+          "context": "declare(strict_types=1); require_once dirname(__DIR__).'/includes/bootstrap.php'; $pageMetaTitle='Политика обработки персональных данных — Servis-Remstroi';"
+        },
+        {
+          "line": 11,
+          "context": "<?php require APP_ROOT.'/includes/header.php'; ?> <main id=\"top\" class=\"privacy-page\"> <?php require APP_ROOT.'/includes/page-hero.php'; ?>"
+        }
+      ]
+    },
+    {
+      "path": "privacy.php",
+      "exists": false,
+      "error": "Запрошенный файл или путь не найден."
+    },
+    {
+      "path": "pages/privacy.php",
+      "exists": false,
+      "error": "Запрошенный файл или путь не найден."
+    }
+  ],
+  "privacy_page": {
+    "http": 200,
+    "title": "Политика обработки персональных данных — Servis-Remstroi",
+    "h1": [
+      "Политика обработки персональных данных"
+    ],
+    "links": [
+      {
+        "text": "Главная",
+        "href": "/"
+      },
+      {
+        "text": "servis-remstroi.ru",
+        "href": "https://servis-remstroi.ru/"
+      },
+      {
+        "text": "alex_stroy2015@mail.ru",
+        "href": "mailto:alex_stroy2015@mail.ru"
+      },
+      {
+        "text": "8 (915) 292-55-64",
+        "href": "tel:+79152925564"
+      },
+      {
+        "text": "alex_stroy2015@mail.ru",
+        "href": "mailto:alex_stroy2015@mail.ru"
+      },
+      {
+        "text": "5954399@mail.ru",
+        "href": "mailto:5954399@mail.ru"
+      },
+      {
+        "text": "alex_stroy2015@mail.ru",
+        "href": "mailto:alex_stroy2015@mail.ru"
+      },
+      {
+        "text": "alex_stroy2015@mail.ru",
+        "href": "mailto:alex_stroy2015@mail.ru"
+      },
+      {
+        "text": "8 (915) 292-55-64",
+        "href": "tel:+79152925564"
+      }
+    ],
+    "body_excerpt": "Услуги\nПреимущества\nЭтапы\nНаши работы\nОтзывы\n⌄\nКонтакты\n8 (915) 292-55-64\nМосква и Подмосковье\nОбратный звонок\nГлавная\nПолитика обработки персональных данных\nПолитика обработки персональных данных\nПолучить консультацию\n→\nБесплатный выезд\nи замер\n\nРедакция от 1 декабря 2026 года\n\n1. Общие положения\n\nНастоящая политика описывает, какие персональные данные могут обрабатываться при отправке форм на сайте servis-remstroi.ru, для каких целей они используются и как связаться по вопросам обработки.\n\nОператор обработки — владелец сайта, ведущий деятельность под обозначением Servis-Remstroi. Контакт для обращений по персональным данным: alex_stroy2015@mail.ru, телефон 8 (915) 292-55-64.\n\n2. Какие данные обрабатываются\n\nВ зависимости от заполненной формы могут обрабатываться:\n\nимя или иное обращение к посетителю;\nномер телефона;\nвыбранное направление работ или тип фундамента;\nтекст комментария, который посетитель добровольно указывает в форме;\nдата и время поступления заявки и технические сведения, стандартно фиксируемые сервером.\n\nНе указывайте в поле комментария паспортные данные, сведения о здоровье, банковские реквизиты и другую информацию, не требующуюся для ответа.\n\n3. Цели и основания обработки\n\nДанные используются для приёма и обработки обращения, связи по указанному телефону, уточнения состава работ, подготовки консультации или расчёта, а также для защиты формы от автоматического спама. Основание обработки данных, переданных через форму, — согласие посетителя, выраженное установкой флажка и отправкой формы.\n\n4. Как используются и кому направляются данные\n\nПосле отправки формы сведения передаются почтовому сервису сайта и направляются на адреса, предназначенные для получения заявок: alex_stroy2015@mail.ru и 5954399@mail.ru. Доступ к заявкам предоставляется лицам, которым он необходим для ответа посетителю и организации работ.\n\nДанные не продаются и не используются для рекламной рассылки без отдельного основания. Передача возможна, когда она необходима для работы сайта и почтовой инфраструктуры либо прямо требуется законодательством.\n\n5. Сроки хранения и защита\n\nДанные хранятся столько, сколько необходимо для обработки обращения и последующего взаимодействия по нему, а также в течение сроков, установленных применимым законодательством. Оператор принимает разумные организационные и технические меры для предотвращения неправомерного доступа, утраты, изменения или раскрытия информации.\n\n6. Права посетителя\n\nПосетитель может обратиться за сведениями об обработке данных, потребовать уточнения или удаления данных при наличии оснований, а также отозвать согласие. Для этого напишите на alex_stroy2015@mail.ru с темой «Персональные данные» и укажите номер телефона, который использовался при отправке заявки. Отзыв согласия не отменяет законность обработки, выполненной до его получения.\n\n7. Контакты и изменения политики\n\nПо вопросам обработки персональных данных: alex_stroy2015@mail.ru, 8 (915) 292-55-64. Актуальная редакция размещается на этой странице.\n\nДля окончательного юридического оформления страницы владельцу сайта следует дополнить сведения об операторе его официальным наименованием и реквизитами, а также проверить текст с учётом фактической организационно-правовой формы и применимых требований.\n\nРемонтируем, обновляем и строим деревянные дома — с вниманием к деталям, уважением к материалу и заботой о будущем вашего дома.\n\nМОСКВА И МОСКОВСКАЯ ОБЛАСТЬ\nНАВИГАЦИЯ\nУслуги\nПреимущества\nЭтапы работы\nНаши работы\nОтзывы\nВидеоотзывы\nКонтакты\nНАШИ УСЛУГИ\nФундаментные работы\nКровельные работы\nНаружная отделка\nВнутренняя отделка\nРемонт и реконструкция\nПристройки и доп. работы\nСВЯЖИТЕСЬ С НАМИ\n8 (915) 292-55-64\nalex_stroy2015@mail.ru\nВРЕМЯ ДЛЯ ЗВОНКОВ\nЕжедневно · с 9:00 до 21:00\nЕСТЬ ЗАДАЧА ДЛЯ ВАШЕГО ДОМА?\nДавайте обсудим ваш проект\nПодскажем решение и сориентируем по следующим шагам\nОбсудить проект\n→\n© 2026 Servis-Remstroi. Все права защищены.\nСоздаём уют. Сохраняем традиции."
+  },
+  "secrets_emitted": false,
+  "no_form_post_sent": true
+}

@@ -1,0 +1,70 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/cloud-sandbox-install-test",
+  "run_id": "46903150203",
+  "run_attempt": 1,
+  "source_commit": "6408232b4bf589997a6b82d2bea64faf89346364",
+  "results_branch": "sandbox-results/run-46903150203-attempt-1",
+  "published_at_utc": "2026-12-02T14:30:00.490094+00:00",
+  "persisted_file_count": 10,
+  "persisted_bytes": 53223,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 524,
+      "sha256": "4307db6c1766bed35a0fa35ffc772f7a39990276be8ce0b3169bb70814b27fd5"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 1702,
+      "sha256": "04b798c2ed6d043c3f49e0038cd68e4d4341e1aad12c5840b3a32024806b8adb"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 1009,
+      "sha256": "4f10748b169f0ad4409c19f90089106c18c91d47fe9d099df994249aaff84a1d"
+    },
+    {
+      "path": "tasks/inspect-form-handler-and-privacy/artifacts/form-and-privacy-inspection.json",
+      "size_bytes": 12755,
+      "sha256": "8b7eff6b4dc6ca7670766808b5af72a304aa9aea4c580b5b4cf82017a0502bda"
+    },
+    {
+      "path": "tasks/inspect-form-handler-and-privacy/artifacts/privacy__index.php.txt",
+      "size_bytes": 7749,
+      "sha256": "5703bb9b960a47b11adc1070bdd9fa41ca6197eb779db7f0550b7ca18fc6379d"
+    },
+    {
+      "path": "tasks/inspect-form-handler-and-privacy/artifacts/submit-application.php.txt",
+      "size_bytes": 12998,
+      "sha256": "8196c41d8bb51e9368d3c6deb90fe8fc7f980ba70f08a2250a5121d2d2a9d599"
+    },
+    {
+      "path": "tasks/inspect-form-handler-and-privacy/result.json",
+      "size_bytes": 1190,
+      "sha256": "13b261ad91754c9b6b841f1dbf1a6399f7666f4411bdc0a0c25f22edab9a9e3b"
+    },
+    {
+      "path": "tasks/inspect-form-handler-and-privacy/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/inspect-form-handler-and-privacy/stdout.log",
+      "size_bytes": 12765,
+      "sha256": "dbd00815e53e4aecb83c9dd679c729458dfbe9520a4b8473e06bb1ec48899731"
+    },
+    {
+      "path": "tasks/inspect-form-handler-and-privacy/workspace/_cloud_task.py",
+      "size_bytes": 2531,
+      "sha256": "14809045c6a5896ba1adec4f4531c64578098adbe8d68108a98310cd1fe77790"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-46903150203"
+}

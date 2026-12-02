@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "6408232b4bf589997a6b82d2bea64faf89346364",
+  "run_id": "46903150203",
+  "manifests": [
+    {
+      "path": "inbox/inspect-form-handler-and-privacy-20261202a.json",
+      "name": "Inspect form handler and privacy notice before any safe endpoint check",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 300,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 0,
+  "finished": true
+}
