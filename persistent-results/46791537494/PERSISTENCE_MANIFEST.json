@@ -1,0 +1,95 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/cloud-sandbox-install-test",
+  "run_id": "46791537494",
+  "run_attempt": 1,
+  "source_commit": "73d82a57389ee136f3a8466e469c56e4e82a38a4",
+  "results_branch": "sandbox-results/run-46791537494-attempt-1",
+  "published_at_utc": "2026-12-02T02:00:14.945668+00:00",
+  "persisted_file_count": 15,
+  "persisted_bytes": 2281004,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 523,
+      "sha256": "849e2b8cfc040fa24dc276ab281ca162de46363d618755f4620dbcb872de5561"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 2129,
+      "sha256": "dbf207e5eeda7aa72763fa2b8f85e276952ca61afdaa007df1507ec75fa01d29"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 1387,
+      "sha256": "08ed80e2cfca8b403a4fc4ba170f18e97d91dbb351b1687a53d8f4dd8b381a19"
+    },
+    {
+      "path": "tasks/fix-foundation-icon-scale/artifacts/after-lentochnye-fundamenty-desktop.png",
+      "size_bytes": 862409,
+      "sha256": "55a53ba7c77351671b8dd54611f9a60c8adea117d7ef487d8eacc7707f622f89"
+    },
+    {
+      "path": "tasks/fix-foundation-icon-scale/artifacts/after-lentochnye-fundamenty-mobile.png",
+      "size_bytes": 237612,
+      "sha256": "b713ca2b46d017e98df777a0a19a82a6fb7d954cf128dab227b3da5f840aa64e"
+    },
+    {
+      "path": "tasks/fix-foundation-icon-scale/artifacts/after-zalivka-fundamentov-desktop.png",
+      "size_bytes": 834763,
+      "sha256": "1b64249369a08fe70e9bf695504bc343e0747e3335f0f5ce07db5d8dd457e42a"
+    },
+    {
+      "path": "tasks/fix-foundation-icon-scale/artifacts/after-zalivka-fundamentov-mobile.png",
+      "size_bytes": 131644,
+      "sha256": "d2ad16cf1d50097eb7c7ca7f92694ee309ad287b78ed212c25ba2a3c85fd4a95"
+    },
+    {
+      "path": "tasks/fix-foundation-icon-scale/artifacts/foundation-icon-fix-report.json",
+      "size_bytes": 31851,
+      "sha256": "5cfed7b2a35987f779e931da4cbf957890368ab7334da11bee69c91a6c67e624"
+    },
+    {
+      "path": "tasks/fix-foundation-icon-scale/artifacts/pre-change-foundation-service-template.php",
+      "size_bytes": 29187,
+      "sha256": "b0dae72949b41e12dae1b5c900bdc41faaaddd9d5396558acb69da4460e4f580"
+    },
+    {
+      "path": "tasks/fix-foundation-icon-scale/artifacts/pre-change-service-foundation.css",
+      "size_bytes": 40225,
+      "sha256": "dd4c085c0f1f3f1186e6052c7f8cd287a0a2355e9fe7e26cf84c67cdc02ed018"
+    },
+    {
+      "path": "tasks/fix-foundation-icon-scale/artifacts/pre-change-service-zalivka-fundamentov.php",
+      "size_bytes": 60615,
+      "sha256": "d4117d46b4e380bb54d646523aed838317ba3fcf075ccb9d345f395e479ee939"
+    },
+    {
+      "path": "tasks/fix-foundation-icon-scale/result.json",
+      "size_bytes": 1597,
+      "sha256": "f4f1974a9eedc9e7b9245502835c068560997db5e1cb700f4bad2f838dbfa706"
+    },
+    {
+      "path": "tasks/fix-foundation-icon-scale/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/fix-foundation-icon-scale/stdout.log",
+      "size_bytes": 31882,
+      "sha256": "38e51eb198163809b89bdc66c96dc1f9f311ebb4ec2bd41d373213ece1dd3689"
+    },
+    {
+      "path": "tasks/fix-foundation-icon-scale/workspace/_cloud_task.py",
+      "size_bytes": 15180,
+      "sha256": "68429ce5965ddd612ac0135d1f92d7796bed0619920d8fabdcd7428a8e43e769"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-46791537494"
+}

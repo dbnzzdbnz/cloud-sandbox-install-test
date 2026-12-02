@@ -1,0 +1,49 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-02T01:59:34.086179+00:00",
+  "finished_at_utc": "2026-12-02T02:00:13.648420+00:00",
+  "total_duration_seconds": 39.564,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "fix-foundation-icon-scale",
+      "name": "Publish compact icon scale and verify all foundation pages; tolerate inline CSS in unrelated roof page",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 39.553,
+      "started_at_utc": "2026-12-02T01:59:34.094242+00:00",
+      "finished_at_utc": "2026-12-02T02:00:13.648420+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\fix-foundation-icon-scale\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/fix-foundation-icon-scale/workspace",
+      "stdout": "tasks/fix-foundation-icon-scale/stdout.log",
+      "stderr": "tasks/fix-foundation-icon-scale/stderr.log",
+      "artifacts": [
+        "tasks/fix-foundation-icon-scale/artifacts/after-lentochnye-fundamenty-desktop.png",
+        "tasks/fix-foundation-icon-scale/artifacts/after-lentochnye-fundamenty-mobile.png",
+        "tasks/fix-foundation-icon-scale/artifacts/after-zalivka-fundamentov-desktop.png",
+        "tasks/fix-foundation-icon-scale/artifacts/after-zalivka-fundamentov-mobile.png",
+        "tasks/fix-foundation-icon-scale/artifacts/foundation-icon-fix-report.json",
+        "tasks/fix-foundation-icon-scale/artifacts/pre-change-foundation-service-template.php",
+        "tasks/fix-foundation-icon-scale/artifacts/pre-change-service-foundation.css",
+        "tasks/fix-foundation-icon-scale/artifacts/pre-change-service-zalivka-fundamentov.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

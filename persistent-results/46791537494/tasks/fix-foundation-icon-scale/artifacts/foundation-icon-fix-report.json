@@ -1,0 +1,1423 @@
+{
+  "status": "success",
+  "foundation_pages_checked": 8,
+  "viewports_checked": 3,
+  "page_viewport_checks": 24,
+  "pages": [
+    {
+      "slug": "zalivka-fundamentov",
+      "viewport": "desktop",
+      "http": 200,
+      "stylesheet": "/assets/css/service-foundation-pages-v2.css",
+      "icon": {
+        "width": 42,
+        "height": 42
+      },
+      "iconSvg": {
+        "width": 22,
+        "height": 22
+      },
+      "introMark": {
+        "width": 46,
+        "height": 46
+      },
+      "introMarkSvg": {
+        "width": 24,
+        "height": 24
+      },
+      "typeIcon": {
+        "width": 46,
+        "height": 46
+      },
+      "typeIconSvg": {
+        "width": 22,
+        "height": 22
+      },
+      "noteIcon": {
+        "width": 28,
+        "height": 28
+      },
+      "qualityIcon": {
+        "width": 40,
+        "height": 40
+      },
+      "qualityIconSvg": {
+        "width": 21,
+        "height": 21
+      },
+      "faqIcon": {
+        "width": 34,
+        "height": 34
+      },
+      "h1": [
+        "Заливка фундаментов"
+      ],
+      "h2_count": 12,
+      "faq_count": 9,
+      "mobile_width": 1440,
+      "scroll_width": 1440,
+      "css_response": {
+        "url": "https://servis-remstroi.ru/assets/css/service-foundation-pages-v2.css",
+        "status": 200
+      },
+      "js_errors": []
+    },
+    {
+      "slug": "lentochnye-fundamenty",
+      "viewport": "desktop",
+      "http": 200,
+      "stylesheet": "/assets/css/service-foundation-pages-v2.css",
+      "icon": {
+        "width": 42,
+        "height": 42
+      },
+      "iconSvg": {
+        "width": 22,
+        "height": 22
+      },
+      "introMark": {
+        "width": 46,
+        "height": 46
+      },
+      "introMarkSvg": {
+        "width": 24,
+        "height": 24
+      },
+      "typeIcon": {
+        "width": 46,
+        "height": 46
+      },
+      "typeIconSvg": {
+        "width": 22,
+        "height": 22
+      },
+      "noteIcon": {
+        "width": 28,
+        "height": 28
+      },
+      "qualityIcon": {
+        "width": 40,
+        "height": 40
+      },
+      "qualityIconSvg": {
+        "width": 21,
+        "height": 21
+      },
+      "faqIcon": {
+        "width": 34,
+        "height": 34
+      },
+      "h1": [
+        "Ленточные фундаменты"
+      ],
+      "h2_count": 11,
+      "faq_count": 8,
+      "mobile_width": 1440,
+      "scroll_width": 1440,
+      "css_response": {
+        "url": "https://servis-remstroi.ru/assets/css/service-foundation-pages-v2.css",
+        "status": 200
+      },
+      "js_errors": []
+    },
+    {
+      "slug": "monolitnye-osnovaniya",
+      "viewport": "desktop",
+      "http": 200,
+      "stylesheet": "/assets/css/service-foundation-pages-v2.css",
+      "icon": {
+        "width": 42,
+        "height": 42
+      },
+      "iconSvg": {
+        "width": 22,
+        "height": 22
+      },
+      "introMark": {
+        "width": 46,
+        "height": 46
+      },
+      "introMarkSvg": {
+        "width": 24,
+        "height": 24
+      },
+      "typeIcon": {
+        "width": 46,
+        "height": 46
+      },
+      "typeIconSvg": {
+        "width": 22,
+        "height": 22
+      },
+      "noteIcon": {
+        "width": 28,
+        "height": 28
+      },
+      "qualityIcon": {
+        "width": 40,
+        "height": 40
+      },
+      "qualityIconSvg": {
+        "width": 21,
+        "height": 21
+      },
+      "faqIcon": {
+        "width": 34,
+        "height": 34
+      },
+      "h1": [
+        "Монолитные основания"
+      ],
+      "h2_count": 11,
+      "faq_count": 8,
+      "mobile_width": 1440,
+      "scroll_width": 1440,
+      "css_response": {
+        "url": "https://servis-remstroi.ru/assets/css/service-foundation-pages-v2.css",
+        "status": 200
+      },
+      "js_errors": []
+    },
+    {
+      "slug": "remont-staryh-fundamentov",
+      "viewport": "desktop",
+      "http": 200,
+      "stylesheet": "/assets/css/service-foundation-pages-v2.css",
+      "icon": {
+        "width": 42,
+        "height": 42
+      },
+      "iconSvg": {
+        "width": 22,
+        "height": 22
+      },
+      "introMark": {
+        "width": 46,
+        "height": 46
+      },
+      "introMarkSvg": {
+        "width": 24,
+        "height": 24
+      },
+      "typeIcon": {
+        "width": 46,
+        "height": 46
+      },
+      "typeIconSvg": {
+        "width": 22,
+        "height": 22
+      },
+      "noteIcon": {
+        "width": 28,
+        "height": 28
+      },
+      "qualityIcon": {
+        "width": 40,
+        "height": 40
+      },
+      "qualityIconSvg": {
+        "width": 21,
+        "height": 21
+      },
+      "faqIcon": {
+        "width": 34,
+        "height": 34
+      },
+      "h1": [
+        "Ремонт старых фундаментов"
+      ],
+      "h2_count": 11,
+      "faq_count": 8,
+      "mobile_width": 1440,
+      "scroll_width": 1440,
+      "css_response": {
+        "url": "https://servis-remstroi.ru/assets/css/service-foundation-pages-v2.css",
+        "status": 200
+      },
+      "js_errors": []
+    },
+    {
+      "slug": "usilenie-i-ukreplenie",
+      "viewport": "desktop",
+      "http": 200,
+      "stylesheet": "/assets/css/service-foundation-pages-v2.css",
+      "icon": {
+        "width": 42,
+        "height": 42
+      },
+      "iconSvg": {
+        "width": 22,
+        "height": 22
+      },
+      "introMark": {
+        "width": 46,
+        "height": 46
+      },
+      "introMarkSvg": {
+        "width": 24,
+        "height": 24
+      },
+      "typeIcon": {
+        "width": 46,
+        "height": 46
+      },
+      "typeIconSvg": {
+        "width": 22,
+        "height": 22
+      },
+      "noteIcon": {
+        "width": 28,
+        "height": 28
+      },
+      "qualityIcon": {
+        "width": 40,
+        "height": 40
+      },
+      "qualityIconSvg": {
+        "width": 21,
+        "height": 21
+      },
+      "faqIcon": {
+        "width": 34,
+        "height": 34
+      },
+      "h1": [
+        "Усиление и укрепление фундамента"
+      ],
+      "h2_count": 11,
+      "faq_count": 8,
+      "mobile_width": 1440,
+      "scroll_width": 1440,
+      "css_response": {
+        "url": "https://servis-remstroi.ru/assets/css/service-foundation-pages-v2.css",
+        "status": 200
+      },
+      "js_errors": []
+    },
+    {
+      "slug": "gidroizolyatsiya-fundamenta",
+      "viewport": "desktop",
+      "http": 200,
+      "stylesheet": "/assets/css/service-foundation-pages-v2.css",
+      "icon": {
+        "width": 42,
+        "height": 42
+      },
+      "iconSvg": {
+        "width": 22,
+        "height": 22
+      },
+      "introMark": {
+        "width": 46,
+        "height": 46
+      },
+      "introMarkSvg": {
+        "width": 24,
+        "height": 24
+      },
+      "typeIcon": {
+        "width": 46,
+        "height": 46
+      },
+      "typeIconSvg": {
+        "width": 22,
+        "height": 22
+      },
+      "noteIcon": {
+        "width": 28,
+        "height": 28
+      },
+      "qualityIcon": {
+        "width": 40,
+        "height": 40
+      },
+      "qualityIconSvg": {
+        "width": 21,
+        "height": 21
+      },
+      "faqIcon": {
+        "width": 34,
+        "height": 34
+      },
+      "h1": [
+        "Гидроизоляция фундамента"
+      ],
+      "h2_count": 11,
+      "faq_count": 8,
+      "mobile_width": 1440,
+      "scroll_width": 1440,
+      "css_response": {
+        "url": "https://servis-remstroi.ru/assets/css/service-foundation-pages-v2.css",
+        "status": 200
+      },
+      "js_errors": []
+    },
+    {
+      "slug": "uteplenie-tsokolya",
+      "viewport": "desktop",
+      "http": 200,
+      "stylesheet": "/assets/css/service-foundation-pages-v2.css",
+      "icon": {
+        "width": 42,
+        "height": 42
+      },
+      "iconSvg": {
+        "width": 22,
+        "height": 22
+      },
+      "introMark": {
+        "width": 46,
+        "height": 46
+      },
+      "introMarkSvg": {
+        "width": 24,
+        "height": 24
+      },
+      "typeIcon": {
+        "width": 46,
+        "height": 46
+      },
+      "typeIconSvg": {
+        "width": 22,
+        "height": 22
+      },
+      "noteIcon": {
+        "width": 28,
+        "height": 28
+      },
+      "qualityIcon": {
+        "width": 40,
+        "height": 40
+      },
+      "qualityIconSvg": {
+        "width": 21,
+        "height": 21
+      },
+      "faqIcon": {
+        "width": 34,
+        "height": 34
+      },
+      "h1": [
+        "Утепление цоколя"
+      ],
+      "h2_count": 11,
+      "faq_count": 8,
+      "mobile_width": 1440,
+      "scroll_width": 1440,
+      "css_response": {
+        "url": "https://servis-remstroi.ru/assets/css/service-foundation-pages-v2.css",
+        "status": 200
+      },
+      "js_errors": []
+    },
+    {
+      "slug": "otmostka-vokrug-doma",
+      "viewport": "desktop",
+      "http": 200,
+      "stylesheet": "/assets/css/service-foundation-pages-v2.css",
+      "icon": {
+        "width": 42,
+        "height": 42
+      },
+      "iconSvg": {
+        "width": 22,
+        "height": 22
+      },
+      "introMark": {
+        "width": 46,
+        "height": 46
+      },
+      "introMarkSvg": {
+        "width": 24,
+        "height": 24
+      },
+      "typeIcon": {
+        "width": 46,
+        "height": 46
+      },
+      "typeIconSvg": {
+        "width": 22,
+        "height": 22
+      },
+      "noteIcon": {
+        "width": 28,
+        "height": 28
+      },
+      "qualityIcon": {
+        "width": 40,
+        "height": 40
+      },
+      "qualityIconSvg": {
+        "width": 21,
+        "height": 21
+      },
+      "faqIcon": {
+        "width": 34,
+        "height": 34
+      },
+      "h1": [
+        "Отмостка вокруг дома"
+      ],
+      "h2_count": 11,
+      "faq_count": 8,
+      "mobile_width": 1440,
+      "scroll_width": 1440,
+      "css_response": {
+        "url": "https://servis-remstroi.ru/assets/css/service-foundation-pages-v2.css",
+        "status": 200
+      },
+      "js_errors": []
+    },
+    {
+      "slug": "zalivka-fundamentov",
+      "viewport": "tablet",
+      "http": 200,
+      "stylesheet": "/assets/css/service-foundation-pages-v2.css",
+      "icon": {
+        "width": 42,
+        "height": 42
+      },
+      "iconSvg": {
+        "width": 22,
+        "height": 22
+      },
+      "introMark": {
+        "width": 46,
+        "height": 46
+      },
+      "introMarkSvg": {
+        "width": 24,
+        "height": 24
+      },
+      "typeIcon": {
+        "width": 46,
+        "height": 46
+      },
+      "typeIconSvg": {
+        "width": 22,
+        "height": 22
+      },
+      "noteIcon": {
+        "width": 28,
+        "height": 28
+      },
+      "qualityIcon": {
+        "width": 40,
+        "height": 40
+      },
+      "qualityIconSvg": {
+        "width": 21,
+        "height": 21
+      },
+      "faqIcon": {
+        "width": 34,
+        "height": 34
+      },
+      "h1": [
+        "Заливка фундаментов"
+      ],
+      "h2_count": 12,
+      "faq_count": 9,
+      "mobile_width": 768,
+      "scroll_width": 768,
+      "css_response": {
+        "url": "https://servis-remstroi.ru/assets/css/service-foundation-pages-v2.css",
+        "status": 200
+      },
+      "js_errors": []
+    },
+    {
+      "slug": "lentochnye-fundamenty",
+      "viewport": "tablet",
+      "http": 200,
+      "stylesheet": "/assets/css/service-foundation-pages-v2.css",
+      "icon": {
+        "width": 42,
+        "height": 42
+      },
+      "iconSvg": {
+        "width": 22,
+        "height": 22
+      },
+      "introMark": {
+        "width": 46,
+        "height": 46
+      },
+      "introMarkSvg": {
+        "width": 24,
+        "height": 24
+      },
+      "typeIcon": {
+        "width": 46,
+        "height": 46
+      },
+      "typeIconSvg": {
+        "width": 22,
+        "height": 22
+      },
+      "noteIcon": {
+        "width": 28,
+        "height": 28
+      },
+      "qualityIcon": {
+        "width": 40,
+        "height": 40
+      },
+      "qualityIconSvg": {
+        "width": 21,
+        "height": 21
+      },
+      "faqIcon": {
+        "width": 34,
+        "height": 34
+      },
+      "h1": [
+        "Ленточные фундаменты"
+      ],
+      "h2_count": 11,
+      "faq_count": 8,
+      "mobile_width": 768,
+      "scroll_width": 768,
+      "css_response": {
+        "url": "https://servis-remstroi.ru/assets/css/service-foundation-pages-v2.css",
+        "status": 200
+      },
+      "js_errors": []
+    },
+    {
+      "slug": "monolitnye-osnovaniya",
+      "viewport": "tablet",
+      "http": 200,
+      "stylesheet": "/assets/css/service-foundation-pages-v2.css",
+      "icon": {
+        "width": 42,
+        "height": 42
+      },
+      "iconSvg": {
+        "width": 22,
+        "height": 22
+      },
+      "introMark": {
+        "width": 46,
+        "height": 46
+      },
+      "introMarkSvg": {
+        "width": 24,
+        "height": 24
+      },
+      "typeIcon": {
+        "width": 46,
+        "height": 46
+      },
+      "typeIconSvg": {
+        "width": 22,
+        "height": 22
+      },
+      "noteIcon": {
+        "width": 28,
+        "height": 28
+      },
+      "qualityIcon": {
+        "width": 40,
+        "height": 40
+      },
+      "qualityIconSvg": {
+        "width": 21,
+        "height": 21
+      },
+      "faqIcon": {
+        "width": 34,
+        "height": 34
+      },
+      "h1": [
+        "Монолитные основания"
+      ],
+      "h2_count": 11,
+      "faq_count": 8,
+      "mobile_width": 768,
+      "scroll_width": 768,
+      "css_response": {
+        "url": "https://servis-remstroi.ru/assets/css/service-foundation-pages-v2.css",
+        "status": 200
+      },
+      "js_errors": []
+    },
+    {
+      "slug": "remont-staryh-fundamentov",
+      "viewport": "tablet",
+      "http": 200,
+      "stylesheet": "/assets/css/service-foundation-pages-v2.css",
+      "icon": {
+        "width": 42,
+        "height": 42
+      },
+      "iconSvg": {
+        "width": 22,
+        "height": 22
+      },
+      "introMark": {
+        "width": 46,
+        "height": 46
+      },
+      "introMarkSvg": {
+        "width": 24,
+        "height": 24
+      },
+      "typeIcon": {
+        "width": 46,
+        "height": 46
+      },
+      "typeIconSvg": {
+        "width": 22,
+        "height": 22
+      },
+      "noteIcon": {
+        "width": 28,
+        "height": 28
+      },
+      "qualityIcon": {
+        "width": 40,
+        "height": 40
+      },
+      "qualityIconSvg": {
+        "width": 21,
+        "height": 21
+      },
+      "faqIcon": {
+        "width": 34,
+        "height": 34
+      },
+      "h1": [
+        "Ремонт старых фундаментов"
+      ],
+      "h2_count": 11,
+      "faq_count": 8,
+      "mobile_width": 768,
+      "scroll_width": 768,
+      "css_response": {
+        "url": "https://servis-remstroi.ru/assets/css/service-foundation-pages-v2.css",
+        "status": 200
+      },
+      "js_errors": []
+    },
+    {
+      "slug": "usilenie-i-ukreplenie",
+      "viewport": "tablet",
+      "http": 200,
+      "stylesheet": "/assets/css/service-foundation-pages-v2.css",
+      "icon": {
+        "width": 42,
+        "height": 42
+      },
+      "iconSvg": {
+        "width": 22,
+        "height": 22
+      },
+      "introMark": {
+        "width": 46,
+        "height": 46
+      },
+      "introMarkSvg": {
+        "width": 24,
+        "height": 24
+      },
+      "typeIcon": {
+        "width": 46,
+        "height": 46
+      },
+      "typeIconSvg": {
+        "width": 22,
+        "height": 22
+      },
+      "noteIcon": {
+        "width": 28,
+        "height": 28
+      },
+      "qualityIcon": {
+        "width": 40,
+        "height": 40
+      },
+      "qualityIconSvg": {
+        "width": 21,
+        "height": 21
+      },
+      "faqIcon": {
+        "width": 34,
+        "height": 34
+      },
+      "h1": [
+        "Усиление и укрепление фундамента"
+      ],
+      "h2_count": 11,
+      "faq_count": 8,
+      "mobile_width": 768,
+      "scroll_width": 768,
+      "css_response": {
+        "url": "https://servis-remstroi.ru/assets/css/service-foundation-pages-v2.css",
+        "status": 200
+      },
+      "js_errors": []
+    },
+    {
+      "slug": "gidroizolyatsiya-fundamenta",
+      "viewport": "tablet",
+      "http": 200,
+      "stylesheet": "/assets/css/service-foundation-pages-v2.css",
+      "icon": {
+        "width": 42,
+        "height": 42
+      },
+      "iconSvg": {
+        "width": 22,
+        "height": 22
+      },
+      "introMark": {
+        "width": 46,
+        "height": 46
+      },
+      "introMarkSvg": {
+        "width": 24,
+        "height": 24
+      },
+      "typeIcon": {
+        "width": 46,
+        "height": 46
+      },
+      "typeIconSvg": {
+        "width": 22,
+        "height": 22
+      },
+      "noteIcon": {
+        "width": 28,
+        "height": 28
+      },
+      "qualityIcon": {
+        "width": 40,
+        "height": 40
+      },
+      "qualityIconSvg": {
+        "width": 21,
+        "height": 21
+      },
+      "faqIcon": {
+        "width": 34,
+        "height": 34
+      },
+      "h1": [
+        "Гидроизоляция фундамента"
+      ],
+      "h2_count": 11,
+      "faq_count": 8,
+      "mobile_width": 768,
+      "scroll_width": 768,
+      "css_response": {
+        "url": "https://servis-remstroi.ru/assets/css/service-foundation-pages-v2.css",
+        "status": 200
+      },
+      "js_errors": []
+    },
+    {
+      "slug": "uteplenie-tsokolya",
+      "viewport": "tablet",
+      "http": 200,
+      "stylesheet": "/assets/css/service-foundation-pages-v2.css",
+      "icon": {
+        "width": 42,
+        "height": 42
+      },
+      "iconSvg": {
+        "width": 22,
+        "height": 22
+      },
+      "introMark": {
+        "width": 46,
+        "height": 46
+      },
+      "introMarkSvg": {
+        "width": 24,
+        "height": 24
+      },
+      "typeIcon": {
+        "width": 46,
+        "height": 46
+      },
+      "typeIconSvg": {
+        "width": 22,
+        "height": 22
+      },
+      "noteIcon": {
+        "width": 28,
+        "height": 28
+      },
+      "qualityIcon": {
+        "width": 40,
+        "height": 40
+      },
+      "qualityIconSvg": {
+        "width": 21,
+        "height": 21
+      },
+      "faqIcon": {
+        "width": 34,
+        "height": 34
+      },
+      "h1": [
+        "Утепление цоколя"
+      ],
+      "h2_count": 11,
+      "faq_count": 8,
+      "mobile_width": 768,
+      "scroll_width": 768,
+      "css_response": {
+        "url": "https://servis-remstroi.ru/assets/css/service-foundation-pages-v2.css",
+        "status": 200
+      },
+      "js_errors": []
+    },
+    {
+      "slug": "otmostka-vokrug-doma",
+      "viewport": "tablet",
+      "http": 200,
+      "stylesheet": "/assets/css/service-foundation-pages-v2.css",
+      "icon": {
+        "width": 42,
+        "height": 42
+      },
+      "iconSvg": {
+        "width": 22,
+        "height": 22
+      },
+      "introMark": {
+        "width": 46,
+        "height": 46
+      },
+      "introMarkSvg": {
+        "width": 24,
+        "height": 24
+      },
+      "typeIcon": {
+        "width": 46,
+        "height": 46
+      },
+      "typeIconSvg": {
+        "width": 22,
+        "height": 22
+      },
+      "noteIcon": {
+        "width": 28,
+        "height": 28
+      },
+      "qualityIcon": {
+        "width": 40,
+        "height": 40
+      },
+      "qualityIconSvg": {
+        "width": 21,
+        "height": 21
+      },
+      "faqIcon": {
+        "width": 34,
+        "height": 34
+      },
+      "h1": [
+        "Отмостка вокруг дома"
+      ],
+      "h2_count": 11,
+      "faq_count": 8,
+      "mobile_width": 768,
+      "scroll_width": 768,
+      "css_response": {
+        "url": "https://servis-remstroi.ru/assets/css/service-foundation-pages-v2.css",
+        "status": 200
+      },
+      "js_errors": []
+    },
+    {
+      "slug": "zalivka-fundamentov",
+      "viewport": "mobile",
+      "http": 200,
+      "stylesheet": "/assets/css/service-foundation-pages-v2.css",
+      "icon": {
+        "width": 42,
+        "height": 42
+      },
+      "iconSvg": {
+        "width": 22,
+        "height": 22
+      },
+      "introMark": {
+        "width": 46,
+        "height": 46
+      },
+      "introMarkSvg": {
+        "width": 24,
+        "height": 24
+      },
+      "typeIcon": {
+        "width": 46,
+        "height": 46
+      },
+      "typeIconSvg": {
+        "width": 22,
+        "height": 22
+      },
+      "noteIcon": {
+        "width": 28,
+        "height": 28
+      },
+      "qualityIcon": {
+        "width": 40,
+        "height": 40
+      },
+      "qualityIconSvg": {
+        "width": 21,
+        "height": 21
+      },
+      "faqIcon": {
+        "width": 34,
+        "height": 34
+      },
+      "h1": [
+        "Заливка фундаментов"
+      ],
+      "h2_count": 12,
+      "faq_count": 9,
+      "mobile_width": 390,
+      "scroll_width": 390,
+      "css_response": {
+        "url": "https://servis-remstroi.ru/assets/css/service-foundation-pages-v2.css",
+        "status": 200
+      },
+      "js_errors": []
+    },
+    {
+      "slug": "lentochnye-fundamenty",
+      "viewport": "mobile",
+      "http": 200,
+      "stylesheet": "/assets/css/service-foundation-pages-v2.css",
+      "icon": {
+        "width": 42,
+        "height": 42
+      },
+      "iconSvg": {
+        "width": 22,
+        "height": 22
+      },
+      "introMark": {
+        "width": 46,
+        "height": 46
+      },
+      "introMarkSvg": {
+        "width": 24,
+        "height": 24
+      },
+      "typeIcon": {
+        "width": 46,
+        "height": 46
+      },
+      "typeIconSvg": {
+        "width": 22,
+        "height": 22
+      },
+      "noteIcon": {
+        "width": 28,
+        "height": 28
+      },
+      "qualityIcon": {
+        "width": 40,
+        "height": 40
+      },
+      "qualityIconSvg": {
+        "width": 21,
+        "height": 21
+      },
+      "faqIcon": {
+        "width": 34,
+        "height": 34
+      },
+      "h1": [
+        "Ленточные фундаменты"
+      ],
+      "h2_count": 11,
+      "faq_count": 8,
+      "mobile_width": 390,
+      "scroll_width": 390,
+      "css_response": {
+        "url": "https://servis-remstroi.ru/assets/css/service-foundation-pages-v2.css",
+        "status": 200
+      },
+      "js_errors": []
+    },
+    {
+      "slug": "monolitnye-osnovaniya",
+      "viewport": "mobile",
+      "http": 200,
+      "stylesheet": "/assets/css/service-foundation-pages-v2.css",
+      "icon": {
+        "width": 42,
+        "height": 42
+      },
+      "iconSvg": {
+        "width": 22,
+        "height": 22
+      },
+      "introMark": {
+        "width": 46,
+        "height": 46
+      },
+      "introMarkSvg": {
+        "width": 24,
+        "height": 24
+      },
+      "typeIcon": {
+        "width": 46,
+        "height": 46
+      },
+      "typeIconSvg": {
+        "width": 22,
+        "height": 22
+      },
+      "noteIcon": {
+        "width": 28,
+        "height": 28
+      },
+      "qualityIcon": {
+        "width": 40,
+        "height": 40
+      },
+      "qualityIconSvg": {
+        "width": 21,
+        "height": 21
+      },
+      "faqIcon": {
+        "width": 34,
+        "height": 34
+      },
+      "h1": [
+        "Монолитные основания"
+      ],
+      "h2_count": 11,
+      "faq_count": 8,
+      "mobile_width": 390,
+      "scroll_width": 390,
+      "css_response": {
+        "url": "https://servis-remstroi.ru/assets/css/service-foundation-pages-v2.css",
+        "status": 200
+      },
+      "js_errors": []
+    },
+    {
+      "slug": "remont-staryh-fundamentov",
+      "viewport": "mobile",
+      "http": 200,
+      "stylesheet": "/assets/css/service-foundation-pages-v2.css",
+      "icon": {
+        "width": 42,
+        "height": 42
+      },
+      "iconSvg": {
+        "width": 22,
+        "height": 22
+      },
+      "introMark": {
+        "width": 46,
+        "height": 46
+      },
+      "introMarkSvg": {
+        "width": 24,
+        "height": 24
+      },
+      "typeIcon": {
+        "width": 46,
+        "height": 46
+      },
+      "typeIconSvg": {
+        "width": 22,
+        "height": 22
+      },
+      "noteIcon": {
+        "width": 28,
+        "height": 28
+      },
+      "qualityIcon": {
+        "width": 40,
+        "height": 40
+      },
+      "qualityIconSvg": {
+        "width": 21,
+        "height": 21
+      },
+      "faqIcon": {
+        "width": 34,
+        "height": 34
+      },
+      "h1": [
+        "Ремонт старых фундаментов"
+      ],
+      "h2_count": 11,
+      "faq_count": 8,
+      "mobile_width": 390,
+      "scroll_width": 390,
+      "css_response": {
+        "url": "https://servis-remstroi.ru/assets/css/service-foundation-pages-v2.css",
+        "status": 200
+      },
+      "js_errors": []
+    },
+    {
+      "slug": "usilenie-i-ukreplenie",
+      "viewport": "mobile",
+      "http": 200,
+      "stylesheet": "/assets/css/service-foundation-pages-v2.css",
+      "icon": {
+        "width": 42,
+        "height": 42
+      },
+      "iconSvg": {
+        "width": 22,
+        "height": 22
+      },
+      "introMark": {
+        "width": 46,
+        "height": 46
+      },
+      "introMarkSvg": {
+        "width": 24,
+        "height": 24
+      },
+      "typeIcon": {
+        "width": 46,
+        "height": 46
+      },
+      "typeIconSvg": {
+        "width": 22,
+        "height": 22
+      },
+      "noteIcon": {
+        "width": 28,
+        "height": 28
+      },
+      "qualityIcon": {
+        "width": 40,
+        "height": 40
+      },
+      "qualityIconSvg": {
+        "width": 21,
+        "height": 21
+      },
+      "faqIcon": {
+        "width": 34,
+        "height": 34
+      },
+      "h1": [
+        "Усиление и укрепление фундамента"
+      ],
+      "h2_count": 11,
+      "faq_count": 8,
+      "mobile_width": 390,
+      "scroll_width": 390,
+      "css_response": {
+        "url": "https://servis-remstroi.ru/assets/css/service-foundation-pages-v2.css",
+        "status": 200
+      },
+      "js_errors": []
+    },
+    {
+      "slug": "gidroizolyatsiya-fundamenta",
+      "viewport": "mobile",
+      "http": 200,
+      "stylesheet": "/assets/css/service-foundation-pages-v2.css",
+      "icon": {
+        "width": 42,
+        "height": 42
+      },
+      "iconSvg": {
+        "width": 22,
+        "height": 22
+      },
+      "introMark": {
+        "width": 46,
+        "height": 46
+      },
+      "introMarkSvg": {
+        "width": 24,
+        "height": 24
+      },
+      "typeIcon": {
+        "width": 46,
+        "height": 46
+      },
+      "typeIconSvg": {
+        "width": 22,
+        "height": 22
+      },
+      "noteIcon": {
+        "width": 28,
+        "height": 28
+      },
+      "qualityIcon": {
+        "width": 40,
+        "height": 40
+      },
+      "qualityIconSvg": {
+        "width": 21,
+        "height": 21
+      },
+      "faqIcon": {
+        "width": 34,
+        "height": 34
+      },
+      "h1": [
+        "Гидроизоляция фундамента"
+      ],
+      "h2_count": 11,
+      "faq_count": 8,
+      "mobile_width": 390,
+      "scroll_width": 390,
+      "css_response": {
+        "url": "https://servis-remstroi.ru/assets/css/service-foundation-pages-v2.css",
+        "status": 200
+      },
+      "js_errors": []
+    },
+    {
+      "slug": "uteplenie-tsokolya",
+      "viewport": "mobile",
+      "http": 200,
+      "stylesheet": "/assets/css/service-foundation-pages-v2.css",
+      "icon": {
+        "width": 42,
+        "height": 42
+      },
+      "iconSvg": {
+        "width": 22,
+        "height": 22
+      },
+      "introMark": {
+        "width": 46,
+        "height": 46
+      },
+      "introMarkSvg": {
+        "width": 24,
+        "height": 24
+      },
+      "typeIcon": {
+        "width": 46,
+        "height": 46
+      },
+      "typeIconSvg": {
+        "width": 22,
+        "height": 22
+      },
+      "noteIcon": {
+        "width": 28,
+        "height": 28
+      },
+      "qualityIcon": {
+        "width": 40,
+        "height": 40
+      },
+      "qualityIconSvg": {
+        "width": 21,
+        "height": 21
+      },
+      "faqIcon": {
+        "width": 34,
+        "height": 34
+      },
+      "h1": [
+        "Утепление цоколя"
+      ],
+      "h2_count": 11,
+      "faq_count": 8,
+      "mobile_width": 390,
+      "scroll_width": 390,
+      "css_response": {
+        "url": "https://servis-remstroi.ru/assets/css/service-foundation-pages-v2.css",
+        "status": 200
+      },
+      "js_errors": []
+    },
+    {
+      "slug": "otmostka-vokrug-doma",
+      "viewport": "mobile",
+      "http": 200,
+      "stylesheet": "/assets/css/service-foundation-pages-v2.css",
+      "icon": {
+        "width": 42,
+        "height": 42
+      },
+      "iconSvg": {
+        "width": 22,
+        "height": 22
+      },
+      "introMark": {
+        "width": 46,
+        "height": 46
+      },
+      "introMarkSvg": {
+        "width": 24,
+        "height": 24
+      },
+      "typeIcon": {
+        "width": 46,
+        "height": 46
+      },
+      "typeIconSvg": {
+        "width": 22,
+        "height": 22
+      },
+      "noteIcon": {
+        "width": 28,
+        "height": 28
+      },
+      "qualityIcon": {
+        "width": 40,
+        "height": 40
+      },
+      "qualityIconSvg": {
+        "width": 21,
+        "height": 21
+      },
+      "faqIcon": {
+        "width": 34,
+        "height": 34
+      },
+      "h1": [
+        "Отмостка вокруг дома"
+      ],
+      "h2_count": 11,
+      "faq_count": 8,
+      "mobile_width": 390,
+      "scroll_width": 390,
+      "css_response": {
+        "url": "https://servis-remstroi.ru/assets/css/service-foundation-pages-v2.css",
+        "status": 200
+      },
+      "js_errors": []
+    }
+  ],
+  "unrelated_roof_page": {
+    "http": 200,
+    "h1": "Ремонт протечек",
+    "mobile_width": 390,
+    "scroll_width": 390,
+    "foundation_css_loaded": false
+  },
+  "old_css_sha256": "dd4c085c0f1f3f1186e6052c7f8cd287a0a2355e9fe7e26cf84c67cdc02ed018",
+  "new_css_sha256": "34a57e15741c895cafaa12b4ac69080c78ea82595108353730e603955e5856ee",
+  "new_css_bytes": 42285,
+  "modified_paths": [
+    "assets/css/service-foundation-pages-v2.css",
+    "uslugi/fundamentnye-raboty/foundation-service-template.php",
+    "pages/service-zalivka-fundamentov.php"
+  ],
+  "original_backups": 3,
+  "screenshots": [
+    "after-zalivka-fundamentov-desktop.png",
+    "after-lentochnye-fundamenty-desktop.png",
+    "after-zalivka-fundamentov-mobile.png",
+    "after-lentochnye-fundamenty-mobile.png"
+  ],
+  "database_modified": false
+}
