@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "name": "Compare hidden contact drawer overflow across site sections",
+  "workers": 1,
+  "timeout_seconds": 900,
+  "tasks": [
+    {
+      "id": "drawer-overflow-compare",
+      "name": "Check whether the 1200px overflow is global by testing home, foundation and roofing pages",
+      "timeout_seconds": 840,
+      "code": "from pathlib import Path\nimport os,sys,json\nfrom playwright.sync_api import sync_playwright\nsys.path.insert(0,os.environ[\"CLOUD_SANDBOX_HELPERS\"])\nfrom site_handler import SiteFilesApiClient\napi=SiteFilesApiClient.from_environment()\nart=Path(os.environ[\"CLOUD_TASK_ARTIFACTS\"]);art.mkdir(parents=True,exist_ok=True)\nurls=[\n \"https://servis-remstroi.ru/\",\n \"https://servis-remstroi.ru/uslugi/fundamentnye-raboty/zalivka-fundamentov/\",\n \"https://servis-remstroi.ru/uslugi/krovelnye-raboty/remont-protechek/\",\n \"https://servis-remstroi.ru/uslugi/krovelnye-raboty/montazh-krovli-s-nulya/\"\n]\nwidths=[1440,1280,1200,1180,1100,1024,980,768,390]\nout=[]\nwith sync_playwright() as p:\n b=p.chromium.launch(headless=True,channel=\"chrome\"); page=b.new_page(viewport={\"width\":1440,\"height\":900})\n for url in urls:\n  r=page.goto(url,wait_until=\"domcontentloaded\",timeout=60000)\n  page.wait_for_timeout(150)\n  vals=[]\n  for width in widths:\n   page.set_viewport_size({\"width\":width,\"height\":900});page.wait_for_timeout(60)\n   vals.append(page.evaluate(\"\"\"() => {\n    const e=document.querySelector('#contact-drawer');\n    const s=e?getComputedStyle(e):null, r=e?.getBoundingClientRect();\n    return {width:innerWidth,scrollWidth:document.documentElement.scrollWidth,bodyScroll:document.body.scrollWidth,\n     drawer:e?{left:Math.round(r.left),right:Math.round(r.right),width:Math.round(r.width),position:s.position,rightCss:s.right,transform:s.transform,display:s.display,visibility:s.visibility,opacity:s.opacity,transition:s.transition,overflow:s.overflow,classes:e.className}:null};\n   }\"\"\"))\n  out.append({\"url\":url,\"status\":None if r is None else r.status,\"widths\":vals})\n b.close()\n(art/\"drawer-overflow-comparison.json\").write_text(json.dumps(out,ensure_ascii=False,indent=2),encoding=\"utf-8\")\nfor q in out:\n print(q[\"url\"],q[\"status\"])\n for x in q[\"widths\"]:\n  if x[\"scrollWidth\"]>x[\"width\"]+1: print(x)\n"
+    }
+  ]
+}
