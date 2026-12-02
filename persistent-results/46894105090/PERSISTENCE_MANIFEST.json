@@ -1,0 +1,105 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/cloud-sandbox-install-test",
+  "run_id": "46894105090",
+  "run_attempt": 1,
+  "source_commit": "231137a30b08b543859388f655415849ad230792",
+  "results_branch": "sandbox-results/run-46894105090-attempt-1",
+  "published_at_utc": "2026-12-02T13:41:36.741544+00:00",
+  "persisted_file_count": 17,
+  "persisted_bytes": 29478,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 526,
+      "sha256": "26145e0fbf625ac9c3b7089bd5dc095dc008041a75e6ae27ba4ae53847b93d34"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 2323,
+      "sha256": "40170336bb10708e26592670d70ff743c830c435b2ff0ec9b7701efda4fedf6a"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 1560,
+      "sha256": "22611a491c790e9a61815ea9cbc888e9061ae61085bff9ccb77f1618e980fb3f"
+    },
+    {
+      "path": "tasks/inspect-category-templates/artifacts/category-template-inventory.json",
+      "size_bytes": 2854,
+      "sha256": "879132d74c39a1c6e7359aa5a2bd0da1ad76234d45a67ee5c15e5e6dcc3a58db"
+    },
+    {
+      "path": "tasks/inspect-category-templates/artifacts/includes__service-catalog.php.txt",
+      "size_bytes": 6906,
+      "sha256": "5b078f6dace84444475906b375fbfbfc0f701f70fb0cce94403d1658b1d27d18"
+    },
+    {
+      "path": "tasks/inspect-category-templates/artifacts/pages__service-placeholder.php.txt",
+      "size_bytes": 7182,
+      "sha256": "c91e151d2e2bc7bae048de9cd443faacdf4ce78a7f229f854ccef4f736cbedb1"
+    },
+    {
+      "path": "tasks/inspect-category-templates/artifacts/uslugi__fundamentnye-raboty__index.php.txt",
+      "size_bytes": 242,
+      "sha256": "c09e68f835514baea34efcf7fd1860834dc828136c62f2efdd3a915371119904"
+    },
+    {
+      "path": "tasks/inspect-category-templates/artifacts/uslugi__index.php.txt",
+      "size_bytes": 220,
+      "sha256": "d7e1859cadb0e69e6c97f01842a2c4a61e54f226d95f144895b285282e144c64"
+    },
+    {
+      "path": "tasks/inspect-category-templates/artifacts/uslugi__krovelnye-raboty__index.php.txt",
+      "size_bytes": 239,
+      "sha256": "e6243f9f6a82d6d9b36d2657ddb6afad40c01d1d212f5b4b823c62dc93b0c952"
+    },
+    {
+      "path": "tasks/inspect-category-templates/artifacts/uslugi__naruzhnaya-otdelka__index.php.txt",
+      "size_bytes": 241,
+      "sha256": "cdedbfaaf98a604ebfe8f2a3279e58295fabd112296564298a8234f4b9eff550"
+    },
+    {
+      "path": "tasks/inspect-category-templates/artifacts/uslugi__pristroiki-i-dop-raboty__index.php.txt",
+      "size_bytes": 246,
+      "sha256": "51e1a91c74f2f959c7dfe4fb9a2a3d9cf1a6a3ffaee3cfcd1b0b8486678a8330"
+    },
+    {
+      "path": "tasks/inspect-category-templates/artifacts/uslugi__remont-i-rekonstrukciya__index.php.txt",
+      "size_bytes": 246,
+      "sha256": "401eb2c67b5efb544b42243768d5b1c0e89823caca9282e9c73ce2ca2b9fb042"
+    },
+    {
+      "path": "tasks/inspect-category-templates/artifacts/uslugi__vnutrennyaya-otdelka__index.php.txt",
+      "size_bytes": 243,
+      "sha256": "cd98784af8b9b82352762f347c52688239d8b9c0c77c178ca2d44c1b6736774b"
+    },
+    {
+      "path": "tasks/inspect-category-templates/result.json",
+      "size_bytes": 1784,
+      "sha256": "2f529445a02ee6d0a0a3a9ab2b03c6f22b76ce4536d57835cb634951f649d739"
+    },
+    {
+      "path": "tasks/inspect-category-templates/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/inspect-category-templates/stdout.log",
+      "size_bytes": 2856,
+      "sha256": "d26ceffa54e82009c6cfa435fda504e5c022116c7a0e4d68787c4a9a4775980b"
+    },
+    {
+      "path": "tasks/inspect-category-templates/workspace/_cloud_task.py",
+      "size_bytes": 1810,
+      "sha256": "fb3540235b0825eda20d48c917b7e852897c618a4e110118aa70340b67d58577"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-46894105090"
+}

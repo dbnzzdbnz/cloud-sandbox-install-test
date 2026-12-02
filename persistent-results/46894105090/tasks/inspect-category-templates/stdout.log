@@ -1,0 +1,82 @@
+[
+  {
+    "path": "pages/service-category.php",
+    "error": "Запрошенный файл или путь не найден."
+  },
+  {
+    "path": "pages/service-placeholder.php",
+    "size": 7182,
+    "sha256": "c91e151d2e2bc7bae048de9cd443faacdf4ce78a7f229f854ccef4f736cbedb1",
+    "artifact": "pages__service-placeholder.php.txt"
+  },
+  {
+    "path": "pages/services.php",
+    "error": "Запрошенный файл или путь не найден."
+  },
+  {
+    "path": "pages/services-index.php",
+    "error": "Запрошенный файл или путь не найден."
+  },
+  {
+    "path": "uslugi/index.php",
+    "size": 220,
+    "sha256": "d7e1859cadb0e69e6c97f01842a2c4a61e54f226d95f144895b285282e144c64",
+    "artifact": "uslugi__index.php.txt"
+  },
+  {
+    "path": "includes/service-catalog.php",
+    "size": 6906,
+    "sha256": "5b078f6dace84444475906b375fbfbfc0f701f70fb0cce94403d1658b1d27d18",
+    "artifact": "includes__service-catalog.php.txt"
+  },
+  {
+    "path": "assets/css/service-category.css",
+    "error": "Запрошенный файл или путь не найден."
+  },
+  {
+    "path": "assets/css/category-pages.css",
+    "error": "Запрошенный файл или путь не найден."
+  },
+  {
+    "path": "uslugi/fundamentnye-raboty/index.php",
+    "size": 242,
+    "sha256": "c09e68f835514baea34efcf7fd1860834dc828136c62f2efdd3a915371119904",
+    "artifact": "uslugi__fundamentnye-raboty__index.php.txt"
+  },
+  {
+    "path": "uslugi/krovelnye-raboty/index.php",
+    "size": 239,
+    "sha256": "e6243f9f6a82d6d9b36d2657ddb6afad40c01d1d212f5b4b823c62dc93b0c952",
+    "artifact": "uslugi__krovelnye-raboty__index.php.txt"
+  },
+  {
+    "path": "uslugi/naruzhnaya-otdelka/index.php",
+    "size": 241,
+    "sha256": "cdedbfaaf98a604ebfe8f2a3279e58295fabd112296564298a8234f4b9eff550",
+    "artifact": "uslugi__naruzhnaya-otdelka__index.php.txt"
+  },
+  {
+    "path": "uslugi/vnutrennyaya-otdelka/index.php",
+    "size": 243,
+    "sha256": "cd98784af8b9b82352762f347c52688239d8b9c0c77c178ca2d44c1b6736774b",
+    "artifact": "uslugi__vnutrennyaya-otdelka__index.php.txt"
+  },
+  {
+    "path": "uslugi/remont-i-rekonstrukciya/index.php",
+    "size": 246,
+    "sha256": "401eb2c67b5efb544b42243768d5b1c0e89823caca9282e9c73ce2ca2b9fb042",
+    "artifact": "uslugi__remont-i-rekonstrukciya__index.php.txt"
+  },
+  {
+    "path": "uslugi/pristroiki-i-dop-raboty/index.php",
+    "size": 246,
+    "sha256": "51e1a91c74f2f959c7dfe4fb9a2a3d9cf1a6a3ffaee3cfcd1b0b8486678a8330",
+    "artifact": "uslugi__pristroiki-i-dop-raboty__index.php.txt"
+  },
+  {
+    "path": "uslugi/index.php",
+    "size": 220,
+    "sha256": "d7e1859cadb0e69e6c97f01842a2c4a61e54f226d95f144895b285282e144c64",
+    "artifact": "uslugi__index.php.txt"
+  }
+]

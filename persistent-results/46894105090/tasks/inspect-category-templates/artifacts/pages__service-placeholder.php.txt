@@ -1,0 +1,133 @@
+<?php
+declare(strict_types=1);
+
+$serviceCatalog = require APP_ROOT . '/includes/service-catalog.php';
+$servicePageType = isset($servicePageType) ? (string) $servicePageType : 'index';
+$serviceCategorySlug = isset($serviceCategorySlug) ? (string) $serviceCategorySlug : '';
+$serviceSlug = isset($serviceSlug) ? (string) $serviceSlug : '';
+
+$currentCategory = null;
+$currentService = null;
+
+foreach ($serviceCatalog as $category) {
+    if ($category['slug'] === $serviceCategorySlug) {
+        $currentCategory = $category;
+        foreach ($category['services'] as $service) {
+            if ($service['slug'] === $serviceSlug) {
+                $currentService = $service;
+                break;
+            }
+        }
+        break;
+    }
+}
+
+$pageNotFound = false;
+if ($servicePageType === 'category' && $currentCategory === null) {
+    $pageNotFound = true;
+} elseif ($servicePageType === 'service' && ($currentCategory === null || $currentService === null)) {
+    $pageNotFound = true;
+} elseif (!in_array($servicePageType, ['index', 'category', 'service'], true)) {
+    $pageNotFound = true;
+}
+
+if ($pageNotFound) {
+    http_response_code(404);
+    $servicePageTitle = 'Страница не найдена';
+    $pageMetaDescription = 'Запрошенная страница не найдена.';
+    $pageHeroBreadcrumbs = [['label' => 'Услуги', 'url' => '/uslugi/']];
+} elseif ($servicePageType === 'index') {
+    $servicePageTitle = 'Услуги';
+    $pageMetaDescription = 'Основные направления ремонтных и строительных работ Servis-Remstroi.';
+    $pageHeroBreadcrumbs = [];
+} elseif ($servicePageType === 'category') {
+    $servicePageTitle = $currentCategory['title'];
+    $pageMetaDescription = $currentCategory['description'] . '. Выберите нужный вид работ.';
+    $pageHeroBreadcrumbs = [['label' => 'Услуги', 'url' => '/uslugi/']];
+} else {
+    $servicePageTitle = $currentService['title'];
+    $pageMetaDescription = 'Страница услуги «' . $currentService['title'] . '». Подробное описание, состав работ и этапы выполнения будут добавлены.';
+    $pageHeroBreadcrumbs = [
+        ['label' => 'Услуги', 'url' => '/uslugi/'],
+        ['label' => $currentCategory['title'], 'url' => '/uslugi/' . $currentCategory['slug'] . '/']
+    ];
+}
+
+$pageMetaTitle = $servicePageTitle . ' — Servis-Remstroi';
+$pageHeroTitle = $servicePageTitle;
+$pageHeroBreadcrumbs = $pageHeroBreadcrumbs ?? [];
+$escapePage = static function ($value): string {
+    return htmlspecialchars((string) $value, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8');
+};
+?>
+<!doctype html>
+<html lang="ru">
+<?php require APP_ROOT . '/includes/head.php'; ?>
+<body>
+<?php require APP_ROOT . '/includes/header.php'; ?>
+<main id="top">
+  <?php require APP_ROOT . '/includes/page-hero.php'; ?>
+
+  <section class="service-directory-section">
+    <div class="wrap">
+      <?php if ($pageNotFound): ?>
+        <div class="service-placeholder-card">
+          <span class="service-directory-kicker">ОШИБКА 404</span>
+          <h2>Такой страницы нет</h2>
+          <p>Проверьте адрес или перейдите в каталог услуг.</p>
+          <a class="btn" href="/uslugi/">Открыть каталог услуг <span aria-hidden="true">→</span></a>
+        </div>
+
+      <?php elseif ($servicePageType === 'index'): ?>
+        <div class="service-directory-intro">
+          <span class="service-directory-kicker">НАПРАВЛЕНИЯ РАБОТ</span>
+          <h2>Выберите направление</h2>
+          <p>Перейдите к нужному разделу, чтобы посмотреть список работ. Подробные описания добавим следующим этапом.</p>
+        </div>
+        <div class="service-directory-grid service-directory-grid-categories">
+          <?php foreach ($serviceCatalog as $category): ?>
+            <a class="service-directory-card" href="/uslugi/<?= $escapePage($category['slug']) ?>/">
+              <img src="<?= $escapePage($category['image']) ?>" alt="" loading="lazy" decoding="async">
+              <span class="service-directory-card-copy">
+                <strong><?= $escapePage($category['title']) ?></strong>
+                <small><?= $escapePage($category['description']) ?></small>
+                <em>Смотреть работы <b aria-hidden="true">→</b></em>
+              </span>
+            </a>
+          <?php endforeach; ?>
+        </div>
+
+      <?php elseif ($servicePageType === 'category'): ?>
+        <div class="service-directory-intro">
+          <span class="service-directory-kicker">ВИДЫ РАБОТ</span>
+          <h2><?= $escapePage($currentCategory['title']) ?></h2>
+          <p><?= $escapePage($currentCategory['description']) ?>. Выберите конкретную услугу — её страница уже создана и будет наполнена материалами на следующем этапе.</p>
+        </div>
+        <div class="service-directory-grid service-directory-grid-services">
+          <?php foreach ($currentCategory['services'] as $service): ?>
+            <a class="service-directory-card service-directory-card-simple" href="/uslugi/<?= $escapePage($currentCategory['slug']) ?>/<?= $escapePage($service['slug']) ?>/">
+              <span class="service-directory-card-number" aria-hidden="true">›</span>
+              <span class="service-directory-card-copy">
+                <strong><?= $escapePage($service['title']) ?></strong>
+                <small>Страница услуги</small>
+              </span>
+            </a>
+          <?php endforeach; ?>
+        </div>
+        <p class="service-directory-back"><a href="/uslugi/">← Все направления услуг</a></p>
+
+      <?php else: ?>
+        <div class="service-placeholder-card">
+          <span class="service-directory-kicker">СТРАНИЦА ГОТОВИТСЯ К НАПОЛНЕНИЮ</span>
+          <h2>Описание услуги будет добавлено на следующем этапе</h2>
+          <p>Здесь появится подробная информация о составе работ, используемых материалах, этапах выполнения и особенностях подготовки объекта.</p>
+          <p>Страница уже включена в структуру сайта и связана с соответствующим разделом меню.</p>
+          <a class="btn" href="/#contacts">Обсудить задачу <span aria-hidden="true">→</span></a>
+        </div>
+        <p class="service-directory-back"><a href="/uslugi/<?= $escapePage($currentCategory['slug']) ?>/">← Все работы направления «<?= $escapePage($currentCategory['title']) ?>»</a></p>
+      <?php endif; ?>
+    </div>
+  </section>
+</main>
+<?php require APP_ROOT . '/includes/footer.php'; ?>
+<?php require APP_ROOT . '/includes/after-footer.php'; ?>
