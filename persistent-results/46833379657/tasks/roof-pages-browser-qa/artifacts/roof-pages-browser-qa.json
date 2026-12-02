@@ -1,0 +1,508 @@
+{
+  "status": "success",
+  "browser_channel": "chrome",
+  "pages": [
+    {
+      "slug": "montazh-krovli-s-nulya",
+      "url": "https://servis-remstroi.ru/uslugi/krovelnye-raboty/montazh-krovli-s-nulya/",
+      "status": 200,
+      "title": "Монтаж кровли с нуля в Москве и области — Servis-Remstroi",
+      "description_length": 159,
+      "canonical": "https://servis-remstroi.ru/uslugi/krovelnye-raboty/montazh-krovli-s-nulya/",
+      "h1": "Монтаж кровли с нуля",
+      "faq_count": 7,
+      "h2_count": 11,
+      "form_category": "krovelnye-raboty",
+      "form_slug": "montazh-krovli-s-nulya",
+      "images": [
+        {
+          "src": "/assets/images/portfolio/our-works/full/photo-055.webp",
+          "alt": "Фото-пример деревянного каркаса скатной кровли с установленными стропильными элементами",
+          "width": 1280,
+          "height": 960,
+          "complete": true
+        },
+        {
+          "src": "/assets/images/portfolio/our-works/full/photo-059.webp",
+          "alt": "Фото-пример кровельной обрешётки на скате перед устройством наружного покрытия",
+          "width": 1280,
+          "height": 960,
+          "complete": true
+        }
+      ],
+      "icon_dimensions": {
+        "box": 42,
+        "glyph": 22
+      },
+      "viewports": [
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "scroll": 1440,
+          "bodyScroll": 1440
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "scroll": 1024,
+          "bodyScroll": 1024
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "scroll": 768,
+          "bodyScroll": 768
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "scroll": 390,
+          "bodyScroll": 390
+        },
+        {
+          "width": 360,
+          "viewport": 360,
+          "scroll": 360,
+          "bodyScroll": 360
+        }
+      ]
+    },
+    {
+      "slug": "polnaya-zamena-krovli",
+      "url": "https://servis-remstroi.ru/uslugi/krovelnye-raboty/polnaya-zamena-krovli/",
+      "status": 200,
+      "title": "Полная замена кровли дома в Москве и области — Servis-Remstroi",
+      "description_length": 165,
+      "canonical": "https://servis-remstroi.ru/uslugi/krovelnye-raboty/polnaya-zamena-krovli/",
+      "h1": "Полная замена кровли",
+      "faq_count": 7,
+      "h2_count": 11,
+      "form_category": "krovelnye-raboty",
+      "form_slug": "polnaya-zamena-krovli",
+      "images": [
+        {
+          "src": "/assets/images/portfolio/our-works/full/photo-027.webp",
+          "alt": "Фото-пример кровельного ската и участка покрытия при выполнении работ",
+          "width": 1200,
+          "height": 1600,
+          "complete": true
+        },
+        {
+          "src": "/assets/images/portfolio/our-works/full/photo-176.webp",
+          "alt": "Фото-пример монтажа кровельного покрытия на скате крыши",
+          "width": 1280,
+          "height": 720,
+          "complete": true
+        }
+      ],
+      "icon_dimensions": {
+        "box": 42,
+        "glyph": 22
+      },
+      "viewports": [
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "scroll": 1440,
+          "bodyScroll": 1440
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "scroll": 1024,
+          "bodyScroll": 1024
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "scroll": 768,
+          "bodyScroll": 768
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "scroll": 390,
+          "bodyScroll": 390
+        },
+        {
+          "width": 360,
+          "viewport": 360,
+          "scroll": 360,
+          "bodyScroll": 360
+        }
+      ]
+    },
+    {
+      "slug": "metallocherepitsa-i-profnastil",
+      "url": "https://servis-remstroi.ru/uslugi/krovelnye-raboty/metallocherepitsa-i-profnastil/",
+      "status": 200,
+      "title": "Монтаж металлочерепицы и профнастила в Москве и области — Servis-Remstroi",
+      "description_length": 161,
+      "canonical": "https://servis-remstroi.ru/uslugi/krovelnye-raboty/metallocherepitsa-i-profnastil/",
+      "h1": "Металлочерепица и профнастил",
+      "faq_count": 7,
+      "h2_count": 11,
+      "form_category": "krovelnye-raboty",
+      "form_slug": "metallocherepitsa-i-profnastil",
+      "images": [
+        {
+          "src": "/assets/images/portfolio/our-works/full/photo-175.webp",
+          "alt": "Фото-пример металлического кровельного покрытия на скате частного дома",
+          "width": 1280,
+          "height": 960,
+          "complete": true
+        },
+        {
+          "src": "/assets/images/portfolio/our-works/full/photo-179.webp",
+          "alt": "Фото-пример крупного плана металлочерепицы на скате кровли",
+          "width": 720,
+          "height": 1280,
+          "complete": true
+        }
+      ],
+      "icon_dimensions": {
+        "box": 42,
+        "glyph": 22
+      },
+      "viewports": [
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "scroll": 1440,
+          "bodyScroll": 1440
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "scroll": 1024,
+          "bodyScroll": 1024
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "scroll": 768,
+          "bodyScroll": 768
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "scroll": 390,
+          "bodyScroll": 390
+        },
+        {
+          "width": 360,
+          "viewport": 360,
+          "scroll": 360,
+          "bodyScroll": 360
+        }
+      ]
+    },
+    {
+      "slug": "montazh-myagkoy-krovli",
+      "url": "https://servis-remstroi.ru/uslugi/krovelnye-raboty/montazh-myagkoy-krovli/",
+      "status": 200,
+      "title": "Монтаж мягкой кровли в Москве и области — Servis-Remstroi",
+      "description_length": 157,
+      "canonical": "https://servis-remstroi.ru/uslugi/krovelnye-raboty/montazh-myagkoy-krovli/",
+      "h1": "Монтаж мягкой кровли",
+      "faq_count": 7,
+      "h2_count": 11,
+      "form_category": "krovelnye-raboty",
+      "form_slug": "montazh-myagkoy-krovli",
+      "images": [
+        {
+          "src": "/assets/images/portfolio/our-works/full/photo-251.webp",
+          "alt": "Фото-пример подготовки подкровельного основания и защитного слоя",
+          "width": 960,
+          "height": 1280,
+          "complete": true
+        },
+        {
+          "src": "/assets/images/portfolio/our-works/full/photo-253.webp",
+          "alt": "Фото-пример укладки подкровельного рулонного материала на поверхности крыши",
+          "width": 720,
+          "height": 1280,
+          "complete": true
+        }
+      ],
+      "icon_dimensions": {
+        "box": 42,
+        "glyph": 22
+      },
+      "viewports": [
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "scroll": 1440,
+          "bodyScroll": 1440
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "scroll": 1024,
+          "bodyScroll": 1024
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "scroll": 768,
+          "bodyScroll": 768
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "scroll": 390,
+          "bodyScroll": 390
+        },
+        {
+          "width": 360,
+          "viewport": 360,
+          "scroll": 360,
+          "bodyScroll": 360
+        }
+      ]
+    },
+    {
+      "slug": "remont-stropilnoy-sistemy",
+      "url": "https://servis-remstroi.ru/uslugi/krovelnye-raboty/remont-stropilnoy-sistemy/",
+      "status": 200,
+      "title": "Ремонт стропильной системы крыши в Москве и области — Servis-Remstroi",
+      "description_length": 167,
+      "canonical": "https://servis-remstroi.ru/uslugi/krovelnye-raboty/remont-stropilnoy-sistemy/",
+      "h1": "Ремонт стропильной системы",
+      "faq_count": 7,
+      "h2_count": 11,
+      "form_category": "krovelnye-raboty",
+      "form_slug": "remont-stropilnoy-sistemy",
+      "images": [
+        {
+          "src": "/assets/images/portfolio/our-works/full/photo-055.webp",
+          "alt": "Фото-пример открытой деревянной стропильной системы скатной крыши",
+          "width": 1280,
+          "height": 960,
+          "complete": true
+        },
+        {
+          "src": "/assets/images/portfolio/our-works/full/photo-107.webp",
+          "alt": "Фото-пример деревянного каркаса крыши с элементами стропильной конструкции",
+          "width": 719,
+          "height": 1280,
+          "complete": true
+        }
+      ],
+      "icon_dimensions": {
+        "box": 42,
+        "glyph": 22
+      },
+      "viewports": [
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "scroll": 1440,
+          "bodyScroll": 1440
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "scroll": 1024,
+          "bodyScroll": 1024
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "scroll": 768,
+          "bodyScroll": 768
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "scroll": 390,
+          "bodyScroll": 390
+        },
+        {
+          "width": 360,
+          "viewport": 360,
+          "scroll": 360,
+          "bodyScroll": 360
+        }
+      ]
+    },
+    {
+      "slug": "uteplenie-i-gidroizolyatsiya-kryshi",
+      "url": "https://servis-remstroi.ru/uslugi/krovelnye-raboty/uteplenie-i-gidroizolyatsiya-kryshi/",
+      "status": 200,
+      "title": "Утепление и гидроизоляция крыши в Москве и области — Servis-Remstroi",
+      "description_length": 157,
+      "canonical": "https://servis-remstroi.ru/uslugi/krovelnye-raboty/uteplenie-i-gidroizolyatsiya-kryshi/",
+      "h1": "Утепление и гидроизоляция крыши",
+      "faq_count": 7,
+      "h2_count": 11,
+      "form_category": "krovelnye-raboty",
+      "form_slug": "uteplenie-i-gidroizolyatsiya-kryshi",
+      "images": [
+        {
+          "src": "/assets/images/portfolio/our-works/full/photo-239.webp",
+          "alt": "Фото-пример укладки теплоизоляционного материала на кровельной конструкции",
+          "width": 1200,
+          "height": 1600,
+          "complete": true
+        },
+        {
+          "src": "/assets/images/portfolio/our-works/full/photo-240.webp",
+          "alt": "Фото-пример работы с подкровельными слоями и теплоизоляцией на скате",
+          "width": 1599,
+          "height": 899,
+          "complete": true
+        }
+      ],
+      "icon_dimensions": {
+        "box": 42,
+        "glyph": 22
+      },
+      "viewports": [
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "scroll": 1440,
+          "bodyScroll": 1440
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "scroll": 1024,
+          "bodyScroll": 1024
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "scroll": 768,
+          "bodyScroll": 768
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "scroll": 390,
+          "bodyScroll": 390
+        },
+        {
+          "width": 360,
+          "viewport": 360,
+          "scroll": 360,
+          "bodyScroll": 360
+        }
+      ]
+    },
+    {
+      "slug": "vodostoki-i-krovelnye-elementy",
+      "url": "https://servis-remstroi.ru/uslugi/krovelnye-raboty/vodostoki-i-krovelnye-elementy/",
+      "status": 200,
+      "title": "Монтаж водостоков и кровельных элементов в Москве и области — Servis-Remstroi",
+      "description_length": 151,
+      "canonical": "https://servis-remstroi.ru/uslugi/krovelnye-raboty/vodostoki-i-krovelnye-elementy/",
+      "h1": "Водостоки и кровельные элементы",
+      "faq_count": 7,
+      "h2_count": 11,
+      "form_category": "krovelnye-raboty",
+      "form_slug": "vodostoki-i-krovelnye-elementy",
+      "images": [
+        {
+          "src": "/assets/images/portfolio/our-works/full/photo-027.webp",
+          "alt": "Фото-пример карнизного края скатной кровли при выполнении кровельных работ",
+          "width": 1200,
+          "height": 1600,
+          "complete": true
+        },
+        {
+          "src": "/assets/images/portfolio/our-works/full/photo-132.webp",
+          "alt": "Фото-пример работ на скатной крыше и кровельных сопряжений",
+          "width": 1200,
+          "height": 1600,
+          "complete": true
+        }
+      ],
+      "icon_dimensions": {
+        "box": 42,
+        "glyph": 22
+      },
+      "viewports": [
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "scroll": 1440,
+          "bodyScroll": 1440
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "scroll": 1024,
+          "bodyScroll": 1024
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "scroll": 768,
+          "bodyScroll": 768
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "scroll": 390,
+          "bodyScroll": 390
+        },
+        {
+          "width": 360,
+          "viewport": 360,
+          "scroll": 360,
+          "bodyScroll": 360
+        }
+      ]
+    }
+  ],
+  "regressions": [
+    {
+      "url": "https://servis-remstroi.ru/uslugi/fundamentnye-raboty/zalivka-fundamentov/",
+      "status": 200,
+      "mobile": {
+        "viewport": 390,
+        "scroll": 390,
+        "bodyScroll": 390
+      }
+    },
+    {
+      "url": "https://servis-remstroi.ru/uslugi/fundamentnye-raboty/lentochnye-fundamenty/",
+      "status": 200,
+      "mobile": {
+        "viewport": 390,
+        "scroll": 390,
+        "bodyScroll": 390
+      }
+    },
+    {
+      "url": "https://servis-remstroi.ru/uslugi/krovelnye-raboty/remont-protechek/",
+      "status": 200,
+      "mobile": {
+        "viewport": 390,
+        "scroll": 390,
+        "bodyScroll": 390
+      }
+    },
+    {
+      "url": "https://servis-remstroi.ru/uslugi/krovelnye-raboty/",
+      "status": 200,
+      "mobile": {
+        "viewport": 390,
+        "scroll": 390,
+        "bodyScroll": 390
+      }
+    }
+  ],
+  "javascript_errors": [],
+  "console_errors": [],
+  "viewport_widths": [
+    1440,
+    1024,
+    768,
+    390,
+    360
+  ]
+}

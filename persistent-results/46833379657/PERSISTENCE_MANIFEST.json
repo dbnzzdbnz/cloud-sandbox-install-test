@@ -1,0 +1,70 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/cloud-sandbox-install-test",
+  "run_id": "46833379657",
+  "run_attempt": 1,
+  "source_commit": "4b6faa7c9746218d4a66448a0833f6a1b358816e",
+  "results_branch": "sandbox-results/run-46833379657-attempt-1",
+  "published_at_utc": "2026-12-02T07:32:46.711107+00:00",
+  "persisted_file_count": 10,
+  "persisted_bytes": 7401187,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 524,
+      "sha256": "96835a011643c4cbc0d6c23518852bb2c792e4ae0c407a1e9d1b348b9da888c7"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 1611,
+      "sha256": "7ab12c9d837c80e43ae6ab1a41111391aa65ba4c71fc1bc7b15059f951e4b2f6"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 929,
+      "sha256": "596eb9b8433c9bb0ee4e482e40e6aa9b28717c8ee8da0a35c0dde29b66758804"
+    },
+    {
+      "path": "tasks/roof-pages-browser-qa/artifacts/roof-montazh-krovli-desktop.png",
+      "size_bytes": 4644568,
+      "sha256": "7f82d17c2ed1020d474093dd5b90e265d332dbca93b3c3e48d289bdb9134b7c1"
+    },
+    {
+      "path": "tasks/roof-pages-browser-qa/artifacts/roof-montazh-krovli-mobile.png",
+      "size_bytes": 2726089,
+      "sha256": "59d0c94930ee95cf474305ce6322388c2224ef3c01082d368088d04cdafed827"
+    },
+    {
+      "path": "tasks/roof-pages-browser-qa/artifacts/roof-pages-browser-qa.json",
+      "size_bytes": 15939,
+      "sha256": "8f9ef310abbd7d4e24af71e365a535fb44f168674a9f724ad575d3cd09d2f4a7"
+    },
+    {
+      "path": "tasks/roof-pages-browser-qa/result.json",
+      "size_bytes": 1099,
+      "sha256": "ea03ed1d8d8f430ef76e6b64988b79764985c615216594feb6ecafd1074ca109"
+    },
+    {
+      "path": "tasks/roof-pages-browser-qa/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/roof-pages-browser-qa/stdout.log",
+      "size_bytes": 671,
+      "sha256": "1330ed808df2d1d3839af1c485d58a08de01009a41432ad534d0a3b8f228d447"
+    },
+    {
+      "path": "tasks/roof-pages-browser-qa/workspace/_cloud_task.py",
+      "size_bytes": 9757,
+      "sha256": "50d7f02ffa197d6ff9749c945f116e4301701de73f0711ae86b3064cb82aa929"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-46833379657"
+}

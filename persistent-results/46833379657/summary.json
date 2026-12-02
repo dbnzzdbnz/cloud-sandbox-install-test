@@ -1,0 +1,44 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-02T07:32:09.034725+00:00",
+  "finished_at_utc": "2026-12-02T07:32:44.923140+00:00",
+  "total_duration_seconds": 35.889,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "roof-pages-browser-qa",
+      "name": "Scroll each editorial photo into view, wait for browser image load, check mobile widths and regressions",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 840,
+      "duration_seconds": 35.873,
+      "started_at_utc": "2026-12-02T07:32:09.048486+00:00",
+      "finished_at_utc": "2026-12-02T07:32:44.923140+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\roof-pages-browser-qa\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/roof-pages-browser-qa/workspace",
+      "stdout": "tasks/roof-pages-browser-qa/stdout.log",
+      "stderr": "tasks/roof-pages-browser-qa/stderr.log",
+      "artifacts": [
+        "tasks/roof-pages-browser-qa/artifacts/roof-montazh-krovli-desktop.png",
+        "tasks/roof-pages-browser-qa/artifacts/roof-montazh-krovli-mobile.png",
+        "tasks/roof-pages-browser-qa/artifacts/roof-pages-browser-qa.json"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

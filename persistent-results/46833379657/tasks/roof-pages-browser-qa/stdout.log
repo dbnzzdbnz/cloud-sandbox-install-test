@@ -1,0 +1,28 @@
+ROOFING_PAGE_BROWSER_QA=SUCCESS
+{
+  "status": "success",
+  "browser_channel": "chrome",
+  "pages_checked": 7,
+  "regressions_checked": 4,
+  "viewport_widths": [
+    1440,
+    1024,
+    768,
+    390,
+    360
+  ],
+  "faq_counts": {
+    "montazh-krovli-s-nulya": 7,
+    "polnaya-zamena-krovli": 7,
+    "metallocherepitsa-i-profnastil": 7,
+    "montazh-myagkoy-krovli": 7,
+    "remont-stropilnoy-sistemy": 7,
+    "uteplenie-i-gidroizolyatsiya-kryshi": 7,
+    "vodostoki-i-krovelnye-elementy": 7
+  },
+  "javascript_errors": [],
+  "console_errors": [],
+  "all_pages_http_200": true,
+  "all_images_http_200": true,
+  "no_horizontal_overflow": true
+}
