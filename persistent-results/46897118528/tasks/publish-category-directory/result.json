@@ -1,0 +1,32 @@
+{
+  "id": "publish-category-directory",
+  "name": "Deploy and verify six category pages and catalogue including shared page hero and H1",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1700,
+  "duration_seconds": 37.712,
+  "started_at_utc": "2026-12-02T13:57:54.245711+00:00",
+  "finished_at_utc": "2026-12-02T13:58:31.960134+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\publish-category-directory\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/publish-category-directory/workspace",
+  "stdout": "tasks/publish-category-directory/stdout.log",
+  "stderr": "tasks/publish-category-directory/stderr.log",
+  "artifacts": [
+    "tasks/publish-category-directory/artifacts/directory-browser-qa.json",
+    "tasks/publish-category-directory/artifacts/directory-deployment-report.json",
+    "tasks/publish-category-directory/artifacts/pre-change-backup/uslugi__fundamentnye-raboty__index.php.bak",
+    "tasks/publish-category-directory/artifacts/pre-change-backup/uslugi__index.php.bak",
+    "tasks/publish-category-directory/artifacts/pre-change-backup/uslugi__krovelnye-raboty__index.php.bak",
+    "tasks/publish-category-directory/artifacts/pre-change-backup/uslugi__naruzhnaya-otdelka__index.php.bak",
+    "tasks/publish-category-directory/artifacts/pre-change-backup/uslugi__pristroiki-i-dop-raboty__index.php.bak",
+    "tasks/publish-category-directory/artifacts/pre-change-backup/uslugi__remont-i-rekonstrukciya__index.php.bak",
+    "tasks/publish-category-directory/artifacts/pre-change-backup/uslugi__vnutrennyaya-otdelka__index.php.bak"
+  ],
+  "error": null
+}

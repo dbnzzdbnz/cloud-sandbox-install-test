@@ -1,0 +1,64 @@
+{
+  "status": "success",
+  "category_count": 6,
+  "index_url": "https://servis-remstroi.ru/uslugi/",
+  "category_pages": [
+    {
+      "slug": "fundamentnye-raboty",
+      "url": "https://servis-remstroi.ru/uslugi/fundamentnye-raboty/",
+      "http": 200,
+      "service_cards": 8,
+      "faq_count": 5
+    },
+    {
+      "slug": "krovelnye-raboty",
+      "url": "https://servis-remstroi.ru/uslugi/krovelnye-raboty/",
+      "http": 200,
+      "service_cards": 8,
+      "faq_count": 5
+    },
+    {
+      "slug": "naruzhnaya-otdelka",
+      "url": "https://servis-remstroi.ru/uslugi/naruzhnaya-otdelka/",
+      "http": 200,
+      "service_cards": 8,
+      "faq_count": 5
+    },
+    {
+      "slug": "vnutrennyaya-otdelka",
+      "url": "https://servis-remstroi.ru/uslugi/vnutrennyaya-otdelka/",
+      "http": 200,
+      "service_cards": 8,
+      "faq_count": 5
+    },
+    {
+      "slug": "remont-i-rekonstrukciya",
+      "url": "https://servis-remstroi.ru/uslugi/remont-i-rekonstrukciya/",
+      "http": 200,
+      "service_cards": 8,
+      "faq_count": 5
+    },
+    {
+      "slug": "pristroiki-i-dop-raboty",
+      "url": "https://servis-remstroi.ru/uslugi/pristroiki-i-dop-raboty/",
+      "http": 200,
+      "service_cards": 7,
+      "faq_count": 5
+    }
+  ],
+  "modified_files": [
+    "pages/service-category-rich-data.php",
+    "pages/service-category-rich.php",
+    "pages/services-index-rich.php",
+    "assets/css/service-directory-rich.css",
+    "uslugi/fundamentnye-raboty/index.php",
+    "uslugi/krovelnye-raboty/index.php",
+    "uslugi/naruzhnaya-otdelka/index.php",
+    "uslugi/vnutrennyaya-otdelka/index.php",
+    "uslugi/remont-i-rekonstrukciya/index.php",
+    "uslugi/pristroiki-i-dop-raboty/index.php",
+    "uslugi/index.php"
+  ],
+  "database_modified": false,
+  "shared_components_modified": false
+}

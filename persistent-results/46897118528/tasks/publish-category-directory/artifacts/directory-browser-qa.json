@@ -1,0 +1,399 @@
+{
+  "status": "success",
+  "categories": [
+    {
+      "slug": "fundamentnye-raboty",
+      "url": "https://servis-remstroi.ru/uslugi/fundamentnye-raboty/",
+      "http": 200,
+      "title": "Фундаментные работы для дома в Москве и области — Servis-Remstroi",
+      "h1": "Фундаментные работы",
+      "canonical": "https://servis-remstroi.ru/uslugi/fundamentnye-raboty/",
+      "description": "Устройство и ремонт фундаментов, монолитные основания, усиление, гидроизоляция, утепление цоколя и отмостка. Состав работ зависит от грунта и проекта.",
+      "service_cards": 8,
+      "faq_count": 5,
+      "category_links": [
+        "/uslugi/fundamentnye-raboty/zalivka-fundamentov/",
+        "/uslugi/fundamentnye-raboty/lentochnye-fundamenty/",
+        "/uslugi/fundamentnye-raboty/monolitnye-osnovaniya/",
+        "/uslugi/fundamentnye-raboty/remont-staryh-fundamentov/",
+        "/uslugi/fundamentnye-raboty/usilenie-i-ukreplenie/",
+        "/uslugi/fundamentnye-raboty/gidroizolyatsiya-fundamenta/",
+        "/uslugi/fundamentnye-raboty/uteplenie-tsokolya/",
+        "/uslugi/fundamentnye-raboty/otmostka-vokrug-doma/"
+      ],
+      "viewports": [
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "scroll": 1440,
+          "bodyScroll": 1440
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "scroll": 1024,
+          "bodyScroll": 1024
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "scroll": 768,
+          "bodyScroll": 768
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "scroll": 390,
+          "bodyScroll": 390
+        },
+        {
+          "width": 360,
+          "viewport": 360,
+          "scroll": 360,
+          "bodyScroll": 360
+        }
+      ],
+      "meta_valid": true,
+      "placeholders": false,
+      "valid": true
+    },
+    {
+      "slug": "krovelnye-raboty",
+      "url": "https://servis-remstroi.ru/uslugi/krovelnye-raboty/",
+      "http": 200,
+      "title": "Кровельные работы в Москве и области — Servis-Remstroi",
+      "h1": "Кровельные работы",
+      "canonical": "https://servis-remstroi.ru/uslugi/krovelnye-raboty/",
+      "description": "Монтаж и замена кровли, ремонт протечек, стропильная система, утепление, гидроизоляция, водостоки и кровельные узлы.",
+      "service_cards": 8,
+      "faq_count": 5,
+      "category_links": [
+        "/uslugi/krovelnye-raboty/montazh-krovli-s-nulya/",
+        "/uslugi/krovelnye-raboty/polnaya-zamena-krovli/",
+        "/uslugi/krovelnye-raboty/remont-protechek/",
+        "/uslugi/krovelnye-raboty/metallocherepitsa-i-profnastil/",
+        "/uslugi/krovelnye-raboty/montazh-myagkoy-krovli/",
+        "/uslugi/krovelnye-raboty/remont-stropilnoy-sistemy/",
+        "/uslugi/krovelnye-raboty/uteplenie-i-gidroizolyatsiya-kryshi/",
+        "/uslugi/krovelnye-raboty/vodostoki-i-krovelnye-elementy/"
+      ],
+      "viewports": [
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "scroll": 1440,
+          "bodyScroll": 1440
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "scroll": 1024,
+          "bodyScroll": 1024
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "scroll": 768,
+          "bodyScroll": 768
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "scroll": 390,
+          "bodyScroll": 390
+        },
+        {
+          "width": 360,
+          "viewport": 360,
+          "scroll": 360,
+          "bodyScroll": 360
+        }
+      ],
+      "meta_valid": true,
+      "placeholders": false,
+      "valid": true
+    },
+    {
+      "slug": "naruzhnaya-otdelka",
+      "url": "https://servis-remstroi.ru/uslugi/naruzhnaya-otdelka/",
+      "http": 200,
+      "title": "Наружная отделка и фасадные работы в Москве и области — Servis-Remstroi",
+      "h1": "Наружная отделка",
+      "canonical": "https://servis-remstroi.ru/uslugi/naruzhnaya-otdelka/",
+      "description": "Фасадные системы, сайдинг, дерево, утепление, ремонт, покраска, цоколь и обновление внешнего вида дома.",
+      "service_cards": 8,
+      "faq_count": 5,
+      "category_links": [
+        "/uslugi/naruzhnaya-otdelka/kompleksnaya-otdelka-fasada/",
+        "/uslugi/naruzhnaya-otdelka/obshivka-saydingom/",
+        "/uslugi/naruzhnaya-otdelka/otdelka-blok-hausom-i-derevom/",
+        "/uslugi/naruzhnaya-otdelka/uteplenie-fasada/",
+        "/uslugi/naruzhnaya-otdelka/remont-i-vosstanovlenie-fasada/",
+        "/uslugi/naruzhnaya-otdelka/otdelka-tsokolya/",
+        "/uslugi/naruzhnaya-otdelka/pokraska-i-zaschita-dereva/",
+        "/uslugi/naruzhnaya-otdelka/obnovlenie-vneshnego-vida-doma/"
+      ],
+      "viewports": [
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "scroll": 1440,
+          "bodyScroll": 1440
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "scroll": 1024,
+          "bodyScroll": 1024
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "scroll": 768,
+          "bodyScroll": 768
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "scroll": 390,
+          "bodyScroll": 390
+        },
+        {
+          "width": 360,
+          "viewport": 360,
+          "scroll": 360,
+          "bodyScroll": 360
+        }
+      ],
+      "meta_valid": true,
+      "placeholders": false,
+      "valid": true
+    },
+    {
+      "slug": "vnutrennyaya-otdelka",
+      "url": "https://servis-remstroi.ru/uslugi/vnutrennyaya-otdelka/",
+      "http": 200,
+      "title": "Внутренняя отделка дома в Москве и области — Servis-Remstroi",
+      "h1": "Внутренняя отделка",
+      "canonical": "https://servis-remstroi.ru/uslugi/vnutrennyaya-otdelka/",
+      "description": "Черновые и чистовые работы, штукатурка, шпаклёвка, гипсокартон, покраска, потолки, плитка и напольные покрытия.",
+      "service_cards": 8,
+      "faq_count": 5,
+      "category_links": [
+        "/uslugi/vnutrennyaya-otdelka/chernovaya-i-chistovaya-otdelka/",
+        "/uslugi/vnutrennyaya-otdelka/shtukaturka-i-shpaklyovka/",
+        "/uslugi/vnutrennyaya-otdelka/montazh-gipsokartona/",
+        "/uslugi/vnutrennyaya-otdelka/pokraska-sten-i-potolkov/",
+        "/uslugi/vnutrennyaya-otdelka/otdelka-potolkov/",
+        "/uslugi/vnutrennyaya-otdelka/ukladka-laminata-i-napolnyh-pokrytiy/",
+        "/uslugi/vnutrennyaya-otdelka/ukladka-plitki/",
+        "/uslugi/vnutrennyaya-otdelka/otdelka-panelyami-i-derevom/"
+      ],
+      "viewports": [
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "scroll": 1440,
+          "bodyScroll": 1440
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "scroll": 1024,
+          "bodyScroll": 1024
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "scroll": 768,
+          "bodyScroll": 768
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "scroll": 390,
+          "bodyScroll": 390
+        },
+        {
+          "width": 360,
+          "viewport": 360,
+          "scroll": 360,
+          "bodyScroll": 360
+        }
+      ],
+      "meta_valid": true,
+      "placeholders": false,
+      "valid": true
+    },
+    {
+      "slug": "remont-i-rekonstrukciya",
+      "url": "https://servis-remstroi.ru/uslugi/remont-i-rekonstrukciya/",
+      "http": 200,
+      "title": "Ремонт и реконструкция домов в Москве и области — Servis-Remstroi",
+      "h1": "Ремонт и реконструкция",
+      "canonical": "https://servis-remstroi.ru/uslugi/remont-i-rekonstrukciya/",
+      "description": "Комплексный и капитальный ремонт, восстановление конструкций, ремонт деревянных домов, замена элементов и ремонт помещений.",
+      "service_cards": 8,
+      "faq_count": 5,
+      "category_links": [
+        "/uslugi/remont-i-rekonstrukciya/kompleksnyy-remont-domov/",
+        "/uslugi/remont-i-rekonstrukciya/kapitalnyy-remont/",
+        "/uslugi/remont-i-rekonstrukciya/remont-derevyannyh-domov/",
+        "/uslugi/remont-i-rekonstrukciya/rekonstruktsiya-zdaniy/",
+        "/uslugi/remont-i-rekonstrukciya/vosstanovlenie-konstruktsiy/",
+        "/uslugi/remont-i-rekonstrukciya/zamena-povrezhdyonnyh-elementov/",
+        "/uslugi/remont-i-rekonstrukciya/remont-pristroek/",
+        "/uslugi/remont-i-rekonstrukciya/remont-otdelnyh-pomescheniy/"
+      ],
+      "viewports": [
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "scroll": 1440,
+          "bodyScroll": 1440
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "scroll": 1024,
+          "bodyScroll": 1024
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "scroll": 768,
+          "bodyScroll": 768
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "scroll": 390,
+          "bodyScroll": 390
+        },
+        {
+          "width": 360,
+          "viewport": 360,
+          "scroll": 360,
+          "bodyScroll": 360
+        }
+      ],
+      "meta_valid": true,
+      "placeholders": false,
+      "valid": true
+    },
+    {
+      "slug": "pristroiki-i-dop-raboty",
+      "url": "https://servis-remstroi.ru/uslugi/pristroiki-i-dop-raboty/",
+      "http": 200,
+      "title": "Пристройки и дополнительные строительные работы в Москве и области — Servis-Remstroi",
+      "h1": "Пристройки и доп. работы",
+      "canonical": "https://servis-remstroi.ru/uslugi/pristroiki-i-dop-raboty/",
+      "description": "Строительство пристроек, террас и веранд, ремонт крыльца, навесы, наружные лестницы, бетонные работы и подготовка оснований.",
+      "service_cards": 7,
+      "faq_count": 5,
+      "category_links": [
+        "/uslugi/pristroiki-i-dop-raboty/stroitelstvo-pristroek/",
+        "/uslugi/pristroiki-i-dop-raboty/terrasy-i-verandy/",
+        "/uslugi/pristroiki-i-dop-raboty/remont-kryltsa-i-vhodnoy-gruppy/",
+        "/uslugi/pristroiki-i-dop-raboty/navesy/",
+        "/uslugi/pristroiki-i-dop-raboty/naruzhnye-lestnitsy/",
+        "/uslugi/pristroiki-i-dop-raboty/betonnye-raboty/",
+        "/uslugi/pristroiki-i-dop-raboty/podgotovka-osnovaniya/"
+      ],
+      "viewports": [
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "scroll": 1440,
+          "bodyScroll": 1440
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "scroll": 1024,
+          "bodyScroll": 1024
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "scroll": 768,
+          "bodyScroll": 768
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "scroll": 390,
+          "bodyScroll": 390
+        },
+        {
+          "width": 360,
+          "viewport": 360,
+          "scroll": 360,
+          "bodyScroll": 360
+        }
+      ],
+      "meta_valid": true,
+      "placeholders": false,
+      "valid": true
+    }
+  ],
+  "viewport_widths": [
+    1440,
+    1024,
+    768,
+    390,
+    360
+  ],
+  "index": {
+    "url": "https://servis-remstroi.ru/uslugi/",
+    "http": 200,
+    "title": "Услуги по ремонту и строительству домов в Москве и области — Servis-Remstroi",
+    "h1": "Каталог услуг",
+    "canonical": "https://servis-remstroi.ru/uslugi/",
+    "description": "Каталог услуг Servis-Remstroi: фундамент, кровля, фасадная и внутренняя отделка, ремонт и реконструкция, пристройки и дополнительные работы.",
+    "category_cards": 6,
+    "service_total": "47",
+    "links": [
+      "/uslugi/fundamentnye-raboty/",
+      "/uslugi/krovelnye-raboty/",
+      "/uslugi/naruzhnaya-otdelka/",
+      "/uslugi/vnutrennyaya-otdelka/",
+      "/uslugi/remont-i-rekonstrukciya/",
+      "/uslugi/pristroiki-i-dop-raboty/"
+    ],
+    "viewports": [
+      {
+        "width": 1440,
+        "viewport": 1440,
+        "scroll": 1440,
+        "bodyScroll": 1440
+      },
+      {
+        "width": 1024,
+        "viewport": 1024,
+        "scroll": 1024,
+        "bodyScroll": 1024
+      },
+      {
+        "width": 768,
+        "viewport": 768,
+        "scroll": 768,
+        "bodyScroll": 768
+      },
+      {
+        "width": 390,
+        "viewport": 390,
+        "scroll": 390,
+        "bodyScroll": 390
+      },
+      {
+        "width": 360,
+        "viewport": 360,
+        "scroll": 360,
+        "bodyScroll": 360
+      }
+    ],
+    "valid": true
+  },
+  "browser_errors": []
+}
