@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "D:\a\cloud-sandbox-install-test\cloud-sandbox-install-test\cloud-sandbox-output\tasks\site-handler-preflight\workspace\_cloud_task.py", line 22, in <module>
+    runpy.run_path('sandbox/tasks/site_handler_preflight.py', run_name='__main__')
+  File "<frozen runpy>", line 286, in run_path
+  File "<frozen runpy>", line 254, in _get_code_from_file
+FileNotFoundError: [Errno 2] No such file or directory: 'D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\site-handler-preflight\\workspace\\sandbox\\tasks\\site_handler_preflight.py'
