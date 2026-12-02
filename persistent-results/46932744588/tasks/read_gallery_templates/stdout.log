@@ -1,0 +1,3754 @@
+
+========== pages/home.php ==========
+
+
+
+
+
+
+
+
+
+<main id="top"><section class="hero"><div class="wrap"><div class="hero-copy"><h1>Ремонт деревянных домов</h1><h2>от фундамента<br>до кровли</h2><p class="script">Надёжный дом<br>на долгие годы!</p><button class="btn" type="button" data-open-callback>Получить консультацию <span aria-hidden="true">→</span></button><div class="free-visit"><b class="free-visit-icon" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M24 42s-12-9.2-12-20a12 12 0 1 1 24 0c0 10.8-12 20-12 20Z" fill="#eaf4de" stroke="#356a13" stroke-width="2.3"/><circle cx="24" cy="21" r="4.3" fill="none" stroke="#356a13" stroke-width="2.2"/><g transform="translate(27 28) rotate(-35)"><rect width="16" height="8" rx="1.8" fill="#ffd400" stroke="#245c12" stroke-width="1.3"/><path d="M4 0v3.5M8 0v2.5M12 0v3.5" stroke="#245c12" stroke-width="1.1"/></g></svg></b><span>Бесплатный выезд<br>и замер</span></div></div></div></section>
+
+
+
+
+
+
+
+
+<section class="services-float wrap" id="services"><div class="service-grid">
+
+
+
+
+
+
+
+
+<a class="service" href="/uslugi/fundamentnye-raboty/"><img src="assets/images/services/service-foundation.png" alt="Фундаментные работы"><h3>Фундаментные<br>работы</h3></a>
+
+
+
+
+
+
+
+
+<a class="service" href="/uslugi/krovelnye-raboty/"><img src="assets/images/services/service-roof.png" alt="Кровельные работы"><h3>Кровельные<br>работы</h3></a>
+
+
+
+
+
+
+
+
+<a class="service" href="/uslugi/naruzhnaya-otdelka/"><img src="assets/images/services/service-exterior.png" alt="Наружная отделка фасадов"><h3>Наружная<br>отделка</h3></a>
+
+
+
+
+
+
+
+
+<a class="service" href="/uslugi/vnutrennyaya-otdelka/"><img src="assets/images/services/service-interior.png" alt="Внутренняя отделка помещений"><h3>Внутренняя<br>отделка</h3></a>
+
+
+
+
+
+
+
+
+<a class="service" href="/uslugi/remont-i-rekonstrukciya/"><img src="assets/images/services/service-renovation.png" alt="Ремонт и реконструкция домов"><h3>Ремонт и<br>реконструкция</h3></a>
+
+
+
+
+
+
+
+
+<a class="service" href="/uslugi/pristroiki-i-dop-raboty/"><img src="assets/images/services/service-terrace.png" alt="Пристройки, террасы и веранды"><h3>Пристройки<br>и террасы</h3></a>
+
+
+
+
+
+
+
+
+</div></section>
+
+
+
+
+
+
+
+
+<section class="benefits" id="advantages"><div class="wrap benefits-wrap">
+
+
+<div class="benefits-head"><div class="benefits-heading"><span class="benefits-kicker"><i aria-hidden="true"></i> ОТВЕТСТВЕННОСТЬ В КАЖДОЙ ДЕТАЛИ</span><h2>Надёжность,<br><em>которая видна в каждом доме</em></h2><p>Берём ответственность за весь цикл — от точного замера и честной сметы до аккуратной сдачи объекта.</p></div><aside class="benefits-quality"><img src="assets/images/icons/benefits-quality.svg" alt="Качество, которому доверяют" width="220" height="220" loading="lazy" decoding="async"><span>Результат, который говорит за нас</span></aside></div>
+
+
+<div class="benefit-grid">
+
+
+<article class="benefit"><span class="benefit-icon" aria-hidden="true"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="17" fill="none" stroke="currentColor" stroke-width="2.3"/><path d="M24 13v12l8 5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 11l4 1-1 4M40 11l-4 1 1 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span><div class="benefit-copy"><strong>Опыт более 15 лет</strong><p>Знаем особенности деревянных домов и подбираем решения под конкретный объект.</p></div></article>
+
+
+<article class="benefit"><span class="benefit-icon" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M24 5 39 11v11c0 10-6.7 16.8-15 21-8.3-4.2-15-11-15-21V11z" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linejoin="round"/><path d="m16 24 5.2 5.2L33 17.5" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div class="benefit-copy"><strong>Гарантия на работы</strong><p>Фиксируем договорённости и отвечаем за качество выполненных работ.</p></div></article>
+
+
+<article class="benefit"><span class="benefit-icon" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="m5 21 19-15 19 15M10 19v23h28V19M18 42V27h12v15" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/><path d="m30 12 4-4M35 14l5-1M31 8l1-5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><path d="M15 22h5M28 22h5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></span><div class="benefit-copy"><strong>Точные технологии</strong><p>Проверенные материалы, профессиональный инструмент и контроль каждого этапа.</p></div></article>
+
+
+<article class="benefit"><span class="benefit-icon" aria-hidden="true"><svg viewBox="0 0 48 48"><rect x="9" y="6" width="30" height="36" rx="4" fill="none" stroke="currentColor" stroke-width="2.3"/><path d="M17 15h14M17 22h14M17 29h5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><circle cx="31" cy="32" r="6.5" fill="none" stroke="currentColor" stroke-width="2.3"/><path d="m28 32 2 2 4-4" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div class="benefit-copy"><strong>Честная смета</strong><p>Прозрачная стоимость без неожиданных доплат по ходу ремонта.</p></div></article>
+
+
+</div><div class="benefits-bottom"><span>МОСКВА И ПОДМОСКОВЬЕ · ОТ ФУНДАМЕНТА ДО КРОВЛИ</span><a href="#contacts">Обсудить ваш проект <b aria-hidden="true">→</b></a></div>
+
+
+</div></section>
+
+
+
+
+
+
+
+
+<section class="wrap split" id="about"><div class="about"><div><span class="section-kicker"><i></i> О НАС · ДЕЛАЕМ НА СОВЕСТЬ</span><h2>Преобразим ваш деревянный дом!</h2><p>Профессиональный ремонт и отделка деревянных домов — сохраним тепло, красоту и комфорт вашего дома.</p><ul class="checks"><li>Комплексный подход</li><li>Аккуратные мастера</li><li>Соблюдение сроков</li></ul><a class="btn" href="#contacts">Узнать больше →</a></div><img class="about-photo" src="assets/images/about/servis-about-house-sunburst.jpg" alt="Деревянный дом после ремонта"></div><div class="process" id="process"><span class="section-kicker"><i></i> ПОНЯТНЫЙ ПУТЬ К РЕЗУЛЬТАТУ</span><h2>Как мы работаем?</h2><div class="steps"><div class="step"><span class="step-num">1</span><div class="step-icon"><svg viewBox="0 0 64 64" fill="none" aria-hidden="true"><path d="M18 10.5h28A6.5 6.5 0 0 1 52.5 17v18a6.5 6.5 0 0 1-6.5 6.5H31l-11 9v-9h-1A6.5 6.5 0 0 1 12.5 35V17a6.5 6.5 0 0 1 6.5-6.5Z" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round"/><path d="M23 23h18M23 31h12" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/><path d="M45 8.5v-3m8 7 2-2m-22-5-2-2" stroke="#a9c83a" stroke-width="2.5" stroke-linecap="round"/></svg></div><p>Консультация<br>и выезд на объект</p></div><div class="step"><span class="step-num">2</span><div class="step-icon"><svg viewBox="0 0 64 64" fill="none" aria-hidden="true"><path d="M22 12h-5a5 5 0 0 0-5 5v34a5 5 0 0 0 5 5h32a5 5 0 0 0 5-5V17a5 5 0 0 0-5-5h-5" stroke="currentColor" stroke-width="2.7" stroke-linejoin="round"/><path d="M24 8h16a4 4 0 0 1 4 4v5H20v-5a4 4 0 0 1 4-4Z" stroke="currentColor" stroke-width="2.7"/><path d="M22 29h20M22 38h12" stroke="currentColor" stroke-width="2.7" stroke-linecap="round"/><path d="m38 44 4 4 8-9" stroke="#82ab19" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></div><p>Составление<br>сметы</p></div><div class="step"><span class="step-num">3</span><div class="step-icon"><svg viewBox="0 0 64 64" fill="none" aria-hidden="true"><path d="m37 12 15 15-7 7-15-15 7-7Z" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round"/><path d="m31 18-8-8-8 8 8 8M35 30 13 52a5 5 0 0 0 7 7l22-22" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="m42 38 11 11M47 33l8-8 5 5-8 8" stroke="#82ab19" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></div><p>Ремонт<br>и отделка</p></div><div class="step"><span class="step-num">4</span><div class="step-icon"><svg viewBox="0 0 64 64" fill="none" aria-hidden="true"><path d="m9 30 23-19 23 19" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M16 27v25h32V27M26 52V37h12v15" stroke="currentColor" stroke-width="2.8" stroke-linejoin="round"/><path d="m39 20 5 5 9-10" stroke="#82ab19" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></div><p>Сдача<br>результата</p></div></div></div></section>
+
+
+
+
+
+
+
+
+<section class="works-gallery-section wrap" id="works" data-works-gallery aria-label="Фотогалерея направлений работ">
+  <div class="works-gallery-heading">
+    <div class="works-gallery-heading-copy">
+      <span class="works-gallery-kicker"><i aria-hidden="true"></i> ГАЛЕРЕЯ НАПРАВЛЕНИЙ РАБОТ</span>
+      <h2>Примеры работ по направлениям</h2>
+      <p>Фундамент, кровля, фасады, деревянные дома, террасы и отделка — собрали фотографии разных видов строительных и ремонтных работ</p>
+    </div>
+    <div class="works-gallery-controls" aria-label="Управление галереей">
+      <button class="works-gallery-arrow" type="button" data-works-prev aria-label="Предыдущие фотографии" disabled>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg>
+      </button>
+      <button class="works-gallery-arrow" type="button" data-works-next aria-label="Следующие фотографии">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+      </button>
+    </div>
+  </div>
+  <div class="works-gallery-viewport">
+    <div class="works-gallery-track" data-works-track tabindex="0" aria-label="20 фотографий по направлениям работ" aria-roledescription="карусель">
+      <article class="works-gallery-card" data-works-card>
+  <button class="works-gallery-image" type="button" data-works-open-lightbox data-works-index="0" aria-label="Увеличить фотографию: Ремонт основания дома">
+    <img src="assets/images/works/works-01.webp" alt="Ремонт основания дома — фотография-пример направления работ" loading="lazy" decoding="async" draggable="false">
+    <span class="works-gallery-category">Фундамент</span>
+    <span class="works-gallery-zoom" aria-hidden="true">↗</span>
+  </button>
+  <div class="works-gallery-card-copy">
+    <h3>Ремонт основания дома</h3>
+  </div>
+</article>
+      <article class="works-gallery-card" data-works-card>
+  <button class="works-gallery-image" type="button" data-works-open-lightbox data-works-index="1" aria-label="Увеличить фотографию: Замена старого фундамента">
+    <img src="assets/images/works/works-02.jpg" alt="Замена старого фундамента — фотография-пример направления работ" loading="lazy" decoding="async" draggable="false">
+    <span class="works-gallery-category">Фундамент</span>
+    <span class="works-gallery-zoom" aria-hidden="true">↗</span>
+  </button>
+  <div class="works-gallery-card-copy">
+    <h3>Замена старого фундамента</h3>
+  </div>
+</article>
+      <article class="works-gallery-card" data-works-card>
+  <button class="works-gallery-image" type="button" data-works-open-lightbox data-works-index="2" aria-label="Увеличить фотографию: Монтаж кровельного покрытия">
+    <img src="assets/images/works/works-03.jpg" alt="Монтаж кровельного покрытия — фотография-пример направления работ" loading="lazy" decoding="async" draggable="false">
+    <span class="works-gallery-category">Кровля</span>
+    <span class="works-gallery-zoom" aria-hidden="true">↗</span>
+  </button>
+  <div class="works-gallery-card-copy">
+    <h3>Монтаж кровельного покрытия</h3>
+  </div>
+</article>
+      <article class="works-gallery-card" data-works-card>
+  <button class="works-gallery-image" type="button" data-works-open-lightbox data-works-index="3" aria-label="Увеличить фотографию: Ремонт стропильной системы">
+    <img src="assets/images/works/works-04.jpg" alt="Ремонт стропильной системы — фотография-пример направления работ" loading="lazy" decoding="async" draggable="false">
+    <span class="works-gallery-category">Кровля</span>
+    <span class="works-gallery-zoom" aria-hidden="true">↗</span>
+  </button>
+  <div class="works-gallery-card-copy">
+    <h3>Ремонт стропильной системы</h3>
+  </div>
+</article>
+      <article class="works-gallery-card" data-works-card>
+  <button class="works-gallery-image" type="button" data-works-open-lightbox data-works-index="4" aria-label="Увеличить фотографию: Замена нижних венцов">
+    <img src="assets/images/works/works-05.jpg" alt="Замена нижних венцов — фотография-пример направления работ" loading="lazy" decoding="async" draggable="false">
+    <span class="works-gallery-category">Венцы</span>
+    <span class="works-gallery-zoom" aria-hidden="true">↗</span>
+  </button>
+  <div class="works-gallery-card-copy">
+    <h3>Замена нижних венцов</h3>
+  </div>
+</article>
+      <article class="works-gallery-card" data-works-card>
+  <button class="works-gallery-image" type="button" data-works-open-lightbox data-works-index="5" aria-label="Увеличить фотографию: Подъём деревянного дома">
+    <img src="assets/images/works/works-06.jpg" alt="Подъём деревянного дома — фотография-пример направления работ" loading="lazy" decoding="async" draggable="false">
+    <span class="works-gallery-category">Венцы</span>
+    <span class="works-gallery-zoom" aria-hidden="true">↗</span>
+  </button>
+  <div class="works-gallery-card-copy">
+    <h3>Подъём деревянного дома</h3>
+  </div>
+</article>
+      <article class="works-gallery-card" data-works-card>
+  <button class="works-gallery-image" type="button" data-works-open-lightbox data-works-index="6" aria-label="Увеличить фотографию: Восстановление фасада">
+    <img src="assets/images/works/works-07.jpg" alt="Восстановление фасада — фотография-пример направления работ" loading="lazy" decoding="async" draggable="false">
+    <span class="works-gallery-category">Фасад</span>
+    <span class="works-gallery-zoom" aria-hidden="true">↗</span>
+  </button>
+  <div class="works-gallery-card-copy">
+    <h3>Восстановление фасада</h3>
+  </div>
+</article>
+      <article class="works-gallery-card" data-works-card>
+  <button class="works-gallery-image" type="button" data-works-open-lightbox data-works-index="7" aria-label="Увеличить фотографию: Защитная покраска древесины">
+    <img src="assets/images/works/works-08.jpg" alt="Защитная покраска древесины — фотография-пример направления работ" loading="lazy" decoding="async" draggable="false">
+    <span class="works-gallery-category">Фасад</span>
+    <span class="works-gallery-zoom" aria-hidden="true">↗</span>
+  </button>
+  <div class="works-gallery-card-copy">
+    <h3>Защитная покраска древесины</h3>
+  </div>
+</article>
+      <article class="works-gallery-card" data-works-card>
+  <button class="works-gallery-image" type="button" data-works-open-lightbox data-works-index="8" aria-label="Увеличить фотографию: Наружное утепление">
+    <img src="assets/images/works/works-09.jpg" alt="Наружное утепление — фотография-пример направления работ" loading="lazy" decoding="async" draggable="false">
+    <span class="works-gallery-category">Утепление</span>
+    <span class="works-gallery-zoom" aria-hidden="true">↗</span>
+  </button>
+  <div class="works-gallery-card-copy">
+    <h3>Наружное утепление</h3>
+  </div>
+</article>
+      <article class="works-gallery-card" data-works-card>
+  <button class="works-gallery-image" type="button" data-works-open-lightbox data-works-index="9" aria-label="Увеличить фотографию: Установка окон">
+    <img src="assets/images/works/works-10.png" alt="Установка окон — фотография-пример направления работ" loading="lazy" decoding="async" draggable="false">
+    <span class="works-gallery-category">Окна</span>
+    <span class="works-gallery-zoom" aria-hidden="true">↗</span>
+  </button>
+  <div class="works-gallery-card-copy">
+    <h3>Установка окон</h3
+
+========== includes/our-works-gallery.php ==========
+<?php
+declare(strict_types=1);
+
+return [
+    ['thumb' => '/assets/images/portfolio/our-works/thumbs/photo-001.webp', 'full' => '/assets/images/portfolio/our-works/full/photo-001.webp', 'width' => 960, 'height' => 1280, 'alt' => 'Фотография выполненной работы №1'],
+    ['thumb' => '/assets/images/portfolio/our-works/thumbs/photo-002.webp', 'full' => '/assets/images/portfolio/our-works/full/photo-002.webp', 'width' => 960, 'height' => 1280, 'alt' => 'Фотография выполненной работы №2'],
+    ['thumb' => '/assets/images/portfolio/our-works/thumbs/photo-003.webp', 'full' => '/assets/images/portfolio/our-works/full/photo-003.webp', 'width' => 960, 'height' => 1280, 'alt' => 'Фотография выполненной работы №3'],
+    ['thumb' => '/assets/images/portfolio/our-works/thumbs/photo-004.webp', 'full' => '/assets/images/portfolio/our-works/full/photo-004.webp', 'width' => 960, 'height' => 1280, 'alt' => 'Фотография выполненной работы №4'],
+    ['thumb' => '/assets/images/portfolio/our-works/thumbs/photo-005.webp', 'full' => '/assets/images/portfolio/our-works/full/photo-005.webp', 'width' => 960, 'height' => 1280, 'alt' => 'Фотография выполненной работы №5'],
+    ['thumb' => '/assets/images/portfolio/our-works/thumbs/photo-006.webp', 'full' => '/assets/images/portfolio/our-works/full/photo-006.webp', 'width' => 960, 'height' => 1280, 'alt' => 'Фотография выполненной работы №6'],
+    ['thumb' => '/assets/images/portfolio/our-works/thumbs/photo-007.webp', 'full' => '/assets/images/portfolio/our-works/full/photo-007.webp', 'width' => 960, 'height' => 1280, 'alt' => 'Фотография выполненной работы №7'],
+    ['thumb' => '/assets/images/portfolio/our-works/thumbs/photo-008.webp', 'full' => '/assets/images/portfolio/our-works/full/photo-008.webp', 'width' => 960, 'height' => 1280, 'alt' => 'Фотография выполненной работы №8'],
+    ['thumb' => '/assets/images/portfolio/our-works/thumbs/photo-009.webp', 'full' => '/assets/images/portfolio/our-works/full/photo-009.webp', 'width' => 720, 'height' => 1280, 'alt' => 'Фотография выполненной работы №9'],
+    ['thumb' => '/assets/images/portfolio/our-works/thumbs/photo-010.webp', 'full' => '/assets/images/portfolio/our-works/full/photo-010.webp', 'width' => 720, 'height' => 1280, 'alt' => 'Фотография выполненной работы №10'],
+    ['thumb' => '/assets/images/portfolio/our-works/thumbs/photo-011.webp', 'full' => '/assets/images/portfolio/our-works/full/photo-011.webp', 'width' => 960, 'height' => 1280, 'alt' => 'Фотография выполненной работы №11'],
+    ['thumb' => '/assets/images/portfolio/our-works/thumbs/photo-012.webp', 'full' => '/assets/images/portfolio/our-works/full/photo-012.webp', 'width' => 960, 'height' => 1280, 'alt' => 'Фотография выполненной работы №12'],
+    ['thumb' => '/assets/images/portfolio/our-works/thumbs/photo-013.webp', 'full' => '/assets/images/portfolio/our-works/full/photo-013.webp', 'width' => 960, 'height' => 1280, 'alt' => 'Фотография выполненной работы №13'],
+    ['thumb' => '/assets/images/portfolio/our-works/thumbs/photo-014.webp', 'full' => '/assets/images/portfolio/our-works/full/photo-014.webp', 'width' => 960, 'height' => 1280, 'alt' => 'Фотография выполненной работы №14'],
+    ['thumb' => '/assets/images/portfolio/our-works/thumbs/photo-015.webp', 'full' => '/assets/images/portfolio/our-works/full/photo-015.webp', 'width' => 960, 'height' => 1280, 'alt' => 'Фотография выполненной работы №15'],
+    ['thumb' => '/assets/images/portfolio/our-works/thumbs/photo-016.webp', 'full' => '/assets/images/portfolio/our-works/full/photo-016.webp', 'width' => 960, 'height' => 1280, 'alt' => 'Фотография выполненной работы №16'],
+    ['thumb' => '/assets/images/portfolio/our-works/thumbs/photo-017.webp', 'full' => '/assets/images/portfolio/our-works/full/photo-017.webp', 'width' => 960, 'height' => 1280, 'alt' => 'Фотография выполненной работы №17'],
+    ['thumb' => '/assets/images/portfolio/our-works/thumbs/photo-018.webp', 'full' => '/assets/images/portfolio/our-works/full/photo-018.webp', 'width' => 1280, 'height' => 960, 'alt' => 'Фотография выполненной работы №18'],
+    ['thumb' => '/assets/images/portfolio/our-works/thumbs/photo-019.webp', 'full' => '/assets/images/portfolio/our-works/full/photo-019.webp', 'width' => 1280, 'height' => 960, 'alt' => 'Фотография выполненной работы №19'],
+    ['thumb' => '/assets/images/portfolio/our-works/thumbs/photo-020.webp', 'full' => '/assets/images/portfolio/our-works/full/photo-020.webp', 'width' => 1200, 'height' => 1600, 'alt' => 'Фотография выполненной работы №20'],
+    ['thumb' => '/assets/images/portfolio/our-works/thumbs/photo-021.webp', 'full' => '/assets/images/portfolio/our-works/full/photo-021.webp', 'width' => 1280, 'height' => 960, 'alt' => 'Фотография выполненной работы №21'],
+    ['thumb' => '/assets/images/portfolio/our-works/thumbs/photo-022.webp', 'full' => '/assets/images/portfolio/our-works/full/photo-022.webp', 'width' => 1280, 'height' => 960, 'alt' => 'Фотография выполненной работы №22'],
+    ['thumb' => '/assets/images/portfolio/our-works/thumbs/photo-023.webp', 'full' => '/assets/images/portfolio/our-works/full/photo-023.webp', 'width' => 1200, 'height' => 1600, 'alt' => 'Фотография выполненной работы №23'],
+    ['thumb' => '/assets/images/portfolio/our-works/thumbs/photo-024.webp', 'full' => '/assets/images/portfolio/our-works/full/photo-024.webp', 'width' => 1280, 'height' => 960, 'alt' => 'Фотография выполненной работы №24'],
+    ['thumb' => '/assets/images/portfolio/our-works/thumbs/photo-025.webp', 'full' => '/assets/images/portfolio/our-works/full/photo-025.webp', 'width' => 1280, 'height' => 960, 'alt' => 'Фотография выполненной работы №25'],
+    ['thumb' => '/assets/images/portfolio/our-works/thumbs/photo-026.webp', 'full' => '/assets/images/portfolio/our-works/full/photo-026.webp', 'width' => 1280, 'height' => 960, 'alt' => 'Фотография выполненной работы №26'],
+    ['thumb' => '/assets/images/portfolio/our-works/thumbs/photo-027.webp', 'full' => '/assets/images/portfolio/our-works/full/photo-027.webp', 'width' => 1200, 'height' => 1600, 'alt' => 'Фотография выполненной работы №27'],
+    ['thumb' => '/assets/images/portfolio/our-works/thumbs/photo-028.webp', 'full' => '/assets/images/portfolio/our-works/full/photo-028.webp', 'width' => 960, 'height' => 540, 'alt' => 'Фотография выполненной работы №28'],
+    ['thumb' => '/assets/images/portfolio/our-works/thumbs/photo-029.webp', 'full' => '/assets/images/portfolio/our-works/full/photo-029.webp', 'width' => 960, 'height' => 540, 'alt' => 'Фотография выполненной работы №29'],
+    ['thumb' => '/assets/images/portfolio/our-works/thumbs/photo-030.webp', 'full' => '/assets/images/portfolio/our-works/full/photo-030.webp', 'width' => 719, 'height' => 1280, 'alt' => 'Фотография выполненной работы №30'],
+    ['thumb' => '/assets/images/portfolio/our-works/thumbs/photo-031.webp', 'full' => '/assets/images/portfolio/our-works/full/photo-031.webp', 'width' => 719, 'height' => 1280, 'alt' => 'Фотография выполненной работы №31'],
+    ['thumb' => '/assets/images/portfolio/our-works/thumbs/photo-032.webp', 'full' => '/assets/images/portfolio/our-works/full/photo-032.webp', 'width' => 719, 'height' => 1280, 'alt' => 'Фотография выполненной работы №32'],
+    ['thumb' => '/assets/images/portfolio/our-works/thumbs/photo-033.webp', 'full' => '/assets/images/portfolio/our-works/full/photo-033.webp', 'width' => 719, 'height' => 1280, 'alt' => 'Фотография выполненной работы №33'],
+    ['thumb' => '/assets/images/portfolio/our-works/thumbs/photo-034.webp', 'full' => '/assets/images/portfolio/our-works/full/photo-034.webp', 'width' => 960, 'height' => 540, 'alt' => 'Фотография выполненной работы №34'],
+    ['thumb' => '/assets/images/portfolio/our-works/thumbs/photo-035.webp', 'full' => '/assets/images/portfolio/our-works/full/photo-035.webp', 'width' => 864, 'height' => 1152, 'alt' => 'Фотография выполненной работы №35'],
+    ['thumb' => '/assets/images/portfolio/our-works/thumbs/photo-036.webp', 'full' => '/assets/images/portfolio/our-works/full/photo-036.webp', 'width' => 1152, 'height' => 864, 'alt' => 'Фотография выполненной работы №36'],
+    ['thumb' => '/assets/images/portfolio/our-works/thumbs/photo-037.webp', 'full' => '/assets/images/portfolio/our-works/full/photo-037.webp', 'width' => 1152, 'height' => 864, 'alt' => 'Фотография выполненной работы №37'],
+    ['thumb' => '/assets/images/portfolio/our-works/thumbs/photo-038.webp', 'full' => '/assets/images/portfolio/our-works/full/photo-038.webp', 'width' => 719, 'height' => 1280, 'alt' => 'Фотография выполненной работы №38'],
+    ['thumb' => '/assets/images/portfolio/our-works/thumbs/photo-039.webp', 'full' => '/assets/images/portfolio/our-works/full/photo-039.webp', 'width' => 1200, 'height' => 1600, 'alt' => 'Фотография выполненной работы №39'],
+    ['thumb' => '/assets/images/portfolio/our-works/thumbs/photo-040.webp', 'full' => '/assets/images/portfolio/our-works/full/photo-040.webp', 'width' => 1200, 'height' => 1600, 'alt' => 'Фотография выполненной работы №40'],
+    ['thumb' => '/assets/images/portfolio/our-works/thumbs/photo-041.webp', 'full' => '/assets/images/portfolio/our-works/full/photo-041.webp', 'width' => 1200, 'height' => 1600, 'alt' => 'Фотография выполненной работы №41'],
+    ['thumb' => '/assets/images/portfolio/our-works/thumbs/photo-042.webp', 'full' => '/assets/images/portfolio/our-works/full/photo-042.webp', 'width' => 1200, 'height' => 1600, 'alt' => 'Фотография выполненной работы №42'],
+    ['thumb' => '/assets/images/portfolio/our-works/thumbs/photo-043.webp', 'full' => '/assets/images/portfolio/our-works/full/photo-043.webp', 'width' => 1280, 'height' => 720, 'alt' => 'Фотография выполненной работы №43'],
+    ['thumb' => '/assets/images/portfolio/our-works/thumbs/photo-044.webp', 'full' => '/assets/images/portfolio/our-works/full/photo-044.webp', 'width' => 1280, 'height' => 960, 'alt' => 'Фотография выполненной работы №44'],
+    ['thumb' => '/assets/images/portfolio/our-works/thumbs/photo-045.webp', 'full' => '/assets/images/portfolio/our-works/full/photo-045.webp', 'width' => 1200, 'height' => 1600, 'alt' => 'Фотография выполненной работы №45'],
+    ['thumb' => '/assets/images/portfolio/our-works/thumbs/photo-046.webp', 'full' => '/assets/images/portfolio/our-works/full/photo-046.webp', 'width' => 1200, 'height' => 1600, 'alt' => 'Фотография выполненной работы №46'],
+    ['thumb' => '/assets/images/portfolio/our-works/thumbs/photo-047.webp', 'full' => '/assets/images/portfolio/our-works/full/photo-047.webp', 'width' => 1280, 'height' => 960, 'alt' => 'Фотография выполненной работы №47'],
+    ['thumb' => '/assets/images/portfolio/our-works/thumbs/photo-048.webp', 'full' => '/assets/images/portfolio/our-works/full/photo-048.webp', 'width' => 1280, 'height' => 960, 'alt' => 'Фотография выполненной работы №48'],
+    ['thumb' => '/assets/images/portfolio/our-works/thumbs/photo-049.webp', 'full' => '/assets/images/portfolio/our-works/full/photo-049.webp', 'width' => 1200, 'height' => 1600, 'alt' => 'Фотография выполненной работы №49'],
+    ['thumb' => '/assets/images/portfolio/our-works/thumbs/photo-050.webp', 'full' => '/assets/images/portfolio/our-works/full/photo-050.webp', 'width' => 1280, 'height' => 720, 'alt' => 'Фотография выполненной работы №50'],
+    ['thumb' => '/assets/images/portfolio/our-works/thumbs/photo-051.webp', 'full' => '/assets/images/portfolio/our-works/full/photo-051.webp', 'width' => 1200, 'height' => 1600, 'alt' => 'Фотография выполненной работы №51'],
+    ['thumb' => '/assets/images/portfolio/our-works/thumbs/photo-052.webp', 'full' => '/assets/images/portfolio/our-works/full/photo-052.webp', 'width' => 1280, 'height' => 960, 'alt' => 'Фотография выполненной работы №52'],
+    ['thumb' => '/assets/images/portfolio/our-works/thumbs/photo-053.webp', 'full' => '/assets/images/portfolio/our-works/full/photo-053.webp', 'width' => 1200, 'height' => 1600, 'alt' => 'Фотография выполненной работы №53'],
+    ['thumb' => '/assets/images/portfolio/our-works/thumbs/photo-054.webp', 'full' => '/assets/images/portfolio/our-works/full/photo-054.webp', 'width' => 1600, 'height' => 1200, 'alt' => 'Фотография выполненной работы №54'],
+    ['thumb' => '/assets/images/portfolio/our-works/thumbs/photo-055.webp', 'full' => '/assets/images/portfolio/our-works/full/photo-055.webp', 'width' => 1280, 'height' => 960, 'alt' => 'Фотография выполненной работы №55'],
+    ['thumb' => '/assets/images/portfolio/our-works/thumbs/photo-056.webp', 'full' => '/assets/images/portfolio/our-works/full/photo-056.webp', 'width' => 1280, 'height' => 960, 'alt' => 'Фотография выполненной работы №56'],
+    ['thumb' => '/assets/images/portfolio/our-works/thumbs/photo-057.webp', 'full' => '/assets/images/portfolio/our-works/full/photo-057.webp', 'width' => 1280, 'height' => 960, 'alt' => 'Фотография выполненной работы №57'],
+    ['thumb' => '/assets/images/portfolio/our-works/thumbs/photo-058.webp', 'full' => '/assets/images/portfolio/our-works/full/photo-058.webp', 'width' => 1280, 'height' => 960, 'alt' => 'Фотография выполненной работы №58'],
+    ['thumb' => '/assets/images/portfolio/our-works/thumbs/photo-059.webp', 'full' => '/assets/images/portfolio/our-works/full/photo-059.webp', 'width' => 1280, 'height' => 960, 'alt' => 'Фотография выполненной работы №59'],
+    ['thumb' => '/assets/images/portfolio/our-works/thumbs/photo-060.webp', 'full' => '/assets/images/portfolio/our-works/full/photo-060.webp', 'width' => 1600, 'height' => 1200, 'alt' => 'Фотография выполненной работы №60'],
+    ['thumb' => '/assets/images/portfolio/our-works/thumbs/photo-061.webp', 'full' => '/assets/images/portfolio/our-works/full/photo-061.webp', 'width' => 1280, 'height' => 960, 'alt' => 'Фотография выполненной работы №61'],
+    ['thumb' => '/assets/images/portfolio/our-works/thumbs/photo-062.webp', 'full' => '/assets/images/portfolio/our-works/full/photo-062.webp', 'width' => 1280, 'height' => 960, 'alt' => 'Фотография выполненной работы №62'],
+    ['thumb' => '/assets/images/portfolio/our-works/thumbs/photo-063.webp', 'full' => '/assets/images/portfolio/our-works/full/photo-063.webp', 'width' => 1600, 'height' => 1200, 'alt' => 'Фотография выполненной работы №63'],
+    ['thumb' => '/assets/images/portfolio/our-works/thumbs/photo-064.webp', 'full' => '/assets/images/portfolio/our-works/full/photo-064.webp', 'width' => 1205, 'height' => 1600, 'alt' => 'Фотография выполненной работы №64'],
+    ['thumb' => '/assets/images/portfolio/our-works/thumbs/photo-065.webp', 'full' => '/assets/images/portfolio/our-works/full/photo-065.webp', 'width' => 1600, 'height' => 1200, 'alt' => 'Фотография выполненной работы №65'],
+    ['thumb' => '/assets/images/portfolio/our-works/thumbs/photo-066.webp', 'full' => '/assets/images/portfolio/our-works/full/photo-066.webp', 'width' => 1600, 'height' => 1200, 'alt' => 'Фотография выполненной работы №66'],
+    ['thumb' => '/assets/images/portfolio/our-works/thumbs/photo-067.webp', 'full' => '/assets/images/portfolio/our-works/full/photo-067.webp', 'width' => 1205, 'height' => 1600, 'alt' => 'Фотография выполненной работы №67'],
+    ['thumb' => '/assets/images/portfolio/our-works/thumbs/photo-068.webp', 'full' => '/assets/images/portfolio/our-works/full/photo-068.webp', 'width' => 1205, 'height' => 1600, 'alt' => 'Фотография выполненной работы №68'],
+    ['thumb' => '/assets/images/portfolio/our-works/thumbs/photo-069.webp', 'full' => '/assets/images/portfolio/our-works/full/photo-069.webp', 'width' => 1205, 'height' => 1600, 'alt' => 'Фотография выполненной работы №69'],
+    ['thumb' => '/assets/images/portfolio/our-works/thumbs/photo-070.webp', 'full' => '/assets/images/portfolio/our-works/full/photo-070.webp', 'width' => 1600, 'height' => 1200, 'alt' => 'Фотография выполненной работы №70'],
+    ['thumb' => '/assets/images/portfolio/our-works/thumbs/photo-071.webp', 'full' => '/assets/images/portfolio/our-works/full/photo-071.webp', 'width' => 765, 'height' => 1020, 'alt' => 'Фотография 
+
+========== includes/footer.php ==========
+<?php
+$footerServiceCatalog = require APP_ROOT . '/includes/service-catalog.php';
+$footerEscape = static function ($value): string {
+    return htmlspecialchars((string) $value, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8');
+};
+?>
+<footer class="site-footer">
+
+
+  <div class="wrap footer-wrap">
+
+
+    <div class="footer-layout">
+
+
+      <div class="footer-brand-block">
+
+
+        <a class="footer-brand-link" href="/" aria-label="Servis-Remstroi — наверх"><img class="footer-logo" src="assets/images/branding/servis-logo-6-transparent.png" alt="Servis-Remstroi"></a>
+
+
+        <p>Ремонтируем, обновляем и строим деревянные дома — с вниманием к деталям, уважением к материалу и заботой о будущем вашего дома.</p>
+
+
+        <div class="footer-area"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="10" r="2.5" stroke="currentColor" stroke-width="1.8"/></svg><span>МОСКВА И МОСКОВСКАЯ ОБЛАСТЬ</span></div>
+
+
+      </div>
+
+
+      <div class="footer-column"><span class="footer-heading">НАВИГАЦИЯ</span><nav class="footer-nav" aria-label="Навигация в подвале">
+        <a href="/uslugi/">Услуги</a><a href="/#advantages">Преимущества</a><a href="/#process">Этапы работы</a><a href="/nashi-raboty/">Наши работы</a><a href="/otzyvy/">Отзывы</a><a href="/video-otzyvy/">Видеоотзывы</a><a href="/kontakty/">Контакты</a>
+      </nav></div>
+
+
+      <div class="footer-column"><span class="footer-heading">НАШИ УСЛУГИ</span><nav class="footer-service-links" aria-label="Направления работ">
+        <?php foreach ($footerServiceCatalog as $footerCategory): ?>
+          <a href="/uslugi/<?= $footerEscape($footerCategory['slug']) ?>/"><?= $footerEscape($footerCategory['title']) ?></a>
+        <?php endforeach; ?>
+      </nav></div>
+
+
+      <div class="footer-column footer-contact-column"><span class="footer-heading">СВЯЖИТЕСЬ С НАМИ</span>
+
+
+        <a class="footer-phone" href="tel:+79152925564"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5.2 3.8h3.1l1.5 4.1-2 1.8a15 15 0 0 0 6.5 6.5l1.8-2 4.1 1.5v3.1c0 1-.8 1.8-1.8 1.8A15.4 15.4 0 0 1 3.4 5.6c0-1 .8-1.8 1.8-1.8Z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>8 (915) 292-55-64</a>
+
+
+        <a class="footer-email" href="mailto:alex_stroy2015@mail.ru">alex_stroy2015@mail.ru</a>
+
+
+        <div class="footer-hours"><span>ВРЕМЯ ДЛЯ ЗВОНКОВ</span><strong>Ежедневно · с 9:00 до 21:00</strong></div>
+
+
+        <div class="footer-socials" aria-label="Мессенджеры"><a href="https://wa.me/79152925564" target="_blank" rel="noopener noreferrer" aria-label="Написать в WhatsApp"><img src="assets/images/icons/social-whatsapp.svg" alt="" width="24" height="24"></a><a href="https://max.ru/" target="_blank" rel="noopener noreferrer" aria-label="Открыть MAX"><img src="assets/images/icons/social-max.svg" alt="" width="24" height="24"></a></div>
+
+
+      </div>
+
+
+    </div>
+
+
+    <div class="footer-project-strip"><div><span>ЕСТЬ ЗАДАЧА ДЛЯ ВАШЕГО ДОМА?</span><strong>Давайте обсудим ваш проект</strong><small>Подскажем решение и сориентируем по следующим шагам</small></div><button type="button" data-open-callback class="footer-project-button">Обсудить проект <b aria-hidden="true">→</b></button></div>
+
+
+    <div class="footer-bottom-line"><span>© 2026 Servis-Remstroi. Все права защищены.</span><span class="footer-slogan">Создаём уют. Сохраняем традиции.</span></div>
+
+
+  </div>
+
+
+</footer>
+
+========== includes/after-footer.php ==========
+
+
+
+
+
+
+
+
+
+<script>
+
+
+
+
+
+
+
+
+(function(){
+
+
+
+
+
+
+
+
+  const header=document.querySelector('.site-header');
+
+
+
+
+
+
+
+
+  const nav=document.getElementById('primary-nav');
+
+
+
+
+
+
+
+
+  const mobileButton=document.querySelector('.mobile-menu-toggle');
+
+
+
+
+
+
+
+
+  const servicesButton=document.querySelector('.nav-services-toggle');
+
+
+
+
+
+
+
+
+  const megaMenu=document.getElementById('services-mega');
+
+
+
+
+
+
+
+
+  const cards=Array.from(document.querySelectorAll('.mega-card'));
+
+
+
+
+
+
+
+
+  if(!header||!nav||!mobileButton||!servicesButton||!megaMenu)return;
+
+
+
+
+
+
+
+
+  const mobileQuery=window.matchMedia('(max-width: 1100px)');
+
+
+
+
+
+
+
+
+  function setMega(open){
+
+
+
+
+
+
+
+
+    megaMenu.hidden=!open;
+
+
+
+
+
+
+
+
+    servicesButton.setAttribute('aria-expanded',String(open));
+
+
+
+
+
+
+
+
+  }
+
+
+
+
+
+
+
+
+  function setMobile(open){
+
+
+
+
+
+
+
+
+    header.classList.toggle('is-mobile-open',open);
+
+
+
+
+
+
+
+
+    document.body.classList.toggle('nav-open',open&&mobileQuery.matches);
+
+
+
+
+
+
+
+
+    mobileButton.setAttribute('aria-expanded',String(open));
+
+
+
+
+
+
+
+
+    mobileButton.setAttribute('aria-label',open?'Закрыть меню':'Открыть меню');
+
+
+
+
+
+
+
+
+  }
+
+
+
+
+
+
+
+
+  function syncCards(){
+
+
+
+
+
+
+
+
+    cards.forEach(card=>{card.open=!mobileQuery.matches;});
+
+
+
+
+
+
+
+
+    if(!mobileQuery.matches){setMobile(false);}
+
+
+
+
+
+
+
+
+    setMega(false);
+
+
+
+
+
+
+
+
+  }
+
+
+
+
+
+
+
+
+  mobileButton.addEventListener('click',function(){
+
+
+
+
+
+
+
+
+    const open=mobileButton.getAttribute('aria-expanded')!=='true';
+
+
+
+
+
+
+
+
+    setMobile(open);
+
+
+
+
+
+
+
+
+    if(!open)setMega(false);
+
+
+
+
+
+
+
+
+  });
+
+
+
+
+
+
+
+
+  servicesButton.addEventListener('click',function(){
+
+
+
+
+
+
+
+
+    const open=megaMenu.hidden;
+
+
+
+
+
+
+
+
+    setMega(open);
+
+
+
+
+
+
+
+
+  });
+
+
+
+
+
+
+
+
+  nav.addEventListener('click',function(event){
+
+
+
+
+
+
+
+
+    const link=event.target.closest('a[href^="#"]');
+
+
+
+
+
+
+
+
+    if(link){setMega(false);if(mobileQuery.matches)setMobile(false);}
+
+
+
+
+
+
+
+
+  });
+
+
+
+
+
+
+
+
+  document.addEventListener('click',function(event){
+
+
+
+
+
+
+
+
+    if(!nav.contains(event.target)&&!mobileButton.contains(event.target)){
+
+
+
+
+
+
+
+
+      setMega(false);
+
+
+
+
+
+
+
+
+      if(mobileQuery.matches)setMobile(false);
+
+
+
+
+
+
+
+
+    }
+
+
+
+
+
+
+
+
+  });
+
+
+
+
+
+
+
+
+  document.addEventListener('keydown',function(event){
+
+
+
+
+
+
+
+
+    if(event.key==='Escape'){setMega(false);setMobile(false);}
+
+
+
+
+
+
+
+
+  });
+
+
+
+
+
+
+
+
+  if(mobileQuery.addEventListener)mobileQuery.addEventListener('change',syncCards);
+
+
+
+
+
+
+
+
+  else mobileQuery.addListener(syncCards);
+
+
+
+
+
+
+
+
+  syncCards();
+
+
+
+
+
+
+
+
+})();
+
+
+
+
+
+
+
+
+</script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- CONTACT_EXPERIENCE_V2 -->
+
+
+
+
+
+
+
+
+<button class="drawer-backdrop" type="button" data-close-contacts aria-label="Закрыть панель контактов" hidden></button>
+
+
+
+
+
+
+
+
+<aside class="contact-drawer" id="contact-drawer" role="dialog" aria-modal="true" aria-label="Контакты Servis-Remstroi" aria-hidden="true">
+
+
+
+
+
+
+
+
+  <div class="drawer-head">
+
+
+
+
+
+
+
+
+    <div><span class="drawer-eyebrow">SERVIS-REMSTROI</span><h2>Свяжитесь с нами</h2><p>Обсудим ремонт или строительство вашего дома</p></div>
+
+
+
+
+
+
+
+
+    <button class="drawer-close" type="button" data-close-contacts aria-label="Закрыть контакты">×</button>
+
+
+
+
+
+
+
+
+  </div>
+
+
+
+
+
+
+
+
+  <div class="drawer-body">
+
+
+
+
+
+
+
+
+    <div class="drawer-phone-card">
+
+
+
+
+
+
+
+
+      <span class="drawer-label">Телефон для связи</span>
+
+
+
+
+
+
+
+
+      <a class="drawer-phone" href="tel:+79152925564">8 (915) 292-55-64</a>
+
+
+
+
+
+
+
+
+      <span class="drawer-hours">Москва и Московская область</span>
+
+
+
+
+
+
+
+
+    </div>
+
+
+
+
+
+
+
+
+    <div class="drawer-contact-list">
+
+
+
+
+
+
+
+
+      <a class="drawer-contact-row" href="mailto:alex_stroy2015@mail.ru"><span class="drawer-row-icon" aria-hidden="true">✉</span><span><small>Электронная почта</small><strong>alex_stroy2015@mail.ru</strong></span></a>
+
+
+
+
+
+
+
+
+      <a class="drawer-contact-row" href="tel:+79152925564"><span class="drawer-row-icon" aria-hidden="true">☎</span><span><small>Позвонить</small><strong>8 (915) 292-55-64</strong></span></a>
+
+
+
+
+
+
+
+
+    </div>
+
+
+
+
+
+
+
+
+    <div class="drawer-socials" aria-label="Мессенджеры">
+
+
+
+
+
+      <a href="https://wa.me/79152925564" target="_blank" rel="noopener noreferrer" class="drawer-social drawer-social-wa" aria-label="Открыть WhatsApp"><img src="assets/images/icons/social-whatsapp.svg" alt="" width="30" height="30"></a>
+
+
+
+
+
+      <a href="https://max.ru/" target="_blank" rel="noopener noreferrer" class="drawer-social drawer-social-max" aria-label="Открыть MAX"><img src="assets/images/icons/social-max.svg" alt="" width="30" height="30"></a>
+
+
+
+
+
+    </div>
+
+
+
+
+
+
+
+
+    <div class="drawer-map-heading"><strong>Москва и Подмосковье</strong><span>Выезжаем на объекты по региону</span></div>
+
+
+
+
+
+
+
+
+    <div class="drawer-map">
+
+
+
+
+
+
+
+
+      <iframe title="Карта Москвы и Московской области" data-map-src="https://yandex.ru/map-widget/v1/?ll=37.6176%2C55.7558&z=9&lang=ru_RU" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+
+
+
+
+
+
+
+
+    </div>
+
+
+
+
+
+
+
+
+    <button class="drawer-callback" type="button" data-open-callback>Заказать обратный звонок <span aria-hidden="true">→</span></button>
+
+
+
+
+
+
+
+
+    <p class="drawer-footnote">Напишите нам удобным способом — ответим и поможем сориентироваться по вашей задаче</p>
+
+
+
+
+
+
+
+
+  </div>
+
+
+
+
+
+
+
+
+</aside>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="callback-overlay" id="callback-modal" hidden aria-hidden="true">
+
+
+
+
+
+
+
+
+  <section class="callback-dialog" role="dialog" aria-modal="true" aria-labelledby="callback-title">
+
+
+
+
+
+
+
+
+    <div class="callback-visual">
+
+
+
+
+
+
+
+
+      <img src="assets/images/hero/servis-hero-house-hq.png" alt="Деревянный дом после профессиональной реставрации">
+
+
+
+
+
+
+
+
+      <div class="callback-visual-caption"><span>ОТ ФУНДАМЕНТА ДО КРОВЛИ</span><strong>Ваш дом —<br>наша забота</strong><small>Москва и Московская область</small></div>
+
+
+
+
+
+
+
+
+    </div>
+
+
+
+
+
+
+
+
+    <div class="callback-content">
+
+
+
+
+
+
+
+
+      <button class="callback-close" type="button" data-close-callback aria-label="Закрыть форму">×</button>
+
+
+
+
+
+
+
+
+      <span class="callback-eyebrow">ОБРАТНЫЙ ЗВОНОК</span>
+
+
+
+
+
+
+
+
+      <h2 id="callback-title">Оставьте заявку</h2>
+
+
+
+
+
+
+
+
+      <p class="callback-intro">Укажите имя, телефон и направление работ — мы получим заявку по электронной почте и свяжемся с вами.</p>
+
+
+
+
+
+
+
+
+      <form id="callback-form" action="/submit-application.php" method="post" accept-charset="UTF-8">
+        <input type="hidden" name="form_type" value="callback">
+        <div aria-hidden="true" style="position:absolute!important;left:-10000px!important;top:auto!important;width:1px;height:1px;overflow:hidden"><label>Не заполняйте это поле<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+
+
+
+
+
+
+
+
+        <label class="callback-field"><span>Ваше имя</span><input name="name" type="text" autocomplete="name" placeholder="Как к вам обращаться" required maxlength="80"></label>
+
+
+
+
+
+
+
+
+        <label class="callback-field"><span>Номер телефона</span><input name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+7 (___) ___-__-__" data-phone-mask required></label>
+
+
+
+
+
+
+
+
+        <label class="callback-field"><span>Какая работа требуется?</span>
+
+
+
+
+
+
+
+
+          <select name="service">
+
+
+
+
+
+
+
+
+            <option value="Нужна консультация">Нужна консультация</option>
+
+
+
+
+
+
+
+
+            <option value="Фундаментные работы">Фундаментные работы</option>
+
+
+
+
+
+
+
+
+            <option value="Кровельные работы">Кровельные работы</option>
+
+
+
+
+
+
+
+
+            <option value="Наружная отделка">Наружная отделка</option>
+
+
+
+
+
+
+
+
+            <option value="Внутренняя отделка">Внутренняя отделка</option>
+
+
+
+
+
+
+
+
+            <option value="Ремонт и реконструкция">Ремонт и реконструкция</option>
+
+
+
+
+
+
+
+
+            <option value="Пристройки и террасы">Пристройки и террасы</option>
+
+
+
+
+
+
+
+
+          </select>
+
+
+
+
+
+
+
+
+        </label>
+
+
+
+
+
+
+
+
+        <label class="callback-consent"><input type="checkbox" name="agreement" value="1" required><span>Даю согласие на обработку персональных данных по <a href="/privacy/" target="_blank" rel="noopener">Политике обработки персональных данных</a></span></label>
+
+
+
+
+
+
+
+
+        <button class="callback-submit" type="submit">Отправить заявку <span aria-hidden="true">→</span></button>
+
+
+
+
+
+
+
+
+        <p class="callback-note">Заявка будет отправлена на электронную почту. После успешной отправки вы увидите страницу подтверждения.</p>
+
+
+
+
+
+
+
+
+        <a class="callback-email" href="mailto:alex_stroy2015@mail.ru">Или напишите на alex_stroy2015@mail.ru</a>
+
+
+
+
+
+
+
+
+        <p class="callback-status" id="callback-status" role="status" aria-live="polite"></p>
+
+
+
+
+
+
+
+
+      </form>
+
+
+
+
+
+
+
+
+    </div>
+
+
+
+
+
+
+
+
+  </section>
+
+
+
+
+
+
+
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="floating-actions" aria-label="Быстрые действия">
+
+
+
+
+
+
+
+
+  <button class="floating-action floating-phone" type="button" data-open-contacts aria-label="Открыть контакты">
+
+
+
+
+
+
+
+
+    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5.2 3.8h3.1l1.5 4.1-2 1.8a15 15 0 0 0 6.5 6.5l1.8-2 4.1 1.5v3.1c0 1-.8 1.8-1.8 1.8A15.4 15.4 0 0 1 3.4 5.6c0-1 .8-1.8 1.8-1.8Z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+
+
+
+
+
+
+
+
+  </button>
+
+
+
+
+
+
+
+
+  <a class="floating-action floating-whatsapp" href="https://wa.me/79152925564" target="_blank" rel="noopener noreferrer" aria-label="Написать в WhatsApp"><img src="assets/images/icons/social-whatsapp.svg" alt="" width="28" height="28"></a>
+
+
+
+
+
+
+
+
+  <button class="floating-action floating-top" type="button" aria-label="Наверх" title="Наверх"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m5 14 7-7 7 7M12 7v12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+
+
+
+
+
+
+
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* CONTACT_EXPERIENCE_V2 */
+
+
+
+
+
+
+
+
+(function(){
+
+
+
+
+
+
+
+
+  const header=document.querySelector('.site-header');
+
+
+
+
+
+
+
+
+  const drawer=document.getElementById('contact-drawer');
+
+
+
+
+
+
+
+
+  const backdrop=document.querySelector('.drawer-backdrop');
+
+
+
+
+
+
+
+
+  const modal=document.getElementById('callback-modal');
+
+
+
+
+
+
+
+
+  const form=document.getElementById('callback-form');
+
+
+
+
+
+
+
+
+  const topButton=document.querySelector('.floating-top');
+
+
+
+
+
+
+
+
+  const phoneButtons=[...document.querySelectorAll('[data-open-contacts]')];
+
+
+
+
+
+
+
+
+  let lastY=window.scrollY;
+
+
+
+
+
+
+
+
+  let previousFocus=null;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  function openDrawer(){
+
+
+
+
+
+
+
+
+    if(!drawer||!backdrop)return;
+
+
+
+
+
+
+
+
+    previousFocus=document.activeElement;
+
+
+
+
+
+
+
+
+    backdrop.hidden=false;
+
+
+
+
+
+
+
+
+    drawer.classList.add('is-open');
+
+
+
+
+
+
+
+
+    drawer.setAttribute('aria-hidden','false');
+
+
+
+
+
+
+
+
+    document.body.classList.add('drawer-open');
+
+
+
+
+
+
+
+
+    phoneButtons.forEach(b=>b.setAttribute('aria-expanded','true'));
+
+
+
+
+
+
+
+
+    const map=drawer.querySelector('iframe[data-map-src]');
+
+
+
+
+
+
+
+
+    if(map&&!map.src)map.src=map.dataset.mapSrc;
+
+
+
+
+
+
+
+
+    const close=drawer.querySelector('[data-close-contacts]');
+
+
+
+
+
+
+
+
+    if(close)close.focus();
+
+
+
+
+
+
+
+
+  }
+
+
+
+
+
+
+
+
+  function closeDrawer(){
+
+
+
+
+
+
+
+
+    if(!drawer||!backdrop)return;
+
+
+
+
+
+
+
+
+    drawer.classList.remove('is-open');
+
+
+
+
+
+
+
+
+    drawer.setAttribute('aria-hidden','true');
+
+
+
+
+
+
+
+
+    backdrop.hidden=true;
+
+
+
+
+
+
+
+
+    document.body.classList.remove('drawer-open');
+
+
+
+
+
+
+
+
+    phoneButtons.forEach(b=>b.setAttribute('aria-expanded','false'));
+
+
+
+
+
+
+
+
+    if(previousFocus&&typeof previousFocus.focus==='function')previousFocus.focus();
+
+
+
+
+
+
+
+
+  }
+
+
+
+
+
+
+
+
+  function openModal(service){
+
+
+
+
+
+
+
+
+    if(!modal)return;
+
+
+
+
+
+
+
+
+    closeDrawer();
+
+
+
+
+
+
+
+
+    previousFocus=document.activeElement;
+
+
+
+
+
+
+
+
+    modal.hidden=false;
+
+
+
+
+
+
+
+
+    modal.setAttribute('aria-hidden','false');
+
+
+
+
+
+
+
+
+    document.body.classList.add('modal-open');
+
+
+
+
+
+
+
+
+    const select=form&&form.querySelector('[name="service"]');
+
+
+
+
+
+
+
+
+    if(select&&service){
+
+
+
+
+
+
+
+
+      const option=[...select.options].find(o=>o.value===service||o.textContent.trim()===service);
+
+
+
+
+
+
+
+
+      if(option)select.value=option.value;
+
+
+
+
+
+
+
+
+    }
+
+
+
+
+
+
+
+
+    const first=form&&form.querySelector('input[name="name"]');
+
+
+
+
+
+
+
+
+    if(first)first.focus();
+
+
+
+
+
+
+
+
+  }
+
+
+
+
+
+
+
+
+  function closeModal(){
+
+
+
+
+
+
+
+
+    if(!modal)return;
+
+
+
+
+
+
+
+
+    modal.hidden=true;
+
+
+
+
+
+
+
+
+    modal.setAttribute('aria-hidden','true');
+
+
+
+
+
+
+
+
+    document.body.classList.remove('modal-open');
+
+
+
+
+
+
+
+
+    if(previousFocus&&typeof previousFocus.focus==='function')previousFocus.focus();
+
+
+
+
+
+
+
+
+  }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  phoneButtons.forEach(button=>button.addEventListener('click',openDrawer));
+
+
+
+
+
+
+
+
+  document.querySelectorAll('[data-close-contacts]').forEach(button=>button.addEventListener('click',closeDrawer));
+
+
+
+
+
+
+
+
+  document.querySelectorAll('[data-open-callback]').forEach(button=>button.addEventListener('click',function(event){
+
+
+
+
+
+
+
+
+    event.preventDefault();
+
+
+
+
+
+
+
+
+    const card=event.target.closest('[data-service]');
+
+
+
+
+
+
+
+
+    openModal(card?card.dataset.service:null);
+
+
+
+
+
+
+
+
+  }));
+
+
+
+
+
+
+
+
+  document.querySelectorAll('[data-close-callback]').forEach(button=>button.addEventListener('click',closeModal));
+
+
+
+
+
+
+
+
+  if(modal){
+
+
+
+
+
+
+
+
+    modal.addEventListener('click',function(event){if(event.target===modal)closeModal();});
+
+
+
+
+
+
+
+
+  }
+
+
+
+
+
+
+
+
+  document.querySelectorAll('a[data-service]').forEach(link=>link.addEventListener('click',function(){
+
+
+
+
+
+
+
+
+    const select=form&&form.querySelector('[name="service"]');
+
+
+
+
+
+
+
+
+    if(select){
+
+
+
+
+
+
+
+
+      const option=[...select.options].find(o=>o.value===link.dataset.service);
+
+
+
+
+
+
+
+
+      if(option)select.value=option.value;
+
+
+
+
+
+
+
+
+    }
+
+
+
+
+
+
+
+
+  }));
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  document.addEventListener('keydown',function(event){
+
+
+
+
+
+
+
+
+    if(event.key==='Escape'){closeDrawer();closeModal();}
+
+
+
+
+
+
+
+
+  });
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  function onScroll(){
+
+
+
+
+
+
+
+
+    const y=window.scrollY||0;
+
+
+
+
+
+
+
+
+    if(header){
+
+
+
+
+
+
+
+
+      if(y<90){
+
+
+
+
+
+
+
+
+        header.classList.remove('is-sticky','is-compact','is-hidden');
+
+
+
+
+
+
+
+
+      }else{
+
+
+
+
+
+
+
+
+        header.classList.add('is-sticky','is-compact');
+
+
+
+
+
+========== uslugi/fundamentnye-raboty/foundation-service-template.php ==========
+<?php
+declare(strict_types=1);
+
+/*
+ * Общий шаблон детальных страниц фундаментных работ.
+ * Данные каждой услуги хранятся отдельно в foundation-services-data.php.
+ */
+$allFoundationServices = require __DIR__ . '/foundation-services-data.php';
+$serviceSlug = isset($serviceSlug) && is_string($serviceSlug) ? $serviceSlug : '';
+if ($serviceSlug === '' || !isset($allFoundationServices[$serviceSlug])) {
+    http_response_code(404);
+    exit('Страница услуги не найдена.');
+}
+$serviceData = $allFoundationServices[$serviceSlug];
+
+$pageMetaTitle = $serviceData['metaTitle'];
+$pageMetaDescription = $serviceData['metaDescription'];
+$pageCanonicalUrl = 'https://servis-remstroi.ru/uslugi/fundamentnye-raboty/' . $serviceSlug . '/';
+$pageStylesheet = '/assets/css/service-foundation-pages-v2.css';
+$pageHeroTitle = $serviceData['title'];
+$pageHeroBreadcrumbs = [
+    ['label' => 'Услуги', 'url' => '/uslugi/'],
+    ['label' => 'Фундаментные работы', 'url' => '/uslugi/fundamentnye-raboty/'],
+];
+
+$e = static function ($value): string {
+    return htmlspecialchars((string) $value, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8');
+};
+$requestPath = parse_url((string) ($_SERVER['REQUEST_URI'] ?? '/'), PHP_URL_PATH);
+$pageCurrentPath = is_string($requestPath) && $requestPath !== '' ? $requestPath : '/';
+
+$icons = [
+    'check' => '<svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><circle cx="24" cy="24" r="18" stroke="currentColor" stroke-width="2.2"/><path d="m15 24 6 6 13-14" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+    'shield' => '<svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="M24 5 40 11v11c0 10-6.7 16.7-16 21-9.3-4.3-16-11-16-21V11L24 5Z" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><path d="m16 24 5 5 11-12" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+    'ruler' => '<svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="M8 34 34 8l7 7-26 26-7-7Z" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><path d="m27 15 6 6M21 21l4 4M15 27l6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>',
+    'layers' => '<svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="m5 17 19-10 19 10-19 10L5 17Z" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><path d="m8 25 16 9 16-9M8 33l16 9 16-9" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+    'grid' => '<svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><rect x="6" y="6" width="36" height="36" rx="2" stroke="currentColor" stroke-width="2.2"/><path d="M18 6v36M30 6v36M6 18h36M6 30h36" stroke="currentColor" stroke-width="2.2"/></svg>',
+    'house' => '<svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="m5 22 19-16 19 16M10 19v23h28V19M19 42V28h10v14" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+    'clipboard' => '<svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><rect x="9" y="9" width="30" height="34" rx="4" stroke="currentColor" stroke-width="2.2"/><path d="M18 9V7a3 3 0 0 1 3-3h6a3 3 0 0 1 3 3v2M16 20h16M16 28h16M16 36h10" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>',
+    'truck' => '<svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="M5 12h24v23H5zM29 20h8l6 7v8H29z" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><circle cx="14" cy="37" r="4" fill="none" stroke="currentColor" stroke-width="2.2"/><circle cx="36" cy="37" r="4" fill="none" stroke="currentColor" stroke-width="2.2"/></svg>',
+    'drop' => '<svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="M24 5S11 20 11 29a13 13 0 0 0 26 0C37 20 24 5 24 5Z" stroke="currentColor" stroke-width="2.2"/><path d="M17 29a7 7 0 0 0 7 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>',
+    'wrench' => '<svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="M28 9a12 12 0 0 0-15 15L5 32l11 11 8-8a12 12 0 0 0 15-15l-8 8-8-8 5-11Z" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/></svg>',
+    'search' => '<svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><circle cx="21" cy="21" r="13" stroke="currentColor" stroke-width="2.2"/><path d="m31 31 11 11" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg>',
+    'wallet' => '<svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="M8 12h30a4 4 0 0 1 4 4v22H8a4 4 0 0 1-4-4V12a5 5 0 0 1 5-5h27" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><path d="M32 22h10v10H32a5 5 0 0 1 0-10Z" stroke="currentColor" stroke-width="2.2"/></svg>',
+    'calendar' => '<svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><rect x="6" y="10" width="36" height="32" rx="4" stroke="currentColor" stroke-width="2.2"/><path d="M15 6v9M33 6v9M6 19h36M15 27h6M27 27h6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>',
+    'chat' => '<svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="M7 10a5 5 0 0 1 5-5h24a5 5 0 0 1 5 5v20a5 5 0 0 1-5 5H20L9 43v-8a5 5 0 0 1-2-5V10Z" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><path d="M15 16h18M15 23h13" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>'
+];
+$icon = static function (string $name) use ($icons): string {
+    return $icons[$name] ?? $icons['check'];
+};
+
+$relatedTitles = [
+    'zalivka-fundamentov' => 'Заливка фундаментов',
+    'lentochnye-fundamenty' => 'Ленточные фундаменты',
+    'monolitnye-osnovaniya' => 'Монолитные основания',
+    'remont-staryh-fundamentov' => 'Ремонт старых фундаментов',
+    'usilenie-i-ukreplenie' => 'Усиление и укрепление',
+    'gidroizolyatsiya-fundamenta' => 'Гидроизоляция фундамента',
+    'uteplenie-tsokolya' => 'Утепление цоколя',
+    'otmostka-vokrug-doma' => 'Отмостка вокруг дома',
+];
+$relatedDescriptions = [
+    'zalivka-fundamentov' => 'Подготовка, армирование и бетонирование оснований.',
+    'lentochnye-fundamenty' => 'Устройство ленточных конструкций под несущими стенами.',
+    'monolitnye-osnovaniya' => 'Плиты и другие монолитные железобетонные основания.',
+    'remont-staryh-fundamentov' => 'Оценка повреждений и восстановление существующего основания.',
+    'usilenie-i-ukreplenie' => 'Проектные решения для изменения несущей способности.',
+    'gidroizolyatsiya-fundamenta' => 'Защита подземной части здания от влаги.',
+    'uteplenie-tsokolya' => 'Теплоизоляция и защита цокольной части.',
+    'otmostka-vokrug-doma' => 'Поверхностный водоотвод по периметру дома.',
+];
+
+?>
+<!doctype html>
+<html lang="ru">
+<?php require APP_ROOT . '/includes/head.php'; ?>
+<body>
+<?php require APP_ROOT . '/includes/header.php'; ?>
+<main id="top" class="sf-page">
+  <?php require APP_ROOT . '/includes/page-hero.php'; ?>
+
+  <section class="sf-intro sf-section" aria-labelledby="sf-intro-title">
+    <div class="wrap sf-intro-grid">
+      <div class="sf-intro-copy">
+        <span class="sf-kicker">ФУНДАМЕНТНЫЕ РАБОТЫ · МОСКВА И МОСКОВСКАЯ ОБЛАСТЬ</span>
+        <h2 id="sf-intro-title"><?= $e($serviceData['h2']) ?></h2>
+        <p class="sf-lead"><?= $e($serviceData['lead']) ?></p>
+        <p><?= $e($serviceData['intro']) ?></p>
+        <div class="sf-intro-actions">
+          <button type="button" class="btn" data-open-callback>Обсудить задачу <svg class="sf-inline-arrow-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <a class="sf-phone-link" href="tel:+79152925564"><?= $icon('chat') ?><span><small>Можно позвонить</small><strong>8 (915) 292-55-64</strong></span></a>
+        </div>
+      </div>
+      <aside class="sf-intro-card">
+        <div class="sf-intro-card-top"><span class="sf-intro-mark"><?= $icon('shield') ?></span><span class="sf-intro-card-label">ПОДХОД К РАБОТЕ</span></div>
+        <h3><?= $e($serviceData['cardTitle']) ?></h3>
+        <ul class="sf-check-list">
+          <?php foreach ($serviceData['checklist'] as $item): ?><li><?= $icon('check') ?><span><?= $e($item) ?></span></li><?php endforeach; ?>
+        </ul>
+        <div class="sf-intro-card-foot"><span><?= $icon('ruler') ?></span><p><strong>Бесплатный выезд и замер</strong><small>Москва и Московская область</small></p></div>
+      </aside>
+    </div>
+  </section>
+
+  <div class="sf-quick-nav-wrap">
+    <nav class="wrap sf-quick-nav" aria-label="Навигация по странице">
+      <a href="<?= $e($pageCurrentPath) ?>#advantages"><?= $icon('shield') ?><span>Наш подход</span></a>
+      <a href="<?= $e($pageCurrentPath) ?>#scope"><?= $icon('layers') ?><span>Состав работ</span></a>
+      <a href="<?= $e($pageCurrentPath) ?>#process"><?= $icon('clipboard') ?><span>Этапы</span></a>
+      <a href="<?= $e($pageCurrentPath) ?>#estimate"><?= $icon('wallet') ?><span>Стоимость</span></a>
+      <a href="<?= $e($pageCurrentPath) ?>#sf-faq"><?= $icon('chat') ?><span>Вопросы</span></a>
+    </nav>
+  </div>
+
+  <section class="sf-section sf-advantages" id="advantages" aria-labelledby="sf-advantages-title">
+    <div class="wrap">
+      <div class="sf-section-head">
+        <span class="sf-kicker">ЧТО ВАЖНО УЧЕСТЬ</span>
+        <h2 id="sf-advantages-title"><?= $e($serviceData['title']) ?>: ключевые контрольные точки</h2>
+        <p><?= $e($serviceData['benefitLead']) ?></p>
+      </div>
+      <div class="sf-benefit-grid">
+        <?php foreach ($serviceData['benefits'] as $i => $item): ?>
+          <article class="sf-benefit-card">
+            <span class="sf-icon"><?= $icon((string) $item['icon']) ?></span>
+            <h3><?= $e($item['title']) ?></h3>
+            <p><?= $e($item['text']) ?></p>
+            <span class="sf-card-index"><?= str_pad((string) ($i + 1), 2, '0', STR_PAD_LEFT) ?></span>
+          </article>
+        <?php endforeach; ?>
+      </div>
+    </div>
+  </section>
+
+  <section class="sf-section sf-order-section sf-order-section-v2" id="contacts" aria-labelledby="sf-order-title">
+    <div class="wrap">
+      <div class="sf-order-form-v2">
+        <div class="sf-order-glow sf-order-glow-one" aria-hidden="true"></div>
+        <div class="sf-order-glow sf-order-glow-two" aria-hidden="true"></div>
+        <div class="sf-order-grid-v2">
+          <div class="sf-order-copy-v2">
+            <span class="sf-order-eyebrow"><i aria-hidden="true"></i> ОБСУДИМ ВАШ ОБЪЕКТ</span>
+            <h2 id="sf-order-title">Уточним задачу и состав работ</h2>
+            <p class="sf-order-lead">Расскажите, что требуется сделать и где расположен объект. Уточним исходные данные, обсудим последовательность и подскажем, какие документы или фотографии помогут оценить объём.</p>
+            <div class="sf-order-benefit-list">
+              <div><span class="sf-order-benefit-icon"><?= $icon('ruler') ?></span><span><strong>Бесплатный выезд и замер</strong><small>Москва и Московская область</small></span></div>
+              <div><span class="sf-order-benefit-icon"><?= $icon('clipboard') ?></span><span><strong>Согласованный объём</strong><small>Без расчёта по одной фотографии</small></span></div>
+              <div><span class="sf-order-benefit-icon"><?= $icon('wallet') ?></span><span><strong>Смета по объекту</strong><small>После уточнения условий и состава работ</small></span></div>
+            </div>
+            <div class="sf-order-direct"><span class="sf-order-direct-icon"><?= $icon('chat') ?></span><span><small>Можно позвонить</small><a href="tel:+79152925564">8 (915) 292-55-64</a></span></div>
+            <div class="sf-order-decor-line" aria-hidden="true"></div>
+            <span class="sf-order-side-note">Фундаментные работы — с понятной последовательностью</span>
+          </div>
+
+          <div class="sf-order-form-card">
+            <div class="sf-order-form-card-head">
+              <span class="sf-order-form-badge"><?= $icon('check') ?> КОНСУЛЬТАЦИЯ ПО УСЛУГЕ</span>
+              <h3>Оставьте заявку</h3>
+              <p>Укажите имя и телефон. В сообщении можно кратко описать задачу и приложить исходные сведения при разговоре.</p>
+            </div>
+            <form class="sf-order-form-fields" data-foundation-service-form action="/submit-application.php" method="post" accept-charset="UTF-8" novalidate>
+              <input type="hidden" name="form_type" value="service">
+              <input type="hidden" name="service_category" value="fundamentnye-raboty">
+              <input type="hidden" name="service_slug" value="<?= $e($serviceSlug) ?>">
+              <div aria-hidden="true" style="position:absolute!important;left:-10000px!important;top:auto!important;width:1px!important;height:1px!important;overflow:hidden!important"><label>Не заполняйте это поле<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+              <label class="sf-form-field"><span>Как к вам обращаться <b>*</b></span><input type="text" name="name" autocomplete="name" placeholder="Ваше имя" maxlength="70" minlength="2" required></label>
+              <label class="sf-form-field"><span>Номер телефона <b>*</b></span><input type="tel" name="phone" autocomplete="tel" inputmode="tel" placeholder="+7 (___) ___-__-__" maxlength="22" required></label>
+              <label class="sf-form-field"><span>Пара слов о задаче <small>необязательно</small></span><textarea name="details" rows="3" maxlength="700" placeholder="Опишите объект, состояние основания или планируемые работы..."></textarea></label>
+              <label class="sf-form-consent"><input type="checkbox" name="agreement" value="1" required><span>Даю согласие на обработку персональных данных по <a href="/privacy/" target="_blank" rel="noopener">Политике обработки персональных данных</a></span></label>
+              <button type="submit" class="btn sf-order-submit-v2"><span class="sf-order-submit-shine" aria-hidden="true"></span><span>Отправить заявку</span><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+              <p class="sf-order-form-status" role="status" aria-live="polite"></p>
+              <p class="sf-order-form-footnote">После отправки дождитесь ответа сайта. Если появится сообщение об ошибке, повторную заявку лучше не отправлять несколько раз подряд.</p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sf-section sf-types" id="scope" aria-labelledby="sf-scope-title">
+    <div class="wrap">
+      <div class="sf-section-head sf-section-head-row">
+        <div><span class="sf-kicker">СОСТАВ И ВАРИАНТЫ</span><h2 id="sf-scope-title"><?= $e($serviceData['scopeTitle']) ?></h2></div>
+        <p><?= $e($serviceData['scopeLead']) ?></p>
+      </div>
+      <div class="sf-type-grid">
+        <?php foreach ($serviceData['scope'] as $item): ?>
+          <article class="sf-type-card">
+            <div class="sf-type-card-top"><span class="sf-icon"><?= $icon((string) $item['icon']) ?></span><span class="sf-type-tag"><?= $e($item['tag']) ?></span></div>
+            <h3><?= $e($item['title']) ?></h3>
+            <p><?= $e($item['text']) ?></p>
+          </article>
+        <?php endforeach; ?>
+      </div>
+      <div class="sf-note sf-note-green">
+        <?= $icon('clipboard') ?>
+        <p><strong>Параметры нельзя назначать без исходных данных.</strong><br>Если в проекте нет нужного узла или на объекте обнаружились отличия, сначала согласуем, какую информацию необходимо проверить и кто подтверждает техническое решение.</p>
+        <button type="button" class="sf-text-button" data-open-callback>Задать вопрос <svg class="sf-inline-arrow-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      </div>
+    </
+
+========== uslugi/krovelnye-raboty/roof-service-template.php ==========
+<?php
+declare(strict_types=1);
+
+/*
+ * Общий шаблон детальных страниц кровельных работ.
+ * Данные каждой услуги хранятся отдельно в roof-services-data.php.
+ */
+$allRoofServices = require __DIR__ . '/roof-services-data.php';
+$serviceSlug = isset($serviceSlug) && is_string($serviceSlug) ? $serviceSlug : '';
+if ($serviceSlug === '' || !isset($allRoofServices[$serviceSlug])) {
+    http_response_code(404);
+    exit('Страница услуги не найдена.');
+}
+$serviceData = $allRoofServices[$serviceSlug];
+
+$pageMetaTitle = $serviceData['metaTitle'];
+$pageMetaDescription = $serviceData['metaDescription'];
+$pageCanonicalUrl = 'https://servis-remstroi.ru/uslugi/krovelnye-raboty/' . $serviceSlug . '/';
+$pageStylesheet = '/assets/css/service-foundation-pages-v2.css';
+$pageHeroTitle = $serviceData['title'];
+$pageHeroBreadcrumbs = [
+    ['label' => 'Услуги', 'url' => '/uslugi/'],
+    ['label' => 'Кровельные работы', 'url' => '/uslugi/krovelnye-raboty/'],
+];
+
+$e = static function ($value): string {
+    return htmlspecialchars((string) $value, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8');
+};
+$requestPath = parse_url((string) ($_SERVER['REQUEST_URI'] ?? '/'), PHP_URL_PATH);
+$pageCurrentPath = is_string($requestPath) && $requestPath !== '' ? $requestPath : '/';
+
+$icons = [
+    'check' => '<svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><circle cx="24" cy="24" r="18" stroke="currentColor" stroke-width="2.2"/><path d="m15 24 6 6 13-14" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+    'shield' => '<svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="M24 5 40 11v11c0 10-6.7 16.7-16 21-9.3-4.3-16-11-16-21V11L24 5Z" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><path d="m16 24 5 5 11-12" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+    'ruler' => '<svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="M8 34 34 8l7 7-26 26-7-7Z" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><path d="m27 15 6 6M21 21l4 4M15 27l6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>',
+    'layers' => '<svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="m5 17 19-10 19 10-19 10L5 17Z" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><path d="m8 25 16 9 16-9M8 33l16 9 16-9" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+    'grid' => '<svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><rect x="6" y="6" width="36" height="36" rx="2" stroke="currentColor" stroke-width="2.2"/><path d="M18 6v36M30 6v36M6 18h36M6 30h36" stroke="currentColor" stroke-width="2.2"/></svg>',
+    'house' => '<svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="m5 22 19-16 19 16M10 19v23h28V19M19 42V28h10v14" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+    'clipboard' => '<svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><rect x="9" y="9" width="30" height="34" rx="4" stroke="currentColor" stroke-width="2.2"/><path d="M18 9V7a3 3 0 0 1 3-3h6a3 3 0 0 1 3 3v2M16 20h16M16 28h16M16 36h10" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>',
+    'truck' => '<svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="M5 12h24v23H5zM29 20h8l6 7v8H29z" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><circle cx="14" cy="37" r="4" fill="none" stroke="currentColor" stroke-width="2.2"/><circle cx="36" cy="37" r="4" fill="none" stroke="currentColor" stroke-width="2.2"/></svg>',
+    'drop' => '<svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="M24 5S11 20 11 29a13 13 0 0 0 26 0C37 20 24 5 24 5Z" stroke="currentColor" stroke-width="2.2"/><path d="M17 29a7 7 0 0 0 7 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>',
+    'wrench' => '<svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="M28 9a12 12 0 0 0-15 15L5 32l11 11 8-8a12 12 0 0 0 15-15l-8 8-8-8 5-11Z" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/></svg>',
+    'search' => '<svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><circle cx="21" cy="21" r="13" stroke="currentColor" stroke-width="2.2"/><path d="m31 31 11 11" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg>',
+    'wallet' => '<svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="M8 12h30a4 4 0 0 1 4 4v22H8a4 4 0 0 1-4-4V12a5 5 0 0 1 5-5h27" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><path d="M32 22h10v10H32a5 5 0 0 1 0-10Z" stroke="currentColor" stroke-width="2.2"/></svg>',
+    'calendar' => '<svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><rect x="6" y="10" width="36" height="32" rx="4" stroke="currentColor" stroke-width="2.2"/><path d="M15 6v9M33 6v9M6 19h36M15 27h6M27 27h6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>',
+    'chat' => '<svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="M7 10a5 5 0 0 1 5-5h24a5 5 0 0 1 5 5v20a5 5 0 0 1-5 5H20L9 43v-8a5 5 0 0 1-2-5V10Z" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><path d="M15 16h18M15 23h13" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>'
+];
+$icon = static function (string $name) use ($icons): string {
+    return $icons[$name] ?? $icons['check'];
+};
+
+$relatedTitles = [];
+$relatedDescriptions = [];
+foreach ($allRoofServices as $relatedSlug => $relatedService) {
+    $relatedTitles[$relatedSlug] = (string) $relatedService['title'];
+    $relatedDescriptions[$relatedSlug] = (string) ($relatedService['cardDescription'] ?? $relatedService['metaDescription']);
+}
+$relatedTitles['remont-protechek'] = 'Ремонт протечек';
+$relatedDescriptions['remont-protechek'] = 'Диагностика причины и восстановление кровельных узлов.';
+
+?>
+<!doctype html>
+<html lang="ru">
+<?php require APP_ROOT . '/includes/head.php'; ?>
+<body>
+<?php require APP_ROOT . '/includes/header.php'; ?>
+<main id="top" class="sf-page">
+  <?php require APP_ROOT . '/includes/page-hero.php'; ?>
+
+  <section class="sf-intro sf-section" aria-labelledby="sf-intro-title">
+    <div class="wrap sf-intro-grid">
+      <div class="sf-intro-copy">
+        <span class="sf-kicker">КРОВЕЛЬНЫЕ РАБОТЫ · МОСКВА И МОСКОВСКАЯ ОБЛАСТЬ</span>
+        <h2 id="sf-intro-title"><?= $e($serviceData['h2']) ?></h2>
+        <p class="sf-lead"><?= $e($serviceData['lead']) ?></p>
+        <p><?= $e($serviceData['intro']) ?></p>
+        <div class="sf-intro-actions">
+          <button type="button" class="btn" data-open-callback>Обсудить задачу <svg class="sf-inline-arrow-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <a class="sf-phone-link" href="tel:+79152925564"><?= $icon('chat') ?><span><small>Можно позвонить</small><strong>8 (915) 292-55-64</strong></span></a>
+        </div>
+      </div>
+      <aside class="sf-intro-card">
+        <div class="sf-intro-card-top"><span class="sf-intro-mark"><?= $icon('shield') ?></span><span class="sf-intro-card-label">ПОДХОД К РАБОТЕ</span></div>
+        <h3><?= $e($serviceData['cardTitle']) ?></h3>
+        <ul class="sf-check-list">
+          <?php foreach ($serviceData['checklist'] as $item): ?><li><?= $icon('check') ?><span><?= $e($item) ?></span></li><?php endforeach; ?>
+        </ul>
+        <div class="sf-intro-card-foot"><span><?= $icon('ruler') ?></span><p><strong>Бесплатный выезд и замер</strong><small>Москва и Московская область</small></p></div>
+      </aside>
+    </div>
+  </section>
+
+  <div class="sf-quick-nav-wrap">
+    <nav class="wrap sf-quick-nav" aria-label="Навигация по странице">
+      <a href="<?= $e($pageCurrentPath) ?>#advantages"><?= $icon('shield') ?><span>Наш подход</span></a>
+      <a href="<?= $e($pageCurrentPath) ?>#scope"><?= $icon('layers') ?><span>Состав работ</span></a>
+      <a href="<?= $e($pageCurrentPath) ?>#process"><?= $icon('clipboard') ?><span>Этапы</span></a>
+      <a href="<?= $e($pageCurrentPath) ?>#estimate"><?= $icon('wallet') ?><span>Стоимость</span></a>
+      <a href="<?= $e($pageCurrentPath) ?>#sf-faq"><?= $icon('chat') ?><span>Вопросы</span></a>
+    </nav>
+  </div>
+
+  <section class="sf-section sf-advantages" id="advantages" aria-labelledby="sf-advantages-title">
+    <div class="wrap">
+      <div class="sf-section-head">
+        <span class="sf-kicker">ЧТО ВАЖНО УЧЕСТЬ</span>
+        <h2 id="sf-advantages-title"><?= $e($serviceData['title']) ?>: ключевые контрольные точки</h2>
+        <p><?= $e($serviceData['benefitLead']) ?></p>
+      </div>
+      <div class="sf-benefit-grid">
+        <?php foreach ($serviceData['benefits'] as $i => $item): ?>
+          <article class="sf-benefit-card">
+            <span class="sf-icon"><?= $icon((string) $item['icon']) ?></span>
+            <h3><?= $e($item['title']) ?></h3>
+            <p><?= $e($item['text']) ?></p>
+            <span class="sf-card-index"><?= str_pad((string) ($i + 1), 2, '0', STR_PAD_LEFT) ?></span>
+          </article>
+        <?php endforeach; ?>
+      </div>
+    </div>
+  </section>
+
+  <section class="sf-section sf-order-section sf-order-section-v2" id="contacts" aria-labelledby="sf-order-title">
+    <div class="wrap">
+      <div class="sf-order-form-v2">
+        <div class="sf-order-glow sf-order-glow-one" aria-hidden="true"></div>
+        <div class="sf-order-glow sf-order-glow-two" aria-hidden="true"></div>
+        <div class="sf-order-grid-v2">
+          <div class="sf-order-copy-v2">
+            <span class="sf-order-eyebrow"><i aria-hidden="true"></i> ОБСУДИМ ВАШ ОБЪЕКТ</span>
+            <h2 id="sf-order-title">Уточним задачу и состав работ</h2>
+            <p class="sf-order-lead">Расскажите, что требуется сделать и где расположен объект. Уточним исходные данные, обсудим последовательность и подскажем, какие документы или фотографии помогут оценить объём.</p>
+            <div class="sf-order-benefit-list">
+              <div><span class="sf-order-benefit-icon"><?= $icon('ruler') ?></span><span><strong>Бесплатный выезд и замер</strong><small>Москва и Московская область</small></span></div>
+              <div><span class="sf-order-benefit-icon"><?= $icon('clipboard') ?></span><span><strong>Согласованный объём</strong><small>Без расчёта по одной фотографии</small></span></div>
+              <div><span class="sf-order-benefit-icon"><?= $icon('wallet') ?></span><span><strong>Смета по объекту</strong><small>После уточнения условий и состава работ</small></span></div>
+            </div>
+            <div class="sf-order-direct"><span class="sf-order-direct-icon"><?= $icon('chat') ?></span><span><small>Можно позвонить</small><a href="tel:+79152925564">8 (915) 292-55-64</a></span></div>
+            <div class="sf-order-decor-line" aria-hidden="true"></div>
+            <span class="sf-order-side-note">Кровельные работы — с понятной последовательностью</span>
+          </div>
+
+          <div class="sf-order-form-card">
+            <div class="sf-order-form-card-head">
+              <span class="sf-order-form-badge"><?= $icon('check') ?> КОНСУЛЬТАЦИЯ ПО УСЛУГЕ</span>
+              <h3>Оставьте заявку</h3>
+              <p>Укажите имя и телефон. В сообщении можно кратко описать задачу и приложить исходные сведения при разговоре.</p>
+            </div>
+            <form class="sf-order-form-fields" data-roof-service-form action="/submit-application.php" method="post" accept-charset="UTF-8" novalidate>
+              <input type="hidden" name="form_type" value="service">
+              <input type="hidden" name="service_category" value="krovelnye-raboty">
+              <input type="hidden" name="service_slug" value="<?= $e($serviceSlug) ?>">
+              <div aria-hidden="true" style="position:absolute!important;left:-10000px!important;top:auto!important;width:1px!important;height:1px!important;overflow:hidden!important"><label>Не заполняйте это поле<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+              <label class="sf-form-field"><span>Как к вам обращаться <b>*</b></span><input type="text" name="name" autocomplete="name" placeholder="Ваше имя" maxlength="70" minlength="2" required></label>
+              <label class="sf-form-field"><span>Номер телефона <b>*</b></span><input type="tel" name="phone" autocomplete="tel" inputmode="tel" placeholder="+7 (___) ___-__-__" maxlength="22" required></label>
+              <label class="sf-form-field"><span>Пара слов о задаче <small>необязательно</small></span><textarea name="details" rows="3" maxlength="700" placeholder="Опишите тип кровли, состояние покрытия или планируемые работы..."></textarea></label>
+              <label class="sf-form-consent"><input type="checkbox" name="agreement" value="1" required><span>Даю согласие на обработку персональных данных по <a href="/privacy/" target="_blank" rel="noopener">Политике обработки персональных данных</a></span></label>
+              <button type="submit" class="btn sf-order-submit-v2"><span class="sf-order-submit-shine" aria-hidden="true"></span><span>Отправить заявку</span><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+              <p class="sf-order-form-status" role="status" aria-live="polite"></p>
+              <p class="sf-order-form-footnote">После отправки дождитесь ответа сайта. Если появится сообщение об ошибке, повторную заявку лучше не отправлять несколько раз подряд.</p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sf-section sf-types" id="scope" aria-labelledby="sf-scope-title">
+    <div class="wrap">
+      <div class="sf-section-head sf-section-head-row">
+        <div><span class="sf-kicker">СОСТАВ И ВАРИАНТЫ</span><h2 id="sf-scope-title"><?= $e($serviceData['scopeTitle']) ?></h2></div>
+        <p><?= $e($serviceData['scopeLead']) ?></p>
+      </div>
+      <div class="sf-type-grid">
+        <?php foreach ($serviceData['scope'] as $item): ?>
+          <article class="sf-type-card">
+            <div class="sf-type-card-top"><span class="sf-icon"><?= $icon((string) $item['icon']) ?></span><span class="sf-type-tag"><?= $e($item['tag']) ?></span></div>
+            <h3><?= $e($item['title']) ?></h3>
+            <p><?= $e($item['text']) ?></p>
+          </article>
+        <?php endforeach; ?>
+      </div>
+      <div class="sf-note sf-note-green">
+        <?= $icon('clipboard') ?>
+        <p><strong>Параметры нельзя назначать без исходных данных.</strong><br>Если в проекте нет нужного узла или на объекте обнаружились отличия, сначала согласуем, какую информацию необходимо проверить и кто подтверждает техническое решение.</p>
+        <button type="button" class="sf-text-button" data-open-callback>Задать вопрос <svg class="sf-inline-arrow-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      </div>
+    </div>
+  </section>
+
+  <?php foreach ($serviceData['editorials'] as $i => $editorial): ?>
+    <section class="sf-editorial <?= $i === 1 ? 'sf-editorial-reverse sf-editorial-rebar' : 'sf-editorial-prep' ?>" aria-labelledby="sf-editorial-<?= $i ?>-title">
+      <div class="wrap sf-editorial-grid">
+        <figure class="sf-editorial-visual">
+          <?php
+          $imagePath = (string) ($editorial['image'] ?? '');
+          if ($imagePath === '') {
+              $imagePath = '/assets/images/roof/roofing-pages/placeholder.webp';
+          } elseif ($imagePath[0] !== '/') {
+              $imagePath = '/assets/images/roof/roofing-pages/' . $imagePath;
+          }
+          $imageInfo = @getimagesize(APP_ROOT . $imagePath);
+          $imageWidth = 
+
+========== uslugi/naruzhnaya-otdelka/exterior-service-template.php ==========
+<?php
+declare(strict_types=1);
+
+/*
+ * Общий шаблон детальных страниц наружной отделки.
+ * Данные каждой услуги хранятся отдельно в exterior-services-data.php.
+ */
+$allExteriorServices = require __DIR__ . '/exterior-services-data.php';
+$serviceSlug = isset($serviceSlug) && is_string($serviceSlug) ? $serviceSlug : '';
+if ($serviceSlug === '' || !isset($allExteriorServices[$serviceSlug])) {
+    http_response_code(404);
+    exit('Страница услуги не найдена.');
+}
+$serviceData = $allExteriorServices[$serviceSlug];
+
+$pageMetaTitle = $serviceData['metaTitle'];
+$pageMetaDescription = $serviceData['metaDescription'];
+$pageCanonicalUrl = 'https://servis-remstroi.ru/uslugi/naruzhnaya-otdelka/' . $serviceSlug . '/';
+$pageStylesheet = '/assets/css/service-exterior-pages-v2.css';
+$pageHeroTitle = $serviceData['title'];
+$pageHeroBreadcrumbs = [
+    ['label' => 'Услуги', 'url' => '/uslugi/'],
+    ['label' => 'Наружная отделка', 'url' => '/uslugi/naruzhnaya-otdelka/'],
+];
+
+$e = static function ($value): string {
+    return htmlspecialchars((string) $value, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8');
+};
+$requestPath = parse_url((string) ($_SERVER['REQUEST_URI'] ?? '/'), PHP_URL_PATH);
+$pageCurrentPath = is_string($requestPath) && $requestPath !== '' ? $requestPath : '/';
+
+$icons = [
+    'check' => '<svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><circle cx="24" cy="24" r="18" stroke="currentColor" stroke-width="2.2"/><path d="m15 24 6 6 13-14" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+    'shield' => '<svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="M24 5 40 11v11c0 10-6.7 16.7-16 21-9.3-4.3-16-11-16-21V11L24 5Z" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><path d="m16 24 5 5 11-12" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+    'ruler' => '<svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="M8 34 34 8l7 7-26 26-7-7Z" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><path d="m27 15 6 6M21 21l4 4M15 27l6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>',
+    'layers' => '<svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="m5 17 19-10 19 10-19 10L5 17Z" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><path d="m8 25 16 9 16-9M8 33l16 9 16-9" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+    'grid' => '<svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><rect x="6" y="6" width="36" height="36" rx="2" stroke="currentColor" stroke-width="2.2"/><path d="M18 6v36M30 6v36M6 18h36M6 30h36" stroke="currentColor" stroke-width="2.2"/></svg>',
+    'house' => '<svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="m5 22 19-16 19 16M10 19v23h28V19M19 42V28h10v14" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+    'clipboard' => '<svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><rect x="9" y="9" width="30" height="34" rx="4" stroke="currentColor" stroke-width="2.2"/><path d="M18 9V7a3 3 0 0 1 3-3h6a3 3 0 0 1 3 3v2M16 20h16M16 28h16M16 36h10" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>',
+    'truck' => '<svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="M5 12h24v23H5zM29 20h8l6 7v8H29z" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><circle cx="14" cy="37" r="4" fill="none" stroke="currentColor" stroke-width="2.2"/><circle cx="36" cy="37" r="4" fill="none" stroke="currentColor" stroke-width="2.2"/></svg>',
+    'drop' => '<svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="M24 5S11 20 11 29a13 13 0 0 0 26 0C37 20 24 5 24 5Z" stroke="currentColor" stroke-width="2.2"/><path d="M17 29a7 7 0 0 0 7 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>',
+    'wrench' => '<svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="M28 9a12 12 0 0 0-15 15L5 32l11 11 8-8a12 12 0 0 0 15-15l-8 8-8-8 5-11Z" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/></svg>',
+    'search' => '<svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><circle cx="21" cy="21" r="13" stroke="currentColor" stroke-width="2.2"/><path d="m31 31 11 11" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg>',
+    'wallet' => '<svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="M8 12h30a4 4 0 0 1 4 4v22H8a4 4 0 0 1-4-4V12a5 5 0 0 1 5-5h27" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><path d="M32 22h10v10H32a5 5 0 0 1 0-10Z" stroke="currentColor" stroke-width="2.2"/></svg>',
+    'calendar' => '<svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><rect x="6" y="10" width="36" height="32" rx="4" stroke="currentColor" stroke-width="2.2"/><path d="M15 6v9M33 6v9M6 19h36M15 27h6M27 27h6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>',
+    'chat' => '<svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="M7 10a5 5 0 0 1 5-5h24a5 5 0 0 1 5 5v20a5 5 0 0 1-5 5H20L9 43v-8a5 5 0 0 1-2-5V10Z" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><path d="M15 16h18M15 23h13" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>'
+];
+$icon = static function (string $name) use ($icons): string {
+    return $icons[$name] ?? $icons['check'];
+};
+
+$relatedTitles = json_decode(<<<'EXTERIOR_RELATED_TITLES'
+{"kompleksnaya-otdelka-fasada": "Комплексная отделка фасада", "obshivka-saydingom": "Обшивка сайдингом", "otdelka-blok-hausom-i-derevom": "Отделка блок-хаусом и деревом", "uteplenie-fasada": "Утепление фасада", "remont-i-vosstanovlenie-fasada": "Ремонт и восстановление фасада", "otdelka-tsokolya": "Отделка цоколя", "pokraska-i-zaschita-dereva": "Покраска и защита дерева", "obnovlenie-vneshnego-vida-doma": "Обновление внешнего вида дома"}
+EXTERIOR_RELATED_TITLES
+, true, 512, JSON_THROW_ON_ERROR);
+$relatedDescriptions = json_decode(<<<'EXTERIOR_RELATED_DESCRIPTIONS'
+{"kompleksnaya-otdelka-fasada": "Подготовка стен, ремонт и комплексная фасадная система.", "obshivka-saydingom": "Монтаж сайдинга, подсистемы и доборных элементов.", "otdelka-blok-hausom-i-derevom": "Деревянная фасадная облицовка и защита древесины.", "uteplenie-fasada": "Наружная теплоизоляция и защита фасадных слоёв.", "remont-i-vosstanovlenie-fasada": "Диагностика повреждений и восстановление покрытия.", "otdelka-tsokolya": "Отделка и защита нижней части фасада.", "pokraska-i-zaschita-dereva": "Очистка, подготовка и наружная обработка древесины.", "obnovlenie-vneshnego-vida-doma": "Комплексное или локальное обновление внешнего вида дома."}
+EXTERIOR_RELATED_DESCRIPTIONS
+, true, 512, JSON_THROW_ON_ERROR);
+
+?>
+<!doctype html>
+<html lang="ru">
+<?php require APP_ROOT . '/includes/head.php'; ?>
+<body>
+<?php require APP_ROOT . '/includes/header.php'; ?>
+<main id="top" class="sf-page">
+  <?php require APP_ROOT . '/includes/page-hero.php'; ?>
+
+  <section class="sf-intro sf-section" aria-labelledby="sf-intro-title">
+    <div class="wrap sf-intro-grid">
+      <div class="sf-intro-copy">
+        <span class="sf-kicker">НАРУЖНАЯ ОТДЕЛКА · МОСКВА И МОСКОВСКАЯ ОБЛАСТЬ</span>
+        <h2 id="sf-intro-title"><?= $e($serviceData['h2']) ?></h2>
+        <p class="sf-lead"><?= $e($serviceData['lead']) ?></p>
+        <p><?= $e($serviceData['intro']) ?></p>
+        <div class="sf-intro-actions">
+          <button type="button" class="btn" data-open-callback>Обсудить задачу <svg class="sf-inline-arrow-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <a class="sf-phone-link" href="tel:+79152925564"><?= $icon('chat') ?><span><small>Можно позвонить</small><strong>8 (915) 292-55-64</strong></span></a>
+        </div>
+      </div>
+      <aside class="sf-intro-card">
+        <div class="sf-intro-card-top"><span class="sf-intro-mark"><?= $icon('shield') ?></span><span class="sf-intro-card-label">ПОДХОД К РАБОТЕ</span></div>
+        <h3><?= $e($serviceData['cardTitle']) ?></h3>
+        <ul class="sf-check-list">
+          <?php foreach ($serviceData['checklist'] as $item): ?><li><?= $icon('check') ?><span><?= $e($item) ?></span></li><?php endforeach; ?>
+        </ul>
+        <div class="sf-intro-card-foot"><span><?= $icon('ruler') ?></span><p><strong>Бесплатный выезд и замер</strong><small>Москва и Московская область</small></p></div>
+      </aside>
+    </div>
+  </section>
+
+  <div class="sf-quick-nav-wrap">
+    <nav class="wrap sf-quick-nav" aria-label="Навигация по странице">
+      <a href="<?= $e($pageCurrentPath) ?>#advantages"><?= $icon('shield') ?><span>Наш подход</span></a>
+      <a href="<?= $e($pageCurrentPath) ?>#scope"><?= $icon('layers') ?><span>Состав работ</span></a>
+      <a href="<?= $e($pageCurrentPath) ?>#process"><?= $icon('clipboard') ?><span>Этапы</span></a>
+      <a href="<?= $e($pageCurrentPath) ?>#estimate"><?= $icon('wallet') ?><span>Стоимость</span></a>
+      <a href="<?= $e($pageCurrentPath) ?>#sf-faq"><?= $icon('chat') ?><span>Вопросы</span></a>
+    </nav>
+  </div>
+
+  <section class="sf-section sf-advantages" id="advantages" aria-labelledby="sf-advantages-title">
+    <div class="wrap">
+      <div class="sf-section-head">
+        <span class="sf-kicker">ЧТО ВАЖНО УЧЕСТЬ</span>
+        <h2 id="sf-advantages-title"><?= $e($serviceData['title']) ?>: ключевые контрольные точки</h2>
+        <p><?= $e($serviceData['benefitLead']) ?></p>
+      </div>
+      <div class="sf-benefit-grid">
+        <?php foreach ($serviceData['benefits'] as $i => $item): ?>
+          <article class="sf-benefit-card">
+            <span class="sf-icon"><?= $icon((string) $item['icon']) ?></span>
+            <h3><?= $e($item['title']) ?></h3>
+            <p><?= $e($item['text']) ?></p>
+            <span class="sf-card-index"><?= str_pad((string) ($i + 1), 2, '0', STR_PAD_LEFT) ?></span>
+          </article>
+        <?php endforeach; ?>
+      </div>
+    </div>
+  </section>
+
+  <section class="sf-section sf-order-section sf-order-section-v2" id="contacts" aria-labelledby="sf-order-title">
+    <div class="wrap">
+      <div class="sf-order-form-v2">
+        <div class="sf-order-glow sf-order-glow-one" aria-hidden="true"></div>
+        <div class="sf-order-glow sf-order-glow-two" aria-hidden="true"></div>
+        <div class="sf-order-grid-v2">
+          <div class="sf-order-copy-v2">
+            <span class="sf-order-eyebrow"><i aria-hidden="true"></i> ОБСУДИМ ВАШ ОБЪЕКТ</span>
+            <h2 id="sf-order-title">Уточним задачу и состав работ</h2>
+            <p class="sf-order-lead">Расскажите, что требуется сделать и где расположен объект. Уточним исходные данные, обсудим последовательность и подскажем, какие документы или фотографии помогут оценить объём.</p>
+            <div class="sf-order-benefit-list">
+              <div><span class="sf-order-benefit-icon"><?= $icon('ruler') ?></span><span><strong>Бесплатный выезд и замер</strong><small>Москва и Московская область</small></span></div>
+              <div><span class="sf-order-benefit-icon"><?= $icon('clipboard') ?></span><span><strong>Согласованный объём</strong><small>Без расчёта по одной фотографии</small></span></div>
+              <div><span class="sf-order-benefit-icon"><?= $icon('wallet') ?></span><span><strong>Смета по объекту</strong><small>После уточнения условий и состава работ</small></span></div>
+            </div>
+            <div class="sf-order-direct"><span class="sf-order-direct-icon"><?= $icon('chat') ?></span><span><small>Можно позвонить</small><a href="tel:+79152925564">8 (915) 292-55-64</a></span></div>
+            <div class="sf-order-decor-line" aria-hidden="true"></div>
+            <span class="sf-order-side-note">Наружная отделка — с учётом основания и фасадных узлов</span>
+          </div>
+
+          <div class="sf-order-form-card">
+            <div class="sf-order-form-card-head">
+              <span class="sf-order-form-badge"><?= $icon('check') ?> КОНСУЛЬТАЦИЯ ПО УСЛУГЕ</span>
+              <h3>Оставьте заявку</h3>
+              <p>Укажите имя и телефон. В сообщении можно кратко описать задачу и приложить исходные сведения при разговоре.</p>
+            </div>
+            <form class="sf-order-form-fields" data-exterior-service-form action="/submit-application.php" method="post" accept-charset="UTF-8" novalidate>
+              <input type="hidden" name="form_type" value="service">
+              <input type="hidden" name="service_category" value="naruzhnaya-otdelka">
+              <input type="hidden" name="service_slug" value="<?= $e($serviceSlug) ?>">
+              <div aria-hidden="true" style="position:absolute!important;left:-10000px!important;top:auto!important;width:1px!important;height:1px!important;overflow:hidden!important"><label>Не заполняйте это поле<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+              <label class="sf-form-field"><span>Как к вам обращаться <b>*</b></span><input type="text" name="name" autocomplete="name" placeholder="Ваше имя" maxlength="70" minlength="2" required></label>
+              <label class="sf-form-field"><span>Номер телефона <b>*</b></span><input type="tel" name="phone" autocomplete="tel" inputmode="tel" placeholder="+7 (___) ___-__-__" maxlength="22" required></label>
+              <label class="sf-form-field"><span>Пара слов о задаче <small>необязательно</small></span><textarea name="details" rows="3" maxlength="700" placeholder="Опишите фасад, материал стен или желаемый вариант отделки..."></textarea></label>
+              <label class="sf-form-consent"><input type="checkbox" name="agreement" value="1" required><span>Даю согласие на обработку персональных данных по <a href="/privacy/" target="_blank" rel="noopener">Политике обработки персональных данных</a></span></label>
+              <button type="submit" class="btn sf-order-submit-v2"><span class="sf-order-submit-shine" aria-hidden="true"></span><span>Отправить заявку</span><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+              <p class="sf-order-form-status" role="status" aria-live="polite"></p>
+              <p class="sf-order-form-footnote">После отправки дождитесь ответа сайта. Если появится сообщение об ошибке, повторную заявку лучше не отправлять несколько раз подряд.</p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sf-section sf-types" id="scope" aria-labelledby="sf-scope-title">
+    <div class="wrap">
+      <div class="sf-section-head sf-section-head-row">
+        <div><span class="sf-kicker">СОСТАВ И ВАРИАНТЫ</span><h2 id="sf-scope-title"><?= $e($serviceData['scopeTitle']) ?></h2></div>
+        <p><?= $e($serviceData['scopeLead']) ?></p>
+      </div>
+      <div class="sf-type-grid">
+        <?php foreach ($serviceData['scope'] as $item): ?>
+          <article class="sf-type-card">
+            <div class="sf-type-card-top"><span class="sf-icon"><?= $icon((string) $item['icon']) ?></span><span class="sf-type-tag"><?= $e($item['tag']) ?></span></div>
+            <h3><?= $e($item['title']) ?></h3>
+            <p><?= $e($item['text']) ?></p>
+          </article>
+        <?php endforeach; ?>
+      </div>
+      <div class="sf-note sf-note-green">
+        <?= $icon('clipboard') ?>
+        <p><strong>Параметры нельзя назначать без исходных данных.</strong><br>Если в проекте нет нужного узла или на объекте обнаружились отличия, сначала согласуем, какую информацию необходимо проверить и кто подтверждает техническое решение.</p>
+        <button type="button" class="sf-text-button" data-open-callback>Задать вопрос <svg class="sf-inline-arrow-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><pa
+
+========== uslugi/pristroiki-i-dop-raboty/extra-service-template.php ==========
+<?php
+declare(strict_types=1);
+
+/*
+ * Общий шаблон детальных страниц пристроек и дополнительных работ.
+ * Данные каждой услуги хранятся отдельно в extra-services-data.php.
+ */
+$allExtraServices = require __DIR__ . '/extra-services-data.php';
+$serviceSlug = isset($serviceSlug) && is_string($serviceSlug) ? $serviceSlug : '';
+if ($serviceSlug === '' || !isset($allExtraServices[$serviceSlug])) {
+    http_response_code(404);
+    exit('Страница услуги не найдена.');
+}
+$serviceData = $allExtraServices[$serviceSlug];
+
+$pageMetaTitle = $serviceData['metaTitle'];
+$pageMetaDescription = $serviceData['metaDescription'];
+$pageCanonicalUrl = 'https://servis-remstroi.ru/uslugi/pristroiki-i-dop-raboty/' . $serviceSlug . '/';
+$pageStylesheet = '/assets/css/service-extra-pages-v2.css';
+$pageHeroTitle = $serviceData['title'];
+$pageHeroBreadcrumbs = [
+    ['label' => 'Услуги', 'url' => '/uslugi/'],
+    ['label' => 'Пристройки и дополнительные работы', 'url' => '/uslugi/pristroiki-i-dop-raboty/'],
+];
+
+$e = static function ($value): string {
+    return htmlspecialchars((string) $value, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8');
+};
+$requestPath = parse_url((string) ($_SERVER['REQUEST_URI'] ?? '/'), PHP_URL_PATH);
+$pageCurrentPath = is_string($requestPath) && $requestPath !== '' ? $requestPath : '/';
+
+$icons = [
+    'check' => '<svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><circle cx="24" cy="24" r="18" stroke="currentColor" stroke-width="2.2"/><path d="m15 24 6 6 13-14" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+    'shield' => '<svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="M24 5 40 11v11c0 10-6.7 16.7-16 21-9.3-4.3-16-11-16-21V11L24 5Z" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><path d="m16 24 5 5 11-12" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+    'ruler' => '<svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="M8 34 34 8l7 7-26 26-7-7Z" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><path d="m27 15 6 6M21 21l4 4M15 27l6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>',
+    'layers' => '<svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="m5 17 19-10 19 10-19 10L5 17Z" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><path d="m8 25 16 9 16-9M8 33l16 9 16-9" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+    'grid' => '<svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><rect x="6" y="6" width="36" height="36" rx="2" stroke="currentColor" stroke-width="2.2"/><path d="M18 6v36M30 6v36M6 18h36M6 30h36" stroke="currentColor" stroke-width="2.2"/></svg>',
+    'house' => '<svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="m5 22 19-16 19 16M10 19v23h28V19M19 42V28h10v14" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+    'clipboard' => '<svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><rect x="9" y="9" width="30" height="34" rx="4" stroke="currentColor" stroke-width="2.2"/><path d="M18 9V7a3 3 0 0 1 3-3h6a3 3 0 0 1 3 3v2M16 20h16M16 28h16M16 36h10" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>',
+    'truck' => '<svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="M5 12h24v23H5zM29 20h8l6 7v8H29z" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><circle cx="14" cy="37" r="4" fill="none" stroke="currentColor" stroke-width="2.2"/><circle cx="36" cy="37" r="4" fill="none" stroke="currentColor" stroke-width="2.2"/></svg>',
+    'drop' => '<svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="M24 5S11 20 11 29a13 13 0 0 0 26 0C37 20 24 5 24 5Z" stroke="currentColor" stroke-width="2.2"/><path d="M17 29a7 7 0 0 0 7 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>',
+    'wrench' => '<svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="M28 9a12 12 0 0 0-15 15L5 32l11 11 8-8a12 12 0 0 0 15-15l-8 8-8-8 5-11Z" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/></svg>',
+    'search' => '<svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><circle cx="21" cy="21" r="13" stroke="currentColor" stroke-width="2.2"/><path d="m31 31 11 11" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg>',
+    'wallet' => '<svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="M8 12h30a4 4 0 0 1 4 4v22H8a4 4 0 0 1-4-4V12a5 5 0 0 1 5-5h27" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><path d="M32 22h10v10H32a5 5 0 0 1 0-10Z" stroke="currentColor" stroke-width="2.2"/></svg>',
+    'calendar' => '<svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><rect x="6" y="10" width="36" height="32" rx="4" stroke="currentColor" stroke-width="2.2"/><path d="M15 6v9M33 6v9M6 19h36M15 27h6M27 27h6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>',
+    'chat' => '<svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="M7 10a5 5 0 0 1 5-5h24a5 5 0 0 1 5 5v20a5 5 0 0 1-5 5H20L9 43v-8a5 5 0 0 1-2-5V10Z" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><path d="M15 16h18M15 23h13" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>'
+];
+$icon = static function (string $name) use ($icons): string {
+    return $icons[$name] ?? $icons['check'];
+};
+
+$relatedTitles = json_decode(<<<'EXTRA_RELATED_TITLES'
+{"stroitelstvo-pristroek": "Строительство пристроек", "terrasy-i-verandy": "Террасы и веранды", "remont-kryltsa-i-vhodnoy-gruppy": "Ремонт крыльца и входной группы", "navesy": "Навесы", "naruzhnye-lestnitsy": "Наружные лестницы", "betonnye-raboty": "Бетонные работы", "podgotovka-osnovaniya": "Подготовка основания"}
+EXTRA_RELATED_TITLES
+, true, 512, JSON_THROW_ON_ERROR);
+$relatedDescriptions = json_decode(<<<'EXTRA_RELATED_DESCRIPTIONS'
+{"stroitelstvo-pristroek": "Основание, стены, кровля и сопряжение с домом.", "terrasy-i-verandy": "Опоры, настил, ограждения и наружная защита.", "remont-kryltsa-i-vhodnoy-gruppy": "Восстановление ступеней, площадки и входных узлов.", "navesy": "Каркас, опоры, кровельное покрытие и водоотвод.", "naruzhnye-lestnitsy": "Ступени, каркас, поручни и безопасное покрытие.", "betonnye-raboty": "Подготовка, опалубка, заливка и уход за бетоном.", "podgotovka-osnovaniya": "Планировка, подсыпка, укладка и проверка слоёв."}
+EXTRA_RELATED_DESCRIPTIONS
+, true, 512, JSON_THROW_ON_ERROR);
+
+?>
+<!doctype html>
+<html lang="ru">
+<?php require APP_ROOT . '/includes/head.php'; ?>
+<body>
+<?php require APP_ROOT . '/includes/header.php'; ?>
+<main id="top" class="sf-page">
+  <?php require APP_ROOT . '/includes/page-hero.php'; ?>
+
+  <section class="sf-intro sf-section" aria-labelledby="sf-intro-title">
+    <div class="wrap sf-intro-grid">
+      <div class="sf-intro-copy">
+        <span class="sf-kicker">ПРИСТРОЙКИ И ДОПОЛНИТЕЛЬНЫЕ РАБОТЫ · МОСКВА И МОСКОВСКАЯ ОБЛАСТЬ</span>
+        <h2 id="sf-intro-title"><?= $e($serviceData['h2']) ?></h2>
+        <p class="sf-lead"><?= $e($serviceData['lead']) ?></p>
+        <p><?= $e($serviceData['intro']) ?></p>
+        <div class="sf-intro-actions">
+          <button type="button" class="btn" data-open-callback>Обсудить задачу <svg class="sf-inline-arrow-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <a class="sf-phone-link" href="tel:+79152925564"><?= $icon('chat') ?><span><small>Можно позвонить</small><strong>8 (915) 292-55-64</strong></span></a>
+        </div>
+      </div>
+      <aside class="sf-intro-card">
+        <div class="sf-intro-card-top"><span class="sf-intro-mark"><?= $icon('shield') ?></span><span class="sf-intro-card-label">ПОДХОД К РАБОТЕ</span></div>
+        <h3><?= $e($serviceData['cardTitle']) ?></h3>
+        <ul class="sf-check-list">
+          <?php foreach ($serviceData['checklist'] as $item): ?><li><?= $icon('check') ?><span><?= $e($item) ?></span></li><?php endforeach; ?>
+        </ul>
+        <div class="sf-intro-card-foot"><span><?= $icon('ruler') ?></span><p><strong>Бесплатный выезд и замер</strong><small>Москва и Московская область</small></p></div>
+      </aside>
+    </div>
+  </section>
+
+  <div class="sf-quick-nav-wrap">
+    <nav class="wrap sf-quick-nav" aria-label="Навигация по странице">
+      <a href="<?= $e($pageCurrentPath) ?>#advantages"><?= $icon('shield') ?><span>Наш подход</span></a>
+      <a href="<?= $e($pageCurrentPath) ?>#scope"><?= $icon('layers') ?><span>Состав работ</span></a>
+      <a href="<?= $e($pageCurrentPath) ?>#process"><?= $icon('clipboard') ?><span>Этапы</span></a>
+      <a href="<?= $e($pageCurrentPath) ?>#estimate"><?= $icon('wallet') ?><span>Стоимость</span></a>
+      <a href="<?= $e($pageCurrentPath) ?>#sf-faq"><?= $icon('chat') ?><span>Вопросы</span></a>
+    </nav>
+  </div>
+
+  <section class="sf-section sf-advantages" id="advantages" aria-labelledby="sf-advantages-title">
+    <div class="wrap">
+      <div class="sf-section-head">
+        <span class="sf-kicker">ЧТО ВАЖНО УЧЕСТЬ</span>
+        <h2 id="sf-advantages-title"><?= $e($serviceData['title']) ?>: ключевые контрольные точки</h2>
+        <p><?= $e($serviceData['benefitLead']) ?></p>
+      </div>
+      <div class="sf-benefit-grid">
+        <?php foreach ($serviceData['benefits'] as $i => $item): ?>
+          <article class="sf-benefit-card">
+            <span class="sf-icon"><?= $icon((string) $item['icon']) ?></span>
+            <h3><?= $e($item['title']) ?></h3>
+            <p><?= $e($item['text']) ?></p>
+            <span class="sf-card-index"><?= str_pad((string) ($i + 1), 2, '0', STR_PAD_LEFT) ?></span>
+          </article>
+        <?php endforeach; ?>
+      </div>
+    </div>
+  </section>
+
+  <section class="sf-section sf-order-section sf-order-section-v2" id="contacts" aria-labelledby="sf-order-title">
+    <div class="wrap">
+      <div class="sf-order-form-v2">
+        <div class="sf-order-glow sf-order-glow-one" aria-hidden="true"></div>
+        <div class="sf-order-glow sf-order-glow-two" aria-hidden="true"></div>
+        <div class="sf-order-grid-v2">
+          <div class="sf-order-copy-v2">
+            <span class="sf-order-eyebrow"><i aria-hidden="true"></i> ОБСУДИМ ВАШ ОБЪЕКТ</span>
+            <h2 id="sf-order-title">Уточним задачу и состав работ</h2>
+            <p class="sf-order-lead">Расскажите, что требуется сделать и где расположен объект. Уточним исходные данные, обсудим последовательность и подскажем, какие документы или фотографии помогут оценить объём.</p>
+            <div class="sf-order-benefit-list">
+              <div><span class="sf-order-benefit-icon"><?= $icon('ruler') ?></span><span><strong>Бесплатный выезд и замер</strong><small>Москва и Московская область</small></span></div>
+              <div><span class="sf-order-benefit-icon"><?= $icon('clipboard') ?></span><span><strong>Согласованный объём</strong><small>Без расчёта по одной фотографии</small></span></div>
+              <div><span class="sf-order-benefit-icon"><?= $icon('wallet') ?></span><span><strong>Смета по объекту</strong><small>После уточнения условий и состава работ</small></span></div>
+            </div>
+            <div class="sf-order-direct"><span class="sf-order-direct-icon"><?= $icon('chat') ?></span><span><small>Можно позвонить</small><a href="tel:+79152925564">8 (915) 292-55-64</a></span></div>
+            <div class="sf-order-decor-line" aria-hidden="true"></div>
+            <span class="sf-order-side-note">Пристройки и дополнительные работы — с учётом участка и существующего дома</span>
+          </div>
+
+          <div class="sf-order-form-card">
+            <div class="sf-order-form-card-head">
+              <span class="sf-order-form-badge"><?= $icon('check') ?> КОНСУЛЬТАЦИЯ ПО УСЛУГЕ</span>
+              <h3>Оставьте заявку</h3>
+              <p>Укажите имя и телефон. В сообщении можно кратко описать задачу и приложить исходные сведения при разговоре.</p>
+            </div>
+            <form class="sf-order-form-fields" data-extra-service-form action="/submit-application.php" method="post" accept-charset="UTF-8" novalidate>
+              <input type="hidden" name="form_type" value="service">
+              <input type="hidden" name="service_category" value="pristroiki-i-dop-raboty">
+              <input type="hidden" name="service_slug" value="<?= $e($serviceSlug) ?>">
+              <div aria-hidden="true" style="position:absolute!important;left:-10000px!important;top:auto!important;width:1px!important;height:1px!important;overflow:hidden!important"><label>Не заполняйте это поле<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+              <label class="sf-form-field"><span>Как к вам обращаться <b>*</b></span><input type="text" name="name" autocomplete="name" placeholder="Ваше имя" maxlength="70" minlength="2" required></label>
+              <label class="sf-form-field"><span>Номер телефона <b>*</b></span><input type="tel" name="phone" autocomplete="tel" inputmode="tel" placeholder="+7 (___) ___-__-__" maxlength="22" required></label>
+              <label class="sf-form-field"><span>Пара слов о задаче <small>необязательно</small></span><textarea name="details" rows="3" maxlength="700" placeholder="Опишите участок, конструкцию и планируемую наружную работу..."></textarea></label>
+              <label class="sf-form-consent"><input type="checkbox" name="agreement" value="1" required><span>Даю согласие на обработку персональных данных по <a href="/privacy/" target="_blank" rel="noopener">Политике обработки персональных данных</a></span></label>
+              <button type="submit" class="btn sf-order-submit-v2"><span class="sf-order-submit-shine" aria-hidden="true"></span><span>Отправить заявку</span><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+              <p class="sf-order-form-status" role="status" aria-live="polite"></p>
+              <p class="sf-order-form-footnote">После отправки дождитесь ответа сайта. Если появится сообщение об ошибке, повторную заявку лучше не отправлять несколько раз подряд.</p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sf-section sf-types" id="scope" aria-labelledby="sf-scope-title">
+    <div class="wrap">
+      <div class="sf-section-head sf-section-head-row">
+        <div><span class="sf-kicker">СОСТАВ И ВАРИАНТЫ</span><h2 id="sf-scope-title"><?= $e($serviceData['scopeTitle']) ?></h2></div>
+        <p><?= $e($serviceData['scopeLead']) ?></p>
+      </div>
+      <div class="sf-type-grid">
+        <?php foreach ($serviceData['scope'] as $item): ?>
+          <article class="sf-type-card">
+            <div class="sf-type-card-top"><span class="sf-icon"><?= $icon((string) $item['icon']) ?></span><span class="sf-type-tag"><?= $e($item['tag']) ?></span></div>
+            <h3><?= $e($item['title']) ?></h3>
+            <p><?= $e($item['text']) ?></p>
+          </article>
+        <?php endforeach; ?>
+      </div>
+      <div class="sf-note sf-note-green">
+        <?= $icon('clipboard') ?>
+        <p><strong>Параметры нельзя назначать без исходных данных.</strong><br>Если в проекте нет нужного узла или на объекте обнаружились отличия, сначала согласуем, какую информацию необходимо проверить и кто подтверждает техническое решение.</p>
+        <button type="button" class="sf-text-button" data-open-callback>Задать вопрос <svg class="sf-inline-arrow-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      </div>
+    </div>
+  </section>
+
+  <?php foreach ($serviceData['edi
+
+========== uslugi/remont-i-rekonstrukciya/repair-service-template.php ==========
+<?php
+declare(strict_types=1);
+
+/*
+ * Общий шаблон детальных страниц ремонта и реконструкции.
+ * Данные каждой услуги хранятся отдельно в repair-services-data.php.
+ */
+$allRepairServices = require __DIR__ . '/repair-services-data.php';
+$serviceSlug = isset($serviceSlug) && is_string($serviceSlug) ? $serviceSlug : '';
+if ($serviceSlug === '' || !isset($allRepairServices[$serviceSlug])) {
+    http_response_code(404);
+    exit('Страница услуги не найдена.');
+}
+$serviceData = $allRepairServices[$serviceSlug];
+
+$pageMetaTitle = $serviceData['metaTitle'];
+$pageMetaDescription = $serviceData['metaDescription'];
+$pageCanonicalUrl = 'https://servis-remstroi.ru/uslugi/remont-i-rekonstrukciya/' . $serviceSlug . '/';
+$pageStylesheet = '/assets/css/service-repair-pages-v2.css';
+$pageHeroTitle = $serviceData['title'];
+$pageHeroBreadcrumbs = [
+    ['label' => 'Услуги', 'url' => '/uslugi/'],
+    ['label' => 'Ремонт и реконструкция', 'url' => '/uslugi/remont-i-rekonstrukciya/'],
+];
+
+$e = static function ($value): string {
+    return htmlspecialchars((string) $value, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8');
+};
+$requestPath = parse_url((string) ($_SERVER['REQUEST_URI'] ?? '/'), PHP_URL_PATH);
+$pageCurrentPath = is_string($requestPath) && $requestPath !== '' ? $requestPath : '/';
+
+$icons = [
+    'check' => '<svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><circle cx="24" cy="24" r="18" stroke="currentColor" stroke-width="2.2"/><path d="m15 24 6 6 13-14" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+    'shield' => '<svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="M24 5 40 11v11c0 10-6.7 16.7-16 21-9.3-4.3-16-11-16-21V11L24 5Z" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><path d="m16 24 5 5 11-12" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+    'ruler' => '<svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="M8 34 34 8l7 7-26 26-7-7Z" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><path d="m27 15 6 6M21 21l4 4M15 27l6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>',
+    'layers' => '<svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="m5 17 19-10 19 10-19 10L5 17Z" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><path d="m8 25 16 9 16-9M8 33l16 9 16-9" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+    'grid' => '<svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><rect x="6" y="6" width="36" height="36" rx="2" stroke="currentColor" stroke-width="2.2"/><path d="M18 6v36M30 6v36M6 18h36M6 30h36" stroke="currentColor" stroke-width="2.2"/></svg>',
+    'house' => '<svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="m5 22 19-16 19 16M10 19v23h28V19M19 42V28h10v14" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+    'clipboard' => '<svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><rect x="9" y="9" width="30" height="34" rx="4" stroke="currentColor" stroke-width="2.2"/><path d="M18 9V7a3 3 0 0 1 3-3h6a3 3 0 0 1 3 3v2M16 20h16M16 28h16M16 36h10" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>',
+    'truck' => '<svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="M5 12h24v23H5zM29 20h8l6 7v8H29z" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><circle cx="14" cy="37" r="4" fill="none" stroke="currentColor" stroke-width="2.2"/><circle cx="36" cy="37" r="4" fill="none" stroke="currentColor" stroke-width="2.2"/></svg>',
+    'drop' => '<svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="M24 5S11 20 11 29a13 13 0 0 0 26 0C37 20 24 5 24 5Z" stroke="currentColor" stroke-width="2.2"/><path d="M17 29a7 7 0 0 0 7 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>',
+    'wrench' => '<svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="M28 9a12 12 0 0 0-15 15L5 32l11 11 8-8a12 12 0 0 0 15-15l-8 8-8-8 5-11Z" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/></svg>',
+    'search' => '<svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><circle cx="21" cy="21" r="13" stroke="currentColor" stroke-width="2.2"/><path d="m31 31 11 11" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg>',
+    'wallet' => '<svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="M8 12h30a4 4 0 0 1 4 4v22H8a4 4 0 0 1-4-4V12a5 5 0 0 1 5-5h27" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><path d="M32 22h10v10H32a5 5 0 0 1 0-10Z" stroke="currentColor" stroke-width="2.2"/></svg>',
+    'calendar' => '<svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><rect x="6" y="10" width="36" height="32" rx="4" stroke="currentColor" stroke-width="2.2"/><path d="M15 6v9M33 6v9M6 19h36M15 27h6M27 27h6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>',
+    'chat' => '<svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="M7 10a5 5 0 0 1 5-5h24a5 5 0 0 1 5 5v20a5 5 0 0 1-5 5H20L9 43v-8a5 5 0 0 1-2-5V10Z" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><path d="M15 16h18M15 23h13" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>'
+];
+$icon = static function (string $name) use ($icons): string {
+    return $icons[$name] ?? $icons['check'];
+};
+
+$relatedTitles = json_decode(<<<'REPAIR_RELATED_TITLES'
+{"kompleksnyy-remont-domov": "Комплексный ремонт домов", "kapitalnyy-remont": "Капитальный ремонт", "remont-derevyannyh-domov": "Ремонт деревянных домов", "rekonstruktsiya-zdaniy": "Реконструкция зданий", "vosstanovlenie-konstruktsiy": "Восстановление конструкций", "zamena-povrezhdyonnyh-elementov": "Замена повреждённых элементов", "remont-pristroek": "Ремонт пристроек", "remont-otdelnyh-pomescheniy": "Ремонт отдельных помещений"}
+REPAIR_RELATED_TITLES
+, true, 512, JSON_THROW_ON_ERROR);
+$relatedDescriptions = json_decode(<<<'REPAIR_RELATED_DESCRIPTIONS'
+{"kompleksnyy-remont-domov": "Планирование взаимосвязанных ремонтных направлений.", "kapitalnyy-remont": "Восстановление конструкций, систем и отделки.", "remont-derevyannyh-domov": "Ремонт древесины, узлов и деревянных элементов.", "rekonstruktsiya-zdaniy": "Техническая проработка и изменение здания.", "vosstanovlenie-konstruktsiy": "Диагностика и восстановление строительных элементов.", "zamena-povrezhdyonnyh-elementov": "Демонтаж и замена повреждённых деталей.", "remont-pristroek": "Ремонт пристройки и примыканий к дому.", "remont-otdelnyh-pomescheniy": "Локальный ремонт комнат и отдельных зон."}
+REPAIR_RELATED_DESCRIPTIONS
+, true, 512, JSON_THROW_ON_ERROR);
+
+?>
+<!doctype html>
+<html lang="ru">
+<?php require APP_ROOT . '/includes/head.php'; ?>
+<body>
+<?php require APP_ROOT . '/includes/header.php'; ?>
+<main id="top" class="sf-page">
+  <?php require APP_ROOT . '/includes/page-hero.php'; ?>
+
+  <section class="sf-intro sf-section" aria-labelledby="sf-intro-title">
+    <div class="wrap sf-intro-grid">
+      <div class="sf-intro-copy">
+        <span class="sf-kicker">РЕМОНТ И РЕКОНСТРУКЦИЯ · МОСКВА И МОСКОВСКАЯ ОБЛАСТЬ</span>
+        <h2 id="sf-intro-title"><?= $e($serviceData['h2']) ?></h2>
+        <p class="sf-lead"><?= $e($serviceData['lead']) ?></p>
+        <p><?= $e($serviceData['intro']) ?></p>
+        <div class="sf-intro-actions">
+          <button type="button" class="btn" data-open-callback>Обсудить задачу <svg class="sf-inline-arrow-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <a class="sf-phone-link" href="tel:+79152925564"><?= $icon('chat') ?><span><small>Можно позвонить</small><strong>8 (915) 292-55-64</strong></span></a>
+        </div>
+      </div>
+      <aside class="sf-intro-card">
+        <div class="sf-intro-card-top"><span class="sf-intro-mark"><?= $icon('shield') ?></span><span class="sf-intro-card-label">ПОДХОД К РАБОТЕ</span></div>
+        <h3><?= $e($serviceData['cardTitle']) ?></h3>
+        <ul class="sf-check-list">
+          <?php foreach ($serviceData['checklist'] as $item): ?><li><?= $icon('check') ?><span><?= $e($item) ?></span></li><?php endforeach; ?>
+        </ul>
+        <div class="sf-intro-card-foot"><span><?= $icon('ruler') ?></span><p><strong>Бесплатный выезд и замер</strong><small>Москва и Московская область</small></p></div>
+      </aside>
+    </div>
+  </section>
+
+  <div class="sf-quick-nav-wrap">
+    <nav class="wrap sf-quick-nav" aria-label="Навигация по странице">
+      <a href="<?= $e($pageCurrentPath) ?>#advantages"><?= $icon('shield') ?><span>Наш подход</span></a>
+      <a href="<?= $e($pageCurrentPath) ?>#scope"><?= $icon('layers') ?><span>Состав работ</span></a>
+      <a href="<?= $e($pageCurrentPath) ?>#process"><?= $icon('clipboard') ?><span>Этапы</span></a>
+      <a href="<?= $e($pageCurrentPath) ?>#estimate"><?= $icon('wallet') ?><span>Стоимость</span></a>
+      <a href="<?= $e($pageCurrentPath) ?>#sf-faq"><?= $icon('chat') ?><span>Вопросы</span></a>
+    </nav>
+  </div>
+
+  <section class="sf-section sf-advantages" id="advantages" aria-labelledby="sf-advantages-title">
+    <div class="wrap">
+      <div class="sf-section-head">
+        <span class="sf-kicker">ЧТО ВАЖНО УЧЕСТЬ</span>
+        <h2 id="sf-advantages-title"><?= $e($serviceData['title']) ?>: ключевые контрольные точки</h2>
+        <p><?= $e($serviceData['benefitLead']) ?></p>
+      </div>
+      <div class="sf-benefit-grid">
+        <?php foreach ($serviceData['benefits'] as $i => $item): ?>
+          <article class="sf-benefit-card">
+            <span class="sf-icon"><?= $icon((string) $item['icon']) ?></span>
+            <h3><?= $e($item['title']) ?></h3>
+            <p><?= $e($item['text']) ?></p>
+            <span class="sf-card-index"><?= str_pad((string) ($i + 1), 2, '0', STR_PAD_LEFT) ?></span>
+          </article>
+        <?php endforeach; ?>
+      </div>
+    </div>
+  </section>
+
+  <section class="sf-section sf-order-section sf-order-section-v2" id="contacts" aria-labelledby="sf-order-title">
+    <div class="wrap">
+      <div class="sf-order-form-v2">
+        <div class="sf-order-glow sf-order-glow-one" aria-hidden="true"></div>
+        <div class="sf-order-glow sf-order-glow-two" aria-hidden="true"></div>
+        <div class="sf-order-grid-v2">
+          <div class="sf-order-copy-v2">
+            <span class="sf-order-eyebrow"><i aria-hidden="true"></i> ОБСУДИМ ВАШ ОБЪЕКТ</span>
+            <h2 id="sf-order-title">Уточним задачу и состав работ</h2>
+            <p class="sf-order-lead">Расскажите, что требуется сделать и где расположен объект. Уточним исходные данные, обсудим последовательность и подскажем, какие документы или фотографии помогут оценить объём.</p>
+            <div class="sf-order-benefit-list">
+              <div><span class="sf-order-benefit-icon"><?= $icon('ruler') ?></span><span><strong>Бесплатный выезд и замер</strong><small>Москва и Московская область</small></span></div>
+              <div><span class="sf-order-benefit-icon"><?= $icon('clipboard') ?></span><span><strong>Согласованный объём</strong><small>Без расчёта по одной фотографии</small></span></div>
+              <div><span class="sf-order-benefit-icon"><?= $icon('wallet') ?></span><span><strong>Смета по объекту</strong><small>После уточнения условий и состава работ</small></span></div>
+            </div>
+            <div class="sf-order-direct"><span class="sf-order-direct-icon"><?= $icon('chat') ?></span><span><small>Можно позвонить</small><a href="tel:+79152925564">8 (915) 292-55-64</a></span></div>
+            <div class="sf-order-decor-line" aria-hidden="true"></div>
+            <span class="sf-order-side-note">Ремонт и реконструкция — с учётом состояния здания и назначения работ</span>
+          </div>
+
+          <div class="sf-order-form-card">
+            <div class="sf-order-form-card-head">
+              <span class="sf-order-form-badge"><?= $icon('check') ?> КОНСУЛЬТАЦИЯ ПО УСЛУГЕ</span>
+              <h3>Оставьте заявку</h3>
+              <p>Укажите имя и телефон. В сообщении можно кратко описать задачу и приложить исходные сведения при разговоре.</p>
+            </div>
+            <form class="sf-order-form-fields" data-repair-service-form action="/submit-application.php" method="post" accept-charset="UTF-8" novalidate>
+              <input type="hidden" name="form_type" value="service">
+              <input type="hidden" name="service_category" value="remont-i-rekonstrukciya">
+              <input type="hidden" name="service_slug" value="<?= $e($serviceSlug) ?>">
+              <div aria-hidden="true" style="position:absolute!important;left:-10000px!important;top:auto!important;width:1px!important;height:1px!important;overflow:hidden!important"><label>Не заполняйте это поле<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+              <label class="sf-form-field"><span>Как к вам обращаться <b>*</b></span><input type="text" name="name" autocomplete="name" placeholder="Ваше имя" maxlength="70" minlength="2" required></label>
+              <label class="sf-form-field"><span>Номер телефона <b>*</b></span><input type="tel" name="phone" autocomplete="tel" inputmode="tel" placeholder="+7 (___) ___-__-__" maxlength="22" required></label>
+              <label class="sf-form-field"><span>Пара слов о задаче <small>необязательно</small></span><textarea name="details" rows="3" maxlength="700" placeholder="Опишите здание, обнаруженные дефекты и планируемые изменения..."></textarea></label>
+              <label class="sf-form-consent"><input type="checkbox" name="agreement" value="1" required><span>Даю согласие на обработку персональных данных по <a href="/privacy/" target="_blank" rel="noopener">Политике обработки персональных данных</a></span></label>
+              <button type="submit" class="btn sf-order-submit-v2"><span class="sf-order-submit-shine" aria-hidden="true"></span><span>Отправить заявку</span><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+              <p class="sf-order-form-status" role="status" aria-live="polite"></p>
+              <p class="sf-order-form-footnote">После отправки дождитесь ответа сайта. Если появится сообщение об ошибке, повторную заявку лучше не отправлять несколько раз подряд.</p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sf-section sf-types" id="scope" aria-labelledby="sf-scope-title">
+    <div class="wrap">
+      <div class="sf-section-head sf-section-head-row">
+        <div><span class="sf-kicker">СОСТАВ И ВАРИАНТЫ</span><h2 id="sf-scope-title"><?= $e($serviceData['scopeTitle']) ?></h2></div>
+        <p><?= $e($serviceData['scopeLead']) ?></p>
+      </div>
+      <div class="sf-type-grid">
+        <?php foreach ($serviceData['scope'] as $item): ?>
+          <article class="sf-type-card">
+            <div class="sf-type-card-top"><span class="sf-icon"><?= $icon((string) $item['icon']) ?></span><span class="sf-type-tag"><?= $e($item['tag']) ?></span></div>
+            <h3><?= $e($item['title']) ?></h3>
+            <p><?= $e($item['text']) ?></p>
+          </article>
+        <?php endforeach; ?>
+      </div>
+      <div class="sf-note sf-note-green">
+        <?= $icon('clipboard') ?>
+        <p><strong>Параметры нельзя назначать без исходных данных.</strong><br>Если в проекте нет нужного узла или на объекте обнаружились отличия, сначала согласуем, какую информацию необходимо проверить и кто подтверждает техническое решение.</p>
+        <button type="button" class="sf-text-button" data-open-callback>Задать вопрос <svg class="sf-inline-arrow-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6
+
+========== uslugi/vnutrennyaya-otdelka/interior-service-template.php ==========
+<?php
+declare(strict_types=1);
+
+/*
+ * Общий шаблон детальных страниц внутренней отделки.
+ * Данные каждой услуги хранятся отдельно в interior-services-data.php.
+ */
+$allInteriorServices = require __DIR__ . '/interior-services-data.php';
+$serviceSlug = isset($serviceSlug) && is_string($serviceSlug) ? $serviceSlug : '';
+if ($serviceSlug === '' || !isset($allInteriorServices[$serviceSlug])) {
+    http_response_code(404);
+    exit('Страница услуги не найдена.');
+}
+$serviceData = $allInteriorServices[$serviceSlug];
+
+$pageMetaTitle = $serviceData['metaTitle'];
+$pageMetaDescription = $serviceData['metaDescription'];
+$pageCanonicalUrl = 'https://servis-remstroi.ru/uslugi/vnutrennyaya-otdelka/' . $serviceSlug . '/';
+$pageStylesheet = '/assets/css/service-interior-pages-v2.css';
+$pageHeroTitle = $serviceData['title'];
+$pageHeroBreadcrumbs = [
+    ['label' => 'Услуги', 'url' => '/uslugi/'],
+    ['label' => 'Внутренняя отделка', 'url' => '/uslugi/vnutrennyaya-otdelka/'],
+];
+
+$e = static function ($value): string {
+    return htmlspecialchars((string) $value, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8');
+};
+$requestPath = parse_url((string) ($_SERVER['REQUEST_URI'] ?? '/'), PHP_URL_PATH);
+$pageCurrentPath = is_string($requestPath) && $requestPath !== '' ? $requestPath : '/';
+
+$icons = [
+    'check' => '<svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><circle cx="24" cy="24" r="18" stroke="currentColor" stroke-width="2.2"/><path d="m15 24 6 6 13-14" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+    'shield' => '<svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="M24 5 40 11v11c0 10-6.7 16.7-16 21-9.3-4.3-16-11-16-21V11L24 5Z" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><path d="m16 24 5 5 11-12" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+    'ruler' => '<svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="M8 34 34 8l7 7-26 26-7-7Z" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><path d="m27 15 6 6M21 21l4 4M15 27l6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>',
+    'layers' => '<svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="m5 17 19-10 19 10-19 10L5 17Z" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><path d="m8 25 16 9 16-9M8 33l16 9 16-9" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+    'grid' => '<svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><rect x="6" y="6" width="36" height="36" rx="2" stroke="currentColor" stroke-width="2.2"/><path d="M18 6v36M30 6v36M6 18h36M6 30h36" stroke="currentColor" stroke-width="2.2"/></svg>',
+    'house' => '<svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="m5 22 19-16 19 16M10 19v23h28V19M19 42V28h10v14" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+    'clipboard' => '<svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><rect x="9" y="9" width="30" height="34" rx="4" stroke="currentColor" stroke-width="2.2"/><path d="M18 9V7a3 3 0 0 1 3-3h6a3 3 0 0 1 3 3v2M16 20h16M16 28h16M16 36h10" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>',
+    'truck' => '<svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="M5 12h24v23H5zM29 20h8l6 7v8H29z" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><circle cx="14" cy="37" r="4" fill="none" stroke="currentColor" stroke-width="2.2"/><circle cx="36" cy="37" r="4" fill="none" stroke="currentColor" stroke-width="2.2"/></svg>',
+    'drop' => '<svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="M24 5S11 20 11 29a13 13 0 0 0 26 0C37 20 24 5 24 5Z" stroke="currentColor" stroke-width="2.2"/><path d="M17 29a7 7 0 0 0 7 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>',
+    'wrench' => '<svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="M28 9a12 12 0 0 0-15 15L5 32l11 11 8-8a12 12 0 0 0 15-15l-8 8-8-8 5-11Z" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/></svg>',
+    'search' => '<svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><circle cx="21" cy="21" r="13" stroke="currentColor" stroke-width="2.2"/><path d="m31 31 11 11" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg>',
+    'wallet' => '<svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="M8 12h30a4 4 0 0 1 4 4v22H8a4 4 0 0 1-4-4V12a5 5 0 0 1 5-5h27" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><path d="M32 22h10v10H32a5 5 0 0 1 0-10Z" stroke="currentColor" stroke-width="2.2"/></svg>',
+    'calendar' => '<svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><rect x="6" y="10" width="36" height="32" rx="4" stroke="currentColor" stroke-width="2.2"/><path d="M15 6v9M33 6v9M6 19h36M15 27h6M27 27h6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>',
+    'chat' => '<svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="M7 10a5 5 0 0 1 5-5h24a5 5 0 0 1 5 5v20a5 5 0 0 1-5 5H20L9 43v-8a5 5 0 0 1-2-5V10Z" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><path d="M15 16h18M15 23h13" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>'
+];
+$icon = static function (string $name) use ($icons): string {
+    return $icons[$name] ?? $icons['check'];
+};
+
+$relatedTitles = json_decode(<<<'INTERIOR_RELATED_TITLES'
+{"chernovaya-i-chistovaya-otdelka": "Черновая и чистовая отделка", "shtukaturka-i-shpaklyovka": "Штукатурка и шпаклёвка", "montazh-gipsokartona": "Монтаж гипсокартона", "pokraska-sten-i-potolkov": "Покраска стен и потолков", "otdelka-potolkov": "Отделка потолков", "ukladka-laminata-i-napolnyh-pokrytiy": "Укладка ламината и напольных покрытий", "ukladka-plitki": "Укладка плитки", "otdelka-panelyami-i-derevom": "Отделка панелями и деревом"}
+INTERIOR_RELATED_TITLES
+, true, 512, JSON_THROW_ON_ERROR);
+$relatedDescriptions = json_decode(<<<'INTERIOR_RELATED_DESCRIPTIONS'
+{"chernovaya-i-chistovaya-otdelka": "Подготовка оснований и финишные покрытия помещения.", "shtukaturka-i-shpaklyovka": "Выравнивание и подготовка стен.", "montazh-gipsokartona": "Стены, потолки, перегородки и короба.", "pokraska-sten-i-potolkov": "Подготовка и окраска интерьерных поверхностей.", "otdelka-potolkov": "Выравнивание, потолочные системы и финиш.", "ukladka-laminata-i-napolnyh-pokrytiy": "Подготовка пола и монтаж напольных материалов.", "ukladka-plitki": "Облицовка стен и пола плиткой.", "otdelka-panelyami-i-derevom": "Панели и деревянные элементы интерьера."}
+INTERIOR_RELATED_DESCRIPTIONS
+, true, 512, JSON_THROW_ON_ERROR);
+
+?>
+<!doctype html>
+<html lang="ru">
+<?php require APP_ROOT . '/includes/head.php'; ?>
+<body>
+<?php require APP_ROOT . '/includes/header.php'; ?>
+<main id="top" class="sf-page">
+  <?php require APP_ROOT . '/includes/page-hero.php'; ?>
+
+  <section class="sf-intro sf-section" aria-labelledby="sf-intro-title">
+    <div class="wrap sf-intro-grid">
+      <div class="sf-intro-copy">
+        <span class="sf-kicker">ВНУТРЕННЯЯ ОТДЕЛКА · МОСКВА И МОСКОВСКАЯ ОБЛАСТЬ</span>
+        <h2 id="sf-intro-title"><?= $e($serviceData['h2']) ?></h2>
+        <p class="sf-lead"><?= $e($serviceData['lead']) ?></p>
+        <p><?= $e($serviceData['intro']) ?></p>
+        <div class="sf-intro-actions">
+          <button type="button" class="btn" data-open-callback>Обсудить задачу <svg class="sf-inline-arrow-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <a class="sf-phone-link" href="tel:+79152925564"><?= $icon('chat') ?><span><small>Можно позвонить</small><strong>8 (915) 292-55-64</strong></span></a>
+        </div>
+      </div>
+      <aside class="sf-intro-card">
+        <div class="sf-intro-card-top"><span class="sf-intro-mark"><?= $icon('shield') ?></span><span class="sf-intro-card-label">ПОДХОД К РАБОТЕ</span></div>
+        <h3><?= $e($serviceData['cardTitle']) ?></h3>
+        <ul class="sf-check-list">
+          <?php foreach ($serviceData['checklist'] as $item): ?><li><?= $icon('check') ?><span><?= $e($item) ?></span></li><?php endforeach; ?>
+        </ul>
+        <div class="sf-intro-card-foot"><span><?= $icon('ruler') ?></span><p><strong>Бесплатный выезд и замер</strong><small>Москва и Московская область</small></p></div>
+      </aside>
+    </div>
+  </section>
+
+  <div class="sf-quick-nav-wrap">
+    <nav class="wrap sf-quick-nav" aria-label="Навигация по странице">
+      <a href="<?= $e($pageCurrentPath) ?>#advantages"><?= $icon('shield') ?><span>Наш подход</span></a>
+      <a href="<?= $e($pageCurrentPath) ?>#scope"><?= $icon('layers') ?><span>Состав работ</span></a>
+      <a href="<?= $e($pageCurrentPath) ?>#process"><?= $icon('clipboard') ?><span>Этапы</span></a>
+      <a href="<?= $e($pageCurrentPath) ?>#estimate"><?= $icon('wallet') ?><span>Стоимость</span></a>
+      <a href="<?= $e($pageCurrentPath) ?>#sf-faq"><?= $icon('chat') ?><span>Вопросы</span></a>
+    </nav>
+  </div>
+
+  <section class="sf-section sf-advantages" id="advantages" aria-labelledby="sf-advantages-title">
+    <div class="wrap">
+      <div class="sf-section-head">
+        <span class="sf-kicker">ЧТО ВАЖНО УЧЕСТЬ</span>
+        <h2 id="sf-advantages-title"><?= $e($serviceData['title']) ?>: ключевые контрольные точки</h2>
+        <p><?= $e($serviceData['benefitLead']) ?></p>
+      </div>
+      <div class="sf-benefit-grid">
+        <?php foreach ($serviceData['benefits'] as $i => $item): ?>
+          <article class="sf-benefit-card">
+            <span class="sf-icon"><?= $icon((string) $item['icon']) ?></span>
+            <h3><?= $e($item['title']) ?></h3>
+            <p><?= $e($item['text']) ?></p>
+            <span class="sf-card-index"><?= str_pad((string) ($i + 1), 2, '0', STR_PAD_LEFT) ?></span>
+          </article>
+        <?php endforeach; ?>
+      </div>
+    </div>
+  </section>
+
+  <section class="sf-section sf-order-section sf-order-section-v2" id="contacts" aria-labelledby="sf-order-title">
+    <div class="wrap">
+      <div class="sf-order-form-v2">
+        <div class="sf-order-glow sf-order-glow-one" aria-hidden="true"></div>
+        <div class="sf-order-glow sf-order-glow-two" aria-hidden="true"></div>
+        <div class="sf-order-grid-v2">
+          <div class="sf-order-copy-v2">
+            <span class="sf-order-eyebrow"><i aria-hidden="true"></i> ОБСУДИМ ВАШ ОБЪЕКТ</span>
+            <h2 id="sf-order-title">Уточним задачу и состав работ</h2>
+            <p class="sf-order-lead">Расскажите, что требуется сделать и где расположен объект. Уточним исходные данные, обсудим последовательность и подскажем, какие документы или фотографии помогут оценить объём.</p>
+            <div class="sf-order-benefit-list">
+              <div><span class="sf-order-benefit-icon"><?= $icon('ruler') ?></span><span><strong>Бесплатный выезд и замер</strong><small>Москва и Московская область</small></span></div>
+              <div><span class="sf-order-benefit-icon"><?= $icon('clipboard') ?></span><span><strong>Согласованный объём</strong><small>Без расчёта по одной фотографии</small></span></div>
+              <div><span class="sf-order-benefit-icon"><?= $icon('wallet') ?></span><span><strong>Смета по объекту</strong><small>После уточнения условий и состава работ</small></span></div>
+            </div>
+            <div class="sf-order-direct"><span class="sf-order-direct-icon"><?= $icon('chat') ?></span><span><small>Можно позвонить</small><a href="tel:+79152925564">8 (915) 292-55-64</a></span></div>
+            <div class="sf-order-decor-line" aria-hidden="true"></div>
+            <span class="sf-order-side-note">Внутренняя отделка — с учётом оснований и назначения помещения</span>
+          </div>
+
+          <div class="sf-order-form-card">
+            <div class="sf-order-form-card-head">
+              <span class="sf-order-form-badge"><?= $icon('check') ?> КОНСУЛЬТАЦИЯ ПО УСЛУГЕ</span>
+              <h3>Оставьте заявку</h3>
+              <p>Укажите имя и телефон. В сообщении можно кратко описать задачу и приложить исходные сведения при разговоре.</p>
+            </div>
+            <form class="sf-order-form-fields" data-interior-service-form action="/submit-application.php" method="post" accept-charset="UTF-8" novalidate>
+              <input type="hidden" name="form_type" value="service">
+              <input type="hidden" name="service_category" value="vnutrennyaya-otdelka">
+              <input type="hidden" name="service_slug" value="<?= $e($serviceSlug) ?>">
+              <div aria-hidden="true" style="position:absolute!important;left:-10000px!important;top:auto!important;width:1px!important;height:1px!important;overflow:hidden!important"><label>Не заполняйте это поле<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+              <label class="sf-form-field"><span>Как к вам обращаться <b>*</b></span><input type="text" name="name" autocomplete="name" placeholder="Ваше имя" maxlength="70" minlength="2" required></label>
+              <label class="sf-form-field"><span>Номер телефона <b>*</b></span><input type="tel" name="phone" autocomplete="tel" inputmode="tel" placeholder="+7 (___) ___-__-__" maxlength="22" required></label>
+              <label class="sf-form-field"><span>Пара слов о задаче <small>необязательно</small></span><textarea name="details" rows="3" maxlength="700" placeholder="Опишите помещение, тип поверхностей и планируемые работы..."></textarea></label>
+              <label class="sf-form-consent"><input type="checkbox" name="agreement" value="1" required><span>Даю согласие на обработку персональных данных по <a href="/privacy/" target="_blank" rel="noopener">Политике обработки персональных данных</a></span></label>
+              <button type="submit" class="btn sf-order-submit-v2"><span class="sf-order-submit-shine" aria-hidden="true"></span><span>Отправить заявку</span><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+              <p class="sf-order-form-status" role="status" aria-live="polite"></p>
+              <p class="sf-order-form-footnote">После отправки дождитесь ответа сайта. Если появится сообщение об ошибке, повторную заявку лучше не отправлять несколько раз подряд.</p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sf-section sf-types" id="scope" aria-labelledby="sf-scope-title">
+    <div class="wrap">
+      <div class="sf-section-head sf-section-head-row">
+        <div><span class="sf-kicker">СОСТАВ И ВАРИАНТЫ</span><h2 id="sf-scope-title"><?= $e($serviceData['scopeTitle']) ?></h2></div>
+        <p><?= $e($serviceData['scopeLead']) ?></p>
+      </div>
+      <div class="sf-type-grid">
+        <?php foreach ($serviceData['scope'] as $item): ?>
+          <article class="sf-type-card">
+            <div class="sf-type-card-top"><span class="sf-icon"><?= $icon((string) $item['icon']) ?></span><span class="sf-type-tag"><?= $e($item['tag']) ?></span></div>
+            <h3><?= $e($item['title']) ?></h3>
+            <p><?= $e($item['text']) ?></p>
+          </article>
+        <?php endforeach; ?>
+      </div>
+      <div class="sf-note sf-note-green">
+        <?= $icon('clipboard') ?>
+        <p><strong>Параметры нельзя назначать без исходных данных.</strong><br>Если в проекте нет нужного узла или на объекте обнаружились отличия, сначала согласуем, какую информацию необходимо проверить и кто подтверждает техническое решение.</p>
+        <button type="button" class="sf-text-button" data-open-callback>Задать вопрос <svg class="sf-inline-arrow-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" s
+
+========== works-gallery-sources.json ==========
+[
+  {
+    "index": 1,
+    "category": "Фундамент",
+    "query": "ремонт фундамента деревянного дома фото",
+    "image": "assets/images/works/works-01.webp",
+    "source_url": "https://galich-dom.ru/wp-content/uploads/q4.webp",
+    "yandex_search_url": "https://yandex.ru/images/search?text=%D1%80%D0%B5%D0%BC%D0%BE%D0%BD%D1%82%20%D1%84%D1%83%D0%BD%D0%B4%D0%B0%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%20%D0%B4%D0%B5%D1%80%D0%B5%D0%B2%D1%8F%D0%BD%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%B4%D0%BE%D0%BC%D0%B0%20%D1%84%D0%BE%D1%82%D0%BE",
+    "width": 1170,
+    "height": 780,
+    "source_bytes": 168258,
+    "mime": "image/webp"
+  },
+  {
+    "index": 2,
+    "category": "Фундамент",
+    "query": "замена фундамента старого деревянного дома фото",
+    "image": "assets/images/works/works-02.jpg",
+    "source_url": "https://upgradedoma.ru/wp-content/uploads/2021/11/fundament-stariy-dom-4.jpe",
+    "yandex_search_url": "https://yandex.ru/images/search?text=%D0%B7%D0%B0%D0%BC%D0%B5%D0%BD%D0%B0%20%D1%84%D1%83%D0%BD%D0%B4%D0%B0%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%20%D1%81%D1%82%D0%B0%D1%80%D0%BE%D0%B3%D0%BE%20%D0%B4%D0%B5%D1%80%D0%B5%D0%B2%D1%8F%D0%BD%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%B4%D0%BE%D0%BC%D0%B0%20%D1%84%D0%BE%D1%82%D0%BE",
+    "width": 1200,
+    "height": 675,
+    "source_bytes": 289712,
+    "mime": "image/jpeg"
+  },
+  {
+    "index": 3,
+    "category": "Кровля",
+    "query": "монтаж кровли деревянного дома фото",
+    "image": "assets/images/works/works-03.jpg",
+    "source_url": "https://unvex.ru/wp-content/uploads/2018/12/imgonline-com-ua-Resize-uuuKE7GJyv5Av3F.jpg",
+    "yandex_search_url": "https://yandex.ru/images/search?text=%D0%BC%D0%BE%D0%BD%D1%82%D0%B0%D0%B6%20%D0%BA%D1%80%D0%BE%D0%B2%D0%BB%D0%B8%20%D0%B4%D0%B5%D1%80%D0%B5%D0%B2%D1%8F%D0%BD%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%B4%D0%BE%D0%BC%D0%B0%20%D1%84%D0%BE%D1%82%D0%BE",
+    "width": 1000,
+    "height": 700,
+    "source_bytes": 138662,
+    "mime": "image/jpeg"
+  },
+  {
+    "index": 4,
+    "category": "Кровля",
+    "query": "ремонт крыши частного деревянного дома стропила фото",
+    "image": "assets/images/works/works-04.jpg",
+    "source_url": "https://xn--24-1lcxf.xn--p1ai/images/krysha-provisla-reshaem-problemu-progibov-operativno-i-bez-problem/1.jpg",
+    "yandex_search_url": "https://yandex.ru/images/search?text=%D1%80%D0%B5%D0%BC%D0%BE%D0%BD%D1%82%20%D0%BA%D1%80%D1%8B%D1%88%D0%B8%20%D1%87%D0%B0%D1%81%D1%82%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%B4%D0%B5%D1%80%D0%B5%D0%B2%D1%8F%D0%BD%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%B4%D0%BE%D0%BC%D0%B0%20%D1%81%D1%82%D1%80%D0%BE%D0%BF%D0%B8%D0%BB%D0%B0%20%D1%84%D0%BE%D1%82%D0%BE",
+    "width": 811,
+    "height": 456,
+    "source_bytes": 139698,
+    "mime": "image/jpeg"
+  },
+  {
+    "index": 5,
+    "category": "Венцы",
+    "query": "замена нижних венцов деревянного дома фото",
+    "image": "assets/images/works/works-05.jpg",
+    "source_url": "https://www.vtzstroy.com/upload/iblock/191/quqw94vv5rc0avlkds3yycl4qy6a9rw5.jpeg",
+    "yandex_search_url": "https://yandex.ru/images/search?text=%D0%B7%D0%B0%D0%BC%D0%B5%D0%BD%D0%B0%20%D0%BD%D0%B8%D0%B6%D0%BD%D0%B8%D1%85%20%D0%B2%D0%B5%D0%BD%D1%86%D0%BE%D0%B2%20%D0%B4%D0%B5%D1%80%D0%B5%D0%B2%D1%8F%D0%BD%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%B4%D0%BE%D0%BC%D0%B0%20%D1%84%D0%BE%D1%82%D0%BE",
+    "width": 1111,
+    "height": 741,
+    "source_bytes": 272420,
+    "mime": "image/jpeg"
+  },
+  {
+    "index": 6,
+    "category": "Венцы",
+    "query": "подъем старого деревянного дома домкратами фото",
+    "image": "assets/images/works/works-06.jpg",
+    "source_url": "https://papamaster.su/wp-content/uploads/2015/04/kak-svoimi-rukami-podnyat-dom2.jpg",
+    "yandex_search_url": "https://yandex.ru/images/search?text=%D0%BF%D0%BE%D0%B4%D1%8A%D0%B5%D0%BC%20%D1%81%D1%82%D0%B0%D1%80%D0%BE%D0%B3%D0%BE%20%D0%B4%D0%B5%D1%80%D0%B5%D0%B2%D1%8F%D0%BD%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%B4%D0%BE%D0%BC%D0%B0%20%D0%B4%D0%BE%D0%BC%D0%BA%D1%80%D0%B0%D1%82%D0%B0%D0%BC%D0%B8%20%D1%84%D0%BE%D1%82%D0%BE",
+    "width": 992,
+    "height": 603,
+    "source_bytes": 92149,
+    "mime": "image/jpeg"
+  },
+  {
+    "index": 7,
+    "category": "Фасад",
+    "query": "ремонт фасада деревянного дома фото работы",
+    "image": "assets/images/works/works-07.jpg",
+    "source_url": "https://tsokol-doma.ru/img/articles/43.jpg",
+    "yandex_search_url": "https://yandex.ru/images/search?text=%D1%80%D0%B5%D0%BC%D0%BE%D0%BD%D1%82%20%D1%84%D0%B0%D1%81%D0%B0%D0%B4%D0%B0%20%D0%B4%D0%B5%D1%80%D0%B5%D0%B2%D1%8F%D0%BD%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%B4%D0%BE%D0%BC%D0%B0%20%D1%84%D0%BE%D1%82%D0%BE%20%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%8B",
+    "width": 800,
+    "height": 600,
+    "source_bytes": 153568,
+    "mime": "image/jpeg"
+  },
+  {
+    "index": 8,
+    "category": "Фасад",
+    "query": "покраска фасада деревянного дома рабочие фото",
+    "image": "assets/images/works/works-08.jpg",
+    "source_url": "https://krokva.ru/images/2026/05/21/pokraska-kistu.jpg",
+    "yandex_search_url": "https://yandex.ru/images/search?text=%D0%BF%D0%BE%D0%BA%D1%80%D0%B0%D1%81%D0%BA%D0%B0%20%D1%84%D0%B0%D1%81%D0%B0%D0%B4%D0%B0%20%D0%B4%D0%B5%D1%80%D0%B5%D0%B2%D1%8F%D0%BD%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%B4%D0%BE%D0%BC%D0%B0%20%D1%80%D0%B0%D0%B1%D0%BE%D1%87%D0%B8%D0%B5%20%D1%84%D0%BE%D1%82%D0%BE",
+    "width": 820,
+    "height": 461,
+    "source_bytes": 95401,
+    "mime": "image/jpeg"
+  },
+  {
+    "index": 9,
+    "category": "Утепление",
+    "query": "утепление деревянного дома снаружи фото работы",
+    "image": "assets/images/works/works-09.jpg",
+    "source_url": "https://img.7dach.ru/image/1200/04/46/88/2016/04/13/dc6bb2.jpg",
+    "yandex_search_url": "https://yandex.ru/images/search?text=%D1%83%D1%82%D0%B5%D0%BF%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%B4%D0%B5%D1%80%D0%B5%D0%B2%D1%8F%D0%BD%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%B4%D0%BE%D0%BC%D0%B0%20%D1%81%D0%BD%D0%B0%D1%80%D1%83%D0%B6%D0%B8%20%D1%84%D0%BE%D1%82%D0%BE%20%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%8B",
+    "width": 1200,
+    "height": 900,
+    "source_bytes": 248124,
+    "mime": "image/jpeg, image/jpeg"
+  },
+  {
+    "index": 10,
+    "category": "Окна",
+    "query": "монтаж окон в деревянном доме фото",
+    "image": "assets/images/works/works-10.png",
+    "source_url": "https://magazinokon.by/images/Ustanovka_plastikovykh_okon_v_derevyannom_dome-21.png?1759247791221",
+    "yandex_search_url": "https://yandex.ru/images/search?text=%D0%BC%D0%BE%D0%BD%D1%82%D0%B0%D0%B6%20%D0%BE%D0%BA%D0%BE%D0%BD%20%D0%B2%20%D0%B4%D0%B5%D1%80%D0%B5%D0%B2%D1%8F%D0%BD%D0%BD%D0%BE%D0%BC%20%D0%B4%D0%BE%D0%BC%D0%B5%20%D1%84%D0%BE%D1%82%D0%BE",
+    "width": 838,
+    "height": 532,
+    "source_bytes": 673695,
+    "mime": "image/png"
+  },
+  {
+    "index": 11,
+    "category": "Терраса",
+    "query": "строительство деревянной террасы к дому фото",
+    "image": "assets/images/works/works-11.jpg",
+    "source_url": "https://avatars.mds.yandex.net/get-ydo/5575550/2a00000188f39c0883231b2509f9600e2423/diploma",
+    "yandex_search_url": "https://yandex.ru/images/search?text=%D1%81%D1%82%D1%80%D0%BE%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D1%81%D1%82%D0%B2%D0%BE%20%D0%B4%D0%B5%D1%80%D0%B5%D0%B2%D1%8F%D0%BD%D0%BD%D0%BE%D0%B9%20%D1%82%D0%B5%D1%80%D1%80%D0%B0%D1%81%D1%8B%20%D0%BA%20%D0%B4%D0%BE%D0%BC%D1%83%20%D1%84%D0%BE%D1%82%D0%BE",
+    "width": 1284,
+    "height": 1003,
+    "source_bytes": 342337,
+    "mime": "image/jpeg"
+  },
+  {
+    "index": 12,
+    "category": "Крыльцо",
+    "query": "строительство деревянного крыльца фото",
+    "image": "assets/images/works/works-12.jpg",
+    "source_url": "https://www.ivd.ru/images/cache/2019/9/25/heighten_670_q90_1052031_4d26e4670d.jpeg",
+    "yandex_search_url": "https://yandex.ru/images/search?text=%D1%81%D1%82%D1%80%D0%BE%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D1%81%D1%82%D0%B2%D0%BE%20%D0%B4%D0%B5%D1%80%D0%B5%D0%B2%D1%8F%D0%BD%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BA%D1%80%D1%8B%D0%BB%D1%8C%D1%86%D0%B0%20%D1%84%D0%BE%D1%82%D0%BE",
+    "width": 670,
+    "height": 670,
+    "source_bytes": 193390,
+    "mime": "image/jpeg"
+  },
+  {
+    "index": 13,
+    "category": "Дренаж",
+    "query": "дренаж вокруг дома монтаж фото",
+    "image": "assets/images/works/works-13.jpg",
+    "source_url": "https://m-strana.ru/upload/iblock/53f/drenazh-vokrug-doma-osnovy-tekhnologii-raznovidnosti-sistem-drenirovaniya-i-ikh-stoimost-1635558.jpeg",
+    "yandex_search_url": "https://yandex.ru/images/search?text=%D0%B4%D1%80%D0%B5%D0%BD%D0%B0%D0%B6%20%D0%B2%D0%BE%D0%BA%D1%80%D1%83%D0%B3%20%D0%B4%D0%BE%D0%BC%D0%B0%20%D0%BC%D0%BE%D0%BD%D1%82%D0%B0%D0%B6%20%D1%84%D0%BE%D1%82%D0%BE",
+    "width": 1024,
+    "height": 582,
+    "source_bytes": 237408,
+    "mime": "image/jpeg"
+  },
+  {
+    "index": 14,
+    "category": "Отмостка",
+    "query": "бетонная отмостка вокруг дома устройство фото",
+    "image": "assets/images/works/works-14.jpg",
+    "source_url": "https://xn----8sbpahw2al5bza9c.xn--p1ai/images/70335/tolshina-otmostki-betona-29363C.jpg",
+    "yandex_search_url": "https://yandex.ru/images/search?text=%D0%B1%D0%B5%D1%82%D0%BE%D0%BD%D0%BD%D0%B0%D1%8F%20%D0%BE%D1%82%D0%BC%D0%BE%D1%81%D1%82%D0%BA%D0%B0%20%D0%B2%D0%BE%D0%BA%D1%80%D1%83%D0%B3%20%D0%B4%D0%BE%D0%BC%D0%B0%20%D1%83%D1%81%D1%82%D1%80%D0%BE%D0%B9%D1%81%D1%82%D0%B2%D0%BE%20%D1%84%D0%BE%D1%82%D0%BE",
+    "width": 800,
+    "height": 419,
+    "source_bytes": 60234,
+    "mime": "image/jpeg"
+  },
+  {
+    "index": 15,
+    "category": "Полы",
+    "query": "ремонт деревянного пола укладка досок фото",
+    "image": "assets/images/works/works-15.jpg",
+    "source_url": "https://morozovoles.ru/media/uploads/2020/08/10/ukladka-polovoy-doski.jpg",
+    "yandex_search_url": "https://yandex.ru/images/search?text=%D1%80%D0%B5%D0%BC%D0%BE%D0%BD%D1%82%20%D0%B4%D0%B5%D1%80%D0%B5%D0%B2%D1%8F%D0%BD%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BF%D0%BE%D0%BB%D0%B0%20%D1%83%D0%BA%D0%BB%D0%B0%D0%B4%D0%BA%D0%B0%20%D0%B4%D0%BE%D1%81%D0%BE%D0%BA%20%D1%84%D0%BE%D1%82%D0%BE",
+    "width": 1280,
+    "height": 829,
+    "source_bytes": 313206,
+    "mime": "image/jpeg"
+  },
+  {
+    "index": 16,
+    "category": "Отделка",
+    "query": "внутренняя отделка деревянного дома вагонка фото",
+    "image": "assets/images/works/works-16.jpg",
+    "source_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6a21cb5ee4bf652d725fb269_6a21cb5fe4bf652d725fb26a/scale_1200",
+    "yandex_search_url": "https://yandex.ru/images/search?text=%D0%B2%D0%BD%D1%83%D1%82%D1%80%D0%B5%D0%BD%D0%BD%D1%8F%D1%8F%20%D0%BE%D1%82%D0%B4%D0%B5%D0%BB%D0%BA%D0%B0%20%D0%B4%D0%B5%D1%80%D0%B5%D0%B2%D1%8F%D0%BD%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%B4%D0%BE%D0%BC%D0%B0%20%D0%B2%D0%B0%D0%B3%D0%BE%D0%BD%D0%BA%D0%B0%20%D1%84%D0%BE%D1%82%D0%BE",
+    "width": 947,
+    "height": 1200,
+    "source_bytes": 232481,
+    "mime": "image/jpeg"
+  },
+  {
+    "index": 17,
+    "category": "Реконструкция",
+    "query": "реконструкция деревянного дома до после фото",
+    "image": "assets/images/works/works-17.jpg",
+    "source_url": "https://img.inmyroom.ru/inmyroom/resize/940x/jpg:85/uploads/photo/file/df/df9c/jpg_1000_df9c97e5-e047-498c-925b-7f0ee9d3e6f3.jpg?sign=0d76b0cee395ab4bfaf1e86fa4940a32a5d06a1b044a79ce78b8ba6c4263b067",
+    "yandex_search_url": "https://yandex.ru/images/search?text=%D1%80%D0%B5%D0%BA%D0%BE%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%86%D0%B8%D1%8F%20%D0%B4%D0%B5%D1%80%D0%B5%D0%B2%D1%8F%D0%BD%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%B4%D0%BE%D0%BC%D0%B0%20%D0%B4%D0%BE%20%D0%BF%D0%BE%D1%81%D0%BB%D0%B5%20%D1%84%D0%BE%D1%82%D0%BE",
+    "width": 940,
+    "height": 1191,
+    "source_bytes": 297930,
+    "mime": "image/jpeg"
+  },
+  {
+    "index": 18,
+    "category": "Пристройка",
+    "query": "пристройка к деревянному дому каркасная фото",
+    "image": "assets/images/works/works-18.png",
+    "source_url": "https://derevkon.ru/wp-content/uploads/2025/08/derevyannaya-pristroyka-1024x683.png",
+    "yandex_search_url": "https://yandex.ru/images/search?text=%D0%BF%D1%80%D0%B8%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0%20%D0%BA%20%D0%B4%D0%B5%D1%80%D0%B5%D0%B2%D1%8F%D0%BD%D0%BD%D0%BE%D0%BC%D1%83%20%D0%B4%D0%BE%D0%BC%D1%83%20%D0%BA%D0%B0%D1%80%D0%BA%D0%B0%D1%81%D0%BD%D0%B0%D1%8F%20%D1%84%D0%BE%D1%82%D0%BE",
+    "width": 1024,
+    "height": 683,
+    "source_bytes": 297331,
+    "mime": "image/png"
+  },
+  {
+    "index": 19,
+    "category": "Пристройка",
+    "query": "пристройка к деревянному дому каркасная фото",
+    "image": "assets/images/works/works-19.jpg",
+    "source_url": "https://tambov.sputnik-krovli.ru/wp-content/uploads/2023/07/2.jpeg",
+    "yandex_search_url": "https://yandex.ru/images/search?text=%D0%BF%D1%80%D0%B8%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0%20%D0%BA%20%D0%B4%D0%B5%D1%80%D0%B5%D0%B2%D1%8F%D0%BD%D0%BD%D0%BE%D0%BC%D1%83%20%D0%B4%D0%BE%D0%BC%D1%83%20%D0%BA%D0%B0%D1%80%D0%BA%D0%B0%D1%81%D0%BD%D0%B0%D1%8F%20%D1%84%D0%BE%D1%82%D0%BE",
+    "width": 1920,
+    "height": 1440,
+    "source_bytes": 1111904,
+    "mime": "image/jpeg"
+  },
+  {
+    "index": 20,
+    "category": "Крыльцо",
+    "query": "строительство деревянного крыльца фото",
+    "image": "assets/images/works/works-20.jpg",
+    "source_url": "https://bigfoto.name/photo/uploads/posts/2023-03/1678869050_bigfoto-name-p-kriltso-dlya-dachnogo-domika-s-navesom-61.jpg",
+    "yandex_search_url": "https://yandex.ru/images/search?text=%D1%81%D1%82%D1%80%D0%BE%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D1%81%D1%82%D0%B2%D0%BE%20%D0%B4%D0%B5%D1%80%D0%B5%D0%B2%D1%8F%D0%BD%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BA%D1%80%D1%8B%D0%BB%D1%8C%D1%86%D0%B0%20%D1%84%D0%BE%D1%82%D0%BE",
+    "width": 3200,
+    "height": 1800,
+    "source_bytes": 1075402,
+    "mime": "image/jpeg"
+  }
+]

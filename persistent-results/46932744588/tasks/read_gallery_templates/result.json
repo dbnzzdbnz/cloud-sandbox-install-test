@@ -1,0 +1,24 @@
+{
+  "id": "read_gallery_templates",
+  "name": "Read homepage gallery, common footer and six service family templates",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 280,
+  "duration_seconds": 9.373,
+  "started_at_utc": "2026-12-02T17:18:42.670989+00:00",
+  "finished_at_utc": "2026-12-02T17:18:52.045038+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\read_gallery_templates\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/read_gallery_templates/workspace",
+  "stdout": "tasks/read_gallery_templates/stdout.log",
+  "stderr": "tasks/read_gallery_templates/stderr.log",
+  "artifacts": [
+    "tasks/read_gallery_templates/artifacts/key_templates.json"
+  ],
+  "error": null
+}
