@@ -1,0 +1,64 @@
+{
+  "status": "failed",
+  "started_at_utc": "2026-12-02T18:40:37.591883+00:00",
+  "finished_at_utc": "2026-12-02T18:40:40.757360+00:00",
+  "total_duration_seconds": 3.165,
+  "task_count": 2,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 0,
+    "failed": 2,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "fix_mail_sender_and_recipients",
+      "name": "Set visible and envelope From to admin@servis-remstroi.ru and deliver to both requested mailboxes",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": 1,
+      "timed_out": false,
+      "timeout_seconds": 300,
+      "duration_seconds": 1.378,
+      "started_at_utc": "2026-12-02T18:40:37.850963+00:00",
+      "finished_at_utc": "2026-12-02T18:40:39.229510+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\fix_mail_sender_and_recipients\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/fix_mail_sender_and_recipients/workspace",
+      "stdout": "tasks/fix_mail_sender_and_recipients/stdout.log",
+      "stderr": "tasks/fix_mail_sender_and_recipients/stderr.log",
+      "artifacts": [],
+      "error": "Task process exited with code 1.",
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "verify_all_forms_and_mail",
+      "name": "Audit all sitemap forms and submit marked end-to-end tests for each handler variant",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": 1,
+      "timed_out": false,
+      "timeout_seconds": 1450,
+      "duration_seconds": 1.526,
+      "started_at_utc": "2026-12-02T18:40:39.230044+00:00",
+      "finished_at_utc": "2026-12-02T18:40:40.755592+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\verify_all_forms_and_mail\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/verify_all_forms_and_mail/workspace",
+      "stdout": "tasks/verify_all_forms_and_mail/stdout.log",
+      "stderr": "tasks/verify_all_forms_and_mail/stderr.log",
+      "artifacts": [],
+      "error": "Task process exited with code 1.",
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "27ab20c8e2caaaa1a4911bf3a0fe75e8560a500f",
+  "run_id": "46942829395",
+  "manifests": [
+    {
+      "path": "inbox/fix-and-test-all-application-forms-20261202.json",
+      "name": "Fix Timeweb sender envelope and test all live application forms",
+      "task_count": 2
+    }
+  ],
+  "task_count": 2,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 1500,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}
