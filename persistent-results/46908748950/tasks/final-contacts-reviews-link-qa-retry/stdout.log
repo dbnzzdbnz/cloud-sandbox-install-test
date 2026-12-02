@@ -1,0 +1,99 @@
+CONTACTS_REVIEWS_FINAL_QA=SUCCESS
+{
+  "status": "success",
+  "pages": {
+    "/": {
+      "http_status": 200,
+      "title": "Servis-Remstroi — ремонт и строительство от фундамента до кровли",
+      "h1": [
+        "Ремонт деревянных домов"
+      ],
+      "canonical": null,
+      "description": "Ремонт и строительство деревянных домов: фундамент, отделка, кровля и пристройки."
+    },
+    "/kontakty/": {
+      "http_status": 200,
+      "title": "Контакты Servis-Remstroi — телефон, почта, Москва и область",
+      "h1": [
+        "Контакты"
+      ],
+      "canonical": "https://servis-remstroi.ru/kontakty/",
+      "description": "Контакты Servis-Remstroi: телефон, электронная почта и мессенджеры. Работаем в Москве и Московской области, выезжаем на объекты по региону.",
+      "broken_images": [],
+      "responsive": {
+        "1440": {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        "1024": {
+          "width": 1024,
+          "scrollWidth": 1024
+        },
+        "768": {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        "390": {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        "360": {
+          "width": 360,
+          "scrollWidth": 360
+        }
+      }
+    },
+    "/otzyvy/": {
+      "http_status": 200,
+      "title": "Отзывы клиентов — Servis-Remstroi",
+      "h1": [
+        "Отзывы"
+      ],
+      "canonical": "https://servis-remstroi.ru/otzyvy/",
+      "description": "Опубликованный отзыв клиентов Servis-Remstroi и направления ремонта и строительства деревянных домов.",
+      "broken_images": [],
+      "responsive": {
+        "1440": {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        "1024": {
+          "width": 1024,
+          "scrollWidth": 1024
+        },
+        "768": {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        "390": {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        "360": {
+          "width": 360,
+          "scrollWidth": 360
+        }
+      }
+    },
+    "/video-otzyvy/": {
+      "http_status": 200,
+      "title": "Видеоотзывы клиентов — Servis-Remstroi",
+      "h1": [
+        "Видеоотзывы"
+      ],
+      "canonical": null,
+      "description": "Посмотрите видеоотзывы клиентов Servis-Remstroi. Реальные видеоролики, которые можно открыть прямо на странице."
+    }
+  },
+  "internal_links_checked": 60,
+  "broken_internal_links": [],
+  "retry_count": 0,
+  "same_site_http_errors": [],
+  "page_errors": [],
+  "failed_requests": [],
+  "sitemap_and_robots_status": {
+    "/sitemap.xml": 404,
+    "/sitemap_index.xml": 404,
+    "/robots.txt": 404
+  }
+}

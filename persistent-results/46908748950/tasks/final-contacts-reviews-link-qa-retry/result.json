@@ -1,0 +1,24 @@
+{
+  "id": "final-contacts-reviews-link-qa-retry",
+  "name": "Verify Contacts and Reviews and all same-site links with corrected navigation selector",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1440,
+  "duration_seconds": 47.993,
+  "started_at_utc": "2026-12-02T14:58:15.723548+00:00",
+  "finished_at_utc": "2026-12-02T14:59:03.716599+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\final-contacts-reviews-link-qa-retry\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/final-contacts-reviews-link-qa-retry/workspace",
+  "stdout": "tasks/final-contacts-reviews-link-qa-retry/stdout.log",
+  "stderr": "tasks/final-contacts-reviews-link-qa-retry/stderr.log",
+  "artifacts": [
+    "tasks/final-contacts-reviews-link-qa-retry/artifacts/contacts-reviews-final-link-qa.json"
+  ],
+  "error": null
+}
