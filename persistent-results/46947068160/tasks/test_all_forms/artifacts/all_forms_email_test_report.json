@@ -1,0 +1,122 @@
+{
+  "status": "verification_incomplete",
+  "sitemap_urls": 0,
+  "routes_http_and_form_validated": 0,
+  "route_failures": [],
+  "application_form_instances": 0,
+  "form_type_counts": {},
+  "form_instances": [],
+  "end_to_end_test_submissions": [
+    {
+      "kind": "callback",
+      "url": "https://servis-remstroi.ru/",
+      "form": {
+        "id": "callback-form",
+        "method": "post",
+        "names": [
+          "form_type",
+          "website",
+          "name",
+          "phone",
+          "service",
+          "agreement"
+        ],
+        "type": "callback",
+        "action": "/submit-application.php"
+      },
+      "ok": false,
+      "error": "Error: Locator.fill: Error: Element is not an <input>, <textarea> or [contenteditable] element\nCall log:\n  - waiting for locator(\"form[data-mail-test-target=\\\"true\\\"]\").locator(\"[name=\\\"service\\\"]\").first\n    - locator resolved to <select name=\"service\">…</select>\n    - fill(\"Техническая проверка отправки\")\n  - attempting fill action\n    - waiting for element to be visible, enabled and editable\n",
+      "final_url": "https://servis-remstroi.ru/",
+      "response_excerpt": "Услуги\nПреимущества\nЭтапы\nНаши работы\nОтзывы\nКонтакты\n8 (915) 292-55-64\nМосква и Подмосковье\nОбратный звонок\nРемонт деревянных домов\nот фундамента\nдо кровли\n\nНадёжный дом\nна долгие годы!\n\nПолучить консультацию\n→\nБесплатный выезд\nи замер\nФундаментные\nработы\nКровельные\nработы\nНаружная\nотделка\nВнутренняя\nотделка\nРемонт и\nреконструкция\nПристройки\nи террасы\nОТВЕТСТВЕННОСТЬ В КАЖДОЙ ДЕТАЛИ\nНадёжность,\nк"
+    },
+    {
+      "kind": "foundation",
+      "url": "https://servis-remstroi.ru/uslugi/fundamentnye-raboty/zalivka-fundamentov/",
+      "form": {
+        "id": "sf-order-form-v2",
+        "method": "post",
+        "names": [
+          "form_type",
+          "website",
+          "name",
+          "phone",
+          "foundation",
+          "details",
+          "agreement"
+        ],
+        "type": "foundation",
+        "action": "/submit-application.php"
+      },
+      "browser_validity": true,
+      "honeypot_empty": true,
+      "handler_http_status": 503,
+      "final_url": "https://servis-remstroi.ru/uslugi/fundamentnye-raboty/zalivka-fundamentov/",
+      "accepted_by_handler": false,
+      "response_excerpt": "Услуги\nПреимущества\nЭтапы\nНаши работы\nОтзывы\nКонтакты\n8 (915) 292-55-64\nМосква и Подмосковье\nОбратный звонок\nГлавная\nНе удалось отправить заявку\nНе удалось отправить заявку\nПолучить консультацию\n→\nБесплатный выезд\nи замер\n\nПочтовый сервис временно не принял сообщение. Заявка не отправлена — попробуйте ещё раз или позвоните нам по телефону 8 (915) 292-55-64.\n\nВернуться на сайт\n\nТакже можно позвонить: 8 (915) 292-55-64\n\nРемонтируем, обновляем и строим деревянные дома — с вниманием к деталям, уваже",
+      "ok": false
+    },
+    {
+      "kind": "service-roof",
+      "url": "https://servis-remstroi.ru/uslugi/krovelnye-raboty/remont-protechek/",
+      "form": {
+        "id": "sr-order-form",
+        "method": "post",
+        "names": [
+          "form_type",
+          "service_category",
+          "service_slug",
+          "website",
+          "name",
+          "phone",
+          "details",
+          "agreement"
+        ],
+        "type": "service",
+        "action": "/submit-application.php"
+      },
+      "browser_validity": true,
+      "honeypot_empty": true,
+      "handler_http_status": 503,
+      "final_url": "https://servis-remstroi.ru/uslugi/krovelnye-raboty/remont-protechek/",
+      "accepted_by_handler": false,
+      "response_excerpt": "Услуги\nПреимущества\nЭтапы\nНаши работы\nОтзывы\nКонтакты\n8 (915) 292-55-64\nМосква и Подмосковье\nОбратный звонок\nГлавная\nНе удалось отправить заявку\nНе удалось отправить заявку\nПолучить консультацию\n→\nБесплатный выезд\nи замер\n\nПочтовый сервис временно не принял сообщение. Заявка не отправлена — попробуйте ещё раз или позвоните нам по телефону 8 (915) 292-55-64.\n\nВернуться на сайт\n\nТакже можно позвонить: 8 (915) 292-55-64\n\nРемонтируем, обновляем и строим деревянные дома — с вниманием к деталям, уваже",
+      "ok": false
+    },
+    {
+      "kind": "service-siding",
+      "url": "https://servis-remstroi.ru/uslugi/naruzhnaya-otdelka/obshivka-saydingom/",
+      "form": {
+        "id": "ss-order-form",
+        "method": "post",
+        "names": [
+          "form_type",
+          "service_category",
+          "service_slug",
+          "website",
+          "name",
+          "phone",
+          "details",
+          "agreement"
+        ],
+        "type": "service",
+        "action": "/submit-application.php"
+      },
+      "browser_validity": true,
+      "honeypot_empty": true,
+      "handler_http_status": 503,
+      "final_url": "https://servis-remstroi.ru/uslugi/naruzhnaya-otdelka/obshivka-saydingom/",
+      "accepted_by_handler": false,
+      "response_excerpt": "Услуги\nПреимущества\nЭтапы\nНаши работы\nОтзывы\nКонтакты\n8 (915) 292-55-64\nМосква и Подмосковье\nОбратный звонок\nГлавная\nНе удалось отправить заявку\nНе удалось отправить заявку\nПолучить консультацию\n→\nБесплатный выезд\nи замер\n\nПочтовый сервис временно не принял сообщение. Заявка не отправлена — попробуйте ещё раз или позвоните нам по телефону 8 (915) 292-55-64.\n\nВернуться на сайт\n\nТакже можно позвонить: 8 (915) 292-55-64\n\nРемонтируем, обновляем и строим деревянные дома — с вниманием к деталям, уваже",
+      "ok": false
+    }
+  ],
+  "test_names_marked_as_tests": true,
+  "mail_to": [
+    "alex_stroy2015@mail.ru",
+    "5954399@mail.ru"
+  ],
+  "mail_from": "admin@servis-remstroi.ru",
+  "mail_delivery_claim": "Each success means the site handler accepted the message via the hosting mail transport; mailbox arrival still requires recipient-side confirmation.",
+  "database_accessed": false,
+  "database_modified": false
+}

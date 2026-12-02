@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "D:\a\cloud-sandbox-install-test\cloud-sandbox-install-test\cloud-sandbox-output\tasks\test_all_forms\workspace\_cloud_task.py", line 150, in <module>
+    raise RuntimeError("One or more form or email tests failed; see report artifact.")
+RuntimeError: One or more form or email tests failed; see report artifact.

@@ -1,0 +1,22 @@
+{
+  "id": "repair_mail_sender",
+  "name": "Set From and envelope sender to admin@servis-remstroi.ru and send to both mailboxes",
+  "attempt": 1,
+  "status": "failed",
+  "exit_code": 1,
+  "timed_out": false,
+  "timeout_seconds": 300,
+  "duration_seconds": 1.193,
+  "started_at_utc": "2026-12-02T19:05:17.502331+00:00",
+  "finished_at_utc": "2026-12-02T19:05:18.695639+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\repair_mail_sender\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/repair_mail_sender/workspace",
+  "stdout": "tasks/repair_mail_sender/stdout.log",
+  "stderr": "tasks/repair_mail_sender/stderr.log",
+  "artifacts": [],
+  "error": "Task process exited with code 1."
+}

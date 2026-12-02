@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "5e434f3f02803b2a8a725d4ff0b6d0c5c5234378",
+  "run_id": "46947068160",
+  "manifests": [
+    {
+      "path": "inbox/repair-and-test-site-forms-retry-20261202.json",
+      "name": "Retry trigger — repair Timeweb mail envelope and test all live forms",
+      "task_count": 2
+    }
+  ],
+  "task_count": 2,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 1500,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}
