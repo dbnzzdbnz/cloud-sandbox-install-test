@@ -1,0 +1,55 @@
+{
+  "status": "published",
+  "execution_status": "failed",
+  "execute_step_outcome": "failure",
+  "repository": "dbnzzdbnz/cloud-sandbox-install-test",
+  "run_id": "46776874808",
+  "run_attempt": 1,
+  "source_commit": "a68a1262e7d794fa058194e6fd0b991eff76459a",
+  "results_branch": "sandbox-results/run-46776874808-attempt-1",
+  "published_at_utc": "2026-12-02T00:13:23.360141+00:00",
+  "persisted_file_count": 7,
+  "persisted_bytes": 6219,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 489,
+      "sha256": "4486f8cd96f2300787415bf33dd847cc9babe1224da69a63b014cf275553886b"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 1343,
+      "sha256": "4791ddd8edf49730c2ce0e6d5d711ba40496e3a4a4cd48aa1d63773b373ab4ac"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 704,
+      "sha256": "e5769d34bd48bf8450be9ab98bae4e3262d13f95f67afecf6b0d9837a66ed74a"
+    },
+    {
+      "path": "tasks/add-branded-favicon/result.json",
+      "size_bytes": 849,
+      "sha256": "07f5398754ab01809a40dd2d25dd972ff3d87ac93133a896076468432868224e"
+    },
+    {
+      "path": "tasks/add-branded-favicon/stderr.log",
+      "size_bytes": 279,
+      "sha256": "8edc9ca02411c81bd6449a991ef6f4ac29f9a698e16529bfc3af5b6b9bed4afd"
+    },
+    {
+      "path": "tasks/add-branded-favicon/stdout.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/add-branded-favicon/workspace/_cloud_task.py",
+      "size_bytes": 2555,
+      "sha256": "6a5904116581bbd3b4d06149f2bd761ff95d7296455d4f64bdfa7f5b5236d350"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-46776874808"
+}
