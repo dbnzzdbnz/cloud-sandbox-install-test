@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "D:\a\cloud-sandbox-install-test\cloud-sandbox-install-test\cloud-sandbox-output\tasks\create-root-sitemap-robots-20261202e\workspace\_cloud_task.py", line 79, in <module>
+    assert not report["http_errors"], "At least one URL failed; no write performed."
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: At least one URL failed; no write performed.

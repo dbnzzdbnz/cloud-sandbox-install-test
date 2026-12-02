@@ -1,0 +1,40 @@
+{
+  "status": "failed",
+  "started_at_utc": "2026-12-02T15:30:54.573214+00:00",
+  "finished_at_utc": "2026-12-02T15:31:12.563402+00:00",
+  "total_duration_seconds": 17.989,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 0,
+    "failed": 1,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "create-root-sitemap-robots-20261202e",
+      "name": "Verify 60 public URLs and safely create only missing robots/sitemap files",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": 1,
+      "timed_out": false,
+      "timeout_seconds": 600,
+      "duration_seconds": 17.979,
+      "started_at_utc": "2026-12-02T15:30:54.582525+00:00",
+      "finished_at_utc": "2026-12-02T15:31:12.561387+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\create-root-sitemap-robots-20261202e\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/create-root-sitemap-robots-20261202e/workspace",
+      "stdout": "tasks/create-root-sitemap-robots-20261202e/stdout.log",
+      "stderr": "tasks/create-root-sitemap-robots-20261202e/stderr.log",
+      "artifacts": [],
+      "error": "Task process exited with code 1.",
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
