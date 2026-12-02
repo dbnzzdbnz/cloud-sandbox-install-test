@@ -1,0 +1,18 @@
+{
+  "deleted": [
+    "assets/css/service-directory-rich.css",
+    "pages/services-index-rich.php",
+    "pages/service-category-rich.php",
+    "pages/service-category-rich-data.php"
+  ],
+  "restored": [
+    "uslugi/index.php",
+    "uslugi/pristroiki-i-dop-raboty/index.php",
+    "uslugi/remont-i-rekonstrukciya/index.php",
+    "uslugi/vnutrennyaya-otdelka/index.php",
+    "uslugi/naruzhnaya-otdelka/index.php",
+    "uslugi/krovelnye-raboty/index.php",
+    "uslugi/fundamentnye-raboty/index.php"
+  ],
+  "errors": []
+}

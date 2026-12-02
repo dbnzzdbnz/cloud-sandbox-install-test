@@ -1,0 +1,100 @@
+{
+  "status": "published",
+  "execution_status": "failed",
+  "execute_step_outcome": "failure",
+  "repository": "dbnzzdbnz/cloud-sandbox-install-test",
+  "run_id": "46896510572",
+  "run_attempt": 1,
+  "source_commit": "a88a85f9693aaf3404edd3f086df78c0dbca5d90",
+  "results_branch": "sandbox-results/run-46896510572-attempt-1",
+  "published_at_utc": "2026-12-02T13:56:08.573981+00:00",
+  "persisted_file_count": 16,
+  "persisted_bytes": 78790,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 528,
+      "sha256": "157a96f9f0068a7143c1334b06e3468445bc2e17e80896984aeb042756b8653b"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 2381,
+      "sha256": "1491051b2cb9094e5f816873ca5a8c54f4d3e2fe170db172a3a4a9ea96d189ed"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 1641,
+      "sha256": "a7ff541d5f9675f7fa17d7bc2e35a84a66bf16fb3005620221f3acf135643d9d"
+    },
+    {
+      "path": "tasks/publish-category-directory/artifacts/directory-deployment-report.json",
+      "size_bytes": 809,
+      "sha256": "fde7194930e71c0e61edf3e1b4df12b3e83a0f1afdfa6bb14f606c56337ed9a9"
+    },
+    {
+      "path": "tasks/publish-category-directory/artifacts/directory-rollback.json",
+      "size_bytes": 532,
+      "sha256": "5bf8a6d79fc27d50f329f1ff084a14c800f2b4e6bd126e23c27d7b1dccf86643"
+    },
+    {
+      "path": "tasks/publish-category-directory/artifacts/pre-change-backup/uslugi__fundamentnye-raboty__index.php.bak",
+      "size_bytes": 242,
+      "sha256": "c09e68f835514baea34efcf7fd1860834dc828136c62f2efdd3a915371119904"
+    },
+    {
+      "path": "tasks/publish-category-directory/artifacts/pre-change-backup/uslugi__index.php.bak",
+      "size_bytes": 220,
+      "sha256": "d7e1859cadb0e69e6c97f01842a2c4a61e54f226d95f144895b285282e144c64"
+    },
+    {
+      "path": "tasks/publish-category-directory/artifacts/pre-change-backup/uslugi__krovelnye-raboty__index.php.bak",
+      "size_bytes": 239,
+      "sha256": "e6243f9f6a82d6d9b36d2657ddb6afad40c01d1d212f5b4b823c62dc93b0c952"
+    },
+    {
+      "path": "tasks/publish-category-directory/artifacts/pre-change-backup/uslugi__naruzhnaya-otdelka__index.php.bak",
+      "size_bytes": 241,
+      "sha256": "cdedbfaaf98a604ebfe8f2a3279e58295fabd112296564298a8234f4b9eff550"
+    },
+    {
+      "path": "tasks/publish-category-directory/artifacts/pre-change-backup/uslugi__pristroiki-i-dop-raboty__index.php.bak",
+      "size_bytes": 246,
+      "sha256": "51e1a91c74f2f959c7dfe4fb9a2a3d9cf1a6a3ffaee3cfcd1b0b8486678a8330"
+    },
+    {
+      "path": "tasks/publish-category-directory/artifacts/pre-change-backup/uslugi__remont-i-rekonstrukciya__index.php.bak",
+      "size_bytes": 246,
+      "sha256": "401eb2c67b5efb544b42243768d5b1c0e89823caca9282e9c73ce2ca2b9fb042"
+    },
+    {
+      "path": "tasks/publish-category-directory/artifacts/pre-change-backup/uslugi__vnutrennyaya-otdelka__index.php.bak",
+      "size_bytes": 243,
+      "sha256": "cd98784af8b9b82352762f347c52688239d8b9c0c77c178ca2d44c1b6736774b"
+    },
+    {
+      "path": "tasks/publish-category-directory/result.json",
+      "size_bytes": 1846,
+      "sha256": "05718a2084bf1909988cfdca353225d123dad93013a200264d946c97a738a3ef"
+    },
+    {
+      "path": "tasks/publish-category-directory/stderr.log",
+      "size_bytes": 2556,
+      "sha256": "9dc7fe3168fdf4c269a3869c3fd0e29c315a7b9b2c93ee4b2e002b7028b11055"
+    },
+    {
+      "path": "tasks/publish-category-directory/stdout.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/publish-category-directory/workspace/_cloud_task.py",
+      "size_bytes": 66820,
+      "sha256": "f2c54b213e52154ed035faead54c3c870239b7a447ca1a087479b2372bd392e1"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-46896510572"
+}

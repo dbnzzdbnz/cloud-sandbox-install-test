@@ -1,0 +1,25 @@
+{
+  "status": "deployed_pending_browser_qa",
+  "category_count": 6,
+  "modified_files": [
+    "pages/service-category-rich-data.php",
+    "pages/service-category-rich.php",
+    "pages/services-index-rich.php",
+    "assets/css/service-directory-rich.css",
+    "uslugi/fundamentnye-raboty/index.php",
+    "uslugi/krovelnye-raboty/index.php",
+    "uslugi/naruzhnaya-otdelka/index.php",
+    "uslugi/vnutrennyaya-otdelka/index.php",
+    "uslugi/remont-i-rekonstrukciya/index.php",
+    "uslugi/pristroiki-i-dop-raboty/index.php",
+    "uslugi/index.php"
+  ],
+  "checks": {
+    "database_modified": false,
+    "shared_includes_modified": false,
+    "header_footer_modified": false,
+    "service_catalog_modified": false,
+    "shared_css_modified": false,
+    "credentials_emitted": false
+  }
+}
