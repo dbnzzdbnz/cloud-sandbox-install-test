@@ -1,0 +1,42 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-02T14:27:22.885301+00:00",
+  "finished_at_utc": "2026-12-02T14:28:29.566005+00:00",
+  "total_duration_seconds": 66.681,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "final-53-page-acceptance",
+      "name": "Verify exactly 46 target service pages, six category pages and the service catalogue; exclude the untouched reference page and deferred closed-lightbox image",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1700,
+      "duration_seconds": 66.67,
+      "started_at_utc": "2026-12-02T14:27:22.895136+00:00",
+      "finished_at_utc": "2026-12-02T14:28:29.566005+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\final-53-page-acceptance\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/final-53-page-acceptance/workspace",
+      "stdout": "tasks/final-53-page-acceptance/stdout.log",
+      "stderr": "tasks/final-53-page-acceptance/stderr.log",
+      "artifacts": [
+        "tasks/final-53-page-acceptance/artifacts/final-53-page-acceptance.json"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

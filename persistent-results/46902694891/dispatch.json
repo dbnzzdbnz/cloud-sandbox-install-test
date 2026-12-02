@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "4ba282de2f4049e34110651053f3f6b71d4d65bd",
+  "run_id": "46902694891",
+  "manifests": [
+    {
+      "path": "inbox/final-53-page-acceptance-20261202a.json",
+      "name": "Final acceptance audit for the 53 requested pages",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 1800,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 0,
+  "finished": true
+}

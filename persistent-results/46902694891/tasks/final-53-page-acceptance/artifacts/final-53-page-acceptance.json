@@ -1,0 +1,4040 @@
+{
+  "status": "success",
+  "target_pages": 53,
+  "service_pages": 46,
+  "category_pages": 6,
+  "catalogue_pages": 1,
+  "pages": [
+    {
+      "kind": "service",
+      "category": "fundamentnye-raboty",
+      "slug": "lentochnye-fundamenty",
+      "url": "https://servis-remstroi.ru/uslugi/fundamentnye-raboty/lentochnye-fundamenty/",
+      "http": 200,
+      "title": "Ленточный фундамент под дом в Москве и области — Servis-Remstroi",
+      "description": "Устройство ленточного фундамента: оценка участка, подготовка траншей, основание, опалубка, армирование и бетонирование по проекту.",
+      "canonical": "https://servis-remstroi.ru/uslugi/fundamentnye-raboty/lentochnye-fundamenty/",
+      "h1_count": 1,
+      "h1": "Ленточные фундаменты",
+      "lang": "ru",
+      "body_chars": 11294,
+      "placeholders": [],
+      "deferred_dialog_images": [],
+      "bad_empty_images": [],
+      "broken_images": [],
+      "faq_count": 8,
+      "forms": [
+        {
+          "action": "/submit-application.php",
+          "method": "post",
+          "category": "fundamentnye-raboty",
+          "slug": "lentochnye-fundamenty",
+          "type": "service",
+          "consent": true,
+          "privacy": true,
+          "honeypot": true
+        },
+        {
+          "action": "/submit-application.php",
+          "method": "post",
+          "category": null,
+          "slug": null,
+          "type": "callback",
+          "consent": true,
+          "privacy": true,
+          "honeypot": true
+        }
+      ],
+      "viewports": [
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "document": 1440,
+          "body": 1440
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "document": 1024,
+          "body": 1024
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "document": 768,
+          "body": 768
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "document": 390,
+          "body": 390
+        },
+        {
+          "width": 360,
+          "viewport": 360,
+          "document": 360,
+          "body": 360
+        }
+      ],
+      "overflow_widths": [],
+      "form_ok": true,
+      "faq_ok": true,
+      "valid": true
+    },
+    {
+      "kind": "service",
+      "category": "fundamentnye-raboty",
+      "slug": "monolitnye-osnovaniya",
+      "url": "https://servis-remstroi.ru/uslugi/fundamentnye-raboty/monolitnye-osnovaniya/",
+      "http": 200,
+      "title": "Монолитные основания и плиты в Москве и области — Servis-Remstroi",
+      "description": "Устройство монолитных оснований: подготовка площадки, опалубка, армирование, закладные, бетонирование и уход по проекту.",
+      "canonical": "https://servis-remstroi.ru/uslugi/fundamentnye-raboty/monolitnye-osnovaniya/",
+      "h1_count": 1,
+      "h1": "Монолитные основания",
+      "lang": "ru",
+      "body_chars": 10683,
+      "placeholders": [],
+      "deferred_dialog_images": [],
+      "bad_empty_images": [],
+      "broken_images": [],
+      "faq_count": 8,
+      "forms": [
+        {
+          "action": "/submit-application.php",
+          "method": "post",
+          "category": "fundamentnye-raboty",
+          "slug": "monolitnye-osnovaniya",
+          "type": "service",
+          "consent": true,
+          "privacy": true,
+          "honeypot": true
+        },
+        {
+          "action": "/submit-application.php",
+          "method": "post",
+          "category": null,
+          "slug": null,
+          "type": "callback",
+          "consent": true,
+          "privacy": true,
+          "honeypot": true
+        }
+      ],
+      "viewports": [
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "document": 1440,
+          "body": 1440
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "document": 1024,
+          "body": 1024
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "document": 768,
+          "body": 768
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "document": 390,
+          "body": 390
+        },
+        {
+          "width": 360,
+          "viewport": 360,
+          "document": 360,
+          "body": 360
+        }
+      ],
+      "overflow_widths": [],
+      "form_ok": true,
+      "faq_ok": true,
+      "valid": true
+    },
+    {
+      "kind": "service",
+      "category": "fundamentnye-raboty",
+      "slug": "remont-staryh-fundamentov",
+      "url": "https://servis-remstroi.ru/uslugi/fundamentnye-raboty/remont-staryh-fundamentov/",
+      "http": 200,
+      "title": "Ремонт старого фундамента дома в Москве и области — Servis-Remstroi",
+      "description": "Обследование и ремонт старых фундаментов: оценка трещин и повреждений, локальное восстановление, усиление и защита по состоянию конструкции.",
+      "canonical": "https://servis-remstroi.ru/uslugi/fundamentnye-raboty/remont-staryh-fundamentov/",
+      "h1_count": 1,
+      "h1": "Ремонт старых фундаментов",
+      "lang": "ru",
+      "body_chars": 11473,
+      "placeholders": [],
+      "deferred_dialog_images": [],
+      "bad_empty_images": [],
+      "broken_images": [],
+      "faq_count": 8,
+      "forms": [
+        {
+          "action": "/submit-application.php",
+          "method": "post",
+          "category": "fundamentnye-raboty",
+          "slug": "remont-staryh-fundamentov",
+          "type": "service",
+          "consent": true,
+          "privacy": true,
+          "honeypot": true
+        },
+        {
+          "action": "/submit-application.php",
+          "method": "post",
+          "category": null,
+          "slug": null,
+          "type": "callback",
+          "consent": true,
+          "privacy": true,
+          "honeypot": true
+        }
+      ],
+      "viewports": [
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "document": 1440,
+          "body": 1440
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "document": 1024,
+          "body": 1024
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "document": 768,
+          "body": 768
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "document": 390,
+          "body": 390
+        },
+        {
+          "width": 360,
+          "viewport": 360,
+          "document": 360,
+          "body": 360
+        }
+      ],
+      "overflow_widths": [],
+      "form_ok": true,
+      "faq_ok": true,
+      "valid": true
+    },
+    {
+      "kind": "service",
+      "category": "fundamentnye-raboty",
+      "slug": "usilenie-i-ukreplenie",
+      "url": "https://servis-remstroi.ru/uslugi/fundamentnye-raboty/usilenie-i-ukreplenie/",
+      "http": 200,
+      "title": "Усиление и укрепление фундамента в Москве и области — Servis-Remstroi",
+      "description": "Усиление существующего фундамента: оценка состояния, поэтапное подведение опор, железобетонное расширение и другие решения по проекту.",
+      "canonical": "https://servis-remstroi.ru/uslugi/fundamentnye-raboty/usilenie-i-ukreplenie/",
+      "h1_count": 1,
+      "h1": "Усиление и укрепление фундамента",
+      "lang": "ru",
+      "body_chars": 11340,
+      "placeholders": [],
+      "deferred_dialog_images": [],
+      "bad_empty_images": [],
+      "broken_images": [],
+      "faq_count": 8,
+      "forms": [
+        {
+          "action": "/submit-application.php",
+          "method": "post",
+          "category": "fundamentnye-raboty",
+          "slug": "usilenie-i-ukreplenie",
+          "type": "service",
+          "consent": true,
+          "privacy": true,
+          "honeypot": true
+        },
+        {
+          "action": "/submit-application.php",
+          "method": "post",
+          "category": null,
+          "slug": null,
+          "type": "callback",
+          "consent": true,
+          "privacy": true,
+          "honeypot": true
+        }
+      ],
+      "viewports": [
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "document": 1440,
+          "body": 1440
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "document": 1024,
+          "body": 1024
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "document": 768,
+          "body": 768
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "document": 390,
+          "body": 390
+        },
+        {
+          "width": 360,
+          "viewport": 360,
+          "document": 360,
+          "body": 360
+        }
+      ],
+      "overflow_widths": [],
+      "form_ok": true,
+      "faq_ok": true,
+      "valid": true
+    },
+    {
+      "kind": "service",
+      "category": "fundamentnye-raboty",
+      "slug": "gidroizolyatsiya-fundamenta",
+      "url": "https://servis-remstroi.ru/uslugi/fundamentnye-raboty/gidroizolyatsiya-fundamenta/",
+      "http": 200,
+      "title": "Гидроизоляция фундамента дома в Москве и области — Servis-Remstroi",
+      "description": "Гидроизоляция подземной части фундамента: подготовка поверхности, вертикальная и горизонтальная защита, узлы вводов и примыканий.",
+      "canonical": "https://servis-remstroi.ru/uslugi/fundamentnye-raboty/gidroizolyatsiya-fundamenta/",
+      "h1_count": 1,
+      "h1": "Гидроизоляция фундамента",
+      "lang": "ru",
+      "body_chars": 11174,
+      "placeholders": [],
+      "deferred_dialog_images": [],
+      "bad_empty_images": [],
+      "broken_images": [],
+      "faq_count": 8,
+      "forms": [
+        {
+          "action": "/submit-application.php",
+          "method": "post",
+          "category": "fundamentnye-raboty",
+          "slug": "gidroizolyatsiya-fundamenta",
+          "type": "service",
+          "consent": true,
+          "privacy": true,
+          "honeypot": true
+        },
+        {
+          "action": "/submit-application.php",
+          "method": "post",
+          "category": null,
+          "slug": null,
+          "type": "callback",
+          "consent": true,
+          "privacy": true,
+          "honeypot": true
+        }
+      ],
+      "viewports": [
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "document": 1440,
+          "body": 1440
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "document": 1024,
+          "body": 1024
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "document": 768,
+          "body": 768
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "document": 390,
+          "body": 390
+        },
+        {
+          "width": 360,
+          "viewport": 360,
+          "document": 360,
+          "body": 360
+        }
+      ],
+      "overflow_widths": [],
+      "form_ok": true,
+      "faq_ok": true,
+      "valid": true
+    },
+    {
+      "kind": "service",
+      "category": "fundamentnye-raboty",
+      "slug": "uteplenie-tsokolya",
+      "url": "https://servis-remstroi.ru/uslugi/fundamentnye-raboty/uteplenie-tsokolya/",
+      "http": 200,
+      "title": "Утепление цоколя дома в Москве и области — Servis-Remstroi",
+      "description": "Утепление цокольной части дома: оценка основания, подготовка, теплоизоляция, защита от влаги и устройство наружной отделки.",
+      "canonical": "https://servis-remstroi.ru/uslugi/fundamentnye-raboty/uteplenie-tsokolya/",
+      "h1_count": 1,
+      "h1": "Утепление цоколя",
+      "lang": "ru",
+      "body_chars": 10870,
+      "placeholders": [],
+      "deferred_dialog_images": [],
+      "bad_empty_images": [],
+      "broken_images": [],
+      "faq_count": 8,
+      "forms": [
+        {
+          "action": "/submit-application.php",
+          "method": "post",
+          "category": "fundamentnye-raboty",
+          "slug": "uteplenie-tsokolya",
+          "type": "service",
+          "consent": true,
+          "privacy": true,
+          "honeypot": true
+        },
+        {
+          "action": "/submit-application.php",
+          "method": "post",
+          "category": null,
+          "slug": null,
+          "type": "callback",
+          "consent": true,
+          "privacy": true,
+          "honeypot": true
+        }
+      ],
+      "viewports": [
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "document": 1440,
+          "body": 1440
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "document": 1024,
+          "body": 1024
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "document": 768,
+          "body": 768
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "document": 390,
+          "body": 390
+        },
+        {
+          "width": 360,
+          "viewport": 360,
+          "document": 360,
+          "body": 360
+        }
+      ],
+      "overflow_widths": [],
+      "form_ok": true,
+      "faq_ok": true,
+      "valid": true
+    },
+    {
+      "kind": "service",
+      "category": "fundamentnye-raboty",
+      "slug": "otmostka-vokrug-doma",
+      "url": "https://servis-remstroi.ru/uslugi/fundamentnye-raboty/otmostka-vokrug-doma/",
+      "http": 200,
+      "title": "Отмостка вокруг дома в Москве и области — Servis-Remstroi",
+      "description": "Устройство отмостки вокруг дома: подготовка основания, уклоны, бетонное или мягкое покрытие, примыкания и отвод дождевой воды.",
+      "canonical": "https://servis-remstroi.ru/uslugi/fundamentnye-raboty/otmostka-vokrug-doma/",
+      "h1_count": 1,
+      "h1": "Отмостка вокруг дома",
+      "lang": "ru",
+      "body_chars": 10726,
+      "placeholders": [],
+      "deferred_dialog_images": [],
+      "bad_empty_images": [],
+      "broken_images": [],
+      "faq_count": 8,
+      "forms": [
+        {
+          "action": "/submit-application.php",
+          "method": "post",
+          "category": "fundamentnye-raboty",
+          "slug": "otmostka-vokrug-doma",
+          "type": "service",
+          "consent": true,
+          "privacy": true,
+          "honeypot": true
+        },
+        {
+          "action": "/submit-application.php",
+          "method": "post",
+          "category": null,
+          "slug": null,
+          "type": "callback",
+          "consent": true,
+          "privacy": true,
+          "honeypot": true
+        }
+      ],
+      "viewports": [
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "document": 1440,
+          "body": 1440
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "document": 1024,
+          "body": 1024
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "document": 768,
+          "body": 768
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "document": 390,
+          "body": 390
+        },
+        {
+          "width": 360,
+          "viewport": 360,
+          "document": 360,
+          "body": 360
+        }
+      ],
+      "overflow_widths": [],
+      "form_ok": true,
+      "faq_ok": true,
+      "valid": true
+    },
+    {
+      "kind": "service",
+      "category": "krovelnye-raboty",
+      "slug": "montazh-krovli-s-nulya",
+      "url": "https://servis-remstroi.ru/uslugi/krovelnye-raboty/montazh-krovli-s-nulya/",
+      "http": 200,
+      "title": "Монтаж кровли с нуля в Москве и области — Servis-Remstroi",
+      "description": "Устройство новой кровли: проверка проекта, стропильная система, подкровельные слои, обрешётка, покрытие и кровельные узлы. Состав работ согласуется по объекту.",
+      "canonical": "https://servis-remstroi.ru/uslugi/krovelnye-raboty/montazh-krovli-s-nulya/",
+      "h1_count": 1,
+      "h1": "Монтаж кровли с нуля",
+      "lang": "ru",
+      "body_chars": 11524,
+      "placeholders": [],
+      "deferred_dialog_images": [],
+      "bad_empty_images": [],
+      "broken_images": [],
+      "faq_count": 7,
+      "forms": [
+        {
+          "action": "/submit-application.php",
+          "method": "post",
+          "category": "krovelnye-raboty",
+          "slug": "montazh-krovli-s-nulya",
+          "type": "service",
+          "consent": true,
+          "privacy": true,
+          "honeypot": true
+        },
+        {
+          "action": "/submit-application.php",
+          "method": "post",
+          "category": null,
+          "slug": null,
+          "type": "callback",
+          "consent": true,
+          "privacy": true,
+          "honeypot": true
+        }
+      ],
+      "viewports": [
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "document": 1440,
+          "body": 1440
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "document": 1024,
+          "body": 1024
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "document": 768,
+          "body": 768
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "document": 390,
+          "body": 390
+        },
+        {
+          "width": 360,
+          "viewport": 360,
+          "document": 360,
+          "body": 360
+        }
+      ],
+      "overflow_widths": [],
+      "form_ok": true,
+      "faq_ok": true,
+      "valid": true
+    },
+    {
+      "kind": "service",
+      "category": "krovelnye-raboty",
+      "slug": "polnaya-zamena-krovli",
+      "url": "https://servis-remstroi.ru/uslugi/krovelnye-raboty/polnaya-zamena-krovli/",
+      "http": 200,
+      "title": "Полная замена кровли дома в Москве и области — Servis-Remstroi",
+      "description": "Замена кровельного покрытия и связанных слоёв: обследование, демонтаж, проверка основания, устройство нового покрытия и узлов. Объём определяется по состоянию крыши.",
+      "canonical": "https://servis-remstroi.ru/uslugi/krovelnye-raboty/polnaya-zamena-krovli/",
+      "h1_count": 1,
+      "h1": "Полная замена кровли",
+      "lang": "ru",
+      "body_chars": 11271,
+      "placeholders": [],
+      "deferred_dialog_images": [],
+      "bad_empty_images": [],
+      "broken_images": [],
+      "faq_count": 7,
+      "forms": [
+        {
+          "action": "/submit-application.php",
+          "method": "post",
+          "category": "krovelnye-raboty",
+          "slug": "polnaya-zamena-krovli",
+          "type": "service",
+          "consent": true,
+          "privacy": true,
+          "honeypot": true
+        },
+        {
+          "action": "/submit-application.php",
+          "method": "post",
+          "category": null,
+          "slug": null,
+          "type": "callback",
+          "consent": true,
+          "privacy": true,
+          "honeypot": true
+        }
+      ],
+      "viewports": [
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "document": 1440,
+          "body": 1440
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "document": 1024,
+          "body": 1024
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "document": 768,
+          "body": 768
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "document": 390,
+          "body": 390
+        },
+        {
+          "width": 360,
+          "viewport": 360,
+          "document": 360,
+          "body": 360
+        }
+      ],
+      "overflow_widths": [],
+      "form_ok": true,
+      "faq_ok": true,
+      "valid": true
+    },
+    {
+      "kind": "service",
+      "category": "krovelnye-raboty",
+      "slug": "remont-protechek",
+      "url": "https://servis-remstroi.ru/uslugi/krovelnye-raboty/remont-protechek/",
+      "http": 200,
+      "title": "Ремонт протечек кровли в Москве и области — Servis-Remstroi",
+      "description": "Поиск причины протечки и ремонт кровельных узлов: крепёж, стыки, примыкания, ендовы и водоотвод. Осмотр кровли, согласование состава работ и расчёт по объекту.",
+      "canonical": "https://servis-remstroi.ru/uslugi/krovelnye-raboty/remont-protechek/",
+      "h1_count": 1,
+      "h1": "Ремонт протечек",
+      "lang": "ru",
+      "body_chars": 13018,
+      "placeholders": [],
+      "deferred_dialog_images": [
+        {
+          "i": 8,
+          "src": "",
+          "complete": true,
+          "naturalWidth": 0,
+          "inDialog": true,
+          "dialogOpen": false
+        }
+      ],
+      "bad_empty_images": [],
+      "broken_images": [],
+      "faq_count": 9,
+      "forms": [
+        {
+          "action": "/submit-application.php",
+          "method": "post",
+          "category": "krovelnye-raboty",
+          "slug": "remont-protechek",
+          "type": "service",
+          "consent": true,
+          "privacy": true,
+          "honeypot": true
+        },
+        {
+          "action": "/submit-application.php",
+          "method": "post",
+          "category": null,
+          "slug": null,
+          "type": "callback",
+          "consent": true,
+          "privacy": true,
+          "honeypot": true
+        }
+      ],
+      "viewports": [
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "document": 1440,
+          "body": 1440
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "document": 1024,
+          "body": 1024
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "document": 768,
+          "body": 768
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "document": 390,
+          "body": 390
+        },
+        {
+          "width": 360,
+          "viewport": 360,
+          "document": 360,
+          "body": 360
+        }
+      ],
+      "overflow_widths": [],
+      "form_ok": true,
+      "faq_ok": true,
+      "valid": true
+    },
+    {
+      "kind": "service",
+      "category": "krovelnye-raboty",
+      "slug": "metallocherepitsa-i-profnastil",
+      "url": "https://servis-remstroi.ru/uslugi/krovelnye-raboty/metallocherepitsa-i-profnastil/",
+      "http": 200,
+      "title": "Монтаж металлочерепицы и профнастила в Москве и области — Servis-Remstroi",
+      "description": "Кровля из металлочерепицы и профнастила: подбор профиля, основание, нахлёсты, крепёж, защитное покрытие и доборные элементы. Решение зависит от проекта и уклона.",
+      "canonical": "https://servis-remstroi.ru/uslugi/krovelnye-raboty/metallocherepitsa-i-profnastil/",
+      "h1_count": 1,
+      "h1": "Металлочерепица и профнастил",
+      "lang": "ru",
+      "body_chars": 11069,
+      "placeholders": [],
+      "deferred_dialog_images": [],
+      "bad_empty_images": [],
+      "broken_images": [],
+      "faq_count": 7,
+      "forms": [
+        {
+          "action": "/submit-application.php",
+          "method": "post",
+          "category": "krovelnye-raboty",
+          "slug": "metallocherepitsa-i-profnastil",
+          "type": "service",
+          "consent": true,
+          "privacy": true,
+          "honeypot": true
+        },
+        {
+          "action": "/submit-application.php",
+          "method": "post",
+          "category": null,
+          "slug": null,
+          "type": "callback",
+          "consent": true,
+          "privacy": true,
+          "honeypot": true
+        }
+      ],
+      "viewports": [
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "document": 1440,
+          "body": 1440
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "document": 1024,
+          "body": 1024
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "document": 768,
+          "body": 768
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "document": 390,
+          "body": 390
+        },
+        {
+          "width": 360,
+          "viewport": 360,
+          "document": 360,
+          "body": 360
+        }
+      ],
+      "overflow_widths": [],
+      "form_ok": true,
+      "faq_ok": true,
+      "valid": true
+    },
+    {
+      "kind": "service",
+      "category": "krovelnye-raboty",
+      "slug": "montazh-myagkoy-krovli",
+      "url": "https://servis-remstroi.ru/uslugi/krovelnye-raboty/montazh-myagkoy-krovli/",
+      "http": 200,
+      "title": "Монтаж мягкой кровли в Москве и области — Servis-Remstroi",
+      "description": "Устройство мягкой кровли: подготовка сплошного основания, подкладочные слои, карнизы, ендовы, укладка покрытия и вентиляция. Технология зависит от материала.",
+      "canonical": "https://servis-remstroi.ru/uslugi/krovelnye-raboty/montazh-myagkoy-krovli/",
+      "h1_count": 1,
+      "h1": "Монтаж мягкой кровли",
+      "lang": "ru",
+      "body_chars": 11154,
+      "placeholders": [],
+      "deferred_dialog_images": [],
+      "bad_empty_images": [],
+      "broken_images": [],
+      "faq_count": 7,
+      "forms": [
+        {
+          "action": "/submit-application.php",
+          "method": "post",
+          "category": "krovelnye-raboty",
+          "slug": "montazh-myagkoy-krovli",
+          "type": "service",
+          "consent": true,
+          "privacy": true,
+          "honeypot": true
+        },
+        {
+          "action": "/submit-application.php",
+          "method": "post",
+          "category": null,
+          "slug": null,
+          "type": "callback",
+          "consent": true,
+          "privacy": true,
+          "honeypot": true
+        }
+      ],
+      "viewports": [
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "document": 1440,
+          "body": 1440
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "document": 1024,
+          "body": 1024
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "document": 768,
+          "body": 768
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "document": 390,
+          "body": 390
+        },
+        {
+          "width": 360,
+          "viewport": 360,
+          "document": 360,
+          "body": 360
+        }
+      ],
+      "overflow_widths": [],
+      "form_ok": true,
+      "faq_ok": true,
+      "valid": true
+    },
+    {
+      "kind": "service",
+      "category": "krovelnye-raboty",
+      "slug": "remont-stropilnoy-sistemy",
+      "url": "https://servis-remstroi.ru/uslugi/krovelnye-raboty/remont-stropilnoy-sistemy/",
+      "http": 200,
+      "title": "Ремонт стропильной системы крыши в Москве и области — Servis-Remstroi",
+      "description": "Осмотр деревянной стропильной конструкции, выявление повреждений, согласование усиления или замены элементов и восстановление основания кровли по техническому решению.",
+      "canonical": "https://servis-remstroi.ru/uslugi/krovelnye-raboty/remont-stropilnoy-sistemy/",
+      "h1_count": 1,
+      "h1": "Ремонт стропильной системы",
+      "lang": "ru",
+      "body_chars": 11515,
+      "placeholders": [],
+      "deferred_dialog_images": [],
+      "bad_empty_images": [],
+      "broken_images": [],
+      "faq_count": 7,
+      "forms": [
+        {
+          "action": "/submit-application.php",
+          "method": "post",
+          "category": "krovelnye-raboty",
+          "slug": "remont-stropilnoy-sistemy",
+          "type": "service",
+          "consent": true,
+          "privacy": true,
+          "honeypot": true
+        },
+        {
+          "action": "/submit-application.php",
+          "method": "post",
+          "category": null,
+          "slug": null,
+          "type": "callback",
+          "consent": true,
+          "privacy": true,
+          "honeypot": true
+        }
+      ],
+      "viewports": [
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "document": 1440,
+          "body": 1440
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "document": 1024,
+          "body": 1024
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "document": 768,
+          "body": 768
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "document": 390,
+          "body": 390
+        },
+        {
+          "width": 360,
+          "viewport": 360,
+          "document": 360,
+          "body": 360
+        }
+      ],
+      "overflow_widths": [],
+      "form_ok": true,
+      "faq_ok": true,
+      "valid": true
+    },
+    {
+      "kind": "service",
+      "category": "krovelnye-raboty",
+      "slug": "uteplenie-i-gidroizolyatsiya-kryshi",
+      "url": "https://servis-remstroi.ru/uslugi/krovelnye-raboty/uteplenie-i-gidroizolyatsiya-kryshi/",
+      "http": 200,
+      "title": "Утепление и гидроизоляция крыши в Москве и области — Servis-Remstroi",
+      "description": "Утепление скатной крыши и устройство защитных слоёв: теплоизоляция, пароизоляция, мембраны, вентиляционные зазоры и примыкания. Схема зависит от конструкции.",
+      "canonical": "https://servis-remstroi.ru/uslugi/krovelnye-raboty/uteplenie-i-gidroizolyatsiya-kryshi/",
+      "h1_count": 1,
+      "h1": "Утепление и гидроизоляция крыши",
+      "lang": "ru",
+      "body_chars": 11166,
+      "placeholders": [],
+      "deferred_dialog_images": [],
+      "bad_empty_images": [],
+      "broken_images": [],
+      "faq_count": 7,
+      "forms": [
+        {
+          "action": "/submit-application.php",
+          "method": "post",
+          "category": "krovelnye-raboty",
+          "slug": "uteplenie-i-gidroizolyatsiya-kryshi",
+          "type": "service",
+          "consent": true,
+          "privacy": true,
+          "honeypot": true
+        },
+        {
+          "action": "/submit-application.php",
+          "method": "post",
+          "category": null,
+          "slug": null,
+          "type": "callback",
+          "consent": true,
+          "privacy": true,
+          "honeypot": true
+        }
+      ],
+      "viewports": [
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "document": 1440,
+          "body": 1440
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "document": 1024,
+          "body": 1024
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "document": 768,
+          "body": 768
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "document": 390,
+          "body": 390
+        },
+        {
+          "width": 360,
+          "viewport": 360,
+          "document": 360,
+          "body": 360
+        }
+      ],
+      "overflow_widths": [],
+      "form_ok": true,
+      "faq_ok": true,
+      "valid": true
+    },
+    {
+      "kind": "service",
+      "category": "krovelnye-raboty",
+      "slug": "vodostoki-i-krovelnye-elementy",
+      "url": "https://servis-remstroi.ru/uslugi/krovelnye-raboty/vodostoki-i-krovelnye-elementy/",
+      "http": 200,
+      "title": "Монтаж водостоков и кровельных элементов в Москве и области — Servis-Remstroi",
+      "description": "Устройство водосточной системы и кровельных узлов: желоба, трубы, воронки, карнизы, коньки, ендовы, фартуки и проходки. Комплектность зависит от крыши.",
+      "canonical": "https://servis-remstroi.ru/uslugi/krovelnye-raboty/vodostoki-i-krovelnye-elementy/",
+      "h1_count": 1,
+      "h1": "Водостоки и кровельные элементы",
+      "lang": "ru",
+      "body_chars": 11092,
+      "placeholders": [],
+      "deferred_dialog_images": [],
+      "bad_empty_images": [],
+      "broken_images": [],
+      "faq_count": 7,
+      "forms": [
+        {
+          "action": "/submit-application.php",
+          "method": "post",
+          "category": "krovelnye-raboty",
+          "slug": "vodostoki-i-krovelnye-elementy",
+          "type": "service",
+          "consent": true,
+          "privacy": true,
+          "honeypot": true
+        },
+        {
+          "action": "/submit-application.php",
+          "method": "post",
+          "category": null,
+          "slug": null,
+          "type": "callback",
+          "consent": true,
+          "privacy": true,
+          "honeypot": true
+        }
+      ],
+      "viewports": [
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "document": 1440,
+          "body": 1440
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "document": 1024,
+          "body": 1024
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "document": 768,
+          "body": 768
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "document": 390,
+          "body": 390
+        },
+        {
+          "width": 360,
+          "viewport": 360,
+          "document": 360,
+          "body": 360
+        }
+      ],
+      "overflow_widths": [],
+      "form_ok": true,
+      "faq_ok": true,
+      "valid": true
+    },
+    {
+      "kind": "service",
+      "category": "naruzhnaya-otdelka",
+      "slug": "kompleksnaya-otdelka-fasada",
+      "url": "https://servis-remstroi.ru/uslugi/naruzhnaya-otdelka/kompleksnaya-otdelka-fasada/",
+      "http": 200,
+      "title": "Комплексная отделка фасада дома в Москве и области — Servis-Remstroi",
+      "description": "Комплексная отделка фасада: обследование стен, подготовка основания, утепление при необходимости, облицовка и оформление примыканий. Состав и смета определяются по объекту.",
+      "canonical": "https://servis-remstroi.ru/uslugi/naruzhnaya-otdelka/kompleksnaya-otdelka-fasada/",
+      "h1_count": 1,
+      "h1": "Комплексная отделка фасада",
+      "lang": "ru",
+      "body_chars": 11168,
+      "placeholders": [],
+      "deferred_dialog_images": [],
+      "bad_empty_images": [],
+      "broken_images": [],
+      "faq_count": 8,
+      "forms": [
+        {
+          "action": "/submit-application.php",
+          "method": "post",
+          "category": "naruzhnaya-otdelka",
+          "slug": "kompleksnaya-otdelka-fasada",
+          "type": "service",
+          "consent": true,
+          "privacy": true,
+          "honeypot": true
+        },
+        {
+          "action": "/submit-application.php",
+          "method": "post",
+          "category": null,
+          "slug": null,
+          "type": "callback",
+          "consent": true,
+          "privacy": true,
+          "honeypot": true
+        }
+      ],
+      "viewports": [
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "document": 1440,
+          "body": 1440
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "document": 1024,
+          "body": 1024
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "document": 768,
+          "body": 768
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "document": 390,
+          "body": 390
+        },
+        {
+          "width": 360,
+          "viewport": 360,
+          "document": 360,
+          "body": 360
+        }
+      ],
+      "overflow_widths": [],
+      "form_ok": true,
+      "faq_ok": true,
+      "valid": true
+    },
+    {
+      "kind": "service",
+      "category": "naruzhnaya-otdelka",
+      "slug": "obshivka-saydingom",
+      "url": "https://servis-remstroi.ru/uslugi/naruzhnaya-otdelka/obshivka-saydingom/",
+      "http": 200,
+      "title": "Обшивка фасада сайдингом в Москве и области — Servis-Remstroi",
+      "description": "Обшивка дома сайдингом: осмотр основания, подбор облицовки, подсистема, оформление углов и проёмов, вентиляционный зазор и водоотвод. Состав работ и стоимость определяем по объекту.",
+      "canonical": "https://servis-remstroi.ru/uslugi/naruzhnaya-otdelka/obshivka-saydingom/",
+      "h1_count": 1,
+      "h1": "Обшивка сайдингом",
+      "lang": "ru",
+      "body_chars": 13231,
+      "placeholders": [],
+      "deferred_dialog_images": [],
+      "bad_empty_images": [],
+      "broken_images": [],
+      "faq_count": 9,
+      "forms": [
+        {
+          "action": "/submit-application.php",
+          "method": "post",
+          "category": "naruzhnaya-otdelka",
+          "slug": "obshivka-saydingom",
+          "type": "service",
+          "consent": true,
+          "privacy": true,
+          "honeypot": true
+        },
+        {
+          "action": "/submit-application.php",
+          "method": "post",
+          "category": null,
+          "slug": null,
+          "type": "callback",
+          "consent": true,
+          "privacy": true,
+          "honeypot": true
+        }
+      ],
+      "viewports": [
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "document": 1440,
+          "body": 1440
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "document": 1024,
+          "body": 1024
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "document": 768,
+          "body": 768
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "document": 390,
+          "body": 390
+        },
+        {
+          "width": 360,
+          "viewport": 360,
+          "document": 360,
+          "body": 360
+        }
+      ],
+      "overflow_widths": [],
+      "form_ok": true,
+      "faq_ok": true,
+      "valid": true
+    },
+    {
+      "kind": "service",
+      "category": "naruzhnaya-otdelka",
+      "slug": "otdelka-blok-hausom-i-derevom",
+      "url": "https://servis-remstroi.ru/uslugi/naruzhnaya-otdelka/otdelka-blok-hausom-i-derevom/",
+      "http": 200,
+      "title": "Отделка фасада блок-хаусом и деревом в Москве и области — Servis-Remstroi",
+      "description": "Деревянная облицовка фасада и блок-хаус: оценка стены, подсистема, вентиляционный зазор, углы, проёмы, защитная обработка и уход.",
+      "canonical": "https://servis-remstroi.ru/uslugi/naruzhnaya-otdelka/otdelka-blok-hausom-i-derevom/",
+      "h1_count": 1,
+      "h1": "Отделка блок-хаусом и деревом",
+      "lang": "ru",
+      "body_chars": 10530,
+      "placeholders": [],
+      "deferred_dialog_images": [],
+      "bad_empty_images": [],
+      "broken_images": [],
+      "faq_count": 8,
+      "forms": [
+        {
+          "action": "/submit-application.php",
+          "method": "post",
+          "category": "naruzhnaya-otdelka",
+          "slug": "otdelka-blok-hausom-i-derevom",
+          "type": "service",
+          "consent": true,
+          "privacy": true,
+          "honeypot": true
+        },
+        {
+          "action": "/submit-application.php",
+          "method": "post",
+          "category": null,
+          "slug": null,
+          "type": "callback",
+          "consent": true,
+          "privacy": true,
+          "honeypot": true
+        }
+      ],
+      "viewports": [
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "document": 1440,
+          "body": 1440
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "document": 1024,
+          "body": 1024
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "document": 768,
+          "body": 768
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "document": 390,
+          "body": 390
+        },
+        {
+          "width": 360,
+          "viewport": 360,
+          "document": 360,
+          "body": 360
+        }
+      ],
+      "overflow_widths": [],
+      "form_ok": true,
+      "faq_ok": true,
+      "valid": true
+    },
+    {
+      "kind": "service",
+      "category": "naruzhnaya-otdelka",
+      "slug": "uteplenie-fasada",
+      "url": "https://servis-remstroi.ru/uslugi/naruzhnaya-otdelka/uteplenie-fasada/",
+      "http": 200,
+      "title": "Утепление фасада частного дома в Москве и области — Servis-Remstroi",
+      "description": "Утепление фасада дома: оценка стен, выбор теплоизоляции, крепление, защитные слои и оформление оконных узлов. Решение зависит от конструкции здания.",
+      "canonical": "https://servis-remstroi.ru/uslugi/naruzhnaya-otdelka/uteplenie-fasada/",
+      "h1_count": 1,
+      "h1": "Утепление фасада",
+      "lang": "ru",
+      "body_chars": 10546,
+      "placeholders": [],
+      "deferred_dialog_images": [],
+      "bad_empty_images": [],
+      "broken_images": [],
+      "faq_count": 8,
+      "forms": [
+        {
+          "action": "/submit-application.php",
+          "method": "post",
+          "category": "naruzhnaya-otdelka",
+          "slug": "uteplenie-fasada",
+          "type": "service",
+          "consent": true,
+          "privacy": true,
+          "honeypot": true
+        },
+        {
+          "action": "/submit-application.php",
+          "method": "post",
+          "category": null,
+          "slug": null,
+          "type": "callback",
+          "consent": true,
+          "privacy": true,
+          "honeypot": true
+        }
+      ],
+      "viewports": [
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "document": 1440,
+          "body": 1440
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "document": 1024,
+          "body": 1024
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "document": 768,
+          "body": 768
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "document": 390,
+          "body": 390
+        },
+        {
+          "width": 360,
+          "viewport": 360,
+          "document": 360,
+          "body": 360
+        }
+      ],
+      "overflow_widths": [],
+      "form_ok": true,
+      "faq_ok": true,
+      "valid": true
+    },
+    {
+      "kind": "service",
+      "category": "naruzhnaya-otdelka",
+      "slug": "remont-i-vosstanovlenie-fasada",
+      "url": "https://servis-remstroi.ru/uslugi/naruzhnaya-otdelka/remont-i-vosstanovlenie-fasada/",
+      "http": 200,
+      "title": "Ремонт и восстановление фасада дома в Москве и области — Servis-Remstroi",
+      "description": "Ремонт фасада: обследование трещин и отслоений, локальное восстановление штукатурки и облицовки, ремонт примыканий и защита наружных стен.",
+      "canonical": "https://servis-remstroi.ru/uslugi/naruzhnaya-otdelka/remont-i-vosstanovlenie-fasada/",
+      "h1_count": 1,
+      "h1": "Ремонт и восстановление фасада",
+      "lang": "ru",
+      "body_chars": 10775,
+      "placeholders": [],
+      "deferred_dialog_images": [],
+      "bad_empty_images": [],
+      "broken_images": [],
+      "faq_count": 8,
+      "forms": [
+        {
+          "action": "/submit-application.php",
+          "method": "post",
+          "category": "naruzhnaya-otdelka",
+          "slug": "remont-i-vosstanovlenie-fasada",
+          "type": "service",
+          "consent": true,
+          "privacy": true,
+          "honeypot": true
+        },
+        {
+          "action": "/submit-application.php",
+          "method": "post",
+          "category": null,
+          "slug": null,
+          "type": "callback",
+          "consent": true,
+          "privacy": true,
+          "honeypot": true
+        }
+      ],
+      "viewports": [
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "document": 1440,
+          "body": 1440
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "document": 1024,
+          "body": 1024
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "document": 768,
+          "body": 768
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "document": 390,
+          "body": 390
+        },
+        {
+          "width": 360,
+          "viewport": 360,
+          "document": 360,
+          "body": 360
+        }
+      ],
+      "overflow_widths": [],
+      "form_ok": true,
+      "faq_ok": true,
+      "valid": true
+    },
+    {
+      "kind": "service",
+      "category": "naruzhnaya-otdelka",
+      "slug": "otdelka-tsokolya",
+      "url": "https://servis-remstroi.ru/uslugi/naruzhnaya-otdelka/otdelka-tsokolya/",
+      "http": 200,
+      "title": "Отделка цоколя дома в Москве и области — Servis-Remstroi",
+      "description": "Отделка цоколя: оценка основания, защита от влаги, ремонт поверхности, подбор облицовки и оформление примыкания к отмостке.",
+      "canonical": "https://servis-remstroi.ru/uslugi/naruzhnaya-otdelka/otdelka-tsokolya/",
+      "h1_count": 1,
+      "h1": "Отделка цоколя",
+      "lang": "ru",
+      "body_chars": 10056,
+      "placeholders": [],
+      "deferred_dialog_images": [],
+      "bad_empty_images": [],
+      "broken_images": [],
+      "faq_count": 8,
+      "forms": [
+        {
+          "action": "/submit-application.php",
+          "method": "post",
+          "category": "naruzhnaya-otdelka",
+          "slug": "otdelka-tsokolya",
+          "type": "service",
+          "consent": true,
+          "privacy": true,
+          "honeypot": true
+        },
+        {
+          "action": "/submit-application.php",
+          "method": "post",
+          "category": null,
+          "slug": null,
+          "type": "callback",
+          "consent": true,
+          "privacy": true,
+          "honeypot": true
+        }
+      ],
+      "viewports": [
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "document": 1440,
+          "body": 1440
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "document": 1024,
+          "body": 1024
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "document": 768,
+          "body": 768
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "document": 390,
+          "body": 390
+        },
+        {
+          "width": 360,
+          "viewport": 360,
+          "document": 360,
+          "body": 360
+        }
+      ],
+      "overflow_widths": [],
+      "form_ok": true,
+      "faq_ok": true,
+      "valid": true
+    },
+    {
+      "kind": "service",
+      "category": "naruzhnaya-otdelka",
+      "slug": "pokraska-i-zaschita-dereva",
+      "url": "https://servis-remstroi.ru/uslugi/naruzhnaya-otdelka/pokraska-i-zaschita-dereva/",
+      "http": 200,
+      "title": "Покраска и защита деревянного дома снаружи в Москве и области — Servis-Remstroi",
+      "description": "Покраска деревянного фасада: оценка старого покрытия, очистка и подготовка древесины, подбор наружного состава, обработка торцов и контроль нанесения.",
+      "canonical": "https://servis-remstroi.ru/uslugi/naruzhnaya-otdelka/pokraska-i-zaschita-dereva/",
+      "h1_count": 1,
+      "h1": "Покраска и защита дерева",
+      "lang": "ru",
+      "body_chars": 10583,
+      "placeholders": [],
+      "deferred_dialog_images": [],
+      "bad_empty_images": [],
+      "broken_images": [],
+      "faq_count": 8,
+      "forms": [
+        {
+          "action": "/submit-application.php",
+          "method": "post",
+          "category": "naruzhnaya-otdelka",
+          "slug": "pokraska-i-zaschita-dereva",
+          "type": "service",
+          "consent": true,
+          "privacy": true,
+          "honeypot": true
+        },
+        {
+          "action": "/submit-application.php",
+          "method": "post",
+          "category": null,
+          "slug": null,
+          "type": "callback",
+          "consent": true,
+          "privacy": true,
+          "honeypot": true
+        }
+      ],
+      "viewports": [
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "document": 1440,
+          "body": 1440
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "document": 1024,
+          "body": 1024
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "document": 768,
+          "body": 768
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "document": 390,
+          "body": 390
+        },
+        {
+          "width": 360,
+          "viewport": 360,
+          "document": 360,
+          "body": 360
+        }
+      ],
+      "overflow_widths": [],
+      "form_ok": true,
+      "faq_ok": true,
+      "valid": true
+    },
+    {
+      "kind": "service",
+      "category": "naruzhnaya-otdelka",
+      "slug": "obnovlenie-vneshnego-vida-doma",
+      "url": "https://servis-remstroi.ru/uslugi/naruzhnaya-otdelka/obnovlenie-vneshnego-vida-doma/",
+      "http": 200,
+      "title": "Обновление внешнего вида и фасада дома в Москве и области — Servis-Remstroi",
+      "description": "Обновление фасада дома: осмотр существующей отделки, локальный ремонт, покраска, облицовка, обновление цоколя и оформление наружных узлов.",
+      "canonical": "https://servis-remstroi.ru/uslugi/naruzhnaya-otdelka/obnovlenie-vneshnego-vida-doma/",
+      "h1_count": 1,
+      "h1": "Обновление внешнего вида дома",
+      "lang": "ru",
+      "body_chars": 10243,
+      "placeholders": [],
+      "deferred_dialog_images": [],
+      "bad_empty_images": [],
+      "broken_images": [],
+      "faq_count": 8,
+      "forms": [
+        {
+          "action": "/submit-application.php",
+          "method": "post",
+          "category": "naruzhnaya-otdelka",
+          "slug": "obnovlenie-vneshnego-vida-doma",
+          "type": "service",
+          "consent": true,
+          "privacy": true,
+          "honeypot": true
+        },
+        {
+          "action": "/submit-application.php",
+          "method": "post",
+          "category": null,
+          "slug": null,
+          "type": "callback",
+          "consent": true,
+          "privacy": true,
+          "honeypot": true
+        }
+      ],
+      "viewports": [
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "document": 1440,
+          "body": 1440
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "document": 1024,
+          "body": 1024
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "document": 768,
+          "body": 768
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "document": 390,
+          "body": 390
+        },
+        {
+          "width": 360,
+          "viewport": 360,
+          "document": 360,
+          "body": 360
+        }
+      ],
+      "overflow_widths": [],
+      "form_ok": true,
+      "faq_ok": true,
+      "valid": true
+    },
+    {
+      "kind": "service",
+      "category": "vnutrennyaya-otdelka",
+      "slug": "chernovaya-i-chistovaya-otdelka",
+      "url": "https://servis-remstroi.ru/uslugi/vnutrennyaya-otdelka/chernovaya-i-chistovaya-otdelka/",
+      "http": 200,
+      "title": "Черновая и чистовая отделка дома в Москве и области — Servis-Remstroi",
+      "description": "Черновая и чистовая отделка помещений: подготовка оснований, инженерные вводы, выравнивание стен и полов, монтаж покрытий и финишная приёмка.",
+      "canonical": "https://servis-remstroi.ru/uslugi/vnutrennyaya-otdelka/chernovaya-i-chistovaya-otdelka/",
+      "h1_count": 1,
+      "h1": "Черновая и чистовая отделка",
+      "lang": "ru",
+      "body_chars": 10274,
+      "placeholders": [],
+      "deferred_dialog_images": [],
+      "bad_empty_images": [],
+      "broken_images": [],
+      "faq_count": 8,
+      "forms": [
+        {
+          "action": "/submit-application.php",
+          "method": "post",
+          "category": "vnutrennyaya-otdelka",
+          "slug": "chernovaya-i-chistovaya-otdelka",
+          "type": "service",
+          "consent": true,
+          "privacy": true,
+          "honeypot": true
+        },
+        {
+          "action": "/submit-application.php",
+          "method": "post",
+          "category": null,
+          "slug": null,
+          "type": "callback",
+          "consent": true,
+          "privacy": true,
+          "honeypot": true
+        }
+      ],
+      "viewports": [
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "document": 1440,
+          "body": 1440
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "document": 1024,
+          "body": 1024
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "document": 768,
+          "body": 768
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "document": 390,
+          "body": 390
+        },
+        {
+          "width": 360,
+          "viewport": 360,
+          "document": 360,
+          "body": 360
+        }
+      ],
+      "overflow_widths": [],
+      "form_ok": true,
+      "faq_ok": true,
+      "valid": true
+    },
+    {
+      "kind": "service",
+      "category": "vnutrennyaya-otdelka",
+      "slug": "shtukaturka-i-shpaklyovka",
+      "url": "https://servis-remstroi.ru/uslugi/vnutrennyaya-otdelka/shtukaturka-i-shpaklyovka/",
+      "http": 200,
+      "title": "Штукатурка и шпаклёвка стен в Москве и области — Servis-Remstroi",
+      "description": "Штукатурка и шпаклёвка стен: оценка основания, выставление плоскостей, подготовка углов и проёмов, выравнивание и подготовка под финиш.",
+      "canonical": "https://servis-remstroi.ru/uslugi/vnutrennyaya-otdelka/shtukaturka-i-shpaklyovka/",
+      "h1_count": 1,
+      "h1": "Штукатурка и шпаклёвка",
+      "lang": "ru",
+      "body_chars": 9841,
+      "placeholders": [],
+      "deferred_dialog_images": [],
+      "bad_empty_images": [],
+      "broken_images": [],
+      "faq_count": 8,
+      "forms": [
+        {
+          "action": "/submit-application.php",
+          "method": "post",
+          "category": "vnutrennyaya-otdelka",
+          "slug": "shtukaturka-i-shpaklyovka",
+          "type": "service",
+          "consent": true,
+          "privacy": true,
+          "honeypot": true
+        },
+        {
+          "action": "/submit-application.php",
+          "method": "post",
+          "category": null,
+          "slug": null,
+          "type": "callback",
+          "consent": true,
+          "privacy": true,
+          "honeypot": true
+        }
+      ],
+      "viewports": [
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "document": 1440,
+          "body": 1440
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "document": 1024,
+          "body": 1024
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "document": 768,
+          "body": 768
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "document": 390,
+          "body": 390
+        },
+        {
+          "width": 360,
+          "viewport": 360,
+          "document": 360,
+          "body": 360
+        }
+      ],
+      "overflow_widths": [],
+      "form_ok": true,
+      "faq_ok": true,
+      "valid": true
+    },
+    {
+      "kind": "service",
+      "category": "vnutrennyaya-otdelka",
+      "slug": "montazh-gipsokartona",
+      "url": "https://servis-remstroi.ru/uslugi/vnutrennyaya-otdelka/montazh-gipsokartona/",
+      "http": 200,
+      "title": "Монтаж гипсокартона на стены и потолок в Москве и области — Servis-Remstroi",
+      "description": "Монтаж гипсокартона: каркас или клеевой способ, разметка, профили, листы, усиления, проёмы, швы и подготовка поверхности под финиш.",
+      "canonical": "https://servis-remstroi.ru/uslugi/vnutrennyaya-otdelka/montazh-gipsokartona/",
+      "h1_count": 1,
+      "h1": "Монтаж гипсокартона",
+      "lang": "ru",
+      "body_chars": 9591,
+      "placeholders": [],
+      "deferred_dialog_images": [],
+      "bad_empty_images": [],
+      "broken_images": [],
+      "faq_count": 8,
+      "forms": [
+        {
+          "action": "/submit-application.php",
+          "method": "post",
+          "category": "vnutrennyaya-otdelka",
+          "slug": "montazh-gipsokartona",
+          "type": "service",
+          "consent": true,
+          "privacy": true,
+          "honeypot": true
+        },
+        {
+          "action": "/submit-application.php",
+          "method": "post",
+          "category": null,
+          "slug": null,
+          "type": "callback",
+          "consent": true,
+          "privacy": true,
+          "honeypot": true
+        }
+      ],
+      "viewports": [
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "document": 1440,
+          "body": 1440
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "document": 1024,
+          "body": 1024
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "document": 768,
+          "body": 768
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "document": 390,
+          "body": 390
+        },
+        {
+          "width": 360,
+          "viewport": 360,
+          "document": 360,
+          "body": 360
+        }
+      ],
+      "overflow_widths": [],
+      "form_ok": true,
+      "faq_ok": true,
+      "valid": true
+    },
+    {
+      "kind": "service",
+      "category": "vnutrennyaya-otdelka",
+      "slug": "pokraska-sten-i-potolkov",
+      "url": "https://servis-remstroi.ru/uslugi/vnutrennyaya-otdelka/pokraska-sten-i-potolkov/",
+      "http": 200,
+      "title": "Покраска стен и потолков в Москве и области — Servis-Remstroi",
+      "description": "Покраска стен и потолков: оценка и подготовка основания, шпаклёвка и шлифование при необходимости, грунтование и нанесение финишных слоёв.",
+      "canonical": "https://servis-remstroi.ru/uslugi/vnutrennyaya-otdelka/pokraska-sten-i-potolkov/",
+      "h1_count": 1,
+      "h1": "Покраска стен и потолков",
+      "lang": "ru",
+      "body_chars": 9420,
+      "placeholders": [],
+      "deferred_dialog_images": [],
+      "bad_empty_images": [],
+      "broken_images": [],
+      "faq_count": 8,
+      "forms": [
+        {
+          "action": "/submit-application.php",
+          "method": "post",
+          "category": "vnutrennyaya-otdelka",
+          "slug": "pokraska-sten-i-potolkov",
+          "type": "service",
+          "consent": true,
+          "privacy": true,
+          "honeypot": true
+        },
+        {
+          "action": "/submit-application.php",
+          "method": "post",
+          "category": null,
+          "slug": null,
+          "type": "callback",
+          "consent": true,
+          "privacy": true,
+          "honeypot": true
+        }
+      ],
+      "viewports": [
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "document": 1440,
+          "body": 1440
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "document": 1024,
+          "body": 1024
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "document": 768,
+          "body": 768
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "document": 390,
+          "body": 390
+        },
+        {
+          "width": 360,
+          "viewport": 360,
+          "document": 360,
+          "body": 360
+        }
+      ],
+      "overflow_widths": [],
+      "form_ok": true,
+      "faq_ok": true,
+      "valid": true
+    },
+    {
+      "kind": "service",
+      "category": "vnutrennyaya-otdelka",
+      "slug": "otdelka-potolkov",
+      "url": "https://servis-remstroi.ru/uslugi/vnutrennyaya-otdelka/otdelka-potolkov/",
+      "http": 200,
+      "title": "Отделка потолков в Москве и области — Servis-Remstroi",
+      "description": "Отделка потолков: подготовка перекрытия, выравнивание, гипсокартонные и панельные решения, ниши, световые выводы и финишное покрытие.",
+      "canonical": "https://servis-remstroi.ru/uslugi/vnutrennyaya-otdelka/otdelka-potolkov/",
+      "h1_count": 1,
+      "h1": "Отделка потолков",
+      "lang": "ru",
+      "body_chars": 9308,
+      "placeholders": [],
+      "deferred_dialog_images": [],
+      "bad_empty_images": [],
+      "broken_images": [],
+      "faq_count": 8,
+      "forms": [
+        {
+          "action": "/submit-application.php",
+          "method": "post",
+          "category": "vnutrennyaya-otdelka",
+          "slug": "otdelka-potolkov",
+          "type": "service",
+          "consent": true,
+          "privacy": true,
+          "honeypot": true
+        },
+        {
+          "action": "/submit-application.php",
+          "method": "post",
+          "category": null,
+          "slug": null,
+          "type": "callback",
+          "consent": true,
+          "privacy": true,
+          "honeypot": true
+        }
+      ],
+      "viewports": [
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "document": 1440,
+          "body": 1440
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "document": 1024,
+          "body": 1024
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "document": 768,
+          "body": 768
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "document": 390,
+          "body": 390
+        },
+        {
+          "width": 360,
+          "viewport": 360,
+          "document": 360,
+          "body": 360
+        }
+      ],
+      "overflow_widths": [],
+      "form_ok": true,
+      "faq_ok": true,
+      "valid": true
+    },
+    {
+      "kind": "service",
+      "category": "vnutrennyaya-otdelka",
+      "slug": "ukladka-laminata-i-napolnyh-pokrytiy",
+      "url": "https://servis-remstroi.ru/uslugi/vnutrennyaya-otdelka/ukladka-laminata-i-napolnyh-pokrytiy/",
+      "http": 200,
+      "title": "Укладка ламината и напольных покрытий в Москве и области — Servis-Remstroi",
+      "description": "Укладка ламината и напольных покрытий: проверка основания, подготовка пола, подложка, раскладка, стыки, зазоры и монтаж плинтусов.",
+      "canonical": "https://servis-remstroi.ru/uslugi/vnutrennyaya-otdelka/ukladka-laminata-i-napolnyh-pokrytiy/",
+      "h1_count": 1,
+      "h1": "Укладка ламината и напольных покрытий",
+      "lang": "ru",
+      "body_chars": 9781,
+      "placeholders": [],
+      "deferred_dialog_images": [],
+      "bad_empty_images": [],
+      "broken_images": [],
+      "faq_count": 8,
+      "forms": [
+        {
+          "action": "/submit-application.php",
+          "method": "post",
+          "category": "vnutrennyaya-otdelka",
+          "slug": "ukladka-laminata-i-napolnyh-pokrytiy",
+          "type": "service",
+          "consent": true,
+          "privacy": true,
+          "honeypot": true
+        },
+        {
+          "action": "/submit-application.php",
+          "method": "post",
+          "category": null,
+          "slug": null,
+          "type": "callback",
+          "consent": true,
+          "privacy": true,
+          "honeypot": true
+        }
+      ],
+      "viewports": [
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "document": 1440,
+          "body": 1440
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "document": 1024,
+          "body": 1024
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "document": 768,
+          "body": 768
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "document": 390,
+          "body": 390
+        },
+        {
+          "width": 360,
+          "viewport": 360,
+          "document": 360,
+          "body": 360
+        }
+      ],
+      "overflow_widths": [],
+      "form_ok": true,
+      "faq_ok": true,
+      "valid": true
+    },
+    {
+      "kind": "service",
+      "category": "vnutrennyaya-otdelka",
+      "slug": "ukladka-plitki",
+      "url": "https://servis-remstroi.ru/uslugi/vnutrennyaya-otdelka/ukladka-plitki/",
+      "http": 200,
+      "title": "Укладка плитки на пол и стены в Москве и области — Servis-Remstroi",
+      "description": "Укладка плитки: проверка основания, гидроизоляция влажных зон по задаче, раскладка, подбор клеевой системы, затирка и оформление углов и примыканий.",
+      "canonical": "https://servis-remstroi.ru/uslugi/vnutrennyaya-otdelka/ukladka-plitki/",
+      "h1_count": 1,
+      "h1": "Укладка плитки",
+      "lang": "ru",
+      "body_chars": 9562,
+      "placeholders": [],
+      "deferred_dialog_images": [],
+      "bad_empty_images": [],
+      "broken_images": [],
+      "faq_count": 8,
+      "forms": [
+        {
+          "action": "/submit-application.php",
+          "method": "post",
+          "category": "vnutrennyaya-otdelka",
+          "slug": "ukladka-plitki",
+          "type": "service",
+          "consent": true,
+          "privacy": true,
+          "honeypot": true
+        },
+        {
+          "action": "/submit-application.php",
+          "method": "post",
+          "category": null,
+          "slug": null,
+          "type": "callback",
+          "consent": true,
+          "privacy": true,
+          "honeypot": true
+        }
+      ],
+      "viewports": [
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "document": 1440,
+          "body": 1440
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "document": 1024,
+          "body": 1024
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "document": 768,
+          "body": 768
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "document": 390,
+          "body": 390
+        },
+        {
+          "width": 360,
+          "viewport": 360,
+          "document": 360,
+          "body": 360
+        }
+      ],
+      "overflow_widths": [],
+      "form_ok": true,
+      "faq_ok": true,
+      "valid": true
+    },
+    {
+      "kind": "service",
+      "category": "vnutrennyaya-otdelka",
+      "slug": "otdelka-panelyami-i-derevom",
+      "url": "https://servis-remstroi.ru/uslugi/vnutrennyaya-otdelka/otdelka-panelyami-i-derevom/",
+      "http": 200,
+      "title": "Отделка стен панелями и деревом в Москве и области — Servis-Remstroi",
+      "description": "Отделка стен панелями и деревом: проверка основания, подсистема, раскладка, крепление, оформление углов, проёмов и защитная обработка древесины.",
+      "canonical": "https://servis-remstroi.ru/uslugi/vnutrennyaya-otdelka/otdelka-panelyami-i-derevom/",
+      "h1_count": 1,
+      "h1": "Отделка панелями и деревом",
+      "lang": "ru",
+      "body_chars": 9510,
+      "placeholders": [],
+      "deferred_dialog_images": [],
+      "bad_empty_images": [],
+      "broken_images": [],
+      "faq_count": 8,
+      "forms": [
+        {
+          "action": "/submit-application.php",
+          "method": "post",
+          "category": "vnutrennyaya-otdelka",
+          "slug": "otdelka-panelyami-i-derevom",
+          "type": "service",
+          "consent": true,
+          "privacy": true,
+          "honeypot": true
+        },
+        {
+          "action": "/submit-application.php",
+          "method": "post",
+          "category": null,
+          "slug": null,
+          "type": "callback",
+          "consent": true,
+          "privacy": true,
+          "honeypot": true
+        }
+      ],
+      "viewports": [
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "document": 1440,
+          "body": 1440
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "document": 1024,
+          "body": 1024
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "document": 768,
+          "body": 768
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "document": 390,
+          "body": 390
+        },
+        {
+          "width": 360,
+          "viewport": 360,
+          "document": 360,
+          "body": 360
+        }
+      ],
+      "overflow_widths": [],
+      "form_ok": true,
+      "faq_ok": true,
+      "valid": true
+    },
+    {
+      "kind": "service",
+      "category": "remont-i-rekonstrukciya",
+      "slug": "kompleksnyy-remont-domov",
+      "url": "https://servis-remstroi.ru/uslugi/remont-i-rekonstrukciya/kompleksnyy-remont-domov/",
+      "http": 200,
+      "title": "Комплексный ремонт частных домов в Москве и области — Servis-Remstroi",
+      "description": "Комплексный ремонт дома: обследование состояния, планирование этапов, ремонт конструкций, инженерных и отделочных систем в согласованном объёме.",
+      "canonical": "https://servis-remstroi.ru/uslugi/remont-i-rekonstrukciya/kompleksnyy-remont-domov/",
+      "h1_count": 1,
+      "h1": "Комплексный ремонт домов",
+      "lang": "ru",
+      "body_chars": 10980,
+      "placeholders": [],
+      "deferred_dialog_images": [],
+      "bad_empty_images": [],
+      "broken_images": [],
+      "faq_count": 8,
+      "forms": [
+        {
+          "action": "/submit-application.php",
+          "method": "post",
+          "category": "remont-i-rekonstrukciya",
+          "slug": "kompleksnyy-remont-domov",
+          "type": "service",
+          "consent": true,
+          "privacy": true,
+          "honeypot": true
+        },
+        {
+          "action": "/submit-application.php",
+          "method": "post",
+          "category": null,
+          "slug": null,
+          "type": "callback",
+          "consent": true,
+          "privacy": true,
+          "honeypot": true
+        }
+      ],
+      "viewports": [
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "document": 1440,
+          "body": 1440
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "document": 1024,
+          "body": 1024
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "document": 768,
+          "body": 768
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "document": 390,
+          "body": 390
+        },
+        {
+          "width": 360,
+          "viewport": 360,
+          "document": 360,
+          "body": 360
+        }
+      ],
+      "overflow_widths": [],
+      "form_ok": true,
+      "faq_ok": true,
+      "valid": true
+    },
+    {
+      "kind": "service",
+      "category": "remont-i-rekonstrukciya",
+      "slug": "kapitalnyy-remont",
+      "url": "https://servis-remstroi.ru/uslugi/remont-i-rekonstrukciya/kapitalnyy-remont/",
+      "http": 200,
+      "title": "Капитальный ремонт дома в Москве и области — Servis-Remstroi",
+      "description": "Капитальный ремонт дома: оценка конструкций, демонтаж изношенных элементов, восстановление узлов и инженерных систем, отделка и контроль этапов.",
+      "canonical": "https://servis-remstroi.ru/uslugi/remont-i-rekonstrukciya/kapitalnyy-remont/",
+      "h1_count": 1,
+      "h1": "Капитальный ремонт",
+      "lang": "ru",
+      "body_chars": 10310,
+      "placeholders": [],
+      "deferred_dialog_images": [],
+      "bad_empty_images": [],
+      "broken_images": [],
+      "faq_count": 8,
+      "forms": [
+        {
+          "action": "/submit-application.php",
+          "method": "post",
+          "category": "remont-i-rekonstrukciya",
+          "slug": "kapitalnyy-remont",
+          "type": "service",
+          "consent": true,
+          "privacy": true,
+          "honeypot": true
+        },
+        {
+          "action": "/submit-application.php",
+          "method": "post",
+          "category": null,
+          "slug": null,
+          "type": "callback",
+          "consent": true,
+          "privacy": true,
+          "honeypot": true
+        }
+      ],
+      "viewports": [
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "document": 1440,
+          "body": 1440
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "document": 1024,
+          "body": 1024
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "document": 768,
+          "body": 768
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "document": 390,
+          "body": 390
+        },
+        {
+          "width": 360,
+          "viewport": 360,
+          "document": 360,
+          "body": 360
+        }
+      ],
+      "overflow_widths": [],
+      "form_ok": true,
+      "faq_ok": true,
+      "valid": true
+    },
+    {
+      "kind": "service",
+      "category": "remont-i-rekonstrukciya",
+      "slug": "remont-derevyannyh-domov",
+      "url": "https://servis-remstroi.ru/uslugi/remont-i-rekonstrukciya/remont-derevyannyh-domov/",
+      "http": 200,
+      "title": "Ремонт деревянных домов в Москве и области — Servis-Remstroi",
+      "description": "Ремонт деревянного дома: осмотр венцов, стен и перекрытий, оценка влаги и биопоражений, восстановление элементов, защита древесины и отделка.",
+      "canonical": "https://servis-remstroi.ru/uslugi/remont-i-rekonstrukciya/remont-derevyannyh-domov/",
+      "h1_count": 1,
+      "h1": "Ремонт деревянных домов",
+      "lang": "ru",
+      "body_chars": 10257,
+      "placeholders": [],
+      "deferred_dialog_images": [],
+      "bad_empty_images": [],
+      "broken_images": [],
+      "faq_count": 8,
+      "forms": [
+        {
+          "action": "/submit-application.php",
+          "method": "post",
+          "category": "remont-i-rekonstrukciya",
+          "slug": "remont-derevyannyh-domov",
+          "type": "service",
+          "consent": true,
+          "privacy": true,
+          "honeypot": true
+        },
+        {
+          "action": "/submit-application.php",
+          "method": "post",
+          "category": null,
+          "slug": null,
+          "type": "callback",
+          "consent": true,
+          "privacy": true,
+          "honeypot": true
+        }
+      ],
+      "viewports": [
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "document": 1440,
+          "body": 1440
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "document": 1024,
+          "body": 1024
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "document": 768,
+          "body": 768
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "document": 390,
+          "body": 390
+        },
+        {
+          "width": 360,
+          "viewport": 360,
+          "document": 360,
+          "body": 360
+        }
+      ],
+      "overflow_widths": [],
+      "form_ok": true,
+      "faq_ok": true,
+      "valid": true
+    },
+    {
+      "kind": "service",
+      "category": "remont-i-rekonstrukciya",
+      "slug": "rekonstruktsiya-zdaniy",
+      "url": "https://servis-remstroi.ru/uslugi/remont-i-rekonstrukciya/rekonstruktsiya-zdaniy/",
+      "http": 200,
+      "title": "Реконструкция зданий и частных домов в Москве и области — Servis-Remstroi",
+      "description": "Реконструкция здания: оценка существующей конструкции, уточнение задачи, подготовка технических решений, работы по изменению и восстановлению объекта.",
+      "canonical": "https://servis-remstroi.ru/uslugi/remont-i-rekonstrukciya/rekonstruktsiya-zdaniy/",
+      "h1_count": 1,
+      "h1": "Реконструкция зданий",
+      "lang": "ru",
+      "body_chars": 10277,
+      "placeholders": [],
+      "deferred_dialog_images": [],
+      "bad_empty_images": [],
+      "broken_images": [],
+      "faq_count": 8,
+      "forms": [
+        {
+          "action": "/submit-application.php",
+          "method": "post",
+          "category": "remont-i-rekonstrukciya",
+          "slug": "rekonstruktsiya-zdaniy",
+          "type": "service",
+          "consent": true,
+          "privacy": true,
+          "honeypot": true
+        },
+        {
+          "action": "/submit-application.php",
+          "method": "post",
+          "category": null,
+          "slug": null,
+          "type": "callback",
+          "consent": true,
+          "privacy": true,
+          "honeypot": true
+        }
+      ],
+      "viewports": [
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "document": 1440,
+          "body": 1440
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "document": 1024,
+          "body": 1024
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "document": 768,
+          "body": 768
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "document": 390,
+          "body": 390
+        },
+        {
+          "width": 360,
+          "viewport": 360,
+          "document": 360,
+          "body": 360
+        }
+      ],
+      "overflow_widths": [],
+      "form_ok": true,
+      "faq_ok": true,
+      "valid": true
+    },
+    {
+      "kind": "service",
+      "category": "remont-i-rekonstrukciya",
+      "slug": "vosstanovlenie-konstruktsiy",
+      "url": "https://servis-remstroi.ru/uslugi/remont-i-rekonstrukciya/vosstanovlenie-konstruktsiy/",
+      "http": 200,
+      "title": "Восстановление строительных конструкций в Москве и области — Servis-Remstroi",
+      "description": "Восстановление конструкций дома: осмотр повреждений, определение причин, согласование технического решения, ремонт и контроль узлов.",
+      "canonical": "https://servis-remstroi.ru/uslugi/remont-i-rekonstrukciya/vosstanovlenie-konstruktsiy/",
+      "h1_count": 1,
+      "h1": "Восстановление конструкций",
+      "lang": "ru",
+      "body_chars": 10271,
+      "placeholders": [],
+      "deferred_dialog_images": [],
+      "bad_empty_images": [],
+      "broken_images": [],
+      "faq_count": 8,
+      "forms": [
+        {
+          "action": "/submit-application.php",
+          "method": "post",
+          "category": "remont-i-rekonstrukciya",
+          "slug": "vosstanovlenie-konstruktsiy",
+          "type": "service",
+          "consent": true,
+          "privacy": true,
+          "honeypot": true
+        },
+        {
+          "action": "/submit-application.php",
+          "method": "post",
+          "category": null,
+          "slug": null,
+          "type": "callback",
+          "consent": true,
+          "privacy": true,
+          "honeypot": true
+        }
+      ],
+      "viewports": [
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "document": 1440,
+          "body": 1440
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "document": 1024,
+          "body": 1024
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "document": 768,
+          "body": 768
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "document": 390,
+          "body": 390
+        },
+        {
+          "width": 360,
+          "viewport": 360,
+          "document": 360,
+          "body": 360
+        }
+      ],
+      "overflow_widths": [],
+      "form_ok": true,
+      "faq_ok": true,
+      "valid": true
+    },
+    {
+      "kind": "service",
+      "category": "remont-i-rekonstrukciya",
+      "slug": "zamena-povrezhdyonnyh-elementov",
+      "url": "https://servis-remstroi.ru/uslugi/remont-i-rekonstrukciya/zamena-povrezhdyonnyh-elementov/",
+      "http": 200,
+      "title": "Замена повреждённых элементов дома в Москве и области — Servis-Remstroi",
+      "description": "Замена повреждённых элементов здания: оценка дефекта, определение границ демонтажа, временное крепление, монтаж нового элемента и восстановление узлов.",
+      "canonical": "https://servis-remstroi.ru/uslugi/remont-i-rekonstrukciya/zamena-povrezhdyonnyh-elementov/",
+      "h1_count": 1,
+      "h1": "Замена повреждённых элементов",
+      "lang": "ru",
+      "body_chars": 9735,
+      "placeholders": [],
+      "deferred_dialog_images": [],
+      "bad_empty_images": [],
+      "broken_images": [],
+      "faq_count": 8,
+      "forms": [
+        {
+          "action": "/submit-application.php",
+          "method": "post",
+          "category": "remont-i-rekonstrukciya",
+          "slug": "zamena-povrezhdyonnyh-elementov",
+          "type": "service",
+          "consent": true,
+          "privacy": true,
+          "honeypot": true
+        },
+        {
+          "action": "/submit-application.php",
+          "method": "post",
+          "category": null,
+          "slug": null,
+          "type": "callback",
+          "consent": true,
+          "privacy": true,
+          "honeypot": true
+        }
+      ],
+      "viewports": [
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "document": 1440,
+          "body": 1440
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "document": 1024,
+          "body": 1024
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "document": 768,
+          "body": 768
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "document": 390,
+          "body": 390
+        },
+        {
+          "width": 360,
+          "viewport": 360,
+          "document": 360,
+          "body": 360
+        }
+      ],
+      "overflow_widths": [],
+      "form_ok": true,
+      "faq_ok": true,
+      "valid": true
+    },
+    {
+      "kind": "service",
+      "category": "remont-i-rekonstrukciya",
+      "slug": "remont-pristroek",
+      "url": "https://servis-remstroi.ru/uslugi/remont-i-rekonstrukciya/remont-pristroek/",
+      "http": 200,
+      "title": "Ремонт пристроек к дому в Москве и области — Servis-Remstroi",
+      "description": "Ремонт пристройки: осмотр основания и примыкания к дому, оценка кровли, стен и пола, восстановление узлов и отделки.",
+      "canonical": "https://servis-remstroi.ru/uslugi/remont-i-rekonstrukciya/remont-pristroek/",
+      "h1_count": 1,
+      "h1": "Ремонт пристроек",
+      "lang": "ru",
+      "body_chars": 9863,
+      "placeholders": [],
+      "deferred_dialog_images": [],
+      "bad_empty_images": [],
+      "broken_images": [],
+      "faq_count": 8,
+      "forms": [
+        {
+          "action": "/submit-application.php",
+          "method": "post",
+          "category": "remont-i-rekonstrukciya",
+          "slug": "remont-pristroek",
+          "type": "service",
+          "consent": true,
+          "privacy": true,
+          "honeypot": true
+        },
+        {
+          "action": "/submit-application.php",
+          "method": "post",
+          "category": null,
+          "slug": null,
+          "type": "callback",
+          "consent": true,
+          "privacy": true,
+          "honeypot": true
+        }
+      ],
+      "viewports": [
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "document": 1440,
+          "body": 1440
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "document": 1024,
+          "body": 1024
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "document": 768,
+          "body": 768
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "document": 390,
+          "body": 390
+        },
+        {
+          "width": 360,
+          "viewport": 360,
+          "document": 360,
+          "body": 360
+        }
+      ],
+      "overflow_widths": [],
+      "form_ok": true,
+      "faq_ok": true,
+      "valid": true
+    },
+    {
+      "kind": "service",
+      "category": "remont-i-rekonstrukciya",
+      "slug": "remont-otdelnyh-pomescheniy",
+      "url": "https://servis-remstroi.ru/uslugi/remont-i-rekonstrukciya/remont-otdelnyh-pomescheniy/",
+      "http": 200,
+      "title": "Ремонт отдельных помещений дома в Москве и области — Servis-Remstroi",
+      "description": "Ремонт отдельных помещений: осмотр комнаты, подготовка стен, пола и потолка, обновление покрытий, локальный ремонт и согласование этапов.",
+      "canonical": "https://servis-remstroi.ru/uslugi/remont-i-rekonstrukciya/remont-otdelnyh-pomescheniy/",
+      "h1_count": 1,
+      "h1": "Ремонт отдельных помещений",
+      "lang": "ru",
+      "body_chars": 9595,
+      "placeholders": [],
+      "deferred_dialog_images": [],
+      "bad_empty_images": [],
+      "broken_images": [],
+      "faq_count": 8,
+      "forms": [
+        {
+          "action": "/submit-application.php",
+          "method": "post",
+          "category": "remont-i-rekonstrukciya",
+          "slug": "remont-otdelnyh-pomescheniy",
+          "type": "service",
+          "consent": true,
+          "privacy": true,
+          "honeypot": true
+        },
+        {
+          "action": "/submit-application.php",
+          "method": "post",
+          "category": null,
+          "slug": null,
+          "type": "callback",
+          "consent": true,
+          "privacy": true,
+          "honeypot": true
+        }
+      ],
+      "viewports": [
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "document": 1440,
+          "body": 1440
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "document": 1024,
+          "body": 1024
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "document": 768,
+          "body": 768
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "document": 390,
+          "body": 390
+        },
+        {
+          "width": 360,
+          "viewport": 360,
+          "document": 360,
+          "body": 360
+        }
+      ],
+      "overflow_widths": [],
+      "form_ok": true,
+      "faq_ok": true,
+      "valid": true
+    },
+    {
+      "kind": "service",
+      "category": "pristroiki-i-dop-raboty",
+      "slug": "stroitelstvo-pristroek",
+      "url": "https://servis-remstroi.ru/uslugi/pristroiki-i-dop-raboty/stroitelstvo-pristroek/",
+      "http": 200,
+      "title": "Строительство пристроек к дому в Москве и области — Servis-Remstroi",
+      "description": "Строительство пристройки к дому: оценка существующего здания, основание, каркас или стены, кровля, примыкания и согласование этапов.",
+      "canonical": "https://servis-remstroi.ru/uslugi/pristroiki-i-dop-raboty/stroitelstvo-pristroek/",
+      "h1_count": 1,
+      "h1": "Строительство пристроек",
+      "lang": "ru",
+      "body_chars": 10134,
+      "placeholders": [],
+      "deferred_dialog_images": [],
+      "bad_empty_images": [],
+      "broken_images": [],
+      "faq_count": 8,
+      "forms": [
+        {
+          "action": "/submit-application.php",
+          "method": "post",
+          "category": "pristroiki-i-dop-raboty",
+          "slug": "stroitelstvo-pristroek",
+          "type": "service",
+          "consent": true,
+          "privacy": true,
+          "honeypot": true
+        },
+        {
+          "action": "/submit-application.php",
+          "method": "post",
+          "category": null,
+          "slug": null,
+          "type": "callback",
+          "consent": true,
+          "privacy": true,
+          "honeypot": true
+        }
+      ],
+      "viewports": [
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "document": 1440,
+          "body": 1440
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "document": 1024,
+          "body": 1024
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "document": 768,
+          "body": 768
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "document": 390,
+          "body": 390
+        },
+        {
+          "width": 360,
+          "viewport": 360,
+          "document": 360,
+          "body": 360
+        }
+      ],
+      "overflow_widths": [],
+      "form_ok": true,
+      "faq_ok": true,
+      "valid": true
+    },
+    {
+      "kind": "service",
+      "category": "pristroiki-i-dop-raboty",
+      "slug": "terrasy-i-verandy",
+      "url": "https://servis-remstroi.ru/uslugi/pristroiki-i-dop-raboty/terrasy-i-verandy/",
+      "http": 200,
+      "title": "Строительство террас и веранд в Москве и области — Servis-Remstroi",
+      "description": "Террасы и веранды: основание, настил, каркас, ограждения, навес или кровля, водоотвод и защита материалов с учётом открытого режима эксплуатации.",
+      "canonical": "https://servis-remstroi.ru/uslugi/pristroiki-i-dop-raboty/terrasy-i-verandy/",
+      "h1_count": 1,
+      "h1": "Террасы и веранды",
+      "lang": "ru",
+      "body_chars": 9583,
+      "placeholders": [],
+      "deferred_dialog_images": [],
+      "bad_empty_images": [],
+      "broken_images": [],
+      "faq_count": 8,
+      "forms": [
+        {
+          "action": "/submit-application.php",
+          "method": "post",
+          "category": "pristroiki-i-dop-raboty",
+          "slug": "terrasy-i-verandy",
+          "type": "service",
+          "consent": true,
+          "privacy": true,
+          "honeypot": true
+        },
+        {
+          "action": "/submit-application.php",
+          "method": "post",
+          "category": null,
+          "slug": null,
+          "type": "callback",
+          "consent": true,
+          "privacy": true,
+          "honeypot": true
+        }
+      ],
+      "viewports": [
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "document": 1440,
+          "body": 1440
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "document": 1024,
+          "body": 1024
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "document": 768,
+          "body": 768
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "document": 390,
+          "body": 390
+        },
+        {
+          "width": 360,
+          "viewport": 360,
+          "document": 360,
+          "body": 360
+        }
+      ],
+      "overflow_widths": [],
+      "form_ok": true,
+      "faq_ok": true,
+      "valid": true
+    },
+    {
+      "kind": "service",
+      "category": "pristroiki-i-dop-raboty",
+      "slug": "remont-kryltsa-i-vhodnoy-gruppy",
+      "url": "https://servis-remstroi.ru/uslugi/pristroiki-i-dop-raboty/remont-kryltsa-i-vhodnoy-gruppy/",
+      "http": 200,
+      "title": "Ремонт крыльца и входной группы дома в Москве и области — Servis-Remstroi",
+      "description": "Ремонт крыльца и входной группы: проверка основания и ступеней, восстановление покрытия, козырёк, перила, примыкания и водоотвод.",
+      "canonical": "https://servis-remstroi.ru/uslugi/pristroiki-i-dop-raboty/remont-kryltsa-i-vhodnoy-gruppy/",
+      "h1_count": 1,
+      "h1": "Ремонт крыльца и входной группы",
+      "lang": "ru",
+      "body_chars": 9661,
+      "placeholders": [],
+      "deferred_dialog_images": [],
+      "bad_empty_images": [],
+      "broken_images": [],
+      "faq_count": 8,
+      "forms": [
+        {
+          "action": "/submit-application.php",
+          "method": "post",
+          "category": "pristroiki-i-dop-raboty",
+          "slug": "remont-kryltsa-i-vhodnoy-gruppy",
+          "type": "service",
+          "consent": true,
+          "privacy": true,
+          "honeypot": true
+        },
+        {
+          "action": "/submit-application.php",
+          "method": "post",
+          "category": null,
+          "slug": null,
+          "type": "callback",
+          "consent": true,
+          "privacy": true,
+          "honeypot": true
+        }
+      ],
+      "viewports": [
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "document": 1440,
+          "body": 1440
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "document": 1024,
+          "body": 1024
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "document": 768,
+          "body": 768
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "document": 390,
+          "body": 390
+        },
+        {
+          "width": 360,
+          "viewport": 360,
+          "document": 360,
+          "body": 360
+        }
+      ],
+      "overflow_widths": [],
+      "form_ok": true,
+      "faq_ok": true,
+      "valid": true
+    },
+    {
+      "kind": "service",
+      "category": "pristroiki-i-dop-raboty",
+      "slug": "navesy",
+      "url": "https://servis-remstroi.ru/uslugi/pristroiki-i-dop-raboty/navesy/",
+      "http": 200,
+      "title": "Строительство навесов для дома и участка в Москве и области — Servis-Remstroi",
+      "description": "Навесы для автомобиля и участка: опоры, каркас, кровельное покрытие, водоотвод и узлы крепления с учётом размеров и нагрузок.",
+      "canonical": "https://servis-remstroi.ru/uslugi/pristroiki-i-dop-raboty/navesy/",
+      "h1_count": 1,
+      "h1": "Навесы",
+      "lang": "ru",
+      "body_chars": 9205,
+      "placeholders": [],
+      "deferred_dialog_images": [],
+      "bad_empty_images": [],
+      "broken_images": [],
+      "faq_count": 8,
+      "forms": [
+        {
+          "action": "/submit-application.php",
+          "method": "post",
+          "category": "pristroiki-i-dop-raboty",
+          "slug": "navesy",
+          "type": "service",
+          "consent": true,
+          "privacy": true,
+          "honeypot": true
+        },
+        {
+          "action": "/submit-application.php",
+          "method": "post",
+          "category": null,
+          "slug": null,
+          "type": "callback",
+          "consent": true,
+          "privacy": true,
+          "honeypot": true
+        }
+      ],
+      "viewports": [
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "document": 1440,
+          "body": 1440
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "document": 1024,
+          "body": 1024
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "document": 768,
+          "body": 768
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "document": 390,
+          "body": 390
+        },
+        {
+          "width": 360,
+          "viewport": 360,
+          "document": 360,
+          "body": 360
+        }
+      ],
+      "overflow_widths": [],
+      "form_ok": true,
+      "faq_ok": true,
+      "valid": true
+    },
+    {
+      "kind": "service",
+      "category": "pristroiki-i-dop-raboty",
+      "slug": "naruzhnye-lestnitsy",
+      "url": "https://servis-remstroi.ru/uslugi/pristroiki-i-dop-raboty/naruzhnye-lestnitsy/",
+      "http": 200,
+      "title": "Наружные лестницы для дома в Москве и области — Servis-Remstroi",
+      "description": "Наружные лестницы: основание и опоры, каркас, ступени, ограждения, нескользкое покрытие и защита соединений от осадков.",
+      "canonical": "https://servis-remstroi.ru/uslugi/pristroiki-i-dop-raboty/naruzhnye-lestnitsy/",
+      "h1_count": 1,
+      "h1": "Наружные лестницы",
+      "lang": "ru",
+      "body_chars": 9350,
+      "placeholders": [],
+      "deferred_dialog_images": [],
+      "bad_empty_images": [],
+      "broken_images": [],
+      "faq_count": 8,
+      "forms": [
+        {
+          "action": "/submit-application.php",
+          "method": "post",
+          "category": "pristroiki-i-dop-raboty",
+          "slug": "naruzhnye-lestnitsy",
+          "type": "service",
+          "consent": true,
+          "privacy": true,
+          "honeypot": true
+        },
+        {
+          "action": "/submit-application.php",
+          "method": "post",
+          "category": null,
+          "slug": null,
+          "type": "callback",
+          "consent": true,
+          "privacy": true,
+          "honeypot": true
+        }
+      ],
+      "viewports": [
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "document": 1440,
+          "body": 1440
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "document": 1024,
+          "body": 1024
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "document": 768,
+          "body": 768
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "document": 390,
+          "body": 390
+        },
+        {
+          "width": 360,
+          "viewport": 360,
+          "document": 360,
+          "body": 360
+        }
+      ],
+      "overflow_widths": [],
+      "form_ok": true,
+      "faq_ok": true,
+      "valid": true
+    },
+    {
+      "kind": "service",
+      "category": "pristroiki-i-dop-raboty",
+      "slug": "betonnye-raboty",
+      "url": "https://servis-remstroi.ru/uslugi/pristroiki-i-dop-raboty/betonnye-raboty/",
+      "http": 200,
+      "title": "Бетонные работы на участке в Москве и области — Servis-Remstroi",
+      "description": "Бетонные работы: подготовка основания, опалубка, армирование по проекту, заливка, уплотнение и уход за бетоном в согласованном объёме.",
+      "canonical": "https://servis-remstroi.ru/uslugi/pristroiki-i-dop-raboty/betonnye-raboty/",
+      "h1_count": 1,
+      "h1": "Бетонные работы",
+      "lang": "ru",
+      "body_chars": 9388,
+      "placeholders": [],
+      "deferred_dialog_images": [],
+      "bad_empty_images": [],
+      "broken_images": [],
+      "faq_count": 8,
+      "forms": [
+        {
+          "action": "/submit-application.php",
+          "method": "post",
+          "category": "pristroiki-i-dop-raboty",
+          "slug": "betonnye-raboty",
+          "type": "service",
+          "consent": true,
+          "privacy": true,
+          "honeypot": true
+        },
+        {
+          "action": "/submit-application.php",
+          "method": "post",
+          "category": null,
+          "slug": null,
+          "type": "callback",
+          "consent": true,
+          "privacy": true,
+          "honeypot": true
+        }
+      ],
+      "viewports": [
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "document": 1440,
+          "body": 1440
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "document": 1024,
+          "body": 1024
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "document": 768,
+          "body": 768
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "document": 390,
+          "body": 390
+        },
+        {
+          "width": 360,
+          "viewport": 360,
+          "document": 360,
+          "body": 360
+        }
+      ],
+      "overflow_widths": [],
+      "form_ok": true,
+      "faq_ok": true,
+      "valid": true
+    },
+    {
+      "kind": "service",
+      "category": "pristroiki-i-dop-raboty",
+      "slug": "podgotovka-osnovaniya",
+      "url": "https://servis-remstroi.ru/uslugi/pristroiki-i-dop-raboty/podgotovka-osnovaniya/",
+      "http": 200,
+      "title": "Подготовка основания под строительство в Москве и области — Servis-Remstroi",
+      "description": "Подготовка основания на участке: оценка грунта и рельефа, разметка, планировка, удаление слабых слоёв и устройство согласованных подготовительных слоёв.",
+      "canonical": "https://servis-remstroi.ru/uslugi/pristroiki-i-dop-raboty/podgotovka-osnovaniya/",
+      "h1_count": 1,
+      "h1": "Подготовка основания",
+      "lang": "ru",
+      "body_chars": 9694,
+      "placeholders": [],
+      "deferred_dialog_images": [],
+      "bad_empty_images": [],
+      "broken_images": [],
+      "faq_count": 8,
+      "forms": [
+        {
+          "action": "/submit-application.php",
+          "method": "post",
+          "category": "pristroiki-i-dop-raboty",
+          "slug": "podgotovka-osnovaniya",
+          "type": "service",
+          "consent": true,
+          "privacy": true,
+          "honeypot": true
+        },
+        {
+          "action": "/submit-application.php",
+          "method": "post",
+          "category": null,
+          "slug": null,
+          "type": "callback",
+          "consent": true,
+          "privacy": true,
+          "honeypot": true
+        }
+      ],
+      "viewports": [
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "document": 1440,
+          "body": 1440
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "document": 1024,
+          "body": 1024
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "document": 768,
+          "body": 768
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "document": 390,
+          "body": 390
+        },
+        {
+          "width": 360,
+          "viewport": 360,
+          "document": 360,
+          "body": 360
+        }
+      ],
+      "overflow_widths": [],
+      "form_ok": true,
+      "faq_ok": true,
+      "valid": true
+    },
+    {
+      "kind": "category",
+      "category": "fundamentnye-raboty",
+      "url": "https://servis-remstroi.ru/uslugi/fundamentnye-raboty/",
+      "http": 200,
+      "title": "Фундаментные работы для дома в Москве и области — Servis-Remstroi",
+      "description": "Устройство и ремонт фундаментов, монолитные основания, усиление, гидроизоляция, утепление цоколя и отмостка. Состав работ зависит от грунта и проекта.",
+      "canonical": "https://servis-remstroi.ru/uslugi/fundamentnye-raboty/",
+      "h1_count": 1,
+      "h1": "Фундаментные работы",
+      "lang": "ru",
+      "body_chars": 4368,
+      "placeholders": [],
+      "deferred_dialog_images": [],
+      "bad_empty_images": [],
+      "broken_images": [],
+      "faq_count": 5,
+      "forms": [
+        {
+          "action": "/submit-application.php",
+          "method": "post",
+          "category": null,
+          "slug": null,
+          "type": "callback",
+          "consent": true,
+          "privacy": true,
+          "honeypot": true
+        }
+      ],
+      "viewports": [
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "document": 1440,
+          "body": 1440
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "document": 1024,
+          "body": 1024
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "document": 768,
+          "body": 768
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "document": 390,
+          "body": 390
+        },
+        {
+          "width": 360,
+          "viewport": 360,
+          "document": 360,
+          "body": 360
+        }
+      ],
+      "overflow_widths": [],
+      "service_card_count": 8,
+      "faq_ok": true,
+      "service_cards_ok": true,
+      "valid": true
+    },
+    {
+      "kind": "category",
+      "category": "krovelnye-raboty",
+      "url": "https://servis-remstroi.ru/uslugi/krovelnye-raboty/",
+      "http": 200,
+      "title": "Кровельные работы в Москве и области — Servis-Remstroi",
+      "description": "Монтаж и замена кровли, ремонт протечек, стропильная система, утепление, гидроизоляция, водостоки и кровельные узлы.",
+      "canonical": "https://servis-remstroi.ru/uslugi/krovelnye-raboty/",
+      "h1_count": 1,
+      "h1": "Кровельные работы",
+      "lang": "ru",
+      "body_chars": 4340,
+      "placeholders": [],
+      "deferred_dialog_images": [],
+      "bad_empty_images": [],
+      "broken_images": [],
+      "faq_count": 5,
+      "forms": [
+        {
+          "action": "/submit-application.php",
+          "method": "post",
+          "category": null,
+          "slug": null,
+          "type": "callback",
+          "consent": true,
+          "privacy": true,
+          "honeypot": true
+        }
+      ],
+      "viewports": [
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "document": 1440,
+          "body": 1440
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "document": 1024,
+          "body": 1024
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "document": 768,
+          "body": 768
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "document": 390,
+          "body": 390
+        },
+        {
+          "width": 360,
+          "viewport": 360,
+          "document": 360,
+          "body": 360
+        }
+      ],
+      "overflow_widths": [],
+      "service_card_count": 8,
+      "faq_ok": true,
+      "service_cards_ok": true,
+      "valid": true
+    },
+    {
+      "kind": "category",
+      "category": "naruzhnaya-otdelka",
+      "url": "https://servis-remstroi.ru/uslugi/naruzhnaya-otdelka/",
+      "http": 200,
+      "title": "Наружная отделка и фасадные работы в Москве и области — Servis-Remstroi",
+      "description": "Фасадные системы, сайдинг, дерево, утепление, ремонт, покраска, цоколь и обновление внешнего вида дома.",
+      "canonical": "https://servis-remstroi.ru/uslugi/naruzhnaya-otdelka/",
+      "h1_count": 1,
+      "h1": "Наружная отделка",
+      "lang": "ru",
+      "body_chars": 4138,
+      "placeholders": [],
+      "deferred_dialog_images": [],
+      "bad_empty_images": [],
+      "broken_images": [],
+      "faq_count": 5,
+      "forms": [
+        {
+          "action": "/submit-application.php",
+          "method": "post",
+          "category": null,
+          "slug": null,
+          "type": "callback",
+          "consent": true,
+          "privacy": true,
+          "honeypot": true
+        }
+      ],
+      "viewports": [
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "document": 1440,
+          "body": 1440
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "document": 1024,
+          "body": 1024
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "document": 768,
+          "body": 768
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "document": 390,
+          "body": 390
+        },
+        {
+          "width": 360,
+          "viewport": 360,
+          "document": 360,
+          "body": 360
+        }
+      ],
+      "overflow_widths": [],
+      "service_card_count": 8,
+      "faq_ok": true,
+      "service_cards_ok": true,
+      "valid": true
+    },
+    {
+      "kind": "category",
+      "category": "vnutrennyaya-otdelka",
+      "url": "https://servis-remstroi.ru/uslugi/vnutrennyaya-otdelka/",
+      "http": 200,
+      "title": "Внутренняя отделка дома в Москве и области — Servis-Remstroi",
+      "description": "Черновые и чистовые работы, штукатурка, шпаклёвка, гипсокартон, покраска, потолки, плитка и напольные покрытия.",
+      "canonical": "https://servis-remstroi.ru/uslugi/vnutrennyaya-otdelka/",
+      "h1_count": 1,
+      "h1": "Внутренняя отделка",
+      "lang": "ru",
+      "body_chars": 4120,
+      "placeholders": [],
+      "deferred_dialog_images": [],
+      "bad_empty_images": [],
+      "broken_images": [],
+      "faq_count": 5,
+      "forms": [
+        {
+          "action": "/submit-application.php",
+          "method": "post",
+          "category": null,
+          "slug": null,
+          "type": "callback",
+          "consent": true,
+          "privacy": true,
+          "honeypot": true
+        }
+      ],
+      "viewports": [
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "document": 1440,
+          "body": 1440
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "document": 1024,
+          "body": 1024
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "document": 768,
+          "body": 768
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "document": 390,
+          "body": 390
+        },
+        {
+          "width": 360,
+          "viewport": 360,
+          "document": 360,
+          "body": 360
+        }
+      ],
+      "overflow_widths": [],
+      "service_card_count": 8,
+      "faq_ok": true,
+      "service_cards_ok": true,
+      "valid": true
+    },
+    {
+      "kind": "category",
+      "category": "remont-i-rekonstrukciya",
+      "url": "https://servis-remstroi.ru/uslugi/remont-i-rekonstrukciya/",
+      "http": 200,
+      "title": "Ремонт и реконструкция домов в Москве и области — Servis-Remstroi",
+      "description": "Комплексный и капитальный ремонт, восстановление конструкций, ремонт деревянных домов, замена элементов и ремонт помещений.",
+      "canonical": "https://servis-remstroi.ru/uslugi/remont-i-rekonstrukciya/",
+      "h1_count": 1,
+      "h1": "Ремонт и реконструкция",
+      "lang": "ru",
+      "body_chars": 4262,
+      "placeholders": [],
+      "deferred_dialog_images": [],
+      "bad_empty_images": [],
+      "broken_images": [],
+      "faq_count": 5,
+      "forms": [
+        {
+          "action": "/submit-application.php",
+          "method": "post",
+          "category": null,
+          "slug": null,
+          "type": "callback",
+          "consent": true,
+          "privacy": true,
+          "honeypot": true
+        }
+      ],
+      "viewports": [
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "document": 1440,
+          "body": 1440
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "document": 1024,
+          "body": 1024
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "document": 768,
+          "body": 768
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "document": 390,
+          "body": 390
+        },
+        {
+          "width": 360,
+          "viewport": 360,
+          "document": 360,
+          "body": 360
+        }
+      ],
+      "overflow_widths": [],
+      "service_card_count": 8,
+      "faq_ok": true,
+      "service_cards_ok": true,
+      "valid": true
+    },
+    {
+      "kind": "category",
+      "category": "pristroiki-i-dop-raboty",
+      "url": "https://servis-remstroi.ru/uslugi/pristroiki-i-dop-raboty/",
+      "http": 200,
+      "title": "Пристройки и дополнительные строительные работы в Москве и области — Servis-Remstroi",
+      "description": "Строительство пристроек, террас и веранд, ремонт крыльца, навесы, наружные лестницы, бетонные работы и подготовка оснований.",
+      "canonical": "https://servis-remstroi.ru/uslugi/pristroiki-i-dop-raboty/",
+      "h1_count": 1,
+      "h1": "Пристройки и доп. работы",
+      "lang": "ru",
+      "body_chars": 3982,
+      "placeholders": [],
+      "deferred_dialog_images": [],
+      "bad_empty_images": [],
+      "broken_images": [],
+      "faq_count": 5,
+      "forms": [
+        {
+          "action": "/submit-application.php",
+          "method": "post",
+          "category": null,
+          "slug": null,
+          "type": "callback",
+          "consent": true,
+          "privacy": true,
+          "honeypot": true
+        }
+      ],
+      "viewports": [
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "document": 1440,
+          "body": 1440
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "document": 1024,
+          "body": 1024
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "document": 768,
+          "body": 768
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "document": 390,
+          "body": 390
+        },
+        {
+          "width": 360,
+          "viewport": 360,
+          "document": 360,
+          "body": 360
+        }
+      ],
+      "overflow_widths": [],
+      "service_card_count": 7,
+      "faq_ok": true,
+      "service_cards_ok": true,
+      "valid": true
+    },
+    {
+      "kind": "index",
+      "url": "https://servis-remstroi.ru/uslugi/",
+      "http": 200,
+      "title": "Услуги по ремонту и строительству домов в Москве и области — Servis-Remstroi",
+      "description": "Каталог услуг Servis-Remstroi: фундамент, кровля, фасадная и внутренняя отделка, ремонт и реконструкция, пристройки и дополнительные работы.",
+      "canonical": "https://servis-remstroi.ru/uslugi/",
+      "h1_count": 1,
+      "h1": "Каталог услуг",
+      "lang": "ru",
+      "body_chars": 2147,
+      "placeholders": [],
+      "deferred_dialog_images": [],
+      "bad_empty_images": [],
+      "broken_images": [],
+      "faq_count": 0,
+      "forms": [
+        {
+          "action": "/submit-application.php",
+          "method": "post",
+          "category": null,
+          "slug": null,
+          "type": "callback",
+          "consent": true,
+          "privacy": true,
+          "honeypot": true
+        }
+      ],
+      "viewports": [
+        {
+          "width": 1440,
+          "viewport": 1440,
+          "document": 1440,
+          "body": 1440
+        },
+        {
+          "width": 1024,
+          "viewport": 1024,
+          "document": 1024,
+          "body": 1024
+        },
+        {
+          "width": 768,
+          "viewport": 768,
+          "document": 768,
+          "body": 768
+        },
+        {
+          "width": 390,
+          "viewport": 390,
+          "document": 390,
+          "body": 390
+        },
+        {
+          "width": 360,
+          "viewport": 360,
+          "document": 360,
+          "body": 360
+        }
+      ],
+      "overflow_widths": [],
+      "category_card_count": 6,
+      "service_total": "47",
+      "catalogue_ok": true,
+      "valid": true
+    }
+  ],
+  "viewport_widths": [
+    1440,
+    1024,
+    768,
+    390,
+    360
+  ],
+  "browser_errors": [],
+  "same_site_request_failures": [],
+  "duplicate_canonicals": {},
+  "duplicate_titles": {},
+  "invalid_pages": []
+}

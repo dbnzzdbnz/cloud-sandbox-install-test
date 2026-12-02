@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "target_pages": 53,
+  "service_pages": 46,
+  "category_pages": 6,
+  "catalogue_pages": 1,
+  "invalid_count": 0,
+  "invalid_pages": [],
+  "duplicate_canonicals": {},
+  "duplicate_titles": {},
+  "browser_errors": [],
+  "same_site_request_failures": []
+}
