@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "name": "Repair Timeweb mail envelope and test all live forms",
+  "name": "Retry trigger — repair Timeweb mail envelope and test all live forms",
   "workers": 1,
   "timeout_seconds": 1500,
   "tasks": [
