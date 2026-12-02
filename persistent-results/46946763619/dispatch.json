@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "1f651c096fae9b3b41f2be62a03814924a3972b5",
+  "run_id": "46946763619",
+  "manifests": [
+    {
+      "path": "inbox/repair-and-test-site-forms-retry-20261202.json",
+      "name": "Repair Timeweb mail envelope and test all live forms",
+      "task_count": 2
+    }
+  ],
+  "task_count": 2,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 1500,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}

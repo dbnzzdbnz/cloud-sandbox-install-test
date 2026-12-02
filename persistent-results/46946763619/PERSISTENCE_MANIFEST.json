@@ -1,0 +1,85 @@
+{
+  "status": "published",
+  "execution_status": "failed",
+  "execute_step_outcome": "failure",
+  "repository": "dbnzzdbnz/cloud-sandbox-install-test",
+  "run_id": "46946763619",
+  "run_attempt": 1,
+  "source_commit": "1f651c096fae9b3b41f2be62a03814924a3972b5",
+  "results_branch": "sandbox-results/run-46946763619-attempt-1",
+  "published_at_utc": "2026-12-02T19:04:37.729610+00:00",
+  "persisted_file_count": 13,
+  "persisted_bytes": 36532,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 505,
+      "sha256": "4ace8eb285729ee20055879868ac903945d8898afcb3e3292771090e53647921"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 2470,
+      "sha256": "58843eb558800f2f2f522894c71cbb531b51a6999efffc717f645fd31a3035cb"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 1123,
+      "sha256": "dff1ba814ab8409345eef6aac6d7bf83512ae2840ee770195cc244640852fda0"
+    },
+    {
+      "path": "tasks/repair_mail_sender/artifacts/mail_handler_fix_report.json",
+      "size_bytes": 808,
+      "sha256": "eeedacd47561e3a07a578efdf1c338c383f0887e7a773c1ead1846687b7f090e"
+    },
+    {
+      "path": "tasks/repair_mail_sender/result.json",
+      "size_bytes": 907,
+      "sha256": "a3b4d8a89b75ed06c7efad40dd8b44018bdaef7e79cb356c14c425d6d1052798"
+    },
+    {
+      "path": "tasks/repair_mail_sender/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/repair_mail_sender/stdout.log",
+      "size_bytes": 810,
+      "sha256": "4532b4a230a5b312b0f6536bf5ba8ef54d491b9861fdcd18a21067846b01996d"
+    },
+    {
+      "path": "tasks/repair_mail_sender/workspace/_cloud_task.py",
+      "size_bytes": 4015,
+      "sha256": "65a303c85fb83a86665a3c7d3cf8a6b31f99e0b3840dd3398e100d2fdfee885f"
+    },
+    {
+      "path": "tasks/test_all_forms/artifacts/all_forms_email_test_report.json",
+      "size_bytes": 7461,
+      "sha256": "97101de28aa11c579c62455f1f70a43613d6d005640fff41a75f6ae25488e3b4"
+    },
+    {
+      "path": "tasks/test_all_forms/result.json",
+      "size_bytes": 909,
+      "sha256": "79e81fe93947c9bfbb5da0463a7295fd890c736c1b27743c12b9e9aa517a603a"
+    },
+    {
+      "path": "tasks/test_all_forms/stderr.log",
+      "size_bytes": 359,
+      "sha256": "2388cbab2807b0a65fdaf851c8805ac8e0f72c9f85a8450d66ff1e7f1e4bcc6c"
+    },
+    {
+      "path": "tasks/test_all_forms/stdout.log",
+      "size_bytes": 7463,
+      "sha256": "1aef7c953c98b22b1ad9e6f058fd1a53fca4a3717acad5721f2b773a6da19226"
+    },
+    {
+      "path": "tasks/test_all_forms/workspace/_cloud_task.py",
+      "size_bytes": 9702,
+      "sha256": "530db1bb518724f7c1efbd92e74c9ca43874cc7bfaa79682e08e273ccbba54fc"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-46946763619"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "test_all_forms",
+  "name": "Validate every sitemap form and send marked tests for each handler variant",
+  "attempt": 1,
+  "status": "failed",
+  "exit_code": 1,
+  "timed_out": false,
+  "timeout_seconds": 1450,
+  "duration_seconds": 42.268,
+  "started_at_utc": "2026-12-02T19:03:53.635856+00:00",
+  "finished_at_utc": "2026-12-02T19:04:35.904255+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\test_all_forms\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/test_all_forms/workspace",
+  "stdout": "tasks/test_all_forms/stdout.log",
+  "stderr": "tasks/test_all_forms/stderr.log",
+  "artifacts": [
+    "tasks/test_all_forms/artifacts/all_forms_email_test_report.json"
+  ],
+  "error": "Task process exited with code 1."
+}

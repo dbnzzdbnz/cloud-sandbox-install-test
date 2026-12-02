@@ -1,0 +1,25 @@
+{
+  "status": "patched",
+  "file": "submit-application.php",
+  "sha256_before": "a349cb3fac50299b5904397cef4cd89d2bd290d32f6ae02e01a28c01cb5215ee",
+  "sha256_after": "9b9ea8ada65f46b3229eda696bc4fae3306ed356bbbaee55cfc04c015b479989",
+  "bytes_before": 12813,
+  "bytes_after": 13009,
+  "readback_checks": {
+    "visible_from_admin": true,
+    "envelope_from_admin": true,
+    "both_recipients_in_to": true,
+    "reply_to_admin": true,
+    "old_no_reply_removed": true,
+    "old_cc_removed": true
+  },
+  "from": "admin@servis-remstroi.ru",
+  "envelope_from": "admin@servis-remstroi.ru",
+  "to": [
+    "alex_stroy2015@mail.ru",
+    "5954399@mail.ru"
+  ],
+  "transport": "PHP mail() with explicit Timeweb envelope sender (-f)",
+  "database_accessed": false,
+  "database_modified": false
+}
