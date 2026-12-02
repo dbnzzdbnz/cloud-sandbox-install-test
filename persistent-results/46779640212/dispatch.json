@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "66473811fd2677c5843ee4bbaa72ac1c9cebb67b",
+  "run_id": "46779640212",
+  "manifests": [
+    {
+      "path": "inbox/create_portfolio_contact_sheet_browser_20261202.json",
+      "name": "Create portfolio contact sheet using browser network",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 180,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}

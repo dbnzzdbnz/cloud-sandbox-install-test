@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "D:\a\cloud-sandbox-install-test\cloud-sandbox-install-test\cloud-sandbox-output\tasks\create-portfolio-contact-sheet-browser\workspace\_cloud_task.py", line 45, in <module>
+    report={"loaded":result["loaded"],"failed":result["failed"],"image":"portfolio-contact-sheet.jpg","dimensions":[canvas for canvas in [1290,Math.ceil(285/15)*112]]}
+                                                                                                                                               ^^^^
+NameError: name 'Math' is not defined. Did you mean: 'Path'?
