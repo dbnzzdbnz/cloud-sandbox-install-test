@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "42d18e59eac9d6de55ff9b03234d613345c2a995",
+  "run_id": "46876347310",
+  "manifests": [
+    {
+      "path": "inbox/publish-siding-pilot-20261202a.json",
+      "name": "Publish one complete siding service page and run browser QA",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 900,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}
