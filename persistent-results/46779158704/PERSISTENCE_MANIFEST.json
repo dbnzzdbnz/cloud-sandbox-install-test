@@ -1,0 +1,90 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/cloud-sandbox-install-test",
+  "run_id": "46779158704",
+  "run_attempt": 1,
+  "source_commit": "206c575a37228c615f254d3f9f45eedfe1e96729",
+  "results_branch": "sandbox-results/run-46779158704-attempt-1",
+  "published_at_utc": "2026-12-02T00:33:23.001777+00:00",
+  "persisted_file_count": 14,
+  "persisted_bytes": 3237720,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 542,
+      "sha256": "67495b6e296d48422033d4f9268777f54fe3c06e5db0d2762c6beff56862e6ae"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 2162,
+      "sha256": "4ceef301c155dcef95aa4e949502607a6b5ed179e0ef87886d8c9312c041ca8b"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 1418,
+      "sha256": "002b9ed228501d77b395ab16a420cb1ad0340fae6aabaf5dcefa919ea232e939"
+    },
+    {
+      "path": "tasks/inspect-reference-components-and-images/artifacts/current-target-placeholder.png",
+      "size_bytes": 1962002,
+      "sha256": "6a7e65a2cabad9368ac3deb5f8aaf7800194b614cfe0ec61465c9feb170d3f42"
+    },
+    {
+      "path": "tasks/inspect-reference-components-and-images/artifacts/design-source-report.json",
+      "size_bytes": 16385,
+      "sha256": "46bf95e5f0fa664247abc0a10660161388dfc3f09998d6844008e3e654967471"
+    },
+    {
+      "path": "tasks/inspect-reference-components-and-images/artifacts/existing-roof-and-works-contact-sheet.jpg",
+      "size_bytes": 355013,
+      "sha256": "e4eca7c6b2fff646c4b1dd7d2cda7bb9041310022c83e8da8d40f5661ac2e1c6"
+    },
+    {
+      "path": "tasks/inspect-reference-components-and-images/artifacts/head-start.txt",
+      "size_bytes": 11119,
+      "sha256": "ab1999527ded90b5d628e9af533916d2264ad642409b2612b5baec085bfc4184"
+    },
+    {
+      "path": "tasks/inspect-reference-components-and-images/artifacts/portfolio-contact-sheet.jpg",
+      "size_bytes": 784645,
+      "sha256": "1c108ed74ccac838e0517f21610aceb13b345c6b022ce082e12f0a8b111441fa"
+    },
+    {
+      "path": "tasks/inspect-reference-components-and-images/artifacts/reference-form-and-sections.txt",
+      "size_bytes": 49028,
+      "sha256": "5a8a23e304fac99562312528d66542c619ccbafe080e9bf57af7885feb5c7379"
+    },
+    {
+      "path": "tasks/inspect-reference-components-and-images/artifacts/reference-page.css",
+      "size_bytes": 40225,
+      "sha256": "dd4c085c0f1f3f1186e6052c7f8cd287a0a2355e9fe7e26cf84c67cdc02ed018"
+    },
+    {
+      "path": "tasks/inspect-reference-components-and-images/result.json",
+      "size_bytes": 1634,
+      "sha256": "823297e899a2362565b08d17207542dedec1270bf9c3c876625a6218d9e200ca"
+    },
+    {
+      "path": "tasks/inspect-reference-components-and-images/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/inspect-reference-components-and-images/stdout.log",
+      "size_bytes": 7766,
+      "sha256": "84404e9593656b74824121ad166d168f4f8bfc7dc7210c3cec6400377de9f792"
+    },
+    {
+      "path": "tasks/inspect-reference-components-and-images/workspace/_cloud_task.py",
+      "size_bytes": 5781,
+      "sha256": "489098bb15073b45cbfdae35927ed5c5f96734e7987c94593634df222da79335"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-46779158704"
+}

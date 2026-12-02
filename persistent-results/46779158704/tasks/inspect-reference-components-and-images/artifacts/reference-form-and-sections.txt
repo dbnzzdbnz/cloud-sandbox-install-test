@@ -1,0 +1,497 @@
+1: <?php
+2: declare(strict_types=1);
+3: 
+4: $pageMetaTitle = 'Заливка фундаментов в Москве и области — Servis-Remstroi';
+5: $pageMetaDescription = 'Заливка ленточных и монолитных фундаментов: подготовка основания, опалубка, армирование, бетонирование и уход за бетоном. Бесплатный выезд и замер.';
+6: $pageStylesheet = '/assets/css/service-zalivka-fundamentov.css';
+7: $pageHeroTitle = 'Заливка фундаментов';
+8: $pageHeroBreadcrumbs = [
+9:     ['label' => 'Услуги', 'url' => '/uslugi/'],
+10:     ['label' => 'Фундаментные работы', 'url' => '/uslugi/fundamentnye-raboty/'],
+11: ];
+12: $e = static function ($value): string {
+13:     return htmlspecialchars((string) $value, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8');
+14: };
+15: $requestPath = parse_url((string) ($_SERVER['REQUEST_URI'] ?? '/'), PHP_URL_PATH);
+16: $pageCurrentPath = is_string($requestPath) && $requestPath !== '' ? $requestPath : '/';
+17: $icon = static function (string $name): string {
+18:     $icons = [
+19:         'ruler' => '<svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="M8 34 34 8l7 7-26 26-7-7Z" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><path d="m27 15 6 6M21 21l4 4M15 27l6 6M33 9l6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><path d="M8 34 5 43l9-3" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+20:         'house' => '<svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="m5 22 19-16 19 16M10 19v23h28V19M19 42V28h10v14" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 42h38" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>',
+21:         'layers' => '<svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="m5 17 19-10 19 10-19 10L5 17Z" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><path d="m8 25 16 9 16-9M8 33l16 9 16-9" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+22:         'shield' => '<svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="M24 5 40 11v11c0 10-6.7 16.7-16 21-9.3-4.3-16-11-16-21V11L24 5Z" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><path d="m16 24 5 5 11-12" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+23:         'clipboard' => '<svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><rect x="9" y="9" width="30" height="34" rx="4" stroke="currentColor" stroke-width="2.2"/><path d="M18 9V7a3 3 0 0 1 3-3h6a3 3 0 0 1 3 3v2M16 20h16M16 28h16M16 36h10" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>',
+24:         'shovel' => '<svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="m28 8 12 12M25 11 12 24a6 6 0 0 0 0 9l3 3a6 6 0 0 0 9 0l13-13M7 41l9-9" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="m24 7 5-5 5 5-5 5" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/></svg>',
+25:         'grid' => '<svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><rect x="6" y="6" width="36" height="36" rx="2" stroke="currentColor" stroke-width="2.2"/><path d="M18 6v36M30 6v36M6 18h36M6 30h36" stroke="currentColor" stroke-width="2.2"/></svg>',
+26:         'truck' => '<svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="M5 12h24v23H5zM29 20h8l6 7v8H29z" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><circle cx="14" cy="37" r="4" fill="#fff9e8" stroke="currentColor" stroke-width="2.2"/><circle cx="36" cy="37" r="4" fill="#fff9e8" stroke="currentColor" stroke-width="2.2"/><path d="M34 20v7h9" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/></svg>',
+27:         'drop' => '<svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="M24 5s-13 15-13 24a13 13 0 0 0 26 0C37 20 24 5 24 5Z" stroke="currentColor" stroke-width="2.2"/><path d="M17 29a7 7 0 0 0 7 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>',
+28:         'calendar' => '<svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><rect x="6" y="10" width="36" height="32" rx="4" stroke="currentColor" stroke-width="2.2"/><path d="M15 6v9M33 6v9M6 19h36M15 27h6M27 27h6M15 34h6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>',
+29:         'chat' => '<svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="M7 10a5 5 0 0 1 5-5h24a5 5 0 0 1 5 5v20a5 5 0 0 1-5 5H20L9 43v-8a5 5 0 0 1-2-5V10Z" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><path d="M15 16h18M15 23h13" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>',
+30:         'wallet' => '<svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="M8 12h30a4 4 0 0 1 4 4v22H8a4 4 0 0 1-4-4V12a5 5 0 0 1 5-5h27" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><path d="M32 22h10v10H32a5 5 0 0 1 0-10Z" stroke="currentColor" stroke-width="2.2"/><circle cx="33" cy="27" r="1.4" fill="currentColor"/></svg>',
+31:         'check' => '<svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><circle cx="24" cy="24" r="18" stroke="currentColor" stroke-width="2.2"/><path d="m15 24 6 6 13-14" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+32:         'layers-check' => '<svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="m5 15 19-10 19 10-19 10L5 15ZM8 24l16 9 16-9" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><path d="m19 39 4 4 9-10" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+33:     ];
+34:     return $icons[$name] ?? $icons['check'];
+35: };
+36: $foundationTypes = [
+37:     ['icon' => 'layers', 'title' => 'Ленточный фундамент', 'text' => 'Железобетонная лента под несущими стенами. Геометрия, глубина и армирование определяются проектом и условиями участка.', 'tag' => 'Для стен и перегородок'],
+
+83: ];
+84: ?>
+85: <!doctype html>
+86: <html lang="ru">
+87: <?php require APP_ROOT . '/includes/head.php'; ?>
+88: <body>
+89: <?php require APP_ROOT . '/includes/header.php'; ?>
+90: <main id="top" class="sf-page">
+91:   <?php require APP_ROOT . '/includes/page-hero.php'; ?>
+92: 
+93:   <section class="sf-intro sf-section" aria-labelledby="sf-intro-title">
+94:     <div class="wrap sf-intro-grid">
+95:       <div class="sf-intro-copy">
+96:         <span class="sf-kicker">ФУНДАМЕНТНЫЕ РАБОТЫ · МОСКВА И МОСКОВСКАЯ ОБЛАСТЬ</span>
+97:         <h2 id="sf-intro-title">Надёжное основание начинается <span>с точной подготовки</span></h2>
+98:         <p class="sf-lead">Заливка фундамента — это не просто доставка бетона на участок. Важны основание, геометрия, опалубка, армирование, закладные и правильная укладка смеси. Каждый этап влияет на работу всей конструкции.</p>
+99:         <p>Помогаем организовать фундаментные работы в согласованном объёме: от осмотра участка и подготовки до бетонирования и завершающих операций. Сначала разбираемся в задаче, затем рассчитываем состав работ и обсуждаем смету.</p>
+100:         <div class="sf-intro-actions">
+101:           <button type="button" class="btn" data-open-callback>Обсудить мой фундамент <svg class="sf-inline-arrow-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+102:           <a class="sf-phone-link" href="tel:+79152925564"><?= $icon('chat') ?><span><small>Можно позвонить</small><strong>8 (915) 292-55-64</strong></span></a>
+103:         </div>
+104:       </div>
+105:       <aside class="sf-intro-card">
+106:         <div class="sf-intro-card-top">
+107:           <span class="sf-intro-mark"><?= $icon('shield') ?></span>
+108:           <span class="sf-intro-card-label">ПОДХОД К РАБОТЕ</span>
+109:         </div>
+110:         <h3>Сначала понятный план — потом бетон</h3>
+111:         <ul class="sf-check-list">
+112:           <li><?= $icon('check') ?><span>Уточняем конструкцию и исходные данные</span></li>
+113:           <li><?= $icon('check') ?><span>Согласуем последовательность и границы работ</span></li>
+114:           <li><?= $icon('check') ?><span>Проверяем готовность к бетонированию</span></li>
+115:           <li><?= $icon('check') ?><span>Объясняем, из чего складывается стоимость</span></li>
+116:         </ul>
+117:         <div class="sf-intro-card-foot"><span><?= $icon('ruler') ?></span><p><strong>Бесплатный выезд и замер</strong><small>Москва и Московская область</small></p></div>
+118:       </aside>
+119:     </div>
+120:   </section>
+121: 
+122:   <div class="sf-quick-nav-wrap">
+123:     <nav class="wrap sf-quick-nav" aria-label="Навигация по странице">
+124:       <a href="<?= $e($pageCurrentPath) ?>#advantages"><?= $icon('shield') ?><span>Наш подход</span></a>
+125:       <a href="<?= $e($pageCurrentPath) ?>#foundation-types"><?= $icon('layers') ?><span>Виды оснований</span></a>
+126:       <a href="<?= $e($pageCurrentPath) ?>#process"><?= $icon('clipboard') ?><span>Этапы работ</span></a>
+127:       <a href="<?= $e($pageCurrentPath) ?>#about"><?= $icon('grid') ?><span>Галерея</span></a>
+128:       <a href="<?= $e($pageCurrentPath) ?>#sf-faq"><?= $icon('chat') ?><span>Вопросы</span></a>
+129:     </nav>
+130:   </div>
+131: 
+132:   <section class="sf-section sf-advantages" id="advantages" aria-labelledby="sf-advantages-title">
+133:     <div class="wrap">
+134:       <div class="sf-section-head">
+135:         <span class="sf-kicker">НЕ ТОЛЬКО БЕТОН</span>
+136:         <h2 id="sf-advantages-title">Что важно в фундаментных работах</h2>
+137:         <p>Надёжность складывается из последовательности: сначала основание и конструкция, затем армирование и бетон. Мы уделяем внимание не только финальной заливке, но и подготовке к ней.</p>
+138:       </div>
+139:       <div class="sf-benefit-grid">
+140:         <article class="sf-benefit-card"><span class="sf-icon"><?= $icon('ruler') ?></span><h3>Геометрия и отметки</h3><p>Размеры, диагонали, высотные отметки и положение опалубки проверяются до начала бетонирования.</p><span class="sf-card-index">01</span></article>
+141:         <article class="sf-benefit-card"><span class="sf-icon"><?= $icon('grid') ?></span><h3>Армирование по схеме</h3><p>Расположение стержней, соединения и защитный слой должны соответствовать проектным решениям.</p><span class="sf-card-index">02</span></article>
+142:         <article class="sf-benefit-card"><span class="sf-icon"><?= $icon('truck') ?></span><h3>Подготовка подачи бетона</h3><p>Заранее учитываем подъезд, объём, порядок подачи смеси и доступность оборудования на участке.</p><span class="sf-card-index">03</span></article>
+143:         <article class="sf-benefit-card"><span class="sf-icon"><?= $icon('drop') ?></span><h3>Уход после заливки</h3><p>Свежий бетон нужно защищать от пересыхания, осадков и температурных перепадов по условиям работ.</p><span class="sf-card-index">04</span></article>
+144:       </div>
+145:     </div>
+146:   </section>
+147: 
+148:   <section class="sf-section sf-order-section sf-order-section-v2" id="contacts" aria-labelledby="sf-order-title">
+149:     <div class="wrap">
+150:       <div class="sf-order-form-v2">
+151:         <div class="sf-order-glow sf-order-glow-one" aria-hidden="true"></div>
+152:         <div class="sf-order-glow sf-order-glow-two" aria-hidden="true"></div>
+153:         <div class="sf-order-grid-v2">
+154:           <div class="sf-order-copy-v2">
+155:             <span class="sf-order-eyebrow"><i aria-hidden="true"></i> ВАШ ПРОЕКТ НАЧИНАЕТСЯ С ДИАЛОГА</span>
+156:             <h2 id="sf-order-title">Давайте обсудим фундамент для вашего дома</h2>
+157:             <p class="sf-order-lead">Расскажите, что планируете строить. Уточним задачу, обсудим возможный состав работ и поможем понять, какие данные нужны для расчёта.</p>
+158:             <div class="sf-order-benefit-list">
+159:               <div><span class="sf-order-benefit-icon"><?= $icon('ruler') ?></span><span><strong>Бесплатный выезд и замер</strong><small>Москва и Московская область</small></span></div>
+160:               <div><span class="sf-order-benefit-icon"><?= $icon('clipboard') ?></span><span><strong>Понятный состав работ</strong><small>Обсудим этапы и подготовку участка</small></span></div>
+161:               <div><span class="sf-order-benefit-icon"><?= $icon('wallet') ?></span><span><strong>Расчёт по вашему объекту</strong><small>Стоимость после уточнения объёма</small></span></div>
+162:             </div>
+163:             <div class="sf-order-direct">
+164:               <span class="sf-order-direct-icon"><?= $icon('chat') ?></span>
+165:               <span><small>Удобнее поговорить?</small><a href="tel:+79152925564">8 (915) 292-55-64</a></span>
+166:             </div>
+167:             <div class="sf-order-decor-line" aria-hidden="true"></div>
+168:             <span class="sf-order-side-note">От фундамента до кровли — помогаем шаг за шагом</span>
+169:           </div>
+170: 
+171:           <div class="sf-order-form-card">
+172:             <div class="sf-order-form-card-head">
+173:               <span class="sf-order-form-badge"><?= $icon('check') ?> БЕСПЛАТНАЯ КОНСУЛЬТАЦИЯ</span>
+174:               <h3>Оставьте заявку</h3>
+175:               <p>Заполните короткую форму — заявка поступит на электронную почту. Мы свяжемся с вами по указанному телефону.</p>
+176:             </div>
+177:             <form class="sf-order-form-fields" id="sf-order-form-v2" action="/submit-application.php" method="post" accept-charset="UTF-8" novalidate>
+178:               <input type="hidden" name="form_type" value="foundation">
+179:               <div aria-hidden="true" style="position:absolute!important;left:-10000px!important;top:auto!important;width:1px!important;height:1px!important;overflow:hidden!important"><label>Не заполняйте это поле<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+180:               <label class="sf-form-field">
+181:                 <span>Как к вам обращаться <b>*</b></span>
+182:                 <input type="text" name="name" autocomplete="name" placeholder="Ваше имя" maxlength="70" required>
+183:               </label>
+184:               <label class="sf-form-field">
+185:                 <span>Номер телефона <b>*</b></span>
+186:                 <input type="tel" name="phone" autocomplete="tel" inputmode="tel" placeholder="+7 (___) ___-__-__" maxlength="22" required>
+187:               </label>
+188:               <label class="sf-form-field">
+189:                 <span>Какой фундамент планируете?</span>
+190:                 <select name="foundation">
+191:                   <option value="Пока не определился — нужна консультация">Пока не определился</option>
+192:                   <option value="Ленточный фундамент">Ленточный фундамент</option>
+193:                   <option value="Монолитная плита">Монолитная плита</option>
+194:                   <option value="Ростверк и опоры">Ростверк и опоры</option>
+195:                   <option value="Отдельное бетонное основание">Отдельное бетонное основание</option>
+196:                   <option value="Нужна только заливка бетона">Нужна только заливка бетона</option>
+197:                 </select>
+198:               </label>
+199:               <label class="sf-form-field">
+200:                 <span>Пара слов о задаче <small>необязательно</small></span>
+201:                 <textarea name="details" rows="3" maxlength="700" placeholder="Например: фундамент под дом 8×10 м, участок в Подмосковье..."></textarea>
+202:               </label>
+203:               <label class="sf-form-consent">
+204:                 <input type="checkbox" name="agreement" value="1" required>
+205:                 <span>Даю согласие на обработку персональных данных по <a href="/privacy/" target="_blank" rel="noopener">Политике обработки персональных данных</a></span>
+206:               </label>
+207:               <button type="submit" class="btn sf-order-submit-v2">
+208:                 <span class="sf-order-submit-shine" aria-hidden="true"></span>
+209:                 <span>Отправить заявку</span>
+210:                 <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+211:               </button>
+212:               <p class="sf-order-form-status" id="sf-order-form-status" role="status" aria-live="polite"></p>
+213:               <p class="sf-order-form-footnote">После успешной отправки появится подтверждение. Заявка будет направлена на два адреса электронной почты.</p>
+214:             </form>
+215:           </div>
+216:         </div>
+217:       </div>
+218:       
+219:     </div>
+220:   </section>
+221: 
+222: 
+223:   <section class="sf-editorial sf-editorial-prep" aria-labelledby="sf-editorial-prep-title">
+224:     <div class="wrap sf-editorial-grid">
+225:       <figure class="sf-editorial-visual">
+226:         <img src="/assets/images/fundament/zalivka-gallery/foundation_formwork.jpg" alt="Фото-пример подготовленной опалубки и контура бетонного фундамента" loading="lazy" decoding="async">
+227:         <figcaption><span>ФОТО-ПРИМЕР</span><strong>Подготовка формы перед бетонированием</strong></figcaption>
+228:         <span class="sf-editorial-photo-mark" aria-hidden="true">01</span>
+229:       </figure>
+230:       <div class="sf-editorial-copy">
+231:         <span class="sf-kicker">ПОДГОТОВКА ДО ПРИЕЗДА БЕТОНА</span>
+232:         <h2 id="sf-editorial-prep-title">Качественная заливка начинается задолго до миксера</h2>
+233:         <p>До подачи смеси участок и конструкция должны быть подготовлены: проверены размеры, выставлены отметки, собрана и раскреплена опалубка. Важны также заранее предусмотренные проходы для коммуникаций и закладные элементы.</p>
+234:         <p>Такой порядок помогает избежать спешки в день бетонирования и не возвращаться к исправлению того, что можно было проверить заранее.</p>
+235:         <div class="sf-editorial-points">
+236:           <span><b>01</b> Контур и высотные отметки</span>
+237:           <span><b>02</b> Устойчивость и геометрия опалубки</span>
+238:           <span><b>03</b> Гильзы и закладные по проекту</span>
+239:         </div>
+240:       </div>
+241:     </div>
+242:   </section>
+243: 
+244:   <section class="sf-section sf-types" id="foundation-types" aria-labelledby="sf-types-title">
+245:     <div class="wrap">
+246:       <div class="sf-section-head sf-section-head-row">
+247:         <div><span class="sf-kicker">РЕШЕНИЕ ПОД ЗАДАЧУ</span><h2 id="sf-types-title">Какие основания можно выполнить</h2></div>
+248:         <p>Конструкция подбирается не по картинке и не по привычке, а с учётом грунта, нагрузок, архитектуры и инженерного расчёта.</p>
+249:       </div>
+250:       <div class="sf-type-grid">
+251:         <?php foreach ($foundationTypes as $type): ?>
+252:           <article class="sf-type-card">
+253:             <div class="sf-type-card-top"><span class="sf-icon"><?= $icon($type['icon']) ?></span><span class="sf-type-tag"><?= $e($type['tag']) ?></span></div>
+254:             <h3><?= $e($type['title']) ?></h3>
+255:             <p><?= $e($type['text']) ?></p>
+256:           </article>
+257:         <?php endforeach; ?>
+258:       </div>
+259:       <div class="sf-note sf-note-green">
+260:         <?= $icon('clipboard') ?>
+261:         <p><strong>Не уверены, какой фундамент нужен?</strong><br>Опишите будущую постройку и покажите имеющиеся чертежи. Поможем разобраться с составом работ и подскажем, какие исходные данные нужно проверить до начала строительства.</p>
+262:         <button type="button" class="sf-text-button" data-open-callback>Задать вопрос <svg class="sf-inline-arrow-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+263:       </div>
+264:     </div>
+265:   </section>
+266: 
+267: 
+268:   <section class="sf-editorial sf-editorial-reverse sf-editorial-rebar" aria-labelledby="sf-editorial-rebar-title">
+269:     <div class="wrap sf-editorial-grid">
+270:       <figure class="sf-editorial-visual">
+271:         <img src="/assets/images/fundament/zalivka-gallery/slab_rebar.jpg" alt="Фото-пример арматурной сетки монолитной фундаментной плиты" loading="lazy" decoding="async">
+272:         <figcaption><span>ФОТО-ПРИМЕР</span><strong>Армирование перед укладкой бетонной смеси</strong></figcaption>
+273:         <span class="sf-editorial-photo-mark" aria-hidden="true">02</span>
+274:       </figure>
+275:       <div class="sf-editorial-copy">
+276:         <span class="sf-kicker">ТО, ЧТО ОСТАНЕТСЯ ВНУТРИ БЕТОНА</span>
+277:         <h2 id="sf-editorial-rebar-title">Армирование важно проверить до заливки</h2>
+278:         <p>После бетонирования каркас уже не будет виден. Поэтому до начала укладки смеси проверяют соответствие арматуры проектной схеме, фиксацию стержней, защитный слой, выпуски и расположение закладных.</p>
+279:         <p>Количество и диаметр арматуры, шаг сетки и узлы соединения определяют расчётом. На объекте важно не заменять проектные решения догадками и «типовыми советами».</p>
+280:         <div class="sf-editorial-callout">
+281:           <span aria-hidden="true"><?= $icon('check') ?></span>
+282:           <p><strong>Сначала проверка — затем бетонирование.</strong><small>Это удобная контрольная точка перед тем, как каркас станет скрытым элементом конструкции.</small></p>
+283:         </div>
+284:       </div>
+285:     </div>
+286:   </section>
+287: 
+288:   <section class="sf-section sf-process" id="process" aria-labelledby="sf-process-title">
+289:     <div class="wrap">
+290:       <div class="sf-section-head">
+291:         <span class="sf-kicker">ПРОЗРАЧНАЯ ПОСЛЕДОВАТЕЛЬНОСТЬ</span>
+292:         <h2 id="sf-process-title">Как проходит заливка фундамента</h2>
+293:         <p>Ниже — типовая логика процесса. Конкретный порядок и состав операций зависят от проекта, типа основания и состояния участка.</p>
+294:       </div>
+295:       <div class="sf-process-grid">
+296:         <?php foreach ($stages as $i => $stage): ?>
+297:           <article class="sf-stage-card">
+298:             <div class="sf-stage-top"><span class="sf-stage-number"><?= str_pad((string) ($i + 1), 2, '0', STR_PAD_LEFT) ?></span><span class="sf-icon"><?= $icon($stage['icon']) ?></span></div>
+299:             <h3><?= $e($stage['title']) ?></h3>
+300:             <p><?= $e($stage['text']) ?></p>
+301:             <small><?= $e($stage['detail']) ?></small>
+302:           </article>
+303:         <?php endforeach; ?>
+304:       </div>
+305:       <div class="sf-process-foot">
+306:         <span class="sf-process-foot-icon"><?= $icon('check') ?></span>
+307:         <div><strong>Контроль до заливки экономит время после неё</strong><p>Перед укладкой бетона важно убедиться, что подготовка, опалубка, арматура и закладные готовы и соответствуют согласованным решениям.</p></div>
+308:       </div>
+309:     </div>
+310:   </section>
+311: 
+312: 
+313:   <section class="sf-editorial-banner" aria-labelledby="sf-editorial-pour-title">
+314:     <div class="sf-editorial-banner-image">
+315:       <img src="/assets/images/fundament/zalivka-gallery/pouring_concrete.jpg" alt="Фото-пример укладки бетонной смеси при устройстве монолитного основания" loading="lazy" decoding="async">
+316:       <span>ФОТО-ПРИМЕР · БЕТОНИРОВАНИЕ</span>
+317:     </div>
+318:     <div class="sf-editorial-banner-copy">
+319:       <span class="sf-kicker">ВАЖЕН КАЖДЫЙ ЭТАП</span>
+320:       <h2 id="sf-editorial-pour-title">Залить — не значит просто заполнить опалубку</h2>
+321:       <p>Во время бетонирования важно организовать подачу смеси, укладку, уплотнение и выравнивание с учётом конструкции и условий на площадке. После этого бетону необходим правильный уход и защита в период твердения.</p>
+322:       <a href="<?= $e($pageCurrentPath) ?>#process" class="sf-inline-link">Посмотреть последовательность работ <svg class="sf-inline-arrow-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+323:     </div>
+324:   </section>
+325: 
+326:   <section class="sf-section sf-quality" aria-labelledby="sf-quality-title">
+327:     <div class="wrap sf-quality-grid">
+328:       <div class="sf-quality-copy">
+329:         <span class="sf-kicker">КОНТРОЛЬНЫЕ ТОЧКИ</span>
+330:         <h2 id="sf-quality-title">Что проверяют до и после бетонирования</h2>
+331:         <p>Даже качественная бетонная смесь не исправит ошибки в подготовке. Поэтому важные параметры проверяют поэтапно, а спорные решения сверяют с проектом.</p>
+332:         <a class="sf-inline-link" href="<?= $e($pageCurrentPath) ?>#process">Посмотреть этапы работ <svg class="sf-inline-arrow-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+333:       </div>
+334:       <div class="sf-quality-list">
+335:         <div class="sf-quality-item"><span><?= $icon('ruler') ?></span><div><strong>Размеры и уровни</strong><small>Ширина, высота, диагонали, отметки и положение конструкции.</small></div></div>
+336:         <div class="sf-quality-item"><span><?= $icon('grid') ?></span><div><strong>Арматурный каркас</strong><small>Схема, фиксация, защитный слой, выпуски и закладные.</small></div></div>
+337:         <div class="sf-quality-item"><span><?= $icon('layers') ?></span><div><strong>Основание и опалубка</strong><small>Подготовка, уплотнение, устойчивость и герметичность формы.</small></div></div>
+338:         <div class="sf-quality-item"><span><?= $icon('drop') ?></span><div><strong>Бетон и уход</strong><small>Соответствие смеси задаче, уплотнение и защита в период твердения.</small></div></div>
+339:       </div>
+340:     </div>
+341:   </section>
+342: 
+343:   <section class="sf-section sf-gallery-section" id="about" aria-labelledby="sf-gallery-title">
+344:     <div class="wrap">
+345:       <div class="sf-section-head sf-gallery-heading">
+346:         <div><span class="sf-kicker">ВИЗУАЛЬНЫЕ ПРИМЕРЫ</span><h2 id="sf-gallery-title">Фундаментные работы — от подготовки до готовой конструкции</h2></div>
+347:         <p>Посмотрите на разные этапы устройства основания: армирование, опалубку, укладку смеси и готовые бетонные элементы.</p>
+348:       </div>
+349:       <div class="sf-gallery" data-sf-gallery>
+350:         <div class="sf-gallery-toolbar">
+351:           <span class="sf-gallery-count"><strong data-sf-current>01–03</strong><span> / <?= count($gallery) ?> фото</span></span>
+352:           <div class="sf-gallery-controls">
+353:             <button type="button" data-sf-prev aria-label="Предыдущие фотографии"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m15 5-7 7 7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+354:             <button type="button" data-sf-next aria-label="Следующие фотографии"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m9 5 7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+355:           </div>
+356:         </div>
+357:         <div class="sf-gallery-track" data-sf-track tabindex="0" aria-label="Галерея фотографий фундаментных работ">
+358:           <?php foreach ($gallery as $i => $photo): ?>
+359:             <article class="sf-gallery-card">
+360:               <button type="button" class="sf-gallery-open" data-sf-open="<?= (int) $i ?>" aria-label="Открыть фото: <?= $e($photo['title']) ?>">
+361:                 <span class="sf-gallery-image"><img src="<?= $e($galleryImagePaths[$photo['key']] ?? '') ?>" alt="<?= $e($photo['alt']) ?>" loading="<?= $i < 3 ? 'eager' : 'lazy' ?>" decoding="async" <?= $i === 0 ? 'fetchpriority="high"' : '' ?>><span class="sf-gallery-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.3" stroke="currentColor" stroke-width="1.8"/><path d="m15.4 15.4 4.7 4.7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span></span>
+362:                 <span class="sf-gallery-card-copy"><small><?= str_pad((string) ($i + 1), 2, '0', STR_PAD_LEFT) ?> / <?= count($gallery) ?></small><strong><?= $e($photo['title']) ?></strong><span><?= $e($photo['caption']) ?></span></span>
+363:               </button>
+364:             </article>
+365:           <?php endforeach; ?>
+366:         </div>
+367:         <div class="sf-gallery-progress"><span data-sf-progress></span></div>
+368:         <div class="sf-gallery-foot"><p>Перетаскивайте фотографии мышью или пальцем — либо листайте стрелками.</p><span><?= $icon('grid') ?> <strong>Открыть фото целиком</strong> — нажмите на карточку</span></div>
+369:       </div>
+370:       <p class="sf-gallery-disclaimer">Фотографии найдены через Яндекс.Картинки и опубликованы в открытых материалах Яндекс Услуг. Это иллюстрации строительных решений и этапов, а не подтверждённые объекты компании «Ремстрой». <a href="https://uslugi.yandex.ru/213-moscow/category?text=%D0%B7%D0%B0%D0%BB%D0%B8%D0%B2%D0%BA%D0%B0+%D0%BB%D0%B5%D0%BD%D1%82%D0%BE%D1%87%D0%BD%D0%BE%D0%B3%D0%BE+%D1%84%D1%83%D0%BD%D0%B4%D0%B0%D0%BC%D0%B5%D0%BD%D1%82%D0%B0+%D0%BF%D0%BE%D0%B4+%D0%B3%D0%B0%D1%80%D0%B0%D0%B6" target="_blank" rel="noopener noreferrer">Источник публикаций на Яндекс Услугах</a>. Для настоящего портфолио лучше заменить подборку фотографиями ваших объектов.</p>
+371:     </div>
+372:   </section>
+373: 
+374:   <dialog class="sf-lightbox" data-sf-lightbox aria-label="Просмотр фотографии">
+375:     <div class="sf-lightbox-head"><span data-sf-lightbox-count>01 / <?= count($gallery) ?></span><button type="button" data-sf-close aria-label="Закрыть просмотр"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button></div>
+376:     <div class="sf-lightbox-stage">
+377:       <button type="button" data-sf-light-prev aria-label="Предыдущее фото"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m15 5-7 7 7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+378:       <img src="" alt="" data-sf-light-image>
+379:       <button type="button" data-sf-light-next aria-label="Следующее фото"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m9 5 7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+380:     </div>
+381:     <p class="sf-lightbox-caption" data-sf-light-caption></p>
+382:   </dialog>
+383: 
+384:   <section class="sf-section sf-estimate" aria-labelledby="sf-estimate-title">
+385:     <div class="wrap sf-estimate-grid">
+386:       <div>
+387:         <span class="sf-kicker">ПОНЯТНАЯ СМЕТА</span>
+388:         <h2 id="sf-estimate-title">Из чего складывается стоимость</h2>
+389:         <p>Цена зависит не только от кубатуры бетона. Чтобы расчёт отражал реальные условия участка, учитываем весь согласованный объём работ.</p>
+390:         <div class="sf-estimate-list">
+391:           <div><?= $icon('layers') ?><span><strong>Тип и размеры</strong><small>Лента, плита, ростверк, высота и конфигурация.</small></span></div>
+392:           <div><?= $icon('shovel') ?><span><strong>Участок и подготовка</strong><small>Грунт, перепады, вода, земляные работы и уплотнение.</small></span></div>
+393:           <div><?= $icon('grid') ?><span><strong>Арматура и опалубка</strong><small>Объём металла, схема каркаса, материалы и крепление.</small></span></div>
+394:           <div><?= $icon('truck') ?><span><strong>Бетон и доставка</strong><small>Марка смеси по проекту, объём, расстояние и способ подачи.</small></span></div>
+395:           <div><?= $icon('calendar') ?><span><strong>Условия и сроки</strong><small>Сезон, доступ техники, график и дополнительные операции.</small></span></div>
+396:         </div>
+397:       </div>
+398:       <aside class="sf-estimate-card">
+399:         <div class="sf-estimate-photo"><img src="/assets/images/fundament/zalivka-gallery/slab_poured.png" alt="Фото-пример монолитной бетонной плиты после укладки смеси" loading="lazy" decoding="async"><span>ФОТО-ПРИМЕР</span></div>
+400:         <span class="sf-estimate-card-icon"><?= $icon('wallet') ?></span>
+401:         <span class="sf-estimate-eyebrow">РАССЧИТАЕМ ПО ВАШЕМУ ОБЪЕКТУ</span>
+402:         <h3>Без цены «на глаз»</h3>
+403:         <p>Покажите проект или расскажите о будущей постройке. Уточним исходные данные, объём и состав работ, после чего обсудим смету.</p>
+404:         <button type="button" class="btn sf-estimate-button" data-open-callback>Заказать расчёт <svg class="sf-inline-arrow-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+405:         <div class="sf-estimate-free"><?= $icon('ruler') ?><span><strong>Бесплатный выезд и замер</strong><small>по Москве и Московской области</small></span></div>
+406:       </aside>
+407:     </div>
+408:   </section>
+409: 
+410:   <section class="sf-section sf-faq-section" id="sf-faq" aria-labelledby="sf-faq-title">
+411:     <div class="wrap sf-faq-grid">
+412:       <div class="sf-faq-aside">
+413:         <span class="sf-kicker">ОТВЕЧАЕМ ПО ДЕЛУ</span>
+414:         <h2 id="sf-faq-title">Частые вопросы о заливке фундамента</h2>
+415:         <p>Собрали вопросы, которые обычно возникают до начала работ. Если ситуация нестандартная, лучше обсудить её по проекту и условиям участка.</p>
+416:         <div class="sf-faq-contact"><?= $icon('chat') ?><div><strong>Не нашли ответ?</strong><span>Задайте вопрос специалисту</span><button type="button" data-open-callback>Связаться с нами <svg class="sf-inline-arrow-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div></div>
+417:       </div>
+418:       <div class="sf-faq-list">
+419:         <?php foreach ($faqs as $i => $faq): ?>
+420:           <details class="sf-faq-item" <?= $i === 0 ? 'open' : '' ?>>
+421:             <summary><span><?= str_pad((string) ($i + 1), 2, '0', STR_PAD_LEFT) ?></span><strong><?= $e($faq['q']) ?></strong><svg class="sf-faq-toggle-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path class="sf-faq-toggle-vertical" d="M12 5v14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></summary>
+422:             <div class="sf-faq-answer"><p><?= $e($faq['a']) ?></p></div>
+423:           </details>
+424:         <?php endforeach; ?>
+425:       </div>
+426:     </div>
+427:   </section>
+428: 
+429:   
+430:   <div class="wrap">
+431:     <div class="sf-bottom-links"><a href="/uslugi/fundamentnye-raboty/"><svg class="sf-inline-arrow-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M19 12H5m6-6-6 6 6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg> Все фундаментные работы</a><a href="/uslugi/">Каталог услуг <svg class="sf-inline-arrow-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+432:   </div>
+433: </main>
+434: <?php require APP_ROOT . '/includes/footer.php'; ?>
+435: <?php require APP_ROOT . '/includes/after-footer.php'; ?>
+436: <script id="sf-gallery-interactions">
+437: (function(){
+438:   var root=document.querySelector('[data-sf-gallery]');
+439:   if(!root || root.dataset.ready==='1') return;
+440:   root.dataset.ready='1';
+441:   var track=root.querySelector('[data-sf-track]');
+442:   var cards=Array.prototype.slice.call(root.querySelectorAll('.sf-gallery-card'));
+443:   var prev=root.querySelector('[data-sf-prev]');
+444:   var next=root.querySelector('[data-sf-next]');
+445:   var current=root.querySelector('[data-sf-current]');
+446:   var progress=root.querySelector('[data-sf-progress]');
+447:   var dialog=document.querySelector('[data-sf-lightbox]');
+448:   var lightImage=dialog&&dialog.querySelector('[data-sf-light-image]');
+449:   var lightCaption=dialog&&dialog.querySelector('[data-sf-light-caption]');
+450:   var lightCount=dialog&&dialog.querySelector('[data-sf-lightbox-count]');
+451:   var lightIndex=0;
+452:   if(!track || !cards.length) return;
+453:   function step(){
+454:     var first=cards[0],style=getComputedStyle(track);
+455:     return first.getBoundingClientRect().width+(parseFloat(style.columnGap)||parseFloat(style.gap)||0);
+456:   }
+457:   function update(){
+458:     var max=Math.max(0,track.scrollWidth-track.clientWidth);
+459:     var unit=step()||1;
+460:     var start=Math.min(cards.length,Math.max(1,Math.floor((track.scrollLeft+unit*.15)/unit)+1));
+461:     var visible=Math.max(1,Math.round(track.clientWidth/unit));
+462:     if(current) current.textContent=String(start).padStart(2,'0')+'–'+String(Math.min(cards.length,start+visible-1)).padStart(2,'0');
+463:     if(progress) progress.style.width=(max?Math.min(100,track.scrollLeft/max*100):100)+'%';
+464:     if(prev) prev.disabled=track.scrollLeft<=3;
+465:     if(next) next.disabled=track.scrollLeft>=max-3;
+466:   }
+467:   function move(direction){
+
+508:   }
+509:   document.addEventListener('pointerup',finishDrag);
+510:   document.addEventListener('pointercancel',finishDrag);
+511:   track.addEventListener('click',function(event){
+512:     if(Date.now()<ignoreClickUntil){event.preventDefault();event.stopImmediatePropagation();}
+513:   },true);
+514:   track.addEventListener('dragstart',function(event){event.preventDefault();});
+515:   function showPhoto(index){
+516:     if(!dialog || !lightImage) return;
+517:     lightIndex=(index+cards.length)%cards.length;
+518:     var button=cards[lightIndex].querySelector('[data-sf-open]');
+519:     var img=button&&button.querySelector('img');
+520:     var title=cards[lightIndex].querySelector('.sf-gallery-card-copy strong');
+521:     var caption=cards[lightIndex].querySelector('.sf-gallery-card-copy span');
+522:     if(!img) return;
+523:     lightImage.src=img.currentSrc||img.src;
+524:     lightImage.alt=img.alt||'Фото-пример фундаментных работ';
+525:     if(lightCaption) lightCaption.textContent=(title?title.textContent+' — ':'')+(caption?caption.textContent:'');
+526:     if(lightCount) lightCount.textContent=String(lightIndex+1).padStart(2,'0')+' / '+String(cards.length).padStart(2,'0');
+527:   }
+528:   root.addEventListener('click',function(event){
+529:     var button=event.target.closest('[data-sf-open]');
+530:     if(!button || !root.contains(button) || !dialog) return;
+531:     event.preventDefault();
+532:     showPhoto(Number(button.getAttribute('data-sf-open'))||0);
+533:     if(!dialog.open) dialog.showModal();
+534:   });
+535:   function lightMove(direction){showPhoto(lightIndex+direction);}
+536:   var close=dialog&&dialog.querySelector('[data-sf-close]');
+537:   var lightPrev=dialog&&dialog.querySelector('[data-sf-light-prev]');
+538:   var lightNext=dialog&&dialog.querySelector('[data-sf-light-next]');
+539:   close&&close.addEventListener('click',function(){dialog.close();});
+540:   lightPrev&&lightPrev.addEventListener('click',function(){lightMove(-1);});
+541:   lightNext&&lightNext.addEventListener('click',function(){lightMove(1);});
+542:   dialog&&dialog.addEventListener('click',function(event){
+543:     if(event.target===dialog) dialog.close();
+544:   });
+545:   dialog&&dialog.addEventListener('keydown',function(event){
+546:     if(event.key==='ArrowLeft'){event.preventDefault();lightMove(-1);}
+547:     if(event.key==='ArrowRight'){event.preventDefault();lightMove(1);}
+548:   });
+549:   update();
+550: })();
+551: </script>
+552: 
+553: <script id="sf-order-form-v2-interactions">
+554: (function(){
+555:   var form=document.getElementById('sf-order-form-v2');
+556:   if(!form || form.dataset.ready==='1') return;
+557:   form.dataset.ready='1';
+558:   var status=document.getElementById('sf-order-form-status');
+559:   var phoneField=form.querySelector('input[name="phone"]');
+560:   if(phoneField) phoneField.addEventListener('input',function(){this.setCustomValidity('');});
+561:   form.addEventListener('submit',function(event){
+562:     if(!form.reportValidity()){event.preventDefault();return;}
+563:     var phoneInput=form.querySelector('input[name="phone"]');
+564:     var digits=phoneInput ? phoneInput.value.replace(/[^0-9]/g,'') : '';
+565:     if(phoneInput && (digits.length<10 || digits.length>15)){
+566:       event.preventDefault();
+567:       phoneInput.setCustomValidity('Введите номер телефона с кодом страны или города.');
+568:       phoneInput.reportValidity();
+569:       return;
+570:     }
+571:     if(phoneInput) phoneInput.setCustomValidity('');
+572:     var submit=form.querySelector('button[type="submit"]');
+573:     if(submit){submit.disabled=true;submit.setAttribute('aria-busy','true');}
+574:     if(status) status.textContent='Отправляем заявку…';
+575:   });
+576: })();
+577: </script>
+578: 
+579: </body>
+580: </html>

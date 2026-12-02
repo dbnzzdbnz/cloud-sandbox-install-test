@@ -1,0 +1,30 @@
+{
+  "id": "inspect-reference-components-and-images",
+  "name": "Extract reference form and section markup, inspect stylesheet, and create a contact sheet of existing project photos and illustrations",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 470,
+  "duration_seconds": 272.108,
+  "started_at_utc": "2026-12-02T00:28:48.990417+00:00",
+  "finished_at_utc": "2026-12-02T00:33:21.097083+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\inspect-reference-components-and-images\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/inspect-reference-components-and-images/workspace",
+  "stdout": "tasks/inspect-reference-components-and-images/stdout.log",
+  "stderr": "tasks/inspect-reference-components-and-images/stderr.log",
+  "artifacts": [
+    "tasks/inspect-reference-components-and-images/artifacts/current-target-placeholder.png",
+    "tasks/inspect-reference-components-and-images/artifacts/design-source-report.json",
+    "tasks/inspect-reference-components-and-images/artifacts/existing-roof-and-works-contact-sheet.jpg",
+    "tasks/inspect-reference-components-and-images/artifacts/head-start.txt",
+    "tasks/inspect-reference-components-and-images/artifacts/portfolio-contact-sheet.jpg",
+    "tasks/inspect-reference-components-and-images/artifacts/reference-form-and-sections.txt",
+    "tasks/inspect-reference-components-and-images/artifacts/reference-page.css"
+  ],
+  "error": null
+}

@@ -1,0 +1,87 @@
+{
+  "reference": {
+    "page_bytes": 60615,
+    "line_count": 580,
+    "css_bytes": 40225,
+    "matches": [
+      "$pageStylesheet = '/assets/css/service-zalivka-fundamentov.css';",
+      "  <section class=\"sf-intro sf-section\" aria-labelledby=\"sf-intro-title\">",
+      "        <h2 id=\"sf-intro-title\">Надёжное основание начинается <span>с точной подготовки</span></h2>",
+      "  <section class=\"sf-section sf-advantages\" id=\"advantages\" aria-labelledby=\"sf-advantages-title\">",
+      "      <div class=\"sf-section-head\">",
+      "        <h2 id=\"sf-advantages-title\">Что важно в фундаментных работах</h2>",
+      "  <section class=\"sf-section sf-order-section sf-order-section-v2\" id=\"contacts\" aria-labelledby=\"sf-order-title\">",
+      "      <div class=\"sf-order-form-v2\">",
+      "            <h2 id=\"sf-order-title\">Давайте обсудим фундамент для вашего дома</h2>",
+      "            <form class=\"sf-order-form-fields\" id=\"sf-order-form-v2\" action=\"/submit-application.php\" method=\"post\" accept-charset=\"UTF-8\" novalidate>",
+      "              <p class=\"sf-order-form-status\" id=\"sf-order-form-status\" role=\"status\" aria-live=\"polite\"></p>",
+      "        <h2 id=\"sf-editorial-prep-title\">Качественная заливка начинается задолго до миксера</h2>",
+      "  <section class=\"sf-section sf-types\" id=\"foundation-types\" aria-labelledby=\"sf-types-title\">",
+      "      <div class=\"sf-section-head sf-section-head-row\">",
+      "        <div><span class=\"sf-kicker\">РЕШЕНИЕ ПОД ЗАДАЧУ</span><h2 id=\"sf-types-title\">Какие основания можно выполнить</h2></div>",
+      "        <h2 id=\"sf-editorial-rebar-title\">Армирование важно проверить до заливки</h2>",
+      "  <section class=\"sf-section sf-process\" id=\"process\" aria-labelledby=\"sf-process-title\">",
+      "      <div class=\"sf-section-head\">",
+      "        <h2 id=\"sf-process-title\">Как проходит заливка фундамента</h2>",
+      "      <h2 id=\"sf-editorial-pour-title\">Залить — не значит просто заполнить опалубку</h2>",
+      "  <section class=\"sf-section sf-quality\" aria-labelledby=\"sf-quality-title\">",
+      "        <h2 id=\"sf-quality-title\">Что проверяют до и после бетонирования</h2>",
+      "  <section class=\"sf-section sf-gallery-section\" id=\"about\" aria-labelledby=\"sf-gallery-title\">",
+      "      <div class=\"sf-section-head sf-gallery-heading\">",
+      "        <div><span class=\"sf-kicker\">ВИЗУАЛЬНЫЕ ПРИМЕРЫ</span><h2 id=\"sf-gallery-title\">Фундаментные работы — от подготовки до готовой конструкции</h2></div>",
+      "              <button type=\"button\" class=\"sf-gallery-open\" data-sf-open=\"<?= (int) $i ?>\" aria-label=\"Открыть фото: <?= $e($photo['title']) ?>\">",
+      "  <section class=\"sf-section sf-estimate\" aria-labelledby=\"sf-estimate-title\">",
+      "        <h2 id=\"sf-estimate-title\">Из чего складывается стоимость</h2>",
+      "  <section class=\"sf-section sf-faq-section\" id=\"sf-faq\" aria-labelledby=\"sf-faq-title\">",
+      "        <h2 id=\"sf-faq-title\">Частые вопросы о заливке фундамента</h2>",
+      "<script id=\"sf-gallery-interactions\">",
+      "    var button=cards[lightIndex].querySelector('[data-sf-open]');",
+      "    var button=event.target.closest('[data-sf-open]');",
+      "    showPhoto(Number(button.getAttribute('data-sf-open'))||0);",
+      "<script id=\"sf-order-form-v2-interactions\">",
+      "  var form=document.getElementById('sf-order-form-v2');"
+    ],
+    "form_excerpt_bytes": 41480
+  },
+  "portfolio": {
+    "loaded": 285,
+    "missing": [],
+    "path": "portfolio-contact-sheet.jpg"
+  },
+  "additional_images": [
+    "assets/images/services/service-roof.png",
+    "assets/images/services/service-foundation.png",
+    "assets/images/services/servis-roof.png",
+    "assets/images/works/works-01.webp",
+    "assets/images/works/works-02.jpg",
+    "assets/images/works/works-03.jpg",
+    "assets/images/works/works-04.jpg",
+    "assets/images/works/works-05.jpg",
+    "assets/images/works/works-06.jpg",
+    "assets/images/works/works-07.jpg",
+    "assets/images/works/works-08.jpg",
+    "assets/images/works/works-09.jpg",
+    "assets/images/works/works-10.png",
+    "assets/images/works/works-11.jpg",
+    "assets/images/works/works-12.jpg",
+    "assets/images/works/works-13.jpg",
+    "assets/images/works/works-14.jpg",
+    "assets/images/works/works-15.jpg",
+    "assets/images/works/works-16.jpg",
+    "assets/images/works/works-17.jpg",
+    "assets/images/works/works-18.png",
+    "assets/images/works/works-19.jpg",
+    "assets/images/works/works-20.jpg"
+  ],
+  "target": {
+    "http": 200,
+    "title": "Ремонт протечек — Servis-Remstroi",
+    "h1": [
+      "Ремонт протечек"
+    ],
+    "text": "Услуги\nПреимущества\nЭтапы\nНаши работы\nОтзывы\n⌄\nКонтакты\n8 (915) 292-55-64\nМосква и Подмосковье\nОбратный звонок\nГлавная\nУслуги\nКровельные работы\nРемонт протечек\nРемонт протечек\nПолучить консультацию\n→\nБесплатный выезд\nи замер\nСТРАНИЦА ГОТОВИТСЯ К НАПОЛНЕНИЮ\nОписание услуги будет добавлено на следующем этапе\n\nЗдесь появится подробная информация о составе работ, используемых материалах, этапах выполнения и особенностях подготовки объекта.\n\nСтраница уже включена в структуру сайта и связана с соответствующим разделом меню.\n\nОбсудить задачу\n→\n\n← Все работы направления «Кровельные работы»\n\nРемонтируем, обновляем и строим деревянные дома — с вниманием к деталям, уважением к материалу и заботой о будущем вашего дома.\n\nМОСКВА И МОСКОВСКАЯ ОБЛАСТЬ\nНАВИГАЦИЯ\nУслуги\nПреимущества\nЭтапы работы\nНаши работы\nОтзывы\nВидеоотзывы\nКонтакты\nНАШИ УСЛУГИ\nФундаментные работы\nКровельные работы\nНаружная отделка\nВнутренняя отделка\nРемонт и реконструкция\nПристройки и доп. работы\nСВЯЖИТЕСЬ С НАМИ\n8 (915) 292-55-64\nalex_stroy2015@mail.ru\nВРЕМЯ ДЛЯ ЗВОНКОВ\nЕжедневно · с 9:00 до 21:00\nЕСТЬ ЗАДАЧА ДЛЯ ВАШЕГО ДОМА?\nДавайте обсудим ваш проект\nПодскажем решение и сориентируем по следующим шагам\nОбсудить проект\n→\n© 2026 Servis-Remstroi. Все права защищены.\nСоздаём уют. Сохраняем традиции.",
+    "stylesheets": [
+      "https://servis-remstroi.ru/assets/css/reviews-navigation.css"
+    ]
+  }
+}
