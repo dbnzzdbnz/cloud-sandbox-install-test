@@ -1,0 +1,205 @@
+{
+  "status": "success",
+  "service_count": 7,
+  "pages": [
+    {
+      "slug": "kompleksnaya-otdelka-fasada",
+      "url": "https://servis-remstroi.ru/uslugi/naruzhnaya-otdelka/kompleksnaya-otdelka-fasada/",
+      "http_status": 200,
+      "title": "Комплексная отделка фасада дома в Москве и области — Servis-Remstroi",
+      "h1": "Комплексная отделка фасада",
+      "canonical": "https://servis-remstroi.ru/uslugi/naruzhnaya-otdelka/kompleksnaya-otdelka-fasada/",
+      "faq_count": 8,
+      "images": [
+        {
+          "src": "/assets/images/portfolio/our-works/full/photo-109.webp",
+          "alt": "Фото из галереи: фасад дома с подготовкой наружной стены и отделочными слоями",
+          "complete": true,
+          "width": 1600
+        },
+        {
+          "src": "/assets/images/portfolio/our-works/full/photo-115.webp",
+          "alt": "Фото из галереи: завершённая наружная облицовка фасада частного дома",
+          "complete": true,
+          "width": 1280
+        }
+      ],
+      "form_category": "naruzhnaya-otdelka",
+      "form_slug": "kompleksnaya-otdelka-fasada",
+      "mobile_overflow": false
+    },
+    {
+      "slug": "otdelka-blok-hausom-i-derevom",
+      "url": "https://servis-remstroi.ru/uslugi/naruzhnaya-otdelka/otdelka-blok-hausom-i-derevom/",
+      "http_status": 200,
+      "title": "Отделка фасада блок-хаусом и деревом в Москве и области — Servis-Remstroi",
+      "h1": "Отделка блок-хаусом и деревом",
+      "canonical": "https://servis-remstroi.ru/uslugi/naruzhnaya-otdelka/otdelka-blok-hausom-i-derevom/",
+      "faq_count": 8,
+      "images": [
+        {
+          "src": "/assets/images/portfolio/our-works/full/photo-060.webp",
+          "alt": "Фото из галереи: деревянный фасад загородного дома среди деревьев",
+          "complete": true,
+          "width": 1600
+        },
+        {
+          "src": "/assets/images/portfolio/our-works/full/photo-080.webp",
+          "alt": "Фото из галереи: деревянный дом с наружной отделкой и фасадными деталями",
+          "complete": true,
+          "width": 1200
+        }
+      ],
+      "form_category": "naruzhnaya-otdelka",
+      "form_slug": "otdelka-blok-hausom-i-derevom",
+      "mobile_overflow": false
+    },
+    {
+      "slug": "uteplenie-fasada",
+      "url": "https://servis-remstroi.ru/uslugi/naruzhnaya-otdelka/uteplenie-fasada/",
+      "http_status": 200,
+      "title": "Утепление фасада частного дома в Москве и области — Servis-Remstroi",
+      "h1": "Утепление фасада",
+      "canonical": "https://servis-remstroi.ru/uslugi/naruzhnaya-otdelka/uteplenie-fasada/",
+      "faq_count": 8,
+      "images": [
+        {
+          "src": "/assets/images/portfolio/our-works/full/photo-109.webp",
+          "alt": "Фото из галереи: наружная стена частного дома на этапе подготовки к облицовке",
+          "complete": true,
+          "width": 1600
+        },
+        {
+          "src": "/assets/images/portfolio/our-works/full/photo-110.webp",
+          "alt": "Фото из галереи: наружная отделка стены и оконного узла частного дома",
+          "complete": true,
+          "width": 719
+        }
+      ],
+      "form_category": "naruzhnaya-otdelka",
+      "form_slug": "uteplenie-fasada",
+      "mobile_overflow": false
+    },
+    {
+      "slug": "remont-i-vosstanovlenie-fasada",
+      "url": "https://servis-remstroi.ru/uslugi/naruzhnaya-otdelka/remont-i-vosstanovlenie-fasada/",
+      "http_status": 200,
+      "title": "Ремонт и восстановление фасада дома в Москве и области — Servis-Remstroi",
+      "h1": "Ремонт и восстановление фасада",
+      "canonical": "https://servis-remstroi.ru/uslugi/naruzhnaya-otdelka/remont-i-vosstanovlenie-fasada/",
+      "faq_count": 8,
+      "images": [
+        {
+          "src": "/assets/images/portfolio/our-works/full/photo-097.webp",
+          "alt": "Фото из галереи: фасад частного дома на этапе ремонта и наружных отделочных работ",
+          "complete": true,
+          "width": 960
+        },
+        {
+          "src": "/assets/images/portfolio/our-works/full/photo-098.webp",
+          "alt": "Фото из галереи: специалист выполняет наружные фасадные работы на частном доме",
+          "complete": true,
+          "width": 1000
+        }
+      ],
+      "form_category": "naruzhnaya-otdelka",
+      "form_slug": "remont-i-vosstanovlenie-fasada",
+      "mobile_overflow": false
+    },
+    {
+      "slug": "otdelka-tsokolya",
+      "url": "https://servis-remstroi.ru/uslugi/naruzhnaya-otdelka/otdelka-tsokolya/",
+      "http_status": 200,
+      "title": "Отделка цоколя дома в Москве и области — Servis-Remstroi",
+      "h1": "Отделка цоколя",
+      "canonical": "https://servis-remstroi.ru/uslugi/naruzhnaya-otdelka/otdelka-tsokolya/",
+      "faq_count": 8,
+      "images": [
+        {
+          "src": "/assets/images/portfolio/our-works/full/photo-235.webp",
+          "alt": "Фото из галереи: нижняя часть фасада частного дома с отделкой цоколя",
+          "complete": true,
+          "width": 1599
+        },
+        {
+          "src": "/assets/images/portfolio/our-works/full/photo-233.webp",
+          "alt": "Фото из галереи: фасад частного дома с заметной нижней цокольной частью",
+          "complete": true,
+          "width": 1200
+        }
+      ],
+      "form_category": "naruzhnaya-otdelka",
+      "form_slug": "otdelka-tsokolya",
+      "mobile_overflow": false
+    },
+    {
+      "slug": "pokraska-i-zaschita-dereva",
+      "url": "https://servis-remstroi.ru/uslugi/naruzhnaya-otdelka/pokraska-i-zaschita-dereva/",
+      "http_status": 200,
+      "title": "Покраска и защита деревянного дома снаружи в Москве и области — Servis-Remstroi",
+      "h1": "Покраска и защита дерева",
+      "canonical": "https://servis-remstroi.ru/uslugi/naruzhnaya-otdelka/pokraska-i-zaschita-dereva/",
+      "faq_count": 8,
+      "images": [
+        {
+          "src": "/assets/images/portfolio/our-works/full/photo-061.webp",
+          "alt": "Фото из галереи: деревянный фасад дома, требующий ухода и защиты поверхности",
+          "complete": true,
+          "width": 1280
+        },
+        {
+          "src": "/assets/images/portfolio/our-works/full/photo-262.webp",
+          "alt": "Фото из галереи: деревянный дом с наружной отделкой и видимой текстурой древесины",
+          "complete": true,
+          "width": 1200
+        }
+      ],
+      "form_category": "naruzhnaya-otdelka",
+      "form_slug": "pokraska-i-zaschita-dereva",
+      "mobile_overflow": false
+    },
+    {
+      "slug": "obnovlenie-vneshnego-vida-doma",
+      "url": "https://servis-remstroi.ru/uslugi/naruzhnaya-otdelka/obnovlenie-vneshnego-vida-doma/",
+      "http_status": 200,
+      "title": "Обновление внешнего вида и фасада дома в Москве и области — Servis-Remstroi",
+      "h1": "Обновление внешнего вида дома",
+      "canonical": "https://servis-remstroi.ru/uslugi/naruzhnaya-otdelka/obnovlenie-vneshnego-vida-doma/",
+      "faq_count": 8,
+      "images": [
+        {
+          "src": "/assets/images/portfolio/our-works/full/photo-098.webp",
+          "alt": "Фото из галереи: частный дом на этапе обновления наружного фасада",
+          "complete": true,
+          "width": 1000
+        },
+        {
+          "src": "/assets/images/portfolio/our-works/full/photo-115.webp",
+          "alt": "Фото из галереи: обновлённый фасад частного дома с наружной отделкой",
+          "complete": true,
+          "width": 1280
+        }
+      ],
+      "form_category": "naruzhnaya-otdelka",
+      "form_slug": "obnovlenie-vneshnego-vida-doma",
+      "mobile_overflow": false
+    }
+  ],
+  "template_sha256": "c58f341757f3f358d90adaa2442b79a6314ee6dce4ccb032a925015002494708",
+  "data_sha256": "7ff5df5d249deeba1f46a7f3e6adb20f80dc314997f807b3a6108f6fd353e1c7",
+  "modified_files": [
+    "uslugi/naruzhnaya-otdelka/exterior-services-data.php",
+    "uslugi/naruzhnaya-otdelka/exterior-service-template.php",
+    "assets/css/service-exterior-pages-v2.css",
+    "uslugi/naruzhnaya-otdelka/kompleksnaya-otdelka-fasada/index.php",
+    "uslugi/naruzhnaya-otdelka/otdelka-blok-hausom-i-derevom/index.php",
+    "uslugi/naruzhnaya-otdelka/uteplenie-fasada/index.php",
+    "uslugi/naruzhnaya-otdelka/remont-i-vosstanovlenie-fasada/index.php",
+    "uslugi/naruzhnaya-otdelka/otdelka-tsokolya/index.php",
+    "uslugi/naruzhnaya-otdelka/pokraska-i-zaschita-dereva/index.php",
+    "uslugi/naruzhnaya-otdelka/obnovlenie-vneshnego-vida-doma/index.php"
+  ],
+  "database_modified": false,
+  "shared_components_modified": false,
+  "mail_delivery": "not tested"
+}
