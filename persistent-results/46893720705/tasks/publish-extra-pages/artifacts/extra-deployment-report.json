@@ -1,0 +1,686 @@
+{
+  "status": "success",
+  "category": "pristroiki-i-dop-raboty",
+  "service_count": 7,
+  "slugs": [
+    "stroitelstvo-pristroek",
+    "terrasy-i-verandy",
+    "remont-kryltsa-i-vhodnoy-gruppy",
+    "navesy",
+    "naruzhnye-lestnitsy",
+    "betonnye-raboty",
+    "podgotovka-osnovaniya"
+  ],
+  "template_path": "uslugi/pristroiki-i-dop-raboty/extra-service-template.php",
+  "data_path": "uslugi/pristroiki-i-dop-raboty/extra-services-data.php",
+  "stylesheet_path": "assets/css/service-extra-pages-v2.css",
+  "template_sha256": "6fefc2a3cfdc88f65f073e8f5ca2f62e8b28da954faf6bb8936c0b9c9b8e7d18",
+  "data_sha256": "46755b98b70528bb4d27fd946c7a1c5dd439b09d5fa6abac189514521e26c178",
+  "images": {
+    "/assets/images/portfolio/our-works/full/photo-060.webp": {
+      "size": 643282,
+      "sha256": "03d4deab5b3f978c78b513113c77e4b8fafde47e1ff1e7ec242c310a620a5ca6"
+    },
+    "/assets/images/portfolio/our-works/full/photo-080.webp": {
+      "size": 464534,
+      "sha256": "a3ebb848a8fee7174ccb0918d6c0ccd855ad52b23757d1b0530854d85ebbc8c7"
+    },
+    "/assets/images/portfolio/our-works/full/photo-097.webp": {
+      "size": 217096,
+      "sha256": "bd1b105fab07689edffa4d5ef1a0abc5aa4349c41b47cd59dd9c947bd2ec1a19"
+    },
+    "/assets/images/portfolio/our-works/full/photo-098.webp": {
+      "size": 99926,
+      "sha256": "66eec5dab0f3f0de02c08571b35432ab6af1b561bed061f90b8469fff1868377"
+    },
+    "/assets/images/portfolio/our-works/full/photo-109.webp": {
+      "size": 500220,
+      "sha256": "3d248c9d38a9608b992a76c0e1db1d3d6777112959ad9f3fbccfbb1f147f10c9"
+    },
+    "/assets/images/portfolio/our-works/full/photo-115.webp": {
+      "size": 257286,
+      "sha256": "c03f22be064123e4520be52c4f9691e9217c10eacbc56ccab7aecca75b0dde7c"
+    }
+  },
+  "route_backups": [
+    "uslugi/pristroiki-i-dop-raboty/stroitelstvo-pristroek/index.php",
+    "uslugi/pristroiki-i-dop-raboty/terrasy-i-verandy/index.php",
+    "uslugi/pristroiki-i-dop-raboty/remont-kryltsa-i-vhodnoy-gruppy/index.php",
+    "uslugi/pristroiki-i-dop-raboty/navesy/index.php",
+    "uslugi/pristroiki-i-dop-raboty/naruzhnye-lestnitsy/index.php",
+    "uslugi/pristroiki-i-dop-raboty/betonnye-raboty/index.php",
+    "uslugi/pristroiki-i-dop-raboty/podgotovka-osnovaniya/index.php"
+  ],
+  "checks": {
+    "database_modified": false,
+    "shared_includes_modified": false,
+    "shared_stylesheet_modified": false,
+    "shared_form_endpoint_modified": false,
+    "other_categories_modified": false,
+    "credentials_emitted": false
+  },
+  "pages": [
+    {
+      "slug": "stroitelstvo-pristroek",
+      "url": "https://servis-remstroi.ru/uslugi/pristroiki-i-dop-raboty/stroitelstvo-pristroek/",
+      "http_status": 200,
+      "title": "Строительство пристроек к дому в Москве и области — Servis-Remstroi",
+      "h1": "Строительство пристроек",
+      "canonical": "https://servis-remstroi.ru/uslugi/pristroiki-i-dop-raboty/stroitelstvo-pristroek/",
+      "faq_count": 8,
+      "images": [
+        {
+          "src": "/assets/images/portfolio/our-works/full/photo-098.webp",
+          "alt": "Фото из галереи сайта: частный дом с наружными строительными элементами",
+          "complete": true
+        },
+        {
+          "src": "/assets/images/portfolio/our-works/full/photo-115.webp",
+          "alt": "Фото из галереи сайта: наружная отделка и кровельные элементы дома",
+          "complete": true
+        }
+      ],
+      "form_category": "pristroiki-i-dop-raboty",
+      "form_slug": "stroitelstvo-pristroek",
+      "mobile_overflow": false
+    },
+    {
+      "slug": "terrasy-i-verandy",
+      "url": "https://servis-remstroi.ru/uslugi/pristroiki-i-dop-raboty/terrasy-i-verandy/",
+      "http_status": 200,
+      "title": "Строительство террас и веранд в Москве и области — Servis-Remstroi",
+      "h1": "Террасы и веранды",
+      "canonical": "https://servis-remstroi.ru/uslugi/pristroiki-i-dop-raboty/terrasy-i-verandy/",
+      "faq_count": 8,
+      "images": [
+        {
+          "src": "/assets/images/portfolio/our-works/full/photo-060.webp",
+          "alt": "Фото из галереи сайта: деревянная наружная конструкция у загородного дома",
+          "complete": true
+        },
+        {
+          "src": "/assets/images/portfolio/our-works/full/photo-080.webp",
+          "alt": "Фото из галереи сайта: деревянная облицовка загородного дома",
+          "complete": true
+        }
+      ],
+      "form_category": "pristroiki-i-dop-raboty",
+      "form_slug": "terrasy-i-verandy",
+      "mobile_overflow": false
+    },
+    {
+      "slug": "remont-kryltsa-i-vhodnoy-gruppy",
+      "url": "https://servis-remstroi.ru/uslugi/pristroiki-i-dop-raboty/remont-kryltsa-i-vhodnoy-gruppy/",
+      "http_status": 200,
+      "title": "Ремонт крыльца и входной группы дома в Москве и области — Servis-Remstroi",
+      "h1": "Ремонт крыльца и входной группы",
+      "canonical": "https://servis-remstroi.ru/uslugi/pristroiki-i-dop-raboty/remont-kryltsa-i-vhodnoy-gruppy/",
+      "faq_count": 8,
+      "images": [
+        {
+          "src": "/assets/images/portfolio/our-works/full/photo-097.webp",
+          "alt": "Фото из галереи сайта: наружные строительные работы у частного дома",
+          "complete": true
+        },
+        {
+          "src": "/assets/images/portfolio/our-works/full/photo-098.webp",
+          "alt": "Фото из галереи сайта: входная зона частного дома и наружная отделка",
+          "complete": true
+        }
+      ],
+      "form_category": "pristroiki-i-dop-raboty",
+      "form_slug": "remont-kryltsa-i-vhodnoy-gruppy",
+      "mobile_overflow": false
+    },
+    {
+      "slug": "navesy",
+      "url": "https://servis-remstroi.ru/uslugi/pristroiki-i-dop-raboty/navesy/",
+      "http_status": 200,
+      "title": "Строительство навесов для дома и участка в Москве и области — Servis-Remstroi",
+      "h1": "Навесы",
+      "canonical": "https://servis-remstroi.ru/uslugi/pristroiki-i-dop-raboty/navesy/",
+      "faq_count": 8,
+      "images": [
+        {
+          "src": "/assets/images/portfolio/our-works/full/photo-109.webp",
+          "alt": "Фото из галереи сайта: наружные конструкции и частный дом",
+          "complete": true
+        },
+        {
+          "src": "/assets/images/portfolio/our-works/full/photo-115.webp",
+          "alt": "Фото из галереи сайта: наружная кровля и отделка дома",
+          "complete": true
+        }
+      ],
+      "form_category": "pristroiki-i-dop-raboty",
+      "form_slug": "navesy",
+      "mobile_overflow": false
+    },
+    {
+      "slug": "naruzhnye-lestnitsy",
+      "url": "https://servis-remstroi.ru/uslugi/pristroiki-i-dop-raboty/naruzhnye-lestnitsy/",
+      "http_status": 200,
+      "title": "Наружные лестницы для дома в Москве и области — Servis-Remstroi",
+      "h1": "Наружные лестницы",
+      "canonical": "https://servis-remstroi.ru/uslugi/pristroiki-i-dop-raboty/naruzhnye-lestnitsy/",
+      "faq_count": 8,
+      "images": [
+        {
+          "src": "/assets/images/portfolio/our-works/full/photo-097.webp",
+          "alt": "Фото из галереи сайта: наружные строительные элементы частного дома",
+          "complete": true
+        },
+        {
+          "src": "/assets/images/portfolio/our-works/full/photo-098.webp",
+          "alt": "Фото из галереи сайта: дом с наружными конструктивными элементами и входной зоной",
+          "complete": true
+        }
+      ],
+      "form_category": "pristroiki-i-dop-raboty",
+      "form_slug": "naruzhnye-lestnitsy",
+      "mobile_overflow": false
+    },
+    {
+      "slug": "betonnye-raboty",
+      "url": "https://servis-remstroi.ru/uslugi/pristroiki-i-dop-raboty/betonnye-raboty/",
+      "http_status": 200,
+      "title": "Бетонные работы на участке в Москве и области — Servis-Remstroi",
+      "h1": "Бетонные работы",
+      "canonical": "https://servis-remstroi.ru/uslugi/pristroiki-i-dop-raboty/betonnye-raboty/",
+      "faq_count": 8,
+      "images": [
+        {
+          "src": "/assets/images/portfolio/our-works/full/photo-109.webp",
+          "alt": "Фото из галереи сайта: участок наружных строительных работ у частного дома",
+          "complete": true
+        },
+        {
+          "src": "/assets/images/portfolio/our-works/full/photo-115.webp",
+          "alt": "Фото из галереи сайта: наружные бетонные и строительные работы",
+          "complete": true
+        }
+      ],
+      "form_category": "pristroiki-i-dop-raboty",
+      "form_slug": "betonnye-raboty",
+      "mobile_overflow": false
+    },
+    {
+      "slug": "podgotovka-osnovaniya",
+      "url": "https://servis-remstroi.ru/uslugi/pristroiki-i-dop-raboty/podgotovka-osnovaniya/",
+      "http_status": 200,
+      "title": "Подготовка основания под строительство в Москве и области — Servis-Remstroi",
+      "h1": "Подготовка основания",
+      "canonical": "https://servis-remstroi.ru/uslugi/pristroiki-i-dop-raboty/podgotovka-osnovaniya/",
+      "faq_count": 8,
+      "images": [
+        {
+          "src": "/assets/images/portfolio/our-works/full/photo-097.webp",
+          "alt": "Фото из галереи сайта: площадка и наружные строительные работы у частного дома",
+          "complete": true
+        },
+        {
+          "src": "/assets/images/portfolio/our-works/full/photo-109.webp",
+          "alt": "Фото из галереи сайта: наружные работы на строительной площадке",
+          "complete": true
+        }
+      ],
+      "form_category": "pristroiki-i-dop-raboty",
+      "form_slug": "podgotovka-osnovaniya",
+      "mobile_overflow": false
+    }
+  ],
+  "browser_qa": {
+    "status": "success",
+    "pages": [
+      {
+        "slug": "stroitelstvo-pristroek",
+        "url": "https://servis-remstroi.ru/uslugi/pristroiki-i-dop-raboty/stroitelstvo-pristroek/",
+        "http_status": 200,
+        "title": "Строительство пристроек к дому в Москве и области — Servis-Remstroi",
+        "h1": "Строительство пристроек",
+        "canonical": "https://servis-remstroi.ru/uslugi/pristroiki-i-dop-raboty/stroitelstvo-pristroek/",
+        "description": "Строительство пристройки к дому: оценка существующего здания, основание, каркас или стены, кровля, примыкания и согласование этапов.",
+        "faq_count": 8,
+        "form": 1,
+        "form_category": "pristroiki-i-dop-raboty",
+        "form_slug": "stroitelstvo-pristroek",
+        "privacy_link": 1,
+        "images": [
+          {
+            "src": "/assets/images/portfolio/our-works/full/photo-098.webp",
+            "alt": "Фото из галереи сайта: частный дом с наружными строительными элементами",
+            "complete": true
+          },
+          {
+            "src": "/assets/images/portfolio/our-works/full/photo-115.webp",
+            "alt": "Фото из галереи сайта: наружная отделка и кровельные элементы дома",
+            "complete": true
+          }
+        ],
+        "anchors": 5,
+        "placeholders": false,
+        "viewports": [
+          {
+            "width": 1440,
+            "viewport": 1440,
+            "scroll": 1440,
+            "bodyScroll": 1440
+          },
+          {
+            "width": 1024,
+            "viewport": 1024,
+            "scroll": 1024,
+            "bodyScroll": 1024
+          },
+          {
+            "width": 768,
+            "viewport": 768,
+            "scroll": 768,
+            "bodyScroll": 768
+          },
+          {
+            "width": 390,
+            "viewport": 390,
+            "scroll": 390,
+            "bodyScroll": 390
+          },
+          {
+            "width": 360,
+            "viewport": 360,
+            "scroll": 360,
+            "bodyScroll": 360
+          }
+        ],
+        "invalid_phone_rejected": true,
+        "unique_meta": true,
+        "valid": true
+      },
+      {
+        "slug": "terrasy-i-verandy",
+        "url": "https://servis-remstroi.ru/uslugi/pristroiki-i-dop-raboty/terrasy-i-verandy/",
+        "http_status": 200,
+        "title": "Строительство террас и веранд в Москве и области — Servis-Remstroi",
+        "h1": "Террасы и веранды",
+        "canonical": "https://servis-remstroi.ru/uslugi/pristroiki-i-dop-raboty/terrasy-i-verandy/",
+        "description": "Террасы и веранды: основание, настил, каркас, ограждения, навес или кровля, водоотвод и защита материалов с учётом открытого режима эксплуатации.",
+        "faq_count": 8,
+        "form": 1,
+        "form_category": "pristroiki-i-dop-raboty",
+        "form_slug": "terrasy-i-verandy",
+        "privacy_link": 1,
+        "images": [
+          {
+            "src": "/assets/images/portfolio/our-works/full/photo-060.webp",
+            "alt": "Фото из галереи сайта: деревянная наружная конструкция у загородного дома",
+            "complete": true
+          },
+          {
+            "src": "/assets/images/portfolio/our-works/full/photo-080.webp",
+            "alt": "Фото из галереи сайта: деревянная облицовка загородного дома",
+            "complete": true
+          }
+        ],
+        "anchors": 5,
+        "placeholders": false,
+        "viewports": [
+          {
+            "width": 1440,
+            "viewport": 1440,
+            "scroll": 1440,
+            "bodyScroll": 1440
+          },
+          {
+            "width": 1024,
+            "viewport": 1024,
+            "scroll": 1024,
+            "bodyScroll": 1024
+          },
+          {
+            "width": 768,
+            "viewport": 768,
+            "scroll": 768,
+            "bodyScroll": 768
+          },
+          {
+            "width": 390,
+            "viewport": 390,
+            "scroll": 390,
+            "bodyScroll": 390
+          },
+          {
+            "width": 360,
+            "viewport": 360,
+            "scroll": 360,
+            "bodyScroll": 360
+          }
+        ],
+        "invalid_phone_rejected": true,
+        "unique_meta": true,
+        "valid": true
+      },
+      {
+        "slug": "remont-kryltsa-i-vhodnoy-gruppy",
+        "url": "https://servis-remstroi.ru/uslugi/pristroiki-i-dop-raboty/remont-kryltsa-i-vhodnoy-gruppy/",
+        "http_status": 200,
+        "title": "Ремонт крыльца и входной группы дома в Москве и области — Servis-Remstroi",
+        "h1": "Ремонт крыльца и входной группы",
+        "canonical": "https://servis-remstroi.ru/uslugi/pristroiki-i-dop-raboty/remont-kryltsa-i-vhodnoy-gruppy/",
+        "description": "Ремонт крыльца и входной группы: проверка основания и ступеней, восстановление покрытия, козырёк, перила, примыкания и водоотвод.",
+        "faq_count": 8,
+        "form": 1,
+        "form_category": "pristroiki-i-dop-raboty",
+        "form_slug": "remont-kryltsa-i-vhodnoy-gruppy",
+        "privacy_link": 1,
+        "images": [
+          {
+            "src": "/assets/images/portfolio/our-works/full/photo-097.webp",
+            "alt": "Фото из галереи сайта: наружные строительные работы у частного дома",
+            "complete": true
+          },
+          {
+            "src": "/assets/images/portfolio/our-works/full/photo-098.webp",
+            "alt": "Фото из галереи сайта: входная зона частного дома и наружная отделка",
+            "complete": true
+          }
+        ],
+        "anchors": 5,
+        "placeholders": false,
+        "viewports": [
+          {
+            "width": 1440,
+            "viewport": 1440,
+            "scroll": 1440,
+            "bodyScroll": 1440
+          },
+          {
+            "width": 1024,
+            "viewport": 1024,
+            "scroll": 1024,
+            "bodyScroll": 1024
+          },
+          {
+            "width": 768,
+            "viewport": 768,
+            "scroll": 768,
+            "bodyScroll": 768
+          },
+          {
+            "width": 390,
+            "viewport": 390,
+            "scroll": 390,
+            "bodyScroll": 390
+          },
+          {
+            "width": 360,
+            "viewport": 360,
+            "scroll": 360,
+            "bodyScroll": 360
+          }
+        ],
+        "invalid_phone_rejected": true,
+        "unique_meta": true,
+        "valid": true
+      },
+      {
+        "slug": "navesy",
+        "url": "https://servis-remstroi.ru/uslugi/pristroiki-i-dop-raboty/navesy/",
+        "http_status": 200,
+        "title": "Строительство навесов для дома и участка в Москве и области — Servis-Remstroi",
+        "h1": "Навесы",
+        "canonical": "https://servis-remstroi.ru/uslugi/pristroiki-i-dop-raboty/navesy/",
+        "description": "Навесы для автомобиля и участка: опоры, каркас, кровельное покрытие, водоотвод и узлы крепления с учётом размеров и нагрузок.",
+        "faq_count": 8,
+        "form": 1,
+        "form_category": "pristroiki-i-dop-raboty",
+        "form_slug": "navesy",
+        "privacy_link": 1,
+        "images": [
+          {
+            "src": "/assets/images/portfolio/our-works/full/photo-109.webp",
+            "alt": "Фото из галереи сайта: наружные конструкции и частный дом",
+            "complete": true
+          },
+          {
+            "src": "/assets/images/portfolio/our-works/full/photo-115.webp",
+            "alt": "Фото из галереи сайта: наружная кровля и отделка дома",
+            "complete": true
+          }
+        ],
+        "anchors": 5,
+        "placeholders": false,
+        "viewports": [
+          {
+            "width": 1440,
+            "viewport": 1440,
+            "scroll": 1440,
+            "bodyScroll": 1440
+          },
+          {
+            "width": 1024,
+            "viewport": 1024,
+            "scroll": 1024,
+            "bodyScroll": 1024
+          },
+          {
+            "width": 768,
+            "viewport": 768,
+            "scroll": 768,
+            "bodyScroll": 768
+          },
+          {
+            "width": 390,
+            "viewport": 390,
+            "scroll": 390,
+            "bodyScroll": 390
+          },
+          {
+            "width": 360,
+            "viewport": 360,
+            "scroll": 360,
+            "bodyScroll": 360
+          }
+        ],
+        "invalid_phone_rejected": true,
+        "unique_meta": true,
+        "valid": true
+      },
+      {
+        "slug": "naruzhnye-lestnitsy",
+        "url": "https://servis-remstroi.ru/uslugi/pristroiki-i-dop-raboty/naruzhnye-lestnitsy/",
+        "http_status": 200,
+        "title": "Наружные лестницы для дома в Москве и области — Servis-Remstroi",
+        "h1": "Наружные лестницы",
+        "canonical": "https://servis-remstroi.ru/uslugi/pristroiki-i-dop-raboty/naruzhnye-lestnitsy/",
+        "description": "Наружные лестницы: основание и опоры, каркас, ступени, ограждения, нескользкое покрытие и защита соединений от осадков.",
+        "faq_count": 8,
+        "form": 1,
+        "form_category": "pristroiki-i-dop-raboty",
+        "form_slug": "naruzhnye-lestnitsy",
+        "privacy_link": 1,
+        "images": [
+          {
+            "src": "/assets/images/portfolio/our-works/full/photo-097.webp",
+            "alt": "Фото из галереи сайта: наружные строительные элементы частного дома",
+            "complete": true
+          },
+          {
+            "src": "/assets/images/portfolio/our-works/full/photo-098.webp",
+            "alt": "Фото из галереи сайта: дом с наружными конструктивными элементами и входной зоной",
+            "complete": true
+          }
+        ],
+        "anchors": 5,
+        "placeholders": false,
+        "viewports": [
+          {
+            "width": 1440,
+            "viewport": 1440,
+            "scroll": 1440,
+            "bodyScroll": 1440
+          },
+          {
+            "width": 1024,
+            "viewport": 1024,
+            "scroll": 1024,
+            "bodyScroll": 1024
+          },
+          {
+            "width": 768,
+            "viewport": 768,
+            "scroll": 768,
+            "bodyScroll": 768
+          },
+          {
+            "width": 390,
+            "viewport": 390,
+            "scroll": 390,
+            "bodyScroll": 390
+          },
+          {
+            "width": 360,
+            "viewport": 360,
+            "scroll": 360,
+            "bodyScroll": 360
+          }
+        ],
+        "invalid_phone_rejected": true,
+        "unique_meta": true,
+        "valid": true
+      },
+      {
+        "slug": "betonnye-raboty",
+        "url": "https://servis-remstroi.ru/uslugi/pristroiki-i-dop-raboty/betonnye-raboty/",
+        "http_status": 200,
+        "title": "Бетонные работы на участке в Москве и области — Servis-Remstroi",
+        "h1": "Бетонные работы",
+        "canonical": "https://servis-remstroi.ru/uslugi/pristroiki-i-dop-raboty/betonnye-raboty/",
+        "description": "Бетонные работы: подготовка основания, опалубка, армирование по проекту, заливка, уплотнение и уход за бетоном в согласованном объёме.",
+        "faq_count": 8,
+        "form": 1,
+        "form_category": "pristroiki-i-dop-raboty",
+        "form_slug": "betonnye-raboty",
+        "privacy_link": 1,
+        "images": [
+          {
+            "src": "/assets/images/portfolio/our-works/full/photo-109.webp",
+            "alt": "Фото из галереи сайта: участок наружных строительных работ у частного дома",
+            "complete": true
+          },
+          {
+            "src": "/assets/images/portfolio/our-works/full/photo-115.webp",
+            "alt": "Фото из галереи сайта: наружные бетонные и строительные работы",
+            "complete": true
+          }
+        ],
+        "anchors": 5,
+        "placeholders": false,
+        "viewports": [
+          {
+            "width": 1440,
+            "viewport": 1440,
+            "scroll": 1440,
+            "bodyScroll": 1440
+          },
+          {
+            "width": 1024,
+            "viewport": 1024,
+            "scroll": 1024,
+            "bodyScroll": 1024
+          },
+          {
+            "width": 768,
+            "viewport": 768,
+            "scroll": 768,
+            "bodyScroll": 768
+          },
+          {
+            "width": 390,
+            "viewport": 390,
+            "scroll": 390,
+            "bodyScroll": 390
+          },
+          {
+            "width": 360,
+            "viewport": 360,
+            "scroll": 360,
+            "bodyScroll": 360
+          }
+        ],
+        "invalid_phone_rejected": true,
+        "unique_meta": true,
+        "valid": true
+      },
+      {
+        "slug": "podgotovka-osnovaniya",
+        "url": "https://servis-remstroi.ru/uslugi/pristroiki-i-dop-raboty/podgotovka-osnovaniya/",
+        "http_status": 200,
+        "title": "Подготовка основания под строительство в Москве и области — Servis-Remstroi",
+        "h1": "Подготовка основания",
+        "canonical": "https://servis-remstroi.ru/uslugi/pristroiki-i-dop-raboty/podgotovka-osnovaniya/",
+        "description": "Подготовка основания на участке: оценка грунта и рельефа, разметка, планировка, удаление слабых слоёв и устройство согласованных подготовительных слоёв.",
+        "faq_count": 8,
+        "form": 1,
+        "form_category": "pristroiki-i-dop-raboty",
+        "form_slug": "podgotovka-osnovaniya",
+        "privacy_link": 1,
+        "images": [
+          {
+            "src": "/assets/images/portfolio/our-works/full/photo-097.webp",
+            "alt": "Фото из галереи сайта: площадка и наружные строительные работы у частного дома",
+            "complete": true
+          },
+          {
+            "src": "/assets/images/portfolio/our-works/full/photo-109.webp",
+            "alt": "Фото из галереи сайта: наружные работы на строительной площадке",
+            "complete": true
+          }
+        ],
+        "anchors": 5,
+        "placeholders": false,
+        "viewports": [
+          {
+            "width": 1440,
+            "viewport": 1440,
+            "scroll": 1440,
+            "bodyScroll": 1440
+          },
+          {
+            "width": 1024,
+            "viewport": 1024,
+            "scroll": 1024,
+            "bodyScroll": 1024
+          },
+          {
+            "width": 768,
+            "viewport": 768,
+            "scroll": 768,
+            "bodyScroll": 768
+          },
+          {
+            "width": 390,
+            "viewport": 390,
+            "scroll": 390,
+            "bodyScroll": 390
+          },
+          {
+            "width": 360,
+            "viewport": 360,
+            "scroll": 360,
+            "bodyScroll": 360
+          }
+        ],
+        "invalid_phone_rejected": true,
+        "unique_meta": true,
+        "valid": true
+      }
+    ],
+    "browser_errors": [],
+    "viewport_widths": [
+      1440,
+      1024,
+      768,
+      390,
+      360
+    ]
+  }
+}

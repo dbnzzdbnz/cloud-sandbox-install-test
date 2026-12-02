@@ -1,0 +1,100 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/cloud-sandbox-install-test",
+  "run_id": "46893720705",
+  "run_attempt": 1,
+  "source_commit": "81a457a66a9d61630b57592e22d1d577e6b36aa1",
+  "results_branch": "sandbox-results/run-46893720705-attempt-1",
+  "published_at_utc": "2026-12-02T13:40:17.834905+00:00",
+  "persisted_file_count": 16,
+  "persisted_bytes": 175129,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 550,
+      "sha256": "8d0de4889591d8d77debf50828c69b68c24ec11a82d6fc4328cfaafd81606ddb"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 2463,
+      "sha256": "d451eaa79ee85c47c8604798617c0761fd04ccd19415a59324d85c71d518eb1e"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 1716,
+      "sha256": "b3ced48bb89fea6624b2e8236011b3ac73379cdb5913d009f9327a8d450c3de7"
+    },
+    {
+      "path": "tasks/publish-extra-pages/artifacts/extra-browser-qa.json",
+      "size_bytes": 16282,
+      "sha256": "b543055056f4bfb19f51cbbc4edf64a216f0d3a536219083ad3926e81ae60605"
+    },
+    {
+      "path": "tasks/publish-extra-pages/artifacts/extra-deployment-report.json",
+      "size_bytes": 28102,
+      "sha256": "17714cc133811716fea5182fd8a2862c680e546cc1f946e0861b03b5992b0baa"
+    },
+    {
+      "path": "tasks/publish-extra-pages/artifacts/pre-change-backup/uslugi__pristroiki-i-dop-raboty__betonnye-raboty__index.php.bak",
+      "size_bytes": 260,
+      "sha256": "8652df9946db92a53cf4a7325bafe5a325cbf2c72ea392f46ea0b6be529cc2f9"
+    },
+    {
+      "path": "tasks/publish-extra-pages/artifacts/pre-change-backup/uslugi__pristroiki-i-dop-raboty__naruzhnye-lestnitsy__index.php.bak",
+      "size_bytes": 264,
+      "sha256": "2f107006c32263c21064e59ddd4362cb6a9bd1cfd84e884a5b3398e6286039e2"
+    },
+    {
+      "path": "tasks/publish-extra-pages/artifacts/pre-change-backup/uslugi__pristroiki-i-dop-raboty__navesy__index.php.bak",
+      "size_bytes": 251,
+      "sha256": "0a51c8b90e0ea64a31d153b7c203a3b9d362bc55cc96c169d383e887b33ff570"
+    },
+    {
+      "path": "tasks/publish-extra-pages/artifacts/pre-change-backup/uslugi__pristroiki-i-dop-raboty__podgotovka-osnovaniya__index.php.bak",
+      "size_bytes": 266,
+      "sha256": "bd6a89a685973aadc48fcd30faf011b2b48004107c06acd14938fba26b148cb7"
+    },
+    {
+      "path": "tasks/publish-extra-pages/artifacts/pre-change-backup/uslugi__pristroiki-i-dop-raboty__remont-kryltsa-i-vhodnoy-gruppy__index.php.bak",
+      "size_bytes": 276,
+      "sha256": "229aae58eb95e8ac7a1f4619aedf594bcfa20bd6c93f06f049b058b29fea4dc9"
+    },
+    {
+      "path": "tasks/publish-extra-pages/artifacts/pre-change-backup/uslugi__pristroiki-i-dop-raboty__stroitelstvo-pristroek__index.php.bak",
+      "size_bytes": 267,
+      "sha256": "940b2a9ac5f674b48cbe0ef2888091c685f3c6e65c949ce43c79a26864334b32"
+    },
+    {
+      "path": "tasks/publish-extra-pages/artifacts/pre-change-backup/uslugi__pristroiki-i-dop-raboty__terrasy-i-verandy__index.php.bak",
+      "size_bytes": 262,
+      "sha256": "695b816ed3231cd432ec66b57b5a92ca37c0e0a87cd115a360446fb14d98da67"
+    },
+    {
+      "path": "tasks/publish-extra-pages/result.json",
+      "size_bytes": 1927,
+      "sha256": "4b6e23c963e0bdb85fb858456819978c69b9c2422107e1f0e7c943bf0abb0ab1"
+    },
+    {
+      "path": "tasks/publish-extra-pages/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/publish-extra-pages/stdout.log",
+      "size_bytes": 9174,
+      "sha256": "387249ff8ca9f235a2411589c18c32281ecea7e3d2c9bef17ebb9d40a96d8ff8"
+    },
+    {
+      "path": "tasks/publish-extra-pages/workspace/_cloud_task.py",
+      "size_bytes": 113069,
+      "sha256": "80b8486384934a41ee91d46a9c33da2f0f77c6124d11322a632080f267e3ab62"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-46893720705"
+}
