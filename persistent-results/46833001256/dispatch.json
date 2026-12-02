@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "4eb552028a372ac2a6e8bdf9798a5ca9936da9e8",
+  "run_id": "46833001256",
+  "manifests": [
+    {
+      "path": "inbox/roof-pages-browser-qa-20261202b.json",
+      "name": "Retry system Chrome QA for the seven deployed roofing service pages",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 900,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}
