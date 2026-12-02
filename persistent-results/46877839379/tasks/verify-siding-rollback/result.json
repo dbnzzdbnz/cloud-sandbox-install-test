@@ -1,0 +1,24 @@
+{
+  "id": "verify-siding-rollback",
+  "name": "Verify route wrapper is restored, page-specific assets were removed and live URL still shows pre-pilot placeholder",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 150,
+  "duration_seconds": 12.183,
+  "started_at_utc": "2026-12-02T12:07:11.185760+00:00",
+  "finished_at_utc": "2026-12-02T12:07:23.369829+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\verify-siding-rollback\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/verify-siding-rollback/workspace",
+  "stdout": "tasks/verify-siding-rollback/stdout.log",
+  "stderr": "tasks/verify-siding-rollback/stderr.log",
+  "artifacts": [
+    "tasks/verify-siding-rollback/artifacts/siding-rollback-verification.json"
+  ],
+  "error": null
+}
