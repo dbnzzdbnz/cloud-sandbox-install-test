@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "name": "Probe fixed-position animation for contact drawer without transforms",
+  "workers": 1,
+  "timeout_seconds": 900,
+  "tasks": [
+    {
+      "id": "drawer-position-probe",
+      "name": "Test right-offset animation instead of translateX for the off-canvas drawer across viewport widths",
+      "timeout_seconds": 840,
+      "code": "from pathlib import Path\nimport os,sys,json\nfrom playwright.sync_api import sync_playwright\nsys.path.insert(0,os.environ[\"CLOUD_SANDBOX_HELPERS\"])\nfrom site_handler import SiteFilesApiClient\napi=SiteFilesApiClient.from_environment()\nart=Path(os.environ[\"CLOUD_TASK_ARTIFACTS\"]);art.mkdir(parents=True,exist_ok=True)\ncss=\"\"\"#contact-drawer{right:calc(-1 * min(470px,100vw))!important;transform:none!important;transition:none!important}#contact-drawer.is-open{right:0!important;transform:none!important}\"\"\"\nurls=[\"https://servis-remstroi.ru/\",\"https://servis-remstroi.ru/uslugi/fundamentnye-raboty/zalivka-fundamentov/\",\"https://servis-remstroi.ru/uslugi/krovelnye-raboty/montazh-krovli-s-nulya/\"]\nout=[]\nwith sync_playwright() as p:\n b=p.chromium.launch(headless=True,channel=\"chrome\");page=b.new_page()\n for url in urls:\n  for w in [1440,1280,1200,1180,1100,1024,768,390]:\n   page.goto(url,wait_until=\"domcontentloaded\",timeout=60000)\n   page.set_viewport_size({\"width\":w,\"height\":900})\n   page.add_style_tag(content=css)\n   page.wait_for_timeout(80)\n   closed=page.evaluate(\"\"\"()=>{const e=document.querySelector('#contact-drawer'),r=e.getBoundingClientRect();return {html:document.documentElement.scrollWidth,body:document.body.scrollWidth,client:document.documentElement.clientWidth,left:Math.round(r.left),right:Math.round(r.right),width:Math.round(r.width),transform:getComputedStyle(e).transform,visibility:getComputedStyle(e).visibility}}\"\"\")\n   page.locator(\"#contact-drawer\").evaluate(\"(e)=>e.classList.add('is-open')\")\n   page.wait_for_timeout(60)\n   opened=page.evaluate(\"\"\"()=>{const e=document.querySelector('#contact-drawer'),r=e.getBoundingClientRect();return {html:document.documentElement.scrollWidth,body:document.body.scrollWidth,client:document.documentElement.clientWidth,left:Math.round(r.left),right:Math.round(r.right),width:Math.round(r.width),transform:getComputedStyle(e).transform,visibility:getComputedStyle(e).visibility}}\"\"\")\n   out.append({\"url\":url,\"width\":w,\"closed\":closed,\"opened\":opened})\n b.close()\n(art/\"drawer-position-probe.json\").write_text(json.dumps(out,ensure_ascii=False,indent=2),encoding=\"utf-8\")\nfor q in out:\n print(q[\"width\"],q[\"url\"],\"closed\",json.dumps(q[\"closed\"]),\"opened\",json.dumps(q[\"opened\"]))\n"
+    }
+  ]
+}
