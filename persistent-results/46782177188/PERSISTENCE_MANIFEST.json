@@ -1,0 +1,70 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/cloud-sandbox-install-test",
+  "run_id": "46782177188",
+  "run_attempt": 1,
+  "source_commit": "c4d34a9b55611bfe4b258a88d9d818b3758bbc1f",
+  "results_branch": "sandbox-results/run-46782177188-attempt-1",
+  "published_at_utc": "2026-12-02T00:50:30.754321+00:00",
+  "persisted_file_count": 10,
+  "persisted_bytes": 8933422,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 511,
+      "sha256": "b144be7c0b2156e721fbcd6590eb8a2902a945e145545207efa7c80d5e0c9d8e"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 1639,
+      "sha256": "ce4dc2762be3c812cdfa557448d753c742d4f75ced4aec8a97383f9cb80e215a"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 953,
+      "sha256": "d2e24aaf3132165909185c1c1072e57c6a22f3917ab25129b75a2df9e0470cd9"
+    },
+    {
+      "path": "tasks/qa-roof-leak-repair-pilot/artifacts/roof-leaks-browser-qa.json",
+      "size_bytes": 7895,
+      "sha256": "de065db3ab4023549b62ca8a96573c51104a4080e6fde790fe64aee885022905"
+    },
+    {
+      "path": "tasks/qa-roof-leak-repair-pilot/artifacts/roof-leaks-desktop.png",
+      "size_bytes": 6165515,
+      "sha256": "5abafdc51013c246cb872d6305fc6736d098c67c7670a291c00c0f33499f0789"
+    },
+    {
+      "path": "tasks/qa-roof-leak-repair-pilot/artifacts/roof-leaks-mobile.png",
+      "size_bytes": 2738588,
+      "sha256": "3e4ca8b43ce3f66e9056875731ca0ab6f787f8d8ea29affbf45aa6cf6f11f61a"
+    },
+    {
+      "path": "tasks/qa-roof-leak-repair-pilot/result.json",
+      "size_bytes": 1127,
+      "sha256": "46f35c0a88c26e440fec940adad64d3e531bbc2fdb07d838732885d98c6c9180"
+    },
+    {
+      "path": "tasks/qa-roof-leak-repair-pilot/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/qa-roof-leak-repair-pilot/stdout.log",
+      "size_bytes": 7897,
+      "sha256": "a9386f0a548ef11bcf5fac314b86a5248d5a40b3f2c823a85acc18ef8161848f"
+    },
+    {
+      "path": "tasks/qa-roof-leak-repair-pilot/workspace/_cloud_task.py",
+      "size_bytes": 9297,
+      "sha256": "ae196ec2af42cd893595927d4078b703a632b41efab0bb6724bc88840469fc71"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-46782177188"
+}
