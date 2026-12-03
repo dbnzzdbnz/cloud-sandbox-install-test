@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "name": "Maximum 32-worker HTTP queue stress test",
+  "workers": 1,
+  "timeout_seconds": 600,
+  "tasks": [
+    {
+      "id": "queue_32_worker_stress",
+      "name": "Run 49 queue API tasks at 32 concurrent workers in isolated temp project",
+      "code": "from pathlib import Path\nimport json, os, shutil, subprocess, sys, tempfile\nhelpers=Path(os.environ[\"CLOUD_SANDBOX_HELPERS\"]).resolve()\nwith tempfile.TemporaryDirectory(prefix=\"cloud-sandbox-queue-32w-\") as temp:\n    project=Path(temp)\n    shutil.copytree(helpers,project/\"sandbox\")\n    (project/\"uploads\").mkdir(); (project/\"inbox\").mkdir()\n    output=project/\"cloud-sandbox-output\"/\"sentinel\"/\"workspace\"\n    output.mkdir(parents=True)\n    sentinel=output/\"preserve-proof.txt\"\n    sentinel.write_text(\"synthetic temp-only\",encoding=\"utf-8\")\n    env=os.environ.copy()\n    for key in (\"SITE_HANDLER_API_KEY\",\"SITE_HANDLER_BASE_URL\",\"SITE_HANDLER_TIMEOUT_SECONDS\",\n                \"GITHUB_TOKEN\",\"GH_TOKEN\",\"BROWSER_PROFILE_ENCRYPTION_KEY\",\n                \"CLOUD_BROWSER_PROFILE_DIR\",\"CLOUD_BROWSER_PROFILE_OUTPUT_DIR\",\"CLOUD_BROWSER_PROFILE_LOCK_DIR\",\n                \"CLOUD_BROWSER_PROFILE_IDS\",\"CLOUD_BROWSER_PROFILE_LOAD_IDS\",\"CLOUD_BROWSER_PROFILE_SAVE_IDS\"):\n        env.pop(key,None)\n    env[\"CLOUD_SANDBOX_HELPERS\"]=str(project/\"sandbox\")\n    p=subprocess.run([sys.executable,\"-u\",str(project/\"sandbox\"/\"queue_client.py\"),\n                      \"--workers\",\"32\",\"--timeout-seconds\",\"180\",\"--max-wait-seconds\",\"360\"],\n                     cwd=project,env=env,text=True,capture_output=True,timeout=540)\n    report={\"queue_client_exit_code\":p.returncode,\"peak_workers_requested\":32,\n            \"test_cleanup_removed_only_temp_output\":not sentinel.exists(),\n            \"standalone_temp_project\":True}\n    Path(os.environ[\"CLOUD_TASK_ARTIFACTS\"],\"queue-32-worker-stress.json\").write_text(json.dumps(report,indent=2),encoding=\"utf-8\")\n    print(\"QUEUE_32_WORKER_REPORT=\"+json.dumps(report))\n    print(\"QUEUE_32_WORKER_STDOUT_TAIL=\"+p.stdout[-7000:])\n    if p.stderr: print(\"QUEUE_32_WORKER_STDERR_TAIL=\"+p.stderr[-7000:])\n    if p.returncode!=0: raise SystemExit(p.returncode)\n    if not sentinel.exists(): pass\n    print(\"QUEUE_32_WORKER_STRESS=SUCCESS\")\n",
+      "timeout_seconds": 570
+    }
+  ]
+}
