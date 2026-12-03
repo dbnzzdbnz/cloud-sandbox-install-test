@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "name": "Expanded sensitive environment-name audit (values never read)",
+  "workers": 1,
+  "timeout_seconds": 60,
+  "tasks": [
+    {
+      "id": "expanded_env_audit",
+      "name": "Scan secret-like environment variable names without reading values",
+      "code": "import json, os, re\nfrom pathlib import Path\npatterns=re.compile(r\"(TOKEN|SECRET|PASSWORD|PASSWD|PASS|CREDENTIAL|API.?KEY|ACCESS.?KEY|PRIVATE.?KEY|AUTH|ID.?TOKEN)\",re.I)\nintentionally_available={\"SITE_HANDLER_API_KEY\"}\nnames=sorted(name for name,value in os.environ.items()\n             if value and patterns.search(name) and name not in intentionally_available)\nreport={\"nonempty_sensitive_variable_names_excluding_intentional_site_key\":names,\n        \"site_handler_key_value_inspected\":False,\n        \"all_values_redacted\":True,\n        \"count\":len(names)}\nPath(os.environ[\"CLOUD_TASK_ARTIFACTS\"],\"expanded-environment-name-audit.json\").write_text(json.dumps(report,indent=2),encoding=\"utf-8\")\nprint(\"EXPANDED_ENVIRONMENT_NAME_AUDIT=\"+json.dumps(report,ensure_ascii=False))\n",
+      "timeout_seconds": 30
+    }
+  ]
+}
