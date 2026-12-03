@@ -1,0 +1,42 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-03T06:47:21.872411+00:00",
+  "finished_at_utc": "2026-12-03T06:47:22.495130+00:00",
+  "total_duration_seconds": 0.622,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "timeout_validation_audit",
+      "name": "Check per-task timeout bounds and invalid override behavior",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 120,
+      "duration_seconds": 0.591,
+      "started_at_utc": "2026-12-03T06:47:21.901955+00:00",
+      "finished_at_utc": "2026-12-03T06:47:22.493104+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\timeout_validation_audit\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/timeout_validation_audit/workspace",
+      "stdout": "tasks/timeout_validation_audit/stdout.log",
+      "stderr": "tasks/timeout_validation_audit/stderr.log",
+      "artifacts": [
+        "tasks/timeout_validation_audit/artifacts/task-timeout-validation-audit.json"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

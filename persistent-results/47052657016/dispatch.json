@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "61302a173c12b4c9a4a48ae02ea38b981740bd43",
+  "run_id": "47052657016",
+  "manifests": [
+    {
+      "path": "inbox/sandbox-max-audit-timeout-validation-20261203-1000.json",
+      "name": "Task-level timeout validation edge-case audit 2026-12-03",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 180,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 0,
+  "finished": true
+}
