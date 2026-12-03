@@ -1,0 +1,132 @@
+{
+  "version": 1,
+  "name": "Comprehensive non-site Cloud Sandbox diagnostic suite 2026-12-03",
+  "workers": 4,
+  "timeout_seconds": 600,
+  "tasks": [
+    {
+      "id": "sandbox_preflight",
+      "name": "Repository and PHP package integrity preflight",
+      "script": "sandbox/setup_preflight.py",
+      "timeout_seconds": 120
+    },
+    {
+      "id": "profile_store",
+      "name": "Browser profile store regression",
+      "script": "sandbox/browser_profile_store_test.py",
+      "timeout_seconds": 180
+    },
+    {
+      "id": "profile_repository",
+      "name": "Browser profile repository regression",
+      "script": "sandbox/browser_profile_repository_test.py",
+      "timeout_seconds": 180
+    },
+    {
+      "id": "profile_dispatch",
+      "name": "Browser profile dispatcher regression",
+      "script": "sandbox/browser_profile_dispatch_test.py",
+      "timeout_seconds": 180
+    },
+    {
+      "id": "browser_sessions",
+      "name": "Browser session and cookie isolation regression",
+      "script": "sandbox/browser_sessions_test.py",
+      "timeout_seconds": 240
+    },
+    {
+      "id": "site_handler_mock",
+      "name": "Site Handler API and file operations local mock regression",
+      "script": "sandbox/site_handler_test.py",
+      "timeout_seconds": 240
+    },
+    {
+      "id": "database_mock",
+      "name": "MySQL capability, transaction and idempotency local mock regression",
+      "script": "sandbox/site_handler_db_test.py",
+      "timeout_seconds": 240
+    },
+    {
+      "id": "package_mock",
+      "name": "PHP updater package and rollback local mock regression",
+      "script": "sandbox/site_handler_package_test.py",
+      "timeout_seconds": 240
+    },
+    {
+      "id": "large_input",
+      "name": "Large input streaming and size-limit regression",
+      "script": "sandbox/large_input_transfer_test.py",
+      "timeout_seconds": 300
+    },
+    {
+      "id": "queue_persistence",
+      "name": "Queue persistence and restart regression",
+      "script": "sandbox/queue_persistence_test.py",
+      "timeout_seconds": 240
+    },
+    {
+      "id": "queue_16workers",
+      "name": "Local HTTP queue with 16 workers",
+      "code": "from pathlib import Path\nimport os, subprocess, sys\nroot = Path(os.environ[\"CLOUD_SANDBOX_HELPERS\"]).resolve().parent\ncmd = [sys.executable, \"-u\", str(root / \"sandbox\" / \"queue_client.py\"),\n       \"--workers\", \"16\", \"--timeout-seconds\", \"180\", \"--max-wait-seconds\", \"300\"]\np = subprocess.run(cmd, cwd=root, text=True, capture_output=True, timeout=360)\nprint(p.stdout[-12000:])\nif p.stderr:\n    print(\"STDERR_TAIL:\", p.stderr[-4000:])\nif p.returncode:\n    raise SystemExit(p.returncode)\nprint(\"QUEUE_16_WORKER_TEST=SUCCESS\")",
+      "timeout_seconds": 420
+    },
+    {
+      "id": "chrome_smoke",
+      "name": "Chrome and Playwright DOM and screenshot test",
+      "code": "from pathlib import Path\nimport os\nfrom playwright.sync_api import sync_playwright\nout = Path(os.environ[\"CLOUD_TASK_ARTIFACTS\"])\nout.mkdir(parents=True, exist_ok=True)\nwith sync_playwright() as p:\n    browser = p.chromium.launch(channel=\"chrome\", headless=True)\n    page = browser.new_page(viewport={\"width\": 1280, \"height\": 800})\n    response = page.goto(\"data:text/html,<title>Cloud%20Sandbox%20QA</title><main id='probe'>UTF-8%20%D0%A2%D0%B5%D1%81%D1%82</main>\")\n    assert response is None or response.ok\n    assert page.title() == \"Cloud Sandbox QA\"\n    assert page.locator(\"#probe\").inner_text() == \"UTF-8 Тест\"\n    page.screenshot(path=str(out / \"chrome-smoke.png\"), full_page=True)\n    browser.close()\nprint(\"CHROME_CHANNEL=chrome\")\nprint(\"PLAYWRIGHT_DOM_AND_SCREENSHOT=SUCCESS\")",
+      "timeout_seconds": 180
+    },
+    {
+      "id": "worker_validation",
+      "name": "Manifest, path traversal and reserved-secret validation",
+      "code": "import json, os, sys, tempfile, shutil, subprocess\nfrom pathlib import Path\nhelpers = Path(os.environ[\"CLOUD_SANDBOX_HELPERS\"]).resolve()\nsys.path.insert(0, str(helpers))\nimport worker\nvalid = {\"tasks\":[{\"id\":\"valid-01\",\"code\":\"print('ok')\"}]}\nassert len(worker.validate_manifest(valid)) == 1\ninvalid = [\n    {\"tasks\":[{\"id\":\"../bad\",\"code\":\"pass\"}]},\n    {\"tasks\":[{\"id\":\"dup\",\"code\":\"pass\"},{\"id\":\"dup\",\"code\":\"pass\"}]},\n    {\"tasks\":[{\"id\":\"bad-retry\",\"code\":\"pass\",\"max_retries\":4}]},\n    {\"tasks\":[{\"id\":\"missing-retry-policy\",\"code\":\"pass\",\"max_retries\":1}]},\n    {\"tasks\":[{\"id\":\"bad-status\",\"code\":\"pass\",\"retry_on_status\":[\"cancelled\"]}]},\n    {\"tasks\":[{\"id\":\"bad-code\",\"code\":\"if :\"}]},\n]\nfor item in invalid:\n    try:\n        worker.validate_manifest(item)\n    except ValueError:\n        pass\n    else:\n        raise AssertionError(\"Invalid manifest was accepted: \" + repr(item))\nwith tempfile.TemporaryDirectory(prefix=\"cloud-sandbox-path-check-\") as temp:\n    root = Path(temp)\n    for path in (\"../escape.txt\", \"../../outside\", str(root / \"absolute.txt\")):\n        try:\n            worker.safe_workspace_path(root, path)\n        except ValueError:\n            pass\n        else:\n            raise AssertionError(\"Unsafe workspace path accepted: \" + path)\n# Verify a task cannot override host-provided Site Handler credentials.\nwith tempfile.TemporaryDirectory(prefix=\"cloud-sandbox-env-guard-\") as temp:\n    project = Path(temp)\n    (project / \"sandbox\").mkdir()\n    shutil.copy2(helpers / \"worker.py\", project / \"sandbox\" / \"worker.py\")\n    manifest = {\"tasks\":[{\"id\":\"blocked-env\",\"code\":\"raise SystemExit('MUST_NOT_RUN')\",\n                          \"env\":{\"SITE_HANDLER_API_KEY\":\"fake-value\"}}]}\n    (project / \"sandbox\" / \"manifest.json\").write_text(json.dumps(manifest), encoding=\"utf-8\")\n    p = subprocess.run([sys.executable, str(project / \"sandbox\" / \"worker.py\"),\n                        \"--manifest\",\"sandbox/manifest.json\",\"--workers\",\"1\",\"--timeout-seconds\",\"30\"],\n                       cwd=project, text=True, capture_output=True, timeout=40)\n    summary = json.loads((project / \"cloud-sandbox-output\" / \"summary.json\").read_text(encoding=\"utf-8\"))\n    item = summary[\"tasks\"][0]\n    assert p.returncode == 1 and item[\"status\"] == \"failed\"\n    assert \"cannot override reserved\" in item[\"error\"]\nprint(\"MANIFEST_VALIDATION_NEGATIVES=6\")\nprint(\"PATH_TRAVERSAL_REJECTIONS=3\")\nprint(\"RESERVED_SECRET_OVERRIDE=BLOCKED\")\nprint(\"WORKER_VALIDATION_SECURITY=SUCCESS\")",
+      "timeout_seconds": 120
+    },
+    {
+      "id": "worker_retry",
+      "name": "Worker automatic retry semantics",
+      "code": "from pathlib import Path\nimport os, json\nattempt = int(os.environ[\"CLOUD_TASK_ATTEMPT\"])\nout = Path(os.environ[\"CLOUD_TASK_ARTIFACTS\"])\nout.mkdir(parents=True, exist_ok=True)\nif attempt == 1:\n    print(\"EXPECTED_TRANSIENT_FAILURE_ON_ATTEMPT_1\")\n    raise SystemExit(37)\nif attempt != 2:\n    raise SystemExit(\"Unexpected retry attempt: \" + str(attempt))\n(out / \"retry-proof.json\").write_text(json.dumps({\"attempt\":attempt,\"status\":\"success\"}), encoding=\"utf-8\")\nprint(\"RETRY_PROBE_SUCCESS_ON_ATTEMPT_2\")",
+      "max_retries": 1,
+      "retry_on_status": [
+        "failed"
+      ],
+      "timeout_seconds": 60
+    },
+    {
+      "id": "parallel_a",
+      "name": "Parallel worker timing probe A",
+      "code": "import json, os, time\nfrom pathlib import Path\nstart = time.time()\ntime.sleep(3)\nend = time.time()\nPath(os.environ[\"CLOUD_TASK_ARTIFACTS\"], \"parallel-proof.json\").write_text(\n    json.dumps({\"task\":\"A\",\"started\":start,\"finished\":end}), encoding=\"utf-8\")\nprint(\"PARALLEL_TASK=A\")\nprint(\"ELAPSED_SECONDS=%.3f\" % (end-start))",
+      "timeout_seconds": 60
+    },
+    {
+      "id": "parallel_b",
+      "name": "Parallel worker timing probe B",
+      "code": "import json, os, time\nfrom pathlib import Path\nstart = time.time()\ntime.sleep(3)\nend = time.time()\nPath(os.environ[\"CLOUD_TASK_ARTIFACTS\"], \"parallel-proof.json\").write_text(\n    json.dumps({\"task\":\"B\",\"started\":start,\"finished\":end}), encoding=\"utf-8\")\nprint(\"PARALLEL_TASK=B\")\nprint(\"ELAPSED_SECONDS=%.3f\" % (end-start))",
+      "timeout_seconds": 60
+    },
+    {
+      "id": "parallel_c",
+      "name": "Parallel worker timing probe C",
+      "code": "import json, os, time\nfrom pathlib import Path\nstart = time.time()\ntime.sleep(3)\nend = time.time()\nPath(os.environ[\"CLOUD_TASK_ARTIFACTS\"], \"parallel-proof.json\").write_text(\n    json.dumps({\"task\":\"C\",\"started\":start,\"finished\":end}), encoding=\"utf-8\")\nprint(\"PARALLEL_TASK=C\")\nprint(\"ELAPSED_SECONDS=%.3f\" % (end-start))",
+      "timeout_seconds": 60
+    },
+    {
+      "id": "worker_timeout",
+      "name": "Nested worker timeout and child termination probe",
+      "code": "from pathlib import Path\nimport json, os, shutil, subprocess, sys, tempfile\nhelpers = Path(os.environ[\"CLOUD_SANDBOX_HELPERS\"]).resolve()\nwith tempfile.TemporaryDirectory(prefix=\"cloud-sandbox-timeout-\") as temp:\n    project = Path(temp)\n    (project / \"sandbox\").mkdir()\n    shutil.copy2(helpers / \"worker.py\", project / \"sandbox\" / \"worker.py\")\n    child_code = \"import time; print('TIMEOUT_CHILD_STARTED', flush=True); time.sleep(30)\"\n    manifest = {\"tasks\":[{\"id\":\"timeout-child\",\"code\":child_code,\"timeout_seconds\":5}]}\n    (project / \"sandbox\" / \"timeout-manifest.json\").write_text(json.dumps(manifest), encoding=\"utf-8\")\n    p = subprocess.run([sys.executable, str(project / \"sandbox\" / \"worker.py\"),\n                        \"--manifest\",\"sandbox/timeout-manifest.json\",\"--workers\",\"1\",\"--timeout-seconds\",\"5\"],\n                       cwd=project, text=True, capture_output=True, timeout=45)\n    summary_path = project / \"cloud-sandbox-output\" / \"summary.json\"\n    assert summary_path.is_file(), \"Nested worker did not publish summary.json\"\n    summary = json.loads(summary_path.read_text(encoding=\"utf-8\"))\n    item = summary[\"tasks\"][0]\n    assert p.returncode == 1, \"Nested timeout worker unexpectedly returned success\"\n    assert summary[\"counts\"][\"timeout\"] == 1\n    assert item[\"status\"] == \"timeout\" and item[\"timed_out\"] is True\n    assert item[\"timeout_seconds\"] == 5\n    print(\"NESTED_WORKER_RETURN_CODE=%d\" % p.returncode)\n    print(\"TASK_TIMEOUT_STATUS=%s\" % item[\"status\"])\n    print(\"TIMEOUT_KILL_TEST=SUCCESS\")\n",
+      "timeout_seconds": 75
+    },
+    {
+      "id": "credential_boundary",
+      "name": "Host-only credential boundary regression",
+      "code": "import os, json\nfrom pathlib import Path\nblocked = [\"GITHUB_TOKEN\",\"GH_TOKEN\",\"BROWSER_PROFILE_ENCRYPTION_KEY\"]\npresent = [name for name in blocked if os.environ.get(name)]\nif present:\n    raise SystemExit(\"Host-only credentials leaked into task environment: \" + \", \".join(present))\nreport = {\"github_token_absent\":True,\"gh_token_absent\":True,\"browser_profile_key_absent\":True}\nPath(os.environ[\"CLOUD_TASK_ARTIFACTS\"], \"credential-boundary.json\").write_text(json.dumps(report), encoding=\"utf-8\")\nprint(\"HOST_GITHUB_AND_PROFILE_SECRETS=NOT_EXPOSED\")\nprint(\"CREDENTIAL_BOUNDARY_TEST=SUCCESS\")",
+      "timeout_seconds": 60
+    },
+    {
+      "id": "runner_smoke",
+      "name": "Windows runner, PowerShell, Chrome and Python runtime smoke test",
+      "code": "import os, sys, shutil, subprocess, json\nfrom pathlib import Path\nassert sys.platform == \"win32\", \"Expected Windows runner\"\nchrome_candidates = []\nfor base in (os.environ.get(\"ProgramFiles\",\"\"), os.environ.get(\"ProgramFiles(x86)\",\"\")):\n    if base:\n        chrome_candidates.append(Path(base) / \"Google\" / \"Chrome\" / \"Application\" / \"chrome.exe\")\nchrome = next((p for p in chrome_candidates if p.is_file()), None)\nassert chrome is not None, \"Google Chrome executable not found\"\npwsh = shutil.which(\"pwsh\")\nassert pwsh, \"PowerShell 7 (pwsh) not found\"\np = subprocess.run([pwsh,\"-NoLogo\",\"-NoProfile\",\"-Command\",\"$PSVersionTable.PSVersion.ToString()\"],\n                   text=True,capture_output=True,timeout=15)\nassert p.returncode == 0 and p.stdout.strip()\nimport playwright, cryptography\nreport = {\"platform\":sys.platform,\"python\":sys.version.split()[0],\n          \"chrome_version\":None,\"powershell\":p.stdout.strip(),\n          \"playwright_import\":True,\"cryptography_import\":True}\ntry:\n    import winreg\nexcept ImportError:\n    raise AssertionError(\"Windows registry module is unavailable\")\nreport[\"chrome_executable_present\"] = True\nPath(os.environ[\"CLOUD_TASK_ARTIFACTS\"],\"runner-smoke.json\").write_text(json.dumps(report,indent=2),encoding=\"utf-8\")\nprint(json.dumps(report,indent=2))\nprint(\"RUNNER_SMOKE_TEST=SUCCESS\")",
+      "timeout_seconds": 90
+    }
+  ]
+}
