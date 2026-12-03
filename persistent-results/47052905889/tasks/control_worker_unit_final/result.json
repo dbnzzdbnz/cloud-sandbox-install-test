@@ -1,0 +1,24 @@
+{
+  "id": "control_worker_unit_final",
+  "name": "Control worker allowlist, path validation and mocked GitHub HTTP client",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 90,
+  "duration_seconds": 0.136,
+  "started_at_utc": "2026-12-03T06:49:09.708228+00:00",
+  "finished_at_utc": "2026-12-03T06:49:09.844521+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\control_worker_unit_final\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/control_worker_unit_final/workspace",
+  "stdout": "tasks/control_worker_unit_final/stdout.log",
+  "stderr": "tasks/control_worker_unit_final/stderr.log",
+  "artifacts": [
+    "tasks/control_worker_unit_final/artifacts/control-worker-unit-tests.json"
+  ],
+  "error": null
+}

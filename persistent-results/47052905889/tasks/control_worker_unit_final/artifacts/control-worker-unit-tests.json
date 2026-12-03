@@ -1,0 +1,17 @@
+{
+  "status": "success",
+  "checks": {
+    "self_cancel_rejected": true,
+    "foreign_workflow_rejected": true,
+    "completed_run_no_cancel": true,
+    "queued_cancel_accepted": true,
+    "reason_limited_to_500": true,
+    "api_call_sequence": true,
+    "invalid_payload_cases_rejected": 5,
+    "unsafe_and_oversized_paths_rejected": true,
+    "http_client_headers_and_json": true,
+    "http_error_converted_without_token": true
+  },
+  "actual_github_api_called": false,
+  "actual_workflow_cancelled": false
+}
