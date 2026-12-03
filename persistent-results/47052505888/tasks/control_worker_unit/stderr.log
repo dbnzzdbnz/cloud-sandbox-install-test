@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "D:\a\cloud-sandbox-install-test\cloud-sandbox-install-test\cloud-sandbox-output\tasks\control_worker_unit\workspace\_cloud_task.py", line 49, in <module>
+    result=cw.process_control(path,"fake-token","owner/repo","999")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\a\cloud-sandbox-install-test\cloud-sandbox-install-test\sandbox\control_worker.py", line 114, in process_control
+    "control_file": str(path.relative_to(PROJECT_ROOT)).replace("\\", "/"),
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\pathlib.py", line 682, in relative_to
+    raise ValueError(f"{str(self)!r} is not in the subpath of {str(other)!r}")
+ValueError: 'C:\\Users\\runneradmin\\AppData\\Local\\Temp\\cloud-sandbox-control-unit-1b16ab7y\\controls\\completed.json' is not in the subpath of 'C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\cloud-sandbox-control-unit-1b16ab7y'

@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "c8fd83feba191b2aec08db1d3988cabc6c7c004c",
+  "run_id": "47052505888",
+  "manifests": [
+    {
+      "path": "inbox/sandbox-max-audit-dynamic-control-20261203-0950.json",
+      "name": "Dynamic worker and control-channel isolated regression tests 2026-12-03",
+      "task_count": 2
+    }
+  ],
+  "task_count": 2,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 720,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}

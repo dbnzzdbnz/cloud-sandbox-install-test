@@ -1,0 +1,214 @@
+{
+  "worker_exit_code": 0,
+  "tasks_expected": 32,
+  "tasks_reported": 32,
+  "counts": {
+    "success": 32,
+    "failed": 0,
+    "timeout": 0
+  },
+  "max_simultaneous_tasks": 8,
+  "workers_requested": 8,
+  "task_types": {
+    "transform": 27,
+    "binary": 1,
+    "http": 1,
+    "process": 1,
+    "chrome": 2
+  },
+  "artifacts_reported": 61,
+  "tasks": [
+    {
+      "id": "dynamic-transform-01",
+      "status": "success",
+      "duration_seconds": 8.192,
+      "error": null
+    },
+    {
+      "id": "dynamic-transform-02",
+      "status": "success",
+      "duration_seconds": 8.2,
+      "error": null
+    },
+    {
+      "id": "dynamic-transform-03",
+      "status": "success",
+      "duration_seconds": 8.003,
+      "error": null
+    },
+    {
+      "id": "dynamic-transform-04",
+      "status": "success",
+      "duration_seconds": 8.211,
+      "error": null
+    },
+    {
+      "id": "dynamic-transform-05",
+      "status": "success",
+      "duration_seconds": 8.19,
+      "error": null
+    },
+    {
+      "id": "dynamic-transform-06",
+      "status": "success",
+      "duration_seconds": 8.154,
+      "error": null
+    },
+    {
+      "id": "dynamic-transform-07",
+      "status": "success",
+      "duration_seconds": 7.996,
+      "error": null
+    },
+    {
+      "id": "dynamic-transform-08",
+      "status": "success",
+      "duration_seconds": 8.19,
+      "error": null
+    },
+    {
+      "id": "dynamic-transform-09",
+      "status": "success",
+      "duration_seconds": 2.161,
+      "error": null
+    },
+    {
+      "id": "dynamic-transform-10",
+      "status": "success",
+      "duration_seconds": 2.238,
+      "error": null
+    },
+    {
+      "id": "dynamic-transform-11",
+      "status": "success",
+      "duration_seconds": 2.3,
+      "error": null
+    },
+    {
+      "id": "dynamic-transform-12",
+      "status": "success",
+      "duration_seconds": 2.233,
+      "error": null
+    },
+    {
+      "id": "dynamic-transform-13",
+      "status": "success",
+      "duration_seconds": 2.171,
+      "error": null
+    },
+    {
+      "id": "dynamic-transform-14",
+      "status": "success",
+      "duration_seconds": 2.471,
+      "error": null
+    },
+    {
+      "id": "dynamic-transform-15",
+      "status": "success",
+      "duration_seconds": 2.482,
+      "error": null
+    },
+    {
+      "id": "dynamic-transform-16",
+      "status": "success",
+      "duration_seconds": 2.357,
+      "error": null
+    },
+    {
+      "id": "dynamic-transform-17",
+      "status": "success",
+      "duration_seconds": 2.108,
+      "error": null
+    },
+    {
+      "id": "dynamic-transform-18",
+      "status": "success",
+      "duration_seconds": 2.133,
+      "error": null
+    },
+    {
+      "id": "dynamic-transform-19",
+      "status": "success",
+      "duration_seconds": 2.165,
+      "error": null
+    },
+    {
+      "id": "dynamic-transform-20",
+      "status": "success",
+      "duration_seconds": 2.147,
+      "error": null
+    },
+    {
+      "id": "dynamic-transform-21",
+      "status": "success",
+      "duration_seconds": 2.145,
+      "error": null
+    },
+    {
+      "id": "dynamic-transform-22",
+      "status": "success",
+      "duration_seconds": 2.204,
+      "error": null
+    },
+    {
+      "id": "dynamic-transform-23",
+      "status": "success",
+      "duration_seconds": 2.23,
+      "error": null
+    },
+    {
+      "id": "dynamic-transform-24",
+      "status": "success",
+      "duration_seconds": 2.162,
+      "error": null
+    },
+    {
+      "id": "dynamic-transform-25",
+      "status": "success",
+      "duration_seconds": 2.099,
+      "error": null
+    },
+    {
+      "id": "dynamic-transform-26",
+      "status": "success",
+      "duration_seconds": 2.135,
+      "error": null
+    },
+    {
+      "id": "dynamic-transform-27",
+      "status": "success",
+      "duration_seconds": 2.137,
+      "error": null
+    },
+    {
+      "id": "dynamic-binary-input",
+      "status": "success",
+      "duration_seconds": 2.144,
+      "error": null
+    },
+    {
+      "id": "dynamic-http",
+      "status": "success",
+      "duration_seconds": 2.418,
+      "error": null
+    },
+    {
+      "id": "dynamic-child-process",
+      "status": "success",
+      "duration_seconds": 2.179,
+      "error": null
+    },
+    {
+      "id": "dynamic-chrome-five-tabs-a",
+      "status": "success",
+      "duration_seconds": 13.789,
+      "error": null
+    },
+    {
+      "id": "dynamic-chrome-five-tabs-b",
+      "status": "success",
+      "duration_seconds": 13.716,
+      "error": null
+    }
+  ]
+}

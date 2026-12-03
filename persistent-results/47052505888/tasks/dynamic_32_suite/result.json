@@ -1,0 +1,24 @@
+{
+  "id": "dynamic_32_suite",
+  "name": "Execute complete 32-task dynamic manifest in isolated project with 8 workers",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 660,
+  "duration_seconds": 27.005,
+  "started_at_utc": "2026-12-03T06:46:11.598780+00:00",
+  "finished_at_utc": "2026-12-03T06:46:38.604552+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\dynamic_32_suite\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/dynamic_32_suite/workspace",
+  "stdout": "tasks/dynamic_32_suite/stdout.log",
+  "stderr": "tasks/dynamic_32_suite/stderr.log",
+  "artifacts": [
+    "tasks/dynamic_32_suite/artifacts/dynamic-32-task-suite.json"
+  ],
+  "error": null
+}
