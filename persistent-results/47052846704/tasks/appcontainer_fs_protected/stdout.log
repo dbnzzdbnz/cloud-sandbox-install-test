@@ -1,0 +1,42 @@
+Temporary AppContainer profile created.
+AppContainer data folder: C:\Users\runneradmin\AppData\Local\Packages\cloudagentfs_c2ff9aadaed546a4ad18b603acadc1bc\AC
+Isolated test directory: C:\Users\runneradmin\AppData\Local\Packages\cloudagentfs_c2ff9aadaed546a4ad18b603acadc1bc\AC\filesystem-test-18b1442ef0f242d887d527ec6a8a082a
+ACL for C:\Users\runneradmin\AppData\Local\Packages\cloudagentfs_c2ff9aadaed546a4ad18b603acadc1bc\AC:
+C:\Users\runneradmin\AppData\Local\Packages\cloudagentfs_c2ff9aadaed546a4ad18b603acadc1bc\AC S-1-15-2-2451239267-3881694492-2378407539-1090828074-2801776406-609710269-1926339704:(OI)(CI)(CR)(F)
+                                                                                             NT AUTHORITY\SYSTEM:(I)(OI)(CI)(F)
+                                                                                             BUILTIN\Administrators:(I)(OI)(CI)(F)
+                                                                                             runnervmop6rv\runneradmin:(I)(OI)(CI)(F)
+                                                                                             Mandatory Label\Low Mandatory Level:(OI)(CI)(NW)
+
+Successfully processed 1 files; Failed processing 0 files
+ACL for C:\Users\runneradmin\AppData\Local\Packages\cloudagentfs_c2ff9aadaed546a4ad18b603acadc1bc\AC\filesystem-test-18b1442ef0f242d887d527ec6a8a082a:
+C:\Users\runneradmin\AppData\Local\Packages\cloudagentfs_c2ff9aadaed546a4ad18b603acadc1bc\AC\filesystem-test-18b1442ef0f242d887d527ec6a8a082a S-1-15-2-2451239267-3881694492-2378407539-1090828074-2801776406-609710269-1926339704:(OI)(CI)(RX)
+                                                                                                                                              S-1-15-2-2451239267-3881694492-2378407539-1090828074-2801776406-609710269-1926339704:(I)(OI)(CI)(CR)(F)
+                                                                                                                                              NT AUTHORITY\SYSTEM:(I)(OI)(CI)(F)
+                                                                                                                                              BUILTIN\Administrators:(I)(OI)(CI)(F)
+                                                                                                                                              runnervmop6rv\runneradmin:(I)(OI)(CI)(F)
+                                                                                                                                              Mandatory Label\Low Mandatory Level:(I)(OI)(CI)(NW)
+
+Successfully processed 1 files; Failed processing 0 files
+ACL for C:\Users\runneradmin\AppData\Local\Packages\cloudagentfs_c2ff9aadaed546a4ad18b603acadc1bc\AC\filesystem-test-18b1442ef0f242d887d527ec6a8a082a\container-readable.txt:
+C:\Users\runneradmin\AppData\Local\Packages\cloudagentfs_c2ff9aadaed546a4ad18b603acadc1bc\AC\filesystem-test-18b1442ef0f242d887d527ec6a8a082a\container-readable.txt S-1-15-2-2451239267-3881694492-2378407539-1090828074-2801776406-609710269-1926339704:(I)(RX)
+                                                                                                                                                                     S-1-15-2-2451239267-3881694492-2378407539-1090828074-2801776406-609710269-1926339704:(I)(CR)(F)
+                                                                                                                                                                     NT AUTHORITY\SYSTEM:(I)(F)
+                                                                                                                                                                     BUILTIN\Administrators:(I)(F)
+                                                                                                                                                                     runnervmop6rv\runneradmin:(I)(F)
+                                                                                                                                                                     Mandatory Label\Low Mandatory Level:(I)(NW)
+
+Successfully processed 1 files; Failed processing 0 files
+ACL for C:\Users\runneradmin\AppData\Local\Packages\cloudagentfs_c2ff9aadaed546a4ad18b603acadc1bc\AC\filesystem-test-18b1442ef0f242d887d527ec6a8a082a\host-only.txt:
+C:\Users\runneradmin\AppData\Local\Packages\cloudagentfs_c2ff9aadaed546a4ad18b603acadc1bc\AC\filesystem-test-18b1442ef0f242d887d527ec6a8a082a\host-only.txt S-1-15-2-2451239267-3881694492-2378407539-1090828074-2801776406-609710269-1926339704:(DENY)(R)
+                                                                                                                                                            NT AUTHORITY\SYSTEM:(F)
+                                                                                                                                                            runnervmop6rv\runneradmin:(F)
+                                                                                                                                                            Mandatory Label\Low Mandatory Level:(I)(NW)
+
+Successfully processed 1 files; Failed processing 0 files
+Host process can read the protected test file.
+Child AppContainer SID: S-1-15-2-2451239267-3881694492-2378407539-1090828074-2801776406-609710269-1926339704
+AppContainer command execution baseline exit code: 0
+Child AppContainer SID: S-1-15-2-2451239267-3881694492-2378407539-1090828074-2801776406-609710269-1926339704
+AppContainer control-file read exit code: 1
+Temporary AppContainer test resources cleaned up.

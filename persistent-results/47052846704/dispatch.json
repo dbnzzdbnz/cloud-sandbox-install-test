@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "502477e3628d2a48a567f3c44a731799ab0ec1f3",
+  "run_id": "47052846704",
+  "manifests": [
+    {
+      "path": "inbox/sandbox-max-audit-appcontainer-fs-20261203-1010.json",
+      "name": "Windows AppContainer filesystem and ACL isolation suite",
+      "task_count": 4
+    }
+  ],
+  "task_count": 4,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 180,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}

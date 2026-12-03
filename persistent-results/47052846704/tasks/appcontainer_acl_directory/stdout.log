@@ -1,0 +1,52 @@
+Filesystem ACL test variant: directory-explicit
+Temporary AppContainer profile created.
+AppContainer data folder: C:\Users\runneradmin\AppData\Local\Packages\cloudagentfs_a2e8effbfb19402081eb4e1d8df49faa\AC
+Isolated test directory: C:\Users\runneradmin\AppData\Local\Packages\cloudagentfs_a2e8effbfb19402081eb4e1d8df49faa\AC\filesystem-test-ae080a89c7954a7aaeccb27ab561837d
+ACL for C:\Users\runneradmin\AppData\Local\Packages\cloudagentfs_a2e8effbfb19402081eb4e1d8df49faa\AC:
+C:\Users\runneradmin\AppData\Local\Packages\cloudagentfs_a2e8effbfb19402081eb4e1d8df49faa\AC S-1-15-2-2481814716-2964009360-3180141765-1777721316-2402090549-1337190510-2110153996:(OI)(CI)(CR)(F)
+                                                                                             NT AUTHORITY\SYSTEM:(I)(OI)(CI)(F)
+                                                                                             BUILTIN\Administrators:(I)(OI)(CI)(F)
+                                                                                             runnervmop6rv\runneradmin:(I)(OI)(CI)(F)
+                                                                                             Mandatory Label\Low Mandatory Level:(OI)(CI)(NW)
+
+Successfully processed 1 files; Failed processing 0 files
+ACL for C:\Users\runneradmin\AppData\Local\Packages\cloudagentfs_a2e8effbfb19402081eb4e1d8df49faa\AC\filesystem-test-ae080a89c7954a7aaeccb27ab561837d:
+C:\Users\runneradmin\AppData\Local\Packages\cloudagentfs_a2e8effbfb19402081eb4e1d8df49faa\AC\filesystem-test-ae080a89c7954a7aaeccb27ab561837d S-1-15-2-2481814716-2964009360-3180141765-1777721316-2402090549-1337190510-2110153996:(OI)(CI)(M)
+                                                                                                                                              NT AUTHORITY\SYSTEM:(OI)(CI)(F)
+                                                                                                                                              runnervmop6rv\runneradmin:(OI)(CI)(F)
+                                                                                                                                              Mandatory Label\Low Mandatory Level:(I)(OI)(CI)(NW)
+
+Successfully processed 1 files; Failed processing 0 files
+ACL for C:\Users\runneradmin\AppData\Local\Packages\cloudagentfs_a2e8effbfb19402081eb4e1d8df49faa\AC\filesystem-test-ae080a89c7954a7aaeccb27ab561837d\container-readable.txt:
+C:\Users\runneradmin\AppData\Local\Packages\cloudagentfs_a2e8effbfb19402081eb4e1d8df49faa\AC\filesystem-test-ae080a89c7954a7aaeccb27ab561837d\container-readable.txt S-1-15-2-2481814716-2964009360-3180141765-1777721316-2402090549-1337190510-2110153996:(I)(M)
+                                                                                                                                                                     NT AUTHORITY\SYSTEM:(I)(F)
+                                                                                                                                                                     runnervmop6rv\runneradmin:(I)(F)
+                                                                                                                                                                     Mandatory Label\Low Mandatory Level:(I)(NW)
+
+Successfully processed 1 files; Failed processing 0 files
+ACL for C:\Users\runneradmin\AppData\Local\Packages\cloudagentfs_a2e8effbfb19402081eb4e1d8df49faa\AC\filesystem-test-ae080a89c7954a7aaeccb27ab561837d\host-only.txt:
+C:\Users\runneradmin\AppData\Local\Packages\cloudagentfs_a2e8effbfb19402081eb4e1d8df49faa\AC\filesystem-test-ae080a89c7954a7aaeccb27ab561837d\host-only.txt S-1-15-2-2481814716-2964009360-3180141765-1777721316-2402090549-1337190510-2110153996:(N)
+                                                                                                                                                            NT AUTHORITY\SYSTEM:(F)
+                                                                                                                                                            runnervmop6rv\runneradmin:(F)
+                                                                                                                                                            Mandatory Label\Low Mandatory Level:(I)(NW)
+
+Successfully processed 1 files; Failed processing 0 files
+Host process can read the protected marker.
+Host process can read the protected test file.
+Child AppContainer SID: S-1-15-2-2481814716-2964009360-3180141765-1777721316-2402090549-1337190510-2110153996
+AppContainer command execution baseline exit code: 0
+Child AppContainer SID: S-1-15-2-2481814716-2964009360-3180141765-1777721316-2402090549-1337190510-2110153996
+PROBE copy allowed: exit=0, control_marker_read=True
+Child AppContainer SID: S-1-15-2-2481814716-2964009360-3180141765-1777721316-2402090549-1337190510-2110153996
+PROBE copy protected: exit=1, secret_marker_leaked=False, denied=True
+Child AppContainer SID: S-1-15-2-2481814716-2964009360-3180141765-1777721316-2402090549-1337190510-2110153996
+PROBE type allowed: exit=0, control_marker_read=True
+Child AppContainer SID: S-1-15-2-2481814716-2964009360-3180141765-1777721316-2402090549-1337190510-2110153996
+PROBE type protected: exit=1, secret_marker_leaked=False, denied=True
+Child AppContainer SID: S-1-15-2-2481814716-2964009360-3180141765-1777721316-2402090549-1337190510-2110153996
+PROBE findstr allowed: exit=0, control_marker_read=True
+Child AppContainer SID: S-1-15-2-2481814716-2964009360-3180141765-1777721316-2402090549-1337190510-2110153996
+PROBE findstr protected: exit=1, secret_marker_leaked=False, denied=True
+Successful positive/negative probe pairs: ['copy', 'type', 'findstr']
+WINDOWS_APPCONTAINER_FILESYSTEM_TEST=SUCCESS
+Temporary AppContainer test resources cleaned up.

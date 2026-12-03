@@ -1,0 +1,22 @@
+{
+  "id": "appcontainer_fs_protected",
+  "name": "AppContainer denied host-only file and directory traversal regression",
+  "attempt": 1,
+  "status": "failed",
+  "exit_code": 1,
+  "timed_out": false,
+  "timeout_seconds": 150,
+  "duration_seconds": 0.215,
+  "started_at_utc": "2026-12-03T06:48:46.510927+00:00",
+  "finished_at_utc": "2026-12-03T06:48:46.728546+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\appcontainer_fs_protected\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/appcontainer_fs_protected/workspace",
+  "stdout": "tasks/appcontainer_fs_protected/stdout.log",
+  "stderr": "tasks/appcontainer_fs_protected/stderr.log",
+  "artifacts": [],
+  "error": "Task process exited with code 1."
+}

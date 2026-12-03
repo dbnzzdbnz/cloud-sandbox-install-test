@@ -1,0 +1,22 @@
+{
+  "id": "appcontainer_acl_inherited",
+  "name": "AppContainer filesystem inherited profile ACL variant",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 150,
+  "duration_seconds": 0.346,
+  "started_at_utc": "2026-12-03T06:48:46.729580+00:00",
+  "finished_at_utc": "2026-12-03T06:48:47.076301+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\appcontainer_acl_inherited\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/appcontainer_acl_inherited/workspace",
+  "stdout": "tasks/appcontainer_acl_inherited/stdout.log",
+  "stderr": "tasks/appcontainer_acl_inherited/stderr.log",
+  "artifacts": [],
+  "error": null
+}
