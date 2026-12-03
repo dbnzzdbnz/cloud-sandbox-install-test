@@ -1,0 +1,25 @@
+SITE_FILES_DB_API_TEST=SUCCESS
+{
+  "status": "success",
+  "capabilities_called_before_db_ops": true,
+  "db_initialize_creates_fixed_idempotency_ledger": true,
+  "db_initialize_optional_test_table": true,
+  "db_initialize_is_idempotent": true,
+  "db_initialize_refreshes_capabilities": true,
+  "database_initialize_capability_gate": true,
+  "db_ping": true,
+  "db_schema_pagination": true,
+  "db_query_select_and_utf8": true,
+  "db_query_accepts_named_scalar_parameters": true,
+  "db_query_rejects_mutation_and_multiple_statements": true,
+  "db_execute_dml_only": true,
+  "db_execute_prior_statement_refs": true,
+  "db_execute_rejects_forward_refs": true,
+  "db_execute_requires_idempotency_operation_id": true,
+  "db_execute_transaction_result": true,
+  "database_write_capability_gate": true,
+  "db_export_capability_gate": true,
+  "only_mock_database_used": true,
+  "real_database_called": false,
+  "real_dml_executed": false
+}

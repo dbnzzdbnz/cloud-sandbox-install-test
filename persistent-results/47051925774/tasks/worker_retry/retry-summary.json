@@ -1,0 +1,33 @@
+{
+  "id": "worker_retry",
+  "attempts_used": 2,
+  "max_retries": 1,
+  "retry_on_status": [
+    "failed"
+  ],
+  "final_status": "success",
+  "attempt_history": [
+    {
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": 37,
+      "duration_seconds": 0.028,
+      "error": "Task process exited with code 37.",
+      "stdout": "tasks/worker_retry/stdout.log",
+      "stderr": "tasks/worker_retry/stderr.log",
+      "artifacts": []
+    },
+    {
+      "attempt": 2,
+      "status": "success",
+      "exit_code": 0,
+      "duration_seconds": 0.027,
+      "error": null,
+      "stdout": "tasks/worker_retry/attempts/2/stdout.log",
+      "stderr": "tasks/worker_retry/attempts/2/stderr.log",
+      "artifacts": [
+        "tasks/worker_retry/attempts/2/artifacts/retry-proof.json"
+      ]
+    }
+  ]
+}

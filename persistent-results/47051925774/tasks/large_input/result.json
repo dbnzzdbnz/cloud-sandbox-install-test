@@ -1,0 +1,25 @@
+{
+  "id": "large_input",
+  "name": "Large input streaming and size-limit regression",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 300,
+  "duration_seconds": 1.787,
+  "started_at_utc": "2026-12-03T06:41:33.951694+00:00",
+  "finished_at_utc": "2026-12-03T06:41:35.739633+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\sandbox\\large_input_transfer_test.py"
+  ],
+  "workspace": "tasks/large_input/workspace",
+  "stdout": "tasks/large_input/stdout.log",
+  "stderr": "tasks/large_input/stderr.log",
+  "artifacts": [
+    "tasks/large_input/artifacts/large-input-transfer-test.json",
+    "tasks/large_input/artifacts/workspace-check/input/large.bin"
+  ],
+  "error": null
+}

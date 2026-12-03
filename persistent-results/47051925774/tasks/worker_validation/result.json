@@ -1,0 +1,22 @@
+{
+  "id": "worker_validation",
+  "name": "Manifest, path traversal and reserved-secret validation",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 120,
+  "duration_seconds": 0.336,
+  "started_at_utc": "2026-12-03T06:41:35.745166+00:00",
+  "finished_at_utc": "2026-12-03T06:41:36.080567+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\worker_validation\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/worker_validation/workspace",
+  "stdout": "tasks/worker_validation/stdout.log",
+  "stderr": "tasks/worker_validation/stderr.log",
+  "artifacts": [],
+  "error": null
+}

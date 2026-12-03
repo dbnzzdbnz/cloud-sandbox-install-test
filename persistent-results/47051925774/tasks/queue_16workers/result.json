@@ -1,0 +1,22 @@
+{
+  "id": "queue_16workers",
+  "name": "Local HTTP queue with 16 workers",
+  "attempt": 1,
+  "status": "failed",
+  "exit_code": 1,
+  "timed_out": false,
+  "timeout_seconds": 420,
+  "duration_seconds": 0.556,
+  "started_at_utc": "2026-12-03T06:41:34.721298+00:00",
+  "finished_at_utc": "2026-12-03T06:41:35.277327+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\queue_16workers\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/queue_16workers/workspace",
+  "stdout": "tasks/queue_16workers/stdout.log",
+  "stderr": "tasks/queue_16workers/stderr.log",
+  "artifacts": [],
+  "error": "Task process exited with code 1."
+}

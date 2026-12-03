@@ -1,0 +1,25 @@
+{
+  "id": "site_handler_mock",
+  "name": "Site Handler API and file operations local mock regression",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 240,
+  "duration_seconds": 1.202,
+  "started_at_utc": "2026-12-03T06:41:32.728424+00:00",
+  "finished_at_utc": "2026-12-03T06:41:33.931805+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\sandbox\\site_handler_test.py"
+  ],
+  "workspace": "tasks/site_handler_mock/workspace",
+  "stdout": "tasks/site_handler_mock/stdout.log",
+  "stderr": "tasks/site_handler_mock/stderr.log",
+  "artifacts": [
+    "tasks/site_handler_mock/artifacts/site-files-api-v2-test.json",
+    "tasks/site_handler_mock/artifacts/site-files-upload-source.bin"
+  ],
+  "error": null
+}

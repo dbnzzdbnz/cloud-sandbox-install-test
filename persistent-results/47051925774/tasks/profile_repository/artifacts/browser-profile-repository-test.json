@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "per_profile_branch_created": true,
+  "encrypted_profile_uploaded_and_downloaded": true,
+  "profile_updated_using_contents_api": true,
+  "plaintext_cookie_absent_from_repository": true,
+  "stale_concurrent_write_rejected": true,
+  "latest_writer_value_preserved": true,
+  "wrong_key_rejected": true,
+  "mock_github_api_only": true,
+  "real_github_token_used": false,
+  "real_profile_secret_used": false
+}

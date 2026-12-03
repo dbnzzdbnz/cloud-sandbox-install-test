@@ -1,0 +1,9 @@
+{
+  "platform": "win32",
+  "python": "3.12.10",
+  "chrome_version": null,
+  "powershell": "7.6.10",
+  "playwright_import": true,
+  "cryptography_import": true,
+  "chrome_executable_present": true
+}

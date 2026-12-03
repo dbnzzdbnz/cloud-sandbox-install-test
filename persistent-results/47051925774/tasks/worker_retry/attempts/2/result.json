@@ -1,0 +1,24 @@
+{
+  "id": "worker_retry",
+  "name": "Worker automatic retry semantics",
+  "attempt": 2,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 60,
+  "duration_seconds": 0.027,
+  "started_at_utc": "2026-12-03T06:41:37.112037+00:00",
+  "finished_at_utc": "2026-12-03T06:41:37.139434+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\worker_retry\\attempts\\2\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/worker_retry/attempts/2/workspace",
+  "stdout": "tasks/worker_retry/attempts/2/stdout.log",
+  "stderr": "tasks/worker_retry/attempts/2/stderr.log",
+  "artifacts": [
+    "tasks/worker_retry/attempts/2/artifacts/retry-proof.json"
+  ],
+  "error": null
+}

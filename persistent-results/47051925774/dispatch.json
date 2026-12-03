@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "f1be99f29ef2d830c3b2e32009f66bcda072af0a",
+  "run_id": "47051925774",
+  "manifests": [
+    {
+      "path": "inbox/sandbox-max-audit-20261203-0932.json",
+      "name": "Comprehensive non-site Cloud Sandbox diagnostic suite 2026-12-03",
+      "task_count": 20
+    }
+  ],
+  "task_count": 20,
+  "workers_requested": 4,
+  "workers_used": 4,
+  "default_timeout_seconds": 600,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}

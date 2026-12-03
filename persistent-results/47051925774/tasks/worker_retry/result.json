@@ -1,0 +1,22 @@
+{
+  "id": "worker_retry",
+  "name": "Worker automatic retry semantics",
+  "attempt": 1,
+  "status": "failed",
+  "exit_code": 37,
+  "timed_out": false,
+  "timeout_seconds": 60,
+  "duration_seconds": 0.028,
+  "started_at_utc": "2026-12-03T06:41:36.082585+00:00",
+  "finished_at_utc": "2026-12-03T06:41:36.110309+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\worker_retry\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/worker_retry/workspace",
+  "stdout": "tasks/worker_retry/stdout.log",
+  "stderr": "tasks/worker_retry/stderr.log",
+  "artifacts": [],
+  "error": "Task process exited with code 37."
+}

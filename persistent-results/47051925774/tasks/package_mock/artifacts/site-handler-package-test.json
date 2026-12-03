@@ -1,0 +1,10 @@
+{
+  "status": "success",
+  "package_manifest_sha256_verified": true,
+  "exact_three_file_package": true,
+  "updater_json_contract": true,
+  "backup_id_and_rollback_contract": true,
+  "api_key_header_redacted": true,
+  "only_mock_updater_used": true,
+  "real_host_called": false
+}

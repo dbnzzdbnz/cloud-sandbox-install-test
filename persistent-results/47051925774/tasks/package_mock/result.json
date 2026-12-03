@@ -1,0 +1,24 @@
+{
+  "id": "package_mock",
+  "name": "PHP updater package and rollback local mock regression",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 240,
+  "duration_seconds": 0.877,
+  "started_at_utc": "2026-12-03T06:41:33.830409+00:00",
+  "finished_at_utc": "2026-12-03T06:41:34.709223+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\sandbox\\site_handler_package_test.py"
+  ],
+  "workspace": "tasks/package_mock/workspace",
+  "stdout": "tasks/package_mock/stdout.log",
+  "stderr": "tasks/package_mock/stderr.log",
+  "artifacts": [
+    "tasks/package_mock/artifacts/site-handler-package-test.json"
+  ],
+  "error": null
+}

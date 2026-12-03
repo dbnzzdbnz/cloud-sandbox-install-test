@@ -1,0 +1,14 @@
+BROWSER_PROFILE_DISPATCH_INTEGRATION=SUCCESS
+{
+  "status": "success",
+  "existing_profile_loaded": true,
+  "save_only_profile_not_decrypted": true,
+  "existing_profile_updated": true,
+  "new_profile_created": true,
+  "second_runner_restored_both_profiles": true,
+  "failed_execution_did_not_save": true,
+  "plaintext_cookie_absent_from_git_blobs": true,
+  "dummy_data_only": true,
+  "real_github_api_called": false,
+  "real_token_or_secret_used": false
+}

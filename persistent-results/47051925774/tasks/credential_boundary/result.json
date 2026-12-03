@@ -1,0 +1,24 @@
+{
+  "id": "credential_boundary",
+  "name": "Host-only credential boundary regression",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 60,
+  "duration_seconds": 0.047,
+  "started_at_utc": "2026-12-03T06:41:43.237555+00:00",
+  "finished_at_utc": "2026-12-03T06:41:43.284749+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\credential_boundary\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/credential_boundary/workspace",
+  "stdout": "tasks/credential_boundary/stdout.log",
+  "stderr": "tasks/credential_boundary/stderr.log",
+  "artifacts": [
+    "tasks/credential_boundary/artifacts/credential-boundary.json"
+  ],
+  "error": null
+}

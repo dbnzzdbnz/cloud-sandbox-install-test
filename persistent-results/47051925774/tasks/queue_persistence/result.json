@@ -1,0 +1,22 @@
+{
+  "id": "queue_persistence",
+  "name": "Queue persistence and restart regression",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 240,
+  "duration_seconds": 5.381,
+  "started_at_utc": "2026-12-03T06:41:34.711236+00:00",
+  "finished_at_utc": "2026-12-03T06:41:40.092856+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\sandbox\\queue_persistence_test.py"
+  ],
+  "workspace": "tasks/queue_persistence/workspace",
+  "stdout": "tasks/queue_persistence/stdout.log",
+  "stderr": "tasks/queue_persistence/stderr.log",
+  "artifacts": [],
+  "error": null
+}

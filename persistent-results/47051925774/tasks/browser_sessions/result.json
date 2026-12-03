@@ -1,0 +1,22 @@
+{
+  "id": "browser_sessions",
+  "name": "Browser session and cookie isolation regression",
+  "attempt": 1,
+  "status": "failed",
+  "exit_code": 1,
+  "timed_out": false,
+  "timeout_seconds": 240,
+  "duration_seconds": 13.194,
+  "started_at_utc": "2026-12-03T06:41:32.676180+00:00",
+  "finished_at_utc": "2026-12-03T06:41:45.871502+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\sandbox\\browser_sessions_test.py"
+  ],
+  "workspace": "tasks/browser_sessions/workspace",
+  "stdout": "tasks/browser_sessions/stdout.log",
+  "stderr": "tasks/browser_sessions/stderr.log",
+  "artifacts": [],
+  "error": "Task process exited with code 1."
+}

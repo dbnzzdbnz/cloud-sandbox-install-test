@@ -1,0 +1,14 @@
+BROWSER_PROFILE_ENCRYPTION_TEST=SUCCESS
+{
+  "status": "success",
+  "algorithm": "AES-256-GCM",
+  "key_length_bytes": 32,
+  "round_trip": true,
+  "wrong_key_rejected": true,
+  "wrong_profile_id_rejected": true,
+  "tampered_ciphertext_rejected": true,
+  "plaintext_token_absent_from_envelope": true,
+  "file_encrypt_decrypt_round_trip": true,
+  "dummy_test_data_only": true,
+  "real_profile_secret_used": false
+}

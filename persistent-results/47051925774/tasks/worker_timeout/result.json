@@ -1,0 +1,22 @@
+{
+  "id": "worker_timeout",
+  "name": "Nested worker timeout and child termination probe",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 75,
+  "duration_seconds": 5.498,
+  "started_at_utc": "2026-12-03T06:41:43.128448+00:00",
+  "finished_at_utc": "2026-12-03T06:41:48.625125+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\worker_timeout\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/worker_timeout/workspace",
+  "stdout": "tasks/worker_timeout/stdout.log",
+  "stderr": "tasks/worker_timeout/stderr.log",
+  "artifacts": [],
+  "error": null
+}

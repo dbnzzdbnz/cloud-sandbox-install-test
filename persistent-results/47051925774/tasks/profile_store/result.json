@@ -1,0 +1,24 @@
+{
+  "id": "profile_store",
+  "name": "Browser profile store regression",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 180,
+  "duration_seconds": 0.18,
+  "started_at_utc": "2026-12-03T06:41:32.531205+00:00",
+  "finished_at_utc": "2026-12-03T06:41:32.712025+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\sandbox\\browser_profile_store_test.py"
+  ],
+  "workspace": "tasks/profile_store/workspace",
+  "stdout": "tasks/profile_store/stdout.log",
+  "stderr": "tasks/profile_store/stderr.log",
+  "artifacts": [
+    "tasks/profile_store/artifacts/browser-profile-encryption-test.json"
+  ],
+  "error": null
+}

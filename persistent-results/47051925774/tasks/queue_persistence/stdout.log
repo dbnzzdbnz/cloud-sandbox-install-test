@@ -1,0 +1,15 @@
+{
+  "status": "success",
+  "checks": {
+    "completed_task_state_survives_restart": true,
+    "artifact_survives_restart": true,
+    "new_task_executes_after_restart": true,
+    "sqlite_queue_contains_both_tasks": true
+  },
+  "first_task_status": "success",
+  "second_task_status": "success",
+  "task_count_after_restart": 2,
+  "database_file_bytes": 16384,
+  "artifact_directory_retained": true
+}
+CLOUD_SANDBOX_QUEUE_PERSISTENCE=SUCCESS

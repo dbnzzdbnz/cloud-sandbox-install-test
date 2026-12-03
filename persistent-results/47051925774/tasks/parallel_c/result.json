@@ -1,0 +1,24 @@
+{
+  "id": "parallel_c",
+  "name": "Parallel worker timing probe C",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 60,
+  "duration_seconds": 3.061,
+  "started_at_utc": "2026-12-03T06:41:40.171457+00:00",
+  "finished_at_utc": "2026-12-03T06:41:43.233532+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\parallel_c\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/parallel_c/workspace",
+  "stdout": "tasks/parallel_c/stdout.log",
+  "stderr": "tasks/parallel_c/stderr.log",
+  "artifacts": [
+    "tasks/parallel_c/artifacts/parallel-proof.json"
+  ],
+  "error": null
+}

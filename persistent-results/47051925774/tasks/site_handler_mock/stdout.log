@@ -1,0 +1,36 @@
+SITE_FILES_API_V2_TEST=SUCCESS
+{
+  "status": "success",
+  "api_key_domain_extracted": true,
+  "api_key_hostname_mismatch_rejected": true,
+  "form_urlencoded_transport": true,
+  "deployed_cloud_agent_handler_path": "/cloud-agent/handler.php",
+  "dch_action_site_files_v1": true,
+  "json_utf8_payload_round_trip": true,
+  "capabilities_first": true,
+  "ping_and_list": true,
+  "handler_capabilities_php_executor": true,
+  "temporary_php_executor_bridge": {
+    "path": "_sandbox/cloud-sandbox-654578d9d1e87e9d0068a326.php",
+    "run_flag": "1",
+    "mock_execution_success": true
+  },
+  "read_base64_round_trip": true,
+  "small_atomic_write": true,
+  "resumable_large_upload": {
+    "bytes": 1450123,
+    "chunks": 2,
+    "sha256": "bc3bc227ae1828c454b5618803eb951b2ca2afd497fdc833011538d36301a6b9"
+  },
+  "resumable_upload_after_lost_chunk_response": {
+    "upload_id_retained": true,
+    "confirmed_bytes_before_resume": 1048576,
+    "resumed_successfully": true
+  },
+  "missing_file_404_distinguished": true,
+  "access_denied_not_missing": true,
+  "credential_redacted_from_error": true,
+  "external_plain_http_rejected": true,
+  "mock_only": true,
+  "real_site_called": false
+}

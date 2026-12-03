@@ -1,0 +1,15 @@
+{
+  "status": "success",
+  "source_bytes": 33554569,
+  "copied_bytes": 33554569,
+  "sha256": "0faa56daffa144552194b37df7b21fdf99036d0f22bbcbd343714ab7c007a225",
+  "streaming_copy_chunk_bytes": 1048576,
+  "dispatcher_used_base64": false,
+  "dispatcher_byte_accounting": 33554569,
+  "per_file_limit_bytes": 52428800,
+  "per_run_limit_bytes": 209715200,
+  "real_dispatch_normalizer_used": true,
+  "real_worker_input_copy_used": true,
+  "oversized_single_file_rejected": true,
+  "aggregate_run_limit_rejected": true
+}

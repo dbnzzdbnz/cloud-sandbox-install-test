@@ -1,0 +1,550 @@
+{
+  "status": "failed",
+  "started_at_utc": "2026-12-03T06:41:32.523402+00:00",
+  "finished_at_utc": "2026-12-03T06:41:48.626886+00:00",
+  "total_duration_seconds": 16.104,
+  "task_count": 20,
+  "workers_requested": 4,
+  "max_simultaneous_tasks": 4,
+  "counts": {
+    "success": 17,
+    "failed": 3,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "sandbox_preflight",
+      "name": "Repository and PHP package integrity preflight",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 120,
+      "duration_seconds": 0.142,
+      "started_at_utc": "2026-12-03T06:41:32.531205+00:00",
+      "finished_at_utc": "2026-12-03T06:41:32.672141+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\sandbox\\setup_preflight.py"
+      ],
+      "workspace": "tasks/sandbox_preflight/workspace",
+      "stdout": "tasks/sandbox_preflight/stdout.log",
+      "stderr": "tasks/sandbox_preflight/stderr.log",
+      "artifacts": [
+        "tasks/sandbox_preflight/artifacts/setup-preflight.json"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "profile_store",
+      "name": "Browser profile store regression",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 180,
+      "duration_seconds": 0.18,
+      "started_at_utc": "2026-12-03T06:41:32.531205+00:00",
+      "finished_at_utc": "2026-12-03T06:41:32.712025+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\sandbox\\browser_profile_store_test.py"
+      ],
+      "workspace": "tasks/profile_store/workspace",
+      "stdout": "tasks/profile_store/stdout.log",
+      "stderr": "tasks/profile_store/stderr.log",
+      "artifacts": [
+        "tasks/profile_store/artifacts/browser-profile-encryption-test.json"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "profile_repository",
+      "name": "Browser profile repository regression",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 180,
+      "duration_seconds": 1.298,
+      "started_at_utc": "2026-12-03T06:41:32.531205+00:00",
+      "finished_at_utc": "2026-12-03T06:41:33.830409+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\sandbox\\browser_profile_repository_test.py"
+      ],
+      "workspace": "tasks/profile_repository/workspace",
+      "stdout": "tasks/profile_repository/stdout.log",
+      "stderr": "tasks/profile_repository/stderr.log",
+      "artifacts": [
+        "tasks/profile_repository/artifacts/browser-profile-repository-test.json"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "profile_dispatch",
+      "name": "Browser profile dispatcher regression",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 180,
+      "duration_seconds": 1.275,
+      "started_at_utc": "2026-12-03T06:41:32.534737+00:00",
+      "finished_at_utc": "2026-12-03T06:41:33.810931+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\sandbox\\browser_profile_dispatch_test.py"
+      ],
+      "workspace": "tasks/profile_dispatch/workspace",
+      "stdout": "tasks/profile_dispatch/stdout.log",
+      "stderr": "tasks/profile_dispatch/stderr.log",
+      "artifacts": [
+        "tasks/profile_dispatch/artifacts/browser-profile-dispatch-test.json"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "browser_sessions",
+      "name": "Browser session and cookie isolation regression",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": 1,
+      "timed_out": false,
+      "timeout_seconds": 240,
+      "duration_seconds": 13.194,
+      "started_at_utc": "2026-12-03T06:41:32.676180+00:00",
+      "finished_at_utc": "2026-12-03T06:41:45.871502+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\sandbox\\browser_sessions_test.py"
+      ],
+      "workspace": "tasks/browser_sessions/workspace",
+      "stdout": "tasks/browser_sessions/stdout.log",
+      "stderr": "tasks/browser_sessions/stderr.log",
+      "artifacts": [],
+      "error": "Task process exited with code 1.",
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "site_handler_mock",
+      "name": "Site Handler API and file operations local mock regression",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 240,
+      "duration_seconds": 1.202,
+      "started_at_utc": "2026-12-03T06:41:32.728424+00:00",
+      "finished_at_utc": "2026-12-03T06:41:33.931805+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\sandbox\\site_handler_test.py"
+      ],
+      "workspace": "tasks/site_handler_mock/workspace",
+      "stdout": "tasks/site_handler_mock/stdout.log",
+      "stderr": "tasks/site_handler_mock/stderr.log",
+      "artifacts": [
+        "tasks/site_handler_mock/artifacts/site-files-api-v2-test.json",
+        "tasks/site_handler_mock/artifacts/site-files-upload-source.bin"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "database_mock",
+      "name": "MySQL capability, transaction and idempotency local mock regression",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 240,
+      "duration_seconds": 0.907,
+      "started_at_utc": "2026-12-03T06:41:33.812659+00:00",
+      "finished_at_utc": "2026-12-03T06:41:34.719283+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\sandbox\\site_handler_db_test.py"
+      ],
+      "workspace": "tasks/database_mock/workspace",
+      "stdout": "tasks/database_mock/stdout.log",
+      "stderr": "tasks/database_mock/stderr.log",
+      "artifacts": [
+        "tasks/database_mock/artifacts/site-files-db-api-test.json"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "package_mock",
+      "name": "PHP updater package and rollback local mock regression",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 240,
+      "duration_seconds": 0.877,
+      "started_at_utc": "2026-12-03T06:41:33.830409+00:00",
+      "finished_at_utc": "2026-12-03T06:41:34.709223+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\sandbox\\site_handler_package_test.py"
+      ],
+      "workspace": "tasks/package_mock/workspace",
+      "stdout": "tasks/package_mock/stdout.log",
+      "stderr": "tasks/package_mock/stderr.log",
+      "artifacts": [
+        "tasks/package_mock/artifacts/site-handler-package-test.json"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "large_input",
+      "name": "Large input streaming and size-limit regression",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 300,
+      "duration_seconds": 1.787,
+      "started_at_utc": "2026-12-03T06:41:33.951694+00:00",
+      "finished_at_utc": "2026-12-03T06:41:35.739633+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\sandbox\\large_input_transfer_test.py"
+      ],
+      "workspace": "tasks/large_input/workspace",
+      "stdout": "tasks/large_input/stdout.log",
+      "stderr": "tasks/large_input/stderr.log",
+      "artifacts": [
+        "tasks/large_input/artifacts/large-input-transfer-test.json",
+        "tasks/large_input/artifacts/workspace-check/input/large.bin"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "queue_persistence",
+      "name": "Queue persistence and restart regression",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 240,
+      "duration_seconds": 5.381,
+      "started_at_utc": "2026-12-03T06:41:34.711236+00:00",
+      "finished_at_utc": "2026-12-03T06:41:40.092856+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\sandbox\\queue_persistence_test.py"
+      ],
+      "workspace": "tasks/queue_persistence/workspace",
+      "stdout": "tasks/queue_persistence/stdout.log",
+      "stderr": "tasks/queue_persistence/stderr.log",
+      "artifacts": [],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "queue_16workers",
+      "name": "Local HTTP queue with 16 workers",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": 1,
+      "timed_out": false,
+      "timeout_seconds": 420,
+      "duration_seconds": 0.556,
+      "started_at_utc": "2026-12-03T06:41:34.721298+00:00",
+      "finished_at_utc": "2026-12-03T06:41:35.277327+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\queue_16workers\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/queue_16workers/workspace",
+      "stdout": "tasks/queue_16workers/stdout.log",
+      "stderr": "tasks/queue_16workers/stderr.log",
+      "artifacts": [],
+      "error": "Task process exited with code 1.",
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "chrome_smoke",
+      "name": "Chrome and Playwright DOM and screenshot test",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": 1,
+      "timed_out": false,
+      "timeout_seconds": 180,
+      "duration_seconds": 8.476,
+      "started_at_utc": "2026-12-03T06:41:35.277327+00:00",
+      "finished_at_utc": "2026-12-03T06:41:43.754805+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\chrome_smoke\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/chrome_smoke/workspace",
+      "stdout": "tasks/chrome_smoke/stdout.log",
+      "stderr": "tasks/chrome_smoke/stderr.log",
+      "artifacts": [],
+      "error": "Task process exited with code 1.",
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "worker_validation",
+      "name": "Manifest, path traversal and reserved-secret validation",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 120,
+      "duration_seconds": 0.336,
+      "started_at_utc": "2026-12-03T06:41:35.745166+00:00",
+      "finished_at_utc": "2026-12-03T06:41:36.080567+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\worker_validation\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/worker_validation/workspace",
+      "stdout": "tasks/worker_validation/stdout.log",
+      "stderr": "tasks/worker_validation/stderr.log",
+      "artifacts": [],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "worker_retry",
+      "name": "Worker automatic retry semantics",
+      "attempt": 2,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 60,
+      "duration_seconds": 0.027,
+      "started_at_utc": "2026-12-03T06:41:37.112037+00:00",
+      "finished_at_utc": "2026-12-03T06:41:37.139434+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\worker_retry\\attempts\\2\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/worker_retry/attempts/2/workspace",
+      "stdout": "tasks/worker_retry/attempts/2/stdout.log",
+      "stderr": "tasks/worker_retry/attempts/2/stderr.log",
+      "artifacts": [
+        "tasks/worker_retry/attempts/2/artifacts/retry-proof.json"
+      ],
+      "error": null,
+      "attempts_used": 2,
+      "max_retries": 1,
+      "attempt_history": [
+        {
+          "attempt": 1,
+          "status": "failed",
+          "exit_code": 37,
+          "duration_seconds": 0.028,
+          "error": "Task process exited with code 37.",
+          "stdout": "tasks/worker_retry/stdout.log",
+          "stderr": "tasks/worker_retry/stderr.log",
+          "artifacts": []
+        },
+        {
+          "attempt": 2,
+          "status": "success",
+          "exit_code": 0,
+          "duration_seconds": 0.027,
+          "error": null,
+          "stdout": "tasks/worker_retry/attempts/2/stdout.log",
+          "stderr": "tasks/worker_retry/attempts/2/stderr.log",
+          "artifacts": [
+            "tasks/worker_retry/attempts/2/artifacts/retry-proof.json"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "parallel_a",
+      "name": "Parallel worker timing probe A",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 60,
+      "duration_seconds": 3.03,
+      "started_at_utc": "2026-12-03T06:41:37.139434+00:00",
+      "finished_at_utc": "2026-12-03T06:41:40.171457+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\parallel_a\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/parallel_a/workspace",
+      "stdout": "tasks/parallel_a/stdout.log",
+      "stderr": "tasks/parallel_a/stderr.log",
+      "artifacts": [
+        "tasks/parallel_a/artifacts/parallel-proof.json"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "parallel_b",
+      "name": "Parallel worker timing probe B",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 60,
+      "duration_seconds": 3.033,
+      "started_at_utc": "2026-12-03T06:41:40.092856+00:00",
+      "finished_at_utc": "2026-12-03T06:41:43.126451+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\parallel_b\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/parallel_b/workspace",
+      "stdout": "tasks/parallel_b/stdout.log",
+      "stderr": "tasks/parallel_b/stderr.log",
+      "artifacts": [
+        "tasks/parallel_b/artifacts/parallel-proof.json"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "parallel_c",
+      "name": "Parallel worker timing probe C",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 60,
+      "duration_seconds": 3.061,
+      "started_at_utc": "2026-12-03T06:41:40.171457+00:00",
+      "finished_at_utc": "2026-12-03T06:41:43.233532+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\parallel_c\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/parallel_c/workspace",
+      "stdout": "tasks/parallel_c/stdout.log",
+      "stderr": "tasks/parallel_c/stderr.log",
+      "artifacts": [
+        "tasks/parallel_c/artifacts/parallel-proof.json"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "worker_timeout",
+      "name": "Nested worker timeout and child termination probe",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 75,
+      "duration_seconds": 5.498,
+      "started_at_utc": "2026-12-03T06:41:43.128448+00:00",
+      "finished_at_utc": "2026-12-03T06:41:48.625125+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\worker_timeout\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/worker_timeout/workspace",
+      "stdout": "tasks/worker_timeout/stdout.log",
+      "stderr": "tasks/worker_timeout/stderr.log",
+      "artifacts": [],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "credential_boundary",
+      "name": "Host-only credential boundary regression",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 60,
+      "duration_seconds": 0.047,
+      "started_at_utc": "2026-12-03T06:41:43.237555+00:00",
+      "finished_at_utc": "2026-12-03T06:41:43.284749+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\credential_boundary\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/credential_boundary/workspace",
+      "stdout": "tasks/credential_boundary/stdout.log",
+      "stderr": "tasks/credential_boundary/stderr.log",
+      "artifacts": [
+        "tasks/credential_boundary/artifacts/credential-boundary.json"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "runner_smoke",
+      "name": "Windows runner, PowerShell, Chrome and Python runtime smoke test",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 90,
+      "duration_seconds": 0.397,
+      "started_at_utc": "2026-12-03T06:41:43.286764+00:00",
+      "finished_at_utc": "2026-12-03T06:41:43.684300+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\runner_smoke\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/runner_smoke/workspace",
+      "stdout": "tasks/runner_smoke/stdout.log",
+      "stderr": "tasks/runner_smoke/stderr.log",
+      "artifacts": [
+        "tasks/runner_smoke/artifacts/runner-smoke.json"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

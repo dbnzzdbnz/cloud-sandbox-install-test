@@ -1,0 +1,56 @@
+{
+  "status": "success",
+  "repository": "dbnzzdbnz/cloud-sandbox-install-test",
+  "branch": "main",
+  "checks": [
+    {
+      "name": "repository_layout",
+      "status": "passed",
+      "detail": "missing_files=[]; missing_directories=[]"
+    },
+    {
+      "name": "secret_and_runtime_ignore_rules",
+      "status": "passed",
+      "detail": "Checks that site database config, environment files and temporary output are ignored by Git."
+    },
+    {
+      "name": "json:sandbox/dynamic-tasks.json",
+      "status": "passed",
+      "detail": "parsed successfully; entries=32"
+    },
+    {
+      "name": "json:sandbox/functional-tasks.json",
+      "status": "passed",
+      "detail": "parsed successfully; entries=16"
+    },
+    {
+      "name": "json:site-handler/manifest.json",
+      "status": "passed",
+      "detail": "parsed successfully; entries=3"
+    },
+    {
+      "name": "site_handler_package_integrity",
+      "status": "passed",
+      "detail": "required_files_missing=[]; verified=3/3; errors=[]; handler_version=2.5.0; updater_version=1.3.2"
+    },
+    {
+      "name": "inbox_dispatch_workflow",
+      "status": "passed",
+      "detail": "Checks that inbox pushes trigger the dispatcher and that result publication has write permission."
+    },
+    {
+      "name": "no_local_site_credentials",
+      "status": "passed",
+      "detail": "Repository scan for config/db.php and non-example .env files: []"
+    }
+  ],
+  "manifest_entries": {
+    "sandbox/dynamic-tasks.json": 32,
+    "sandbox/functional-tasks.json": 16,
+    "site-handler/manifest.json": 3
+  },
+  "errors": [],
+  "real_site_contacted": false,
+  "real_database_contacted": false,
+  "credentials_read": false
+}
