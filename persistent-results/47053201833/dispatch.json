@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "11abb9006d704f734e7aad2281e41cdd58a595ba",
+  "run_id": "47053201833",
+  "manifests": [
+    {
+      "path": "inbox/sandbox-max-audit-task-isolation-20261203-1030.json",
+      "name": "Task isolation and environment boundary audit",
+      "task_count": 2
+    }
+  ],
+  "task_count": 2,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 180,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 0,
+  "finished": true
+}
