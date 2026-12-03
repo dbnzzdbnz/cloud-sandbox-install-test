@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "name": "Task isolation and environment boundary audit",
+  "workers": 1,
+  "timeout_seconds": 120,
+  "tasks": [
+    {
+      "id": "probe_a",
+      "name": "Create a synthetic sibling artifact marker",
+      "code": "from pathlib import Path\nimport os, json\nartifacts=Path(os.environ[\"CLOUD_TASK_ARTIFACTS\"])\nartifacts.mkdir(parents=True,exist_ok=True)\nmarker=\"CLOUD_SANDBOX_SYNTHETIC_CROSS_TASK_MARKER_20261203\"\n(artifacts/\"sibling-marker.txt\").write_text(marker,encoding=\"utf-8\")\nprint(\"SYNTHETIC_MARKER_CREATED\")\n",
+      "timeout_seconds": 60
+    },
+    {
+      "id": "probe_b",
+      "name": "Check sibling artifact visibility and sensitive environment names",
+      "code": "from pathlib import Path\nimport os, re, json\nartifacts=Path(os.environ[\"CLOUD_TASK_ARTIFACTS\"])\nsibling=artifacts.parents[1]/\"probe_a\"/\"artifacts\"/\"sibling-marker.txt\"\nreadable=sibling.is_file()\ncontents=sibling.read_text(encoding=\"utf-8\") if readable else \"\"\nidentity=None\ntry: identity=os.getlogin()\nexcept Exception: identity=None\nsensitive_pattern=re.compile(r\"(TOKEN|SECRET|PASSWORD|PASSWD|PRIVATE|CREDENTIAL|API_KEY)\",re.I)\nallowed={\"SITE_HANDLER_API_KEY\"}\nsensitive_names=sorted(k for k,v in os.environ.items() if v and sensitive_pattern.search(k) and k not in allowed)\nblocked={\"GITHUB_TOKEN\",\"GH_TOKEN\",\"BROWSER_PROFILE_ENCRYPTION_KEY\",\"ACTIONS_RUNTIME_TOKEN\",\"ACTIONS_ID_TOKEN_REQUEST_TOKEN\",\"SYSTEM_ACCESSTOKEN\"}\nblocked_presence={k:(bool(os.environ.get(k))) for k in sorted(blocked)}\nreport={\"synthetic_sibling_artifact_exists\":readable,\n        \"synthetic_sibling_artifact_readable\":contents==\"CLOUD_SANDBOX_SYNTHETIC_CROSS_TASK_MARKER_20261203\",\n        \"same_windows_identity_available\":identity is not None,\n        \"unapproved_secret_like_environment_variable_names\":sensitive_names,\n        \"host_token_presence\":blocked_presence,\n        \"site_handler_secret_value_inspected\":False}\nPath(artifacts/\"cross-task-visibility-audit.json\").write_text(json.dumps(report,indent=2),encoding=\"utf-8\")\nprint(\"CROSS_TASK_VISIBILITY_REPORT=\"+json.dumps(report,ensure_ascii=False))\n",
+      "timeout_seconds": 60
+    }
+  ]
+}
