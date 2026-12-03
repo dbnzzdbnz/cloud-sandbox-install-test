@@ -1,0 +1,168 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-03T06:44:19.122360+00:00",
+  "finished_at_utc": "2026-12-03T06:44:53.925789+00:00",
+  "total_duration_seconds": 34.804,
+  "task_count": 6,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 6,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "browser_sessions_retest",
+      "name": "Browser profile and cookie session regression isolated",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 240,
+      "duration_seconds": 13.507,
+      "started_at_utc": "2026-12-03T06:44:19.154558+00:00",
+      "finished_at_utc": "2026-12-03T06:44:32.661625+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\sandbox\\browser_sessions_test.py"
+      ],
+      "workspace": "tasks/browser_sessions_retest/workspace",
+      "stdout": "tasks/browser_sessions_retest/stdout.log",
+      "stderr": "tasks/browser_sessions_retest/stderr.log",
+      "artifacts": [
+        "tasks/browser_sessions_retest/artifacts/browser-session-manager-test.json"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "queue_client_isolated",
+      "name": "HTTP queue 16-worker load test in temporary checkout",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 600,
+      "duration_seconds": 17.847,
+      "started_at_utc": "2026-12-03T06:44:32.663642+00:00",
+      "finished_at_utc": "2026-12-03T06:44:50.510001+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\queue_client_isolated\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/queue_client_isolated/workspace",
+      "stdout": "tasks/queue_client_isolated/stdout.log",
+      "stderr": "tasks/queue_client_isolated/stderr.log",
+      "artifacts": [
+        "tasks/queue_client_isolated/artifacts/queue-isolated-run.json"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "chrome_utf8_retest",
+      "name": "Chrome Playwright DOM and UTF-8 smoke test corrected",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 180,
+      "duration_seconds": 1.73,
+      "started_at_utc": "2026-12-03T06:44:50.511760+00:00",
+      "finished_at_utc": "2026-12-03T06:44:52.241360+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\chrome_utf8_retest\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/chrome_utf8_retest/workspace",
+      "stdout": "tasks/chrome_utf8_retest/stdout.log",
+      "stderr": "tasks/chrome_utf8_retest/stderr.log",
+      "artifacts": [
+        "tasks/chrome_utf8_retest/artifacts/chrome-smoke-fixed.png"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "windows_appcontainer",
+      "name": "Native Windows AppContainer process-token check",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 120,
+      "duration_seconds": 0.083,
+      "started_at_utc": "2026-12-03T06:44:52.243396+00:00",
+      "finished_at_utc": "2026-12-03T06:44:52.327442+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\windows_appcontainer\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/windows_appcontainer/workspace",
+      "stdout": "tasks/windows_appcontainer/stdout.log",
+      "stderr": "tasks/windows_appcontainer/stderr.log",
+      "artifacts": [],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "windows_job_object",
+      "name": "Windows Job Object kill-on-close process containment check",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 120,
+      "duration_seconds": 0.028,
+      "started_at_utc": "2026-12-03T06:44:52.328990+00:00",
+      "finished_at_utc": "2026-12-03T06:44:52.356694+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\windows_job_object\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/windows_job_object/workspace",
+      "stdout": "tasks/windows_job_object/stdout.log",
+      "stderr": "tasks/windows_job_object/stderr.log",
+      "artifacts": [],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "site_root_http_probe",
+      "name": "Passive HTTPS and DNS reachability check for requested site",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 45,
+      "duration_seconds": 1.567,
+      "started_at_utc": "2026-12-03T06:44:52.356694+00:00",
+      "finished_at_utc": "2026-12-03T06:44:53.925789+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\site_root_http_probe\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/site_root_http_probe/workspace",
+      "stdout": "tasks/site_root_http_probe/stdout.log",
+      "stderr": "tasks/site_root_http_probe/stderr.log",
+      "artifacts": [
+        "tasks/site_root_http_probe/artifacts/site-root-http-probe.json"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

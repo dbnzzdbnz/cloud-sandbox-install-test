@@ -1,0 +1,18 @@
+{
+  "status": "success",
+  "existing_profile_auto_loaded": true,
+  "save_only_profile_started_without_old_cookies": true,
+  "separate_profiles_kept_distinct_cookies": true,
+  "undeclared_profile_rejected": true,
+  "updated_profile_written_to_output_dir": true,
+  "updated_profile_mirrored_for_next_task": true,
+  "same_runner_profile_state_restored": true,
+  "load_only_profile_not_saved": true,
+  "profile_ids": [
+    "alpha",
+    "beta"
+  ],
+  "tabs_per_profile": 2,
+  "mock_server_only": true,
+  "real_profile_credentials_used": false
+}

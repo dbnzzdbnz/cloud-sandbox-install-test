@@ -1,0 +1,24 @@
+{
+  "id": "chrome_utf8_retest",
+  "name": "Chrome Playwright DOM and UTF-8 smoke test corrected",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 180,
+  "duration_seconds": 1.73,
+  "started_at_utc": "2026-12-03T06:44:50.511760+00:00",
+  "finished_at_utc": "2026-12-03T06:44:52.241360+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\chrome_utf8_retest\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/chrome_utf8_retest/workspace",
+  "stdout": "tasks/chrome_utf8_retest/stdout.log",
+  "stderr": "tasks/chrome_utf8_retest/stderr.log",
+  "artifacts": [
+    "tasks/chrome_utf8_retest/artifacts/chrome-smoke-fixed.png"
+  ],
+  "error": null
+}

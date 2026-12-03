@@ -1,0 +1,7 @@
+Job Object created; kill-on-close limit configured.
+Suspended child process created: PID=9312
+Child process assigned to Job Object.
+Child process resumed.
+Job Object handle closed.
+Child process terminated after Job Object close; exit code=0.
+WINDOWS_JOB_OBJECT_TEST=SUCCESS

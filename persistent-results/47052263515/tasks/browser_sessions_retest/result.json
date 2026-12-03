@@ -1,0 +1,24 @@
+{
+  "id": "browser_sessions_retest",
+  "name": "Browser profile and cookie session regression isolated",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 240,
+  "duration_seconds": 13.507,
+  "started_at_utc": "2026-12-03T06:44:19.154558+00:00",
+  "finished_at_utc": "2026-12-03T06:44:32.661625+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\sandbox\\browser_sessions_test.py"
+  ],
+  "workspace": "tasks/browser_sessions_retest/workspace",
+  "stdout": "tasks/browser_sessions_retest/stdout.log",
+  "stderr": "tasks/browser_sessions_retest/stderr.log",
+  "artifacts": [
+    "tasks/browser_sessions_retest/artifacts/browser-session-manager-test.json"
+  ],
+  "error": null
+}

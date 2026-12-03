@@ -1,0 +1,170 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/cloud-sandbox-install-test",
+  "run_id": "47052263515",
+  "run_attempt": 1,
+  "source_commit": "5da3d172ad86a9919d4ecf69d2e2e2ea80fe292a",
+  "results_branch": "sandbox-results/run-47052263515-attempt-1",
+  "published_at_utc": "2026-12-03T06:44:55.130751+00:00",
+  "persisted_file_count": 30,
+  "persisted_bytes": 46548,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 517,
+      "sha256": "17e93b4d59aaa24c9ab86dac08e70f9d50bd067ff807df64474921ef3e2d3d4b"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 6374,
+      "sha256": "3b290ff06f8f41b8408bd9ef3154be770756dcaf5d0b3ac98d195ca8cf2232f8"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 2227,
+      "sha256": "3b7c906d0147ad18393a8019c1a0167459452c2f5da3f5a3fc995b55faced532"
+    },
+    {
+      "path": "tasks/browser_sessions_retest/artifacts/browser-session-manager-test.json",
+      "size_bytes": 556,
+      "sha256": "864c9f740e00a0932726cc2f599813fd3095ce18d4b3d05c1fb1f1515ce715ff"
+    },
+    {
+      "path": "tasks/browser_sessions_retest/result.json",
+      "size_bytes": 868,
+      "sha256": "1ce2066fedc7c3dff50b3c50ce3c4497de673734655a1d2e711a654c111daf25"
+    },
+    {
+      "path": "tasks/browser_sessions_retest/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/browser_sessions_retest/stdout.log",
+      "size_bytes": 596,
+      "sha256": "9f9ffa1f5d562260a2d325d9f08742536a5e673eee2c377fb02a8f6574dd798f"
+    },
+    {
+      "path": "tasks/chrome_utf8_retest/artifacts/chrome-smoke-fixed.png",
+      "size_bytes": 5445,
+      "sha256": "c9841b37fcca6af3aac9cc3910e790e1c6daced14e5a0b2a8f3f3808b63082b2"
+    },
+    {
+      "path": "tasks/chrome_utf8_retest/result.json",
+      "size_bytes": 869,
+      "sha256": "88bc4ec961817188ce79a32e8d4791a69b29979a24afb1e670a004320742137b"
+    },
+    {
+      "path": "tasks/chrome_utf8_retest/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/chrome_utf8_retest/stdout.log",
+      "size_bytes": 36,
+      "sha256": "b6f7c3ab4b517216e8dbabc844daf1d8bdad36d8332d763885c57ebfe4131b36"
+    },
+    {
+      "path": "tasks/chrome_utf8_retest/workspace/_cloud_task.py",
+      "size_bytes": 853,
+      "sha256": "5d8fec1dea64983334e53b59dbb6d3b323a8a11cc0865efa92f1cba795ca73d2"
+    },
+    {
+      "path": "tasks/queue_client_isolated/artifacts/queue-isolated-run.json",
+      "size_bytes": 193,
+      "sha256": "e70a259b1bd94036404a12f53c539b21873869ba481965cfdd4e6ee12cf6164a"
+    },
+    {
+      "path": "tasks/queue_client_isolated/result.json",
+      "size_bytes": 890,
+      "sha256": "61113469e803c0037219b54624a6c5f7212905bfe5f47b56bbeac8db990fc49a"
+    },
+    {
+      "path": "tasks/queue_client_isolated/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/queue_client_isolated/stdout.log",
+      "size_bytes": 3871,
+      "sha256": "f097fbca5ddb8a7749e618408cb3489d10d60c5cd5899ea73f9e3b66bb57fb33"
+    },
+    {
+      "path": "tasks/queue_client_isolated/workspace/_cloud_task.py",
+      "size_bytes": 2171,
+      "sha256": "3a2f8e39c424336ead2b5e253b4e1fbd4405b1430ebe226b3d745b8a93e183ab"
+    },
+    {
+      "path": "tasks/site_root_http_probe/artifacts/site-root-http-probe.json",
+      "size_bytes": 242,
+      "sha256": "312cd693257c85125250d97ea44ac5bd674ccfc0ab0c875ad298f21eb1bca649"
+    },
+    {
+      "path": "tasks/site_root_http_probe/result.json",
+      "size_bytes": 891,
+      "sha256": "39daf8df7cca2a5d3308a9e4d6f0552c737860db9febb23120c9455a4206f255"
+    },
+    {
+      "path": "tasks/site_root_http_probe/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/site_root_http_probe/stdout.log",
+      "size_bytes": 234,
+      "sha256": "6091bd105da2b0c1d1907748bb44936a8ce772d63e2f7ea73d25b8f12d682cb3"
+    },
+    {
+      "path": "tasks/site_root_http_probe/workspace/_cloud_task.py",
+      "size_bytes": 1419,
+      "sha256": "d2d41988cf3f8e64ec090a9472b36528a1b5842b2db5f53cad8d1d8e7af5e3ac"
+    },
+    {
+      "path": "tasks/windows_appcontainer/result.json",
+      "size_bytes": 806,
+      "sha256": "a4708fdf85c142833771b193a1138f94154017066819e1f1d62a803c0ae120b8"
+    },
+    {
+      "path": "tasks/windows_appcontainer/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/windows_appcontainer/stdout.log",
+      "size_bytes": 254,
+      "sha256": "d5720d3cfde2d2fbf13b023321486510570244d33c7177f08162de25f564edcf"
+    },
+    {
+      "path": "tasks/windows_appcontainer/workspace/_cloud_task.py",
+      "size_bytes": 8965,
+      "sha256": "cc9226b319d9fc13cca55c52a7ab379633122d7da12561d864e7a3cc3e4daa85"
+    },
+    {
+      "path": "tasks/windows_job_object/result.json",
+      "size_bytes": 807,
+      "sha256": "95919323e06a44c464d090798dc11a4b111f437485c39c9c536a12b140296985"
+    },
+    {
+      "path": "tasks/windows_job_object/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/windows_job_object/stdout.log",
+      "size_bytes": 282,
+      "sha256": "757a3887a6fbdf7de0a7d662edb5d20bde6ecf74d4d0b91cdb353d886e95751c"
+    },
+    {
+      "path": "tasks/windows_job_object/workspace/_cloud_task.py",
+      "size_bytes": 7182,
+      "sha256": "95e292974508c8cd9bf77c0df1df8fa838791c6f0c29e5c54763953bd3296497"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47052263515"
+}

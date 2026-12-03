@@ -1,0 +1,24 @@
+{
+  "id": "queue_client_isolated",
+  "name": "HTTP queue 16-worker load test in temporary checkout",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 600,
+  "duration_seconds": 17.847,
+  "started_at_utc": "2026-12-03T06:44:32.663642+00:00",
+  "finished_at_utc": "2026-12-03T06:44:50.510001+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\queue_client_isolated\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/queue_client_isolated/workspace",
+  "stdout": "tasks/queue_client_isolated/stdout.log",
+  "stderr": "tasks/queue_client_isolated/stderr.log",
+  "artifacts": [
+    "tasks/queue_client_isolated/artifacts/queue-isolated-run.json"
+  ],
+  "error": null
+}

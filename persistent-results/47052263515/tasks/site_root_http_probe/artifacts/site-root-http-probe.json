@@ -1,0 +1,11 @@
+{
+  "host": "3.mebelshop-24.ru",
+  "dns_resolved": true,
+  "http_status": 403,
+  "final_host": "3.mebelshop-24.ru",
+  "server_header_present": false,
+  "site_handler_called": false,
+  "resolved_addresses": [
+    "87.236.16.19"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "site_root_http_probe",
+  "name": "Passive HTTPS and DNS reachability check for requested site",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 45,
+  "duration_seconds": 1.567,
+  "started_at_utc": "2026-12-03T06:44:52.356694+00:00",
+  "finished_at_utc": "2026-12-03T06:44:53.925789+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\site_root_http_probe\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/site_root_http_probe/workspace",
+  "stdout": "tasks/site_root_http_probe/stdout.log",
+  "stderr": "tasks/site_root_http_probe/stderr.log",
+  "artifacts": [
+    "tasks/site_root_http_probe/artifacts/site-root-http-probe.json"
+  ],
+  "error": null
+}

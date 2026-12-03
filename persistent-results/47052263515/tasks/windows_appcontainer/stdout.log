@@ -1,0 +1,6 @@
+Temporary AppContainer profile created.
+Child process created suspended: PID=10032
+TokenIsAppContainer=1
+AppContainer token verified directly on the child process.
+WINDOWS_APPCONTAINER_TEST=SUCCESS
+Temporary AppContainer test resources cleaned up.

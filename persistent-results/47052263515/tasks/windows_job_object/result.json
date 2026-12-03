@@ -1,0 +1,22 @@
+{
+  "id": "windows_job_object",
+  "name": "Windows Job Object kill-on-close process containment check",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 120,
+  "duration_seconds": 0.028,
+  "started_at_utc": "2026-12-03T06:44:52.328990+00:00",
+  "finished_at_utc": "2026-12-03T06:44:52.356694+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\windows_job_object\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/windows_job_object/workspace",
+  "stdout": "tasks/windows_job_object/stdout.log",
+  "stderr": "tasks/windows_job_object/stderr.log",
+  "artifacts": [],
+  "error": null
+}
