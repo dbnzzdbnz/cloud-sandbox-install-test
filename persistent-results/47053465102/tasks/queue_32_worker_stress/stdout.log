@@ -1,0 +1,39 @@
+QUEUE_32_WORKER_REPORT={"queue_client_exit_code": 0, "peak_workers_requested": 32, "test_cleanup_removed_only_temp_output": true, "standalone_temp_project": true}
+QUEUE_32_WORKER_STDOUT_TAIL=QUEUE_SERVER_HEALTHY url=http://127.0.0.1:50033
+QUEUE_RUNNING_TASK_CANCEL_REQUESTED=YES
+QUEUE_ACCEPTED=49
+QUEUE_STATUS {"counts": {"queued": 16, "running": 32, "cancelling": 0, "success": 0, "failed": 0, "timeout": 0, "cancelled": 1}, "active_workers": 32, "peak_workers": 32}
+QUEUE_STATUS {"counts": {"queued": 13, "running": 32, "cancelling": 0, "success": 3, "failed": 0, "timeout": 0, "cancelled": 1}, "active_workers": 32, "peak_workers": 32}
+QUEUE_STATUS {"counts": {"queued": 6, "running": 32, "cancelling": 0, "success": 10, "failed": 0, "timeout": 0, "cancelled": 1}, "active_workers": 32, "peak_workers": 32}
+QUEUE_STATUS {"counts": {"queued": 0, "running": 32, "cancelling": 0, "success": 16, "failed": 0, "timeout": 0, "cancelled": 1}, "active_workers": 32, "peak_workers": 32}
+QUEUE_STATUS {"counts": {"queued": 0, "running": 22, "cancelling": 0, "success": 26, "failed": 0, "timeout": 0, "cancelled": 1}, "active_workers": 22, "peak_workers": 32}
+QUEUE_STATUS {"counts": {"queued": 0, "running": 20, "cancelling": 0, "success": 28, "failed": 0, "timeout": 0, "cancelled": 1}, "active_workers": 20, "peak_workers": 32}
+QUEUE_STATUS {"counts": {"queued": 0, "running": 18, "cancelling": 0, "success": 30, "failed": 0, "timeout": 0, "cancelled": 1}, "active_workers": 18, "peak_workers": 32}
+QUEUE_STATUS {"counts": {"queued": 0, "running": 17, "cancelling": 0, "success": 31, "failed": 0, "timeout": 0, "cancelled": 1}, "active_workers": 17, "peak_workers": 32}
+QUEUE_STATUS {"counts": {"queued": 0, "running": 14, "cancelling": 0, "success": 34, "failed": 0, "timeout": 0, "cancelled": 1}, "active_workers": 14, "peak_workers": 32}
+QUEUE_STATUS {"counts": {"queued": 0, "running": 9, "cancelling": 0, "success": 39, "failed": 0, "timeout": 0, "cancelled": 1}, "active_workers": 9, "peak_workers": 32}
+QUEUE_STATUS {"counts": {"queued": 0, "running": 4, "cancelling": 0, "success": 44, "failed": 0, "timeout": 0, "cancelled": 1}, "active_workers": 4, "peak_workers": 32}
+QUEUE_STATUS {"counts": {"queued": 0, "running": 2, "cancelling": 0, "success": 46, "failed": 0, "timeout": 0, "cancelled": 1}, "active_workers": 2, "peak_workers": 32}
+QUEUE_STATUS {"counts": {"queued": 0, "running": 0, "cancelling": 0, "success": 48, "failed": 0, "timeout": 0, "cancelled": 1}, "active_workers": 0, "peak_workers": 32}
+{
+  "queue_tasks_accepted": 49,
+  "successful": 48,
+  "cancelled": 1,
+  "failed": 0,
+  "timed_out": 0,
+  "peak_simultaneous_workers": 32,
+  "running_task_cancellation": "confirmed",
+  "binary_input_bytes": 196608,
+  "http_tasks": 4,
+  "chrome_sessions": 2,
+  "chrome_tabs": 10,
+  "downloaded_artifacts": {
+    "json_bytes": 229,
+    "csv_bytes": 12300,
+    "screenshot_bytes": 36642
+  }
+}
+QUEUE_SERVER_LOG=C:\Users\runneradmin\AppData\Local\Temp\cloud-sandbox-queue-32w-uji4qakp\cloud-sandbox-output\queue-server.log
+CLOUD_SANDBOX_QUEUE_API_TEST=SUCCESS
+
+QUEUE_32_WORKER_STRESS=SUCCESS

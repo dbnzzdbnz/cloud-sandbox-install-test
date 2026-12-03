@@ -1,0 +1,42 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-03T06:53:39.916048+00:00",
+  "finished_at_utc": "2026-12-03T06:54:00.791081+00:00",
+  "total_duration_seconds": 20.876,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "queue_32_worker_stress",
+      "name": "Run 49 queue API tasks at 32 concurrent workers in isolated temp project",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 570,
+      "duration_seconds": 20.867,
+      "started_at_utc": "2026-12-03T06:53:39.924110+00:00",
+      "finished_at_utc": "2026-12-03T06:54:00.791081+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\queue_32_worker_stress\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/queue_32_worker_stress/workspace",
+      "stdout": "tasks/queue_32_worker_stress/stdout.log",
+      "stderr": "tasks/queue_32_worker_stress/stderr.log",
+      "artifacts": [
+        "tasks/queue_32_worker_stress/artifacts/queue-32-worker-stress.json"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

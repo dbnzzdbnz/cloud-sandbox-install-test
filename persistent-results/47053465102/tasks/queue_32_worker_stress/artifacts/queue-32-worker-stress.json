@@ -1,0 +1,6 @@
+{
+  "queue_client_exit_code": 0,
+  "peak_workers_requested": 32,
+  "test_cleanup_removed_only_temp_output": true,
+  "standalone_temp_project": true
+}
