@@ -1,0 +1,40 @@
+{
+  "status": "failed",
+  "started_at_utc": "2026-12-03T06:47:48.609794+00:00",
+  "finished_at_utc": "2026-12-03T06:47:48.753948+00:00",
+  "total_duration_seconds": 0.144,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 0,
+    "failed": 1,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "control_worker_unit_retest",
+      "name": "Control worker path, scope, cancellation and HTTP client tests (corrected fixture)",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": 1,
+      "timed_out": false,
+      "timeout_seconds": 90,
+      "duration_seconds": 0.133,
+      "started_at_utc": "2026-12-03T06:47:48.620183+00:00",
+      "finished_at_utc": "2026-12-03T06:47:48.753455+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\control_worker_unit_retest\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/control_worker_unit_retest/workspace",
+      "stdout": "tasks/control_worker_unit_retest/stdout.log",
+      "stderr": "tasks/control_worker_unit_retest/stderr.log",
+      "artifacts": [],
+      "error": "Task process exited with code 1.",
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

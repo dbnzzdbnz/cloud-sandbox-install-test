@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "D:\a\cloud-sandbox-install-test\cloud-sandbox-install-test\cloud-sandbox-output\tasks\control_worker_unit_retest\workspace\_cloud_task.py", line 96, in <module>
+    status,body=cw.github_request("POST","https://api.github.com/test","never-log-token")
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\a\cloud-sandbox-install-test\cloud-sandbox-install-test\cloud-sandbox-output\tasks\control_worker_unit_retest\workspace\_cloud_task.py", line 24, in fake
+    value=seq.pop(0)
+          ^^^^^^^^^^
+IndexError: pop from empty list

@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "4e5ae24857f12d783364d330159a90e3f304e87a",
+  "run_id": "47052728118",
+  "manifests": [
+    {
+      "path": "inbox/sandbox-max-audit-control-retest-20261203-1005.json",
+      "name": "Control worker corrected regression tests",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 180,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}
