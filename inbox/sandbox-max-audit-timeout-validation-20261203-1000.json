@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "name": "Task-level timeout validation edge-case audit 2026-12-03",
+  "workers": 1,
+  "timeout_seconds": 120,
+  "tasks": [
+    {
+      "id": "timeout_validation_audit",
+      "name": "Check per-task timeout bounds and invalid override behavior",
+      "code": "from pathlib import Path\nimport json, os, shutil, subprocess, sys, tempfile\nhelpers=Path(os.environ[\"CLOUD_SANDBOX_HELPERS\"]).resolve()\nsys.path.insert(0,str(helpers))\nimport worker\nbad_values=[0,-1,4,1801,999999,True,1.5,None]\naccepted=[]\nfor index,value in enumerate(bad_values):\n    manifest={\"tasks\":[{\"id\":\"bad-timeout-\"+str(index),\"code\":\"pass\",\"timeout_seconds\":value}]}\n    try:\n        worker.validate_manifest(manifest)\n    except (ValueError,TypeError):\n        continue\n    accepted.append({\"value\":repr(value),\"type\":type(value).__name__})\n# Demonstrate real behavior: a zero-second task override is accepted and immediately times out.\nwith tempfile.TemporaryDirectory(prefix=\"cloud-sandbox-task-timeout-\") as temp:\n    root=Path(temp)\n    (root/\"sandbox\").mkdir()\n    shutil.copy2(helpers/\"worker.py\",root/\"sandbox\"/\"worker.py\")\n    m={\"tasks\":[{\"id\":\"zero-timeout\",\"name\":\"zero override probe\",\n                 \"code\":\"import time; print('CHILD_STARTED',flush=True); time.sleep(2)\",\n                 \"timeout_seconds\":0}]}\n    (root/\"sandbox\"/\"manifest.json\").write_text(json.dumps(m),encoding=\"utf-8\")\n    p=subprocess.run([sys.executable,str(root/\"sandbox\"/\"worker.py\"),\n                      \"--manifest\",\"sandbox/manifest.json\",\"--workers\",\"1\",\"--timeout-seconds\",\"30\"],\n                     cwd=root,text=True,capture_output=True,timeout=45)\n    summary=json.loads((root/\"cloud-sandbox-output\"/\"summary.json\").read_text(encoding=\"utf-8\"))\n    task=summary[\"tasks\"][0]\n    zero_behavior={\"worker_return_code\":p.returncode,\"task_status\":task[\"status\"],\n                   \"timed_out\":task[\"timed_out\"],\"effective_timeout_seconds\":task[\"timeout_seconds\"]}\nreport={\"invalid_task_timeout_values_accepted\":accepted,\n        \"accepted_count\":len(accepted),\"zero_timeout_behavior\":zero_behavior,\n        \"finding\":\"Per-task timeout_seconds is not range/type-validated by validate_manifest; a zero value is accepted and immediately times out.\" if accepted else None}\nPath(os.environ[\"CLOUD_TASK_ARTIFACTS\"],\"task-timeout-validation-audit.json\").write_text(\n    json.dumps(report,ensure_ascii=False,indent=2),encoding=\"utf-8\")\nprint(\"TASK_TIMEOUT_VALIDATION_REPORT=\"+json.dumps(report,ensure_ascii=False))\nif accepted and not (zero_behavior[\"task_status\"]==\"timeout\" and zero_behavior[\"effective_timeout_seconds\"]==0):\n    raise AssertionError(\"The invalid timeout did not produce the predicted behavior.\")\n",
+      "timeout_seconds": 120
+    }
+  ]
+}
