@@ -1,0 +1,24 @@
+{
+  "id": "expanded_env_audit",
+  "name": "Scan secret-like environment variable names without reading values",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 30,
+  "duration_seconds": 0.027,
+  "started_at_utc": "2026-12-03T06:53:03.152493+00:00",
+  "finished_at_utc": "2026-12-03T06:53:03.180480+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\expanded_env_audit\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/expanded_env_audit/workspace",
+  "stdout": "tasks/expanded_env_audit/stdout.log",
+  "stderr": "tasks/expanded_env_audit/stderr.log",
+  "artifacts": [
+    "tasks/expanded_env_audit/artifacts/expanded-environment-name-audit.json"
+  ],
+  "error": null
+}
