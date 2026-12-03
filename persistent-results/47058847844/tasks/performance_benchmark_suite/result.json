@@ -1,0 +1,25 @@
+{
+  "id": "performance_benchmark_suite",
+  "name": "Measure CPU, file operations, file transfer and mixed workload at 1/4/8/16/32 workers",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1700,
+  "duration_seconds": 59.437,
+  "started_at_utc": "2026-12-03T07:33:33.897975+00:00",
+  "finished_at_utc": "2026-12-03T07:34:33.336170+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\performance_benchmark_suite\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/performance_benchmark_suite/workspace",
+  "stdout": "tasks/performance_benchmark_suite/stdout.log",
+  "stderr": "tasks/performance_benchmark_suite/stderr.log",
+  "artifacts": [
+    "tasks/performance_benchmark_suite/artifacts/cloud-sandbox-performance.json",
+    "tasks/performance_benchmark_suite/artifacts/cloud-sandbox-performance.md"
+  ],
+  "error": null
+}

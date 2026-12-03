@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "2c48ac7d5daeb8de5a6f1e24c2609ad124bb5e09",
+  "run_id": "47058847844",
+  "manifests": [
+    {
+      "path": "inbox/cloud-sandbox-performance-20261203.json",
+      "name": "Cloud Sandbox performance benchmark — CPU, filesystem, transfer and mixed worker load",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 1750,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 0,
+  "finished": true
+}

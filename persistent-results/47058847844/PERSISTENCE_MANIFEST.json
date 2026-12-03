@@ -1,0 +1,65 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/cloud-sandbox-install-test",
+  "run_id": "47058847844",
+  "run_attempt": 1,
+  "source_commit": "2c48ac7d5daeb8de5a6f1e24c2609ad124bb5e09",
+  "results_branch": "sandbox-results/run-47058847844-attempt-1",
+  "published_at_utc": "2026-12-03T07:34:35.090551+00:00",
+  "persisted_file_count": 9,
+  "persisted_bytes": 40263,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 534,
+      "sha256": "dc2e0d729c033085d61a27d1d1300beff0f7b8ed1f3f6012ddd3f5885f27b6cd"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 1555,
+      "sha256": "b5b50a051823f2c46fff6742c120e8de840f2af76b0e9ad90da20d977cf84457"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 877,
+      "sha256": "362f1e2b61189cc4f196faff3449a7442de8aab422f70ddd4ef1e5762c16ca52"
+    },
+    {
+      "path": "tasks/performance_benchmark_suite/artifacts/cloud-sandbox-performance.json",
+      "size_bytes": 11531,
+      "sha256": "0fa89c687374daf7230ba703316530a8ecfd0f16650d0a4dd7ad82ef8bc27e64"
+    },
+    {
+      "path": "tasks/performance_benchmark_suite/artifacts/cloud-sandbox-performance.md",
+      "size_bytes": 1941,
+      "sha256": "2867b39e808bcefe08ad730fddd0a189ba293c222ca062d7c42ea1760bd604d3"
+    },
+    {
+      "path": "tasks/performance_benchmark_suite/result.json",
+      "size_bytes": 1048,
+      "sha256": "74bc6b614f7892318cb142835ac1c2c3829bdad2f8fcbe9c1e06054efa055918"
+    },
+    {
+      "path": "tasks/performance_benchmark_suite/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/performance_benchmark_suite/stdout.log",
+      "size_bytes": 6952,
+      "sha256": "c128e65eb6d67994936e5ffc8993daa654c6ad553e583b8671d0be2d00e71247"
+    },
+    {
+      "path": "tasks/performance_benchmark_suite/workspace/_cloud_task.py",
+      "size_bytes": 15825,
+      "sha256": "9c6c2475b2ef313bcb8a2341e1ebdbf9f55a2909ec8960530ab1b9aeac516c40"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47058847844"
+}

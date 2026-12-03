@@ -1,0 +1,410 @@
+{
+  "generated_at_utc": "2026-12-03T07:33:33.985120+00:00",
+  "host": "GitHub Actions windows-latest runner",
+  "method": "Nested Cloud Sandbox Worker processes, separate disposable temp workspaces per sweep",
+  "cpu": [
+    {
+      "label": "CPU-1 workers",
+      "kind": "cpu",
+      "workers_requested": 1,
+      "workers_observed": 1,
+      "tasks": 32,
+      "success": 32,
+      "wall_seconds": 6.27593,
+      "tasks_per_second": 5.0988,
+      "task_latency_seconds": {
+        "p50": 0.1815,
+        "p95": 0.20345,
+        "max": 0.207
+      },
+      "operations": 4480000,
+      "aggregate_iterations_per_second_wall": 713838.47,
+      "mean_task_hash_iterations_per_second": 1078986.35
+    },
+    {
+      "label": "CPU-4 workers",
+      "kind": "cpu",
+      "workers_requested": 4,
+      "workers_observed": 4,
+      "tasks": 32,
+      "success": 32,
+      "wall_seconds": 5.503221,
+      "tasks_per_second": 5.8148,
+      "task_latency_seconds": {
+        "p50": 0.645,
+        "p95": 0.7515,
+        "max": 0.879
+      },
+      "operations": 4480000,
+      "aggregate_iterations_per_second_wall": 814068.72,
+      "mean_task_hash_iterations_per_second": 359015.36
+    },
+    {
+      "label": "CPU-8 workers",
+      "kind": "cpu",
+      "workers_requested": 8,
+      "workers_observed": 8,
+      "tasks": 32,
+      "success": 32,
+      "wall_seconds": 5.408642,
+      "tasks_per_second": 5.9165,
+      "task_latency_seconds": {
+        "p50": 1.24,
+        "p95": 1.5076,
+        "max": 1.639
+      },
+      "operations": 4480000,
+      "aggregate_iterations_per_second_wall": 828304.04,
+      "mean_task_hash_iterations_per_second": 187514.7
+    },
+    {
+      "label": "CPU-16 workers",
+      "kind": "cpu",
+      "workers_requested": 16,
+      "workers_observed": 16,
+      "tasks": 32,
+      "success": 32,
+      "wall_seconds": 5.425518,
+      "tasks_per_second": 5.8981,
+      "task_latency_seconds": {
+        "p50": 1.9245,
+        "p95": 2.5997,
+        "max": 2.714
+      },
+      "operations": 4480000,
+      "aggregate_iterations_per_second_wall": 825727.56,
+      "mean_task_hash_iterations_per_second": 125137.64
+    },
+    {
+      "label": "CPU-32 workers",
+      "kind": "cpu",
+      "workers_requested": 32,
+      "workers_observed": 16,
+      "tasks": 32,
+      "success": 32,
+      "wall_seconds": 5.503553,
+      "tasks_per_second": 5.8144,
+      "task_latency_seconds": {
+        "p50": 1.935,
+        "p95": 2.38395,
+        "max": 2.56
+      },
+      "operations": 4480000,
+      "aggregate_iterations_per_second_wall": 814019.64,
+      "mean_task_hash_iterations_per_second": 128470.46
+    }
+  ],
+  "file_operations": [
+    {
+      "label": "FileOps-1 workers",
+      "kind": "files",
+      "workers_requested": 1,
+      "workers_observed": 1,
+      "tasks": 32,
+      "success": 32,
+      "wall_seconds": 3.622773,
+      "tasks_per_second": 8.833,
+      "task_latency_seconds": {
+        "p50": 0.0985,
+        "p95": 0.12695,
+        "max": 0.139
+      },
+      "files_processed": 1600,
+      "data_mib": 22.6562,
+      "file_ops_per_second_wall": 1766.6,
+      "file_mib_per_second_wall": 6.2538,
+      "create_ops_per_second": 1624.38,
+      "create_latency_ms_per_file": {
+        "p50": 0.563111,
+        "p95": 0.891129
+      },
+      "stat_ops_per_second": 89989.76,
+      "stat_latency_ms_per_file": {
+        "p50": 0.010684,
+        "p95": 0.014274
+      },
+      "read_hash_ops_per_second": 10796.32,
+      "read_hash_latency_ms_per_file": {
+        "p50": 0.091197,
+        "p95": 0.100012
+      },
+      "delete_ops_per_second": 4433.43,
+      "delete_latency_ms_per_file": {
+        "p50": 0.224153,
+        "p95": 0.2414
+      }
+    },
+    {
+      "label": "FileOps-4 workers",
+      "kind": "files",
+      "workers_requested": 4,
+      "workers_observed": 4,
+      "tasks": 32,
+      "success": 32,
+      "wall_seconds": 2.576907,
+      "tasks_per_second": 12.418,
+      "task_latency_seconds": {
+        "p50": 0.2975,
+        "p95": 0.4219,
+        "max": 0.498
+      },
+      "files_processed": 1600,
+      "data_mib": 22.6562,
+      "file_ops_per_second_wall": 2483.6,
+      "file_mib_per_second_wall": 8.792,
+      "create_ops_per_second": 626.1,
+      "create_latency_ms_per_file": {
+        "p50": 1.283731,
+        "p95": 3.152659
+      },
+      "stat_ops_per_second": 16065.64,
+      "stat_latency_ms_per_file": {
+        "p50": 0.021439,
+        "p95": 0.28896
+      },
+      "read_hash_ops_per_second": 3364.94,
+      "read_hash_latency_ms_per_file": {
+        "p50": 0.235452,
+        "p95": 0.666001
+      },
+      "delete_ops_per_second": 1150.46,
+      "delete_latency_ms_per_file": {
+        "p50": 0.600214,
+        "p95": 2.798017
+      }
+    },
+    {
+      "label": "FileOps-8 workers",
+      "kind": "files",
+      "workers_requested": 8,
+      "workers_observed": 8,
+      "tasks": 32,
+      "success": 32,
+      "wall_seconds": 2.624337,
+      "tasks_per_second": 12.1936,
+      "task_latency_seconds": {
+        "p50": 0.54,
+        "p95": 0.799,
+        "max": 0.923
+      },
+      "files_processed": 1600,
+      "data_mib": 22.6562,
+      "file_ops_per_second_wall": 2438.71,
+      "file_mib_per_second_wall": 8.6331,
+      "create_ops_per_second": 472.65,
+      "create_latency_ms_per_file": {
+        "p50": 1.805561,
+        "p95": 4.296602
+      },
+      "stat_ops_per_second": 6367.91,
+      "stat_latency_ms_per_file": {
+        "p50": 0.022628,
+        "p95": 1.16239
+      },
+      "read_hash_ops_per_second": 1299.8,
+      "read_hash_latency_ms_per_file": {
+        "p50": 0.72937,
+        "p95": 1.863893
+      },
+      "delete_ops_per_second": 784.71,
+      "delete_latency_ms_per_file": {
+        "p50": 0.837664,
+        "p95": 3.452707
+      }
+    },
+    {
+      "label": "FileOps-16 workers",
+      "kind": "files",
+      "workers_requested": 16,
+      "workers_observed": 16,
+      "tasks": 32,
+      "success": 32,
+      "wall_seconds": 2.876242,
+      "tasks_per_second": 11.1256,
+      "task_latency_seconds": {
+        "p50": 0.8955,
+        "p95": 1.50415,
+        "max": 1.692
+      },
+      "files_processed": 1600,
+      "data_mib": 22.6562,
+      "file_ops_per_second_wall": 2225.13,
+      "file_mib_per_second_wall": 7.877,
+      "create_ops_per_second": 203.8,
+      "create_latency_ms_per_file": {
+        "p50": 4.641314,
+        "p95": 10.026072
+      },
+      "stat_ops_per_second": 21103.98,
+      "stat_latency_ms_per_file": {
+        "p50": 0.021855,
+        "p95": 0.044344
+      },
+      "read_hash_ops_per_second": 704.49,
+      "read_hash_latency_ms_per_file": {
+        "p50": 1.41307,
+        "p95": 3.122162
+      },
+      "delete_ops_per_second": 481.22,
+      "delete_latency_ms_per_file": {
+        "p50": 0.854025,
+        "p95": 6.515046
+      }
+    },
+    {
+      "label": "FileOps-32 workers",
+      "kind": "files",
+      "workers_requested": 32,
+      "workers_observed": 20,
+      "tasks": 32,
+      "success": 32,
+      "wall_seconds": 2.715875,
+      "tasks_per_second": 11.7826,
+      "task_latency_seconds": {
+        "p50": 0.9085,
+        "p95": 1.41455,
+        "max": 1.764
+      },
+      "files_processed": 1600,
+      "data_mib": 22.6562,
+      "file_ops_per_second_wall": 2356.51,
+      "file_mib_per_second_wall": 8.3422,
+      "create_ops_per_second": 224.57,
+      "create_latency_ms_per_file": {
+        "p50": 2.863979,
+        "p95": 10.139225
+      },
+      "stat_ops_per_second": 11783.39,
+      "stat_latency_ms_per_file": {
+        "p50": 0.021577,
+        "p95": 0.363555
+      },
+      "read_hash_ops_per_second": 1110.27,
+      "read_hash_latency_ms_per_file": {
+        "p50": 0.769132,
+        "p95": 1.945608
+      },
+      "delete_ops_per_second": 487.89,
+      "delete_latency_ms_per_file": {
+        "p50": 0.893763,
+        "p95": 7.554149
+      }
+    }
+  ],
+  "mixed_workload": [
+    {
+      "label": "Mixed-8 workers",
+      "kind": "mixed",
+      "workers_requested": 8,
+      "workers_observed": 8,
+      "tasks": 32,
+      "success": 32,
+      "wall_seconds": 4.318731,
+      "tasks_per_second": 7.4096,
+      "task_latency_seconds": {
+        "p50": 0.991,
+        "p95": 1.19025,
+        "max": 1.341
+      },
+      "mixed_transactions_per_second": 7.4096,
+      "files_processed": 768,
+      "file_mib": 6.0,
+      "zip_archives_valid": true,
+      "mean_cpu_iterations_per_second": 200326.32
+    },
+    {
+      "label": "Mixed-16 workers",
+      "kind": "mixed",
+      "workers_requested": 16,
+      "workers_observed": 16,
+      "tasks": 32,
+      "success": 32,
+      "wall_seconds": 4.39667,
+      "tasks_per_second": 7.2782,
+      "task_latency_seconds": {
+        "p50": 1.6645,
+        "p95": 2.8174,
+        "max": 3.497
+      },
+      "mixed_transactions_per_second": 7.2782,
+      "files_processed": 768,
+      "file_mib": 6.0,
+      "zip_archives_valid": true,
+      "mean_cpu_iterations_per_second": 129169.86
+    },
+    {
+      "label": "Mixed-32 workers",
+      "kind": "mixed",
+      "workers_requested": 32,
+      "workers_observed": 17,
+      "tasks": 32,
+      "success": 32,
+      "wall_seconds": 4.35626,
+      "tasks_per_second": 7.3458,
+      "task_latency_seconds": {
+        "p50": 1.4725,
+        "p95": 2.0723,
+        "max": 2.239
+      },
+      "mixed_transactions_per_second": 7.3458,
+      "files_processed": 768,
+      "file_mib": 6.0,
+      "zip_archives_valid": true,
+      "mean_cpu_iterations_per_second": 143698.06
+    }
+  ],
+  "file_transfer": [
+    {
+      "size_mib": 1,
+      "bytes": 1048576,
+      "write_seconds": 0.001011,
+      "write_mib_s": 989.413,
+      "copy_seconds": 0.002131,
+      "copy_mib_s": 469.241,
+      "read_verify_seconds": 0.001228,
+      "read_verify_mib_s": 814.664,
+      "sha256_match": true
+    },
+    {
+      "size_mib": 10,
+      "bytes": 10485760,
+      "write_seconds": 0.00315,
+      "write_mib_s": 3174.2,
+      "copy_seconds": 0.014476,
+      "copy_mib_s": 690.813,
+      "read_verify_seconds": 0.010682,
+      "read_verify_mib_s": 936.146,
+      "sha256_match": true
+    },
+    {
+      "size_mib": 50,
+      "bytes": 52428800,
+      "write_seconds": 0.014354,
+      "write_mib_s": 3483.228,
+      "copy_seconds": 0.067,
+      "copy_mib_s": 746.271,
+      "read_verify_seconds": 0.260984,
+      "read_verify_mib_s": 191.583,
+      "sha256_match": true
+    },
+    {
+      "size_mib": 100,
+      "bytes": 104857600,
+      "write_seconds": 0.029774,
+      "write_mib_s": 3358.59,
+      "copy_seconds": 0.129359,
+      "copy_mib_s": 773.042,
+      "read_verify_seconds": 0.101068,
+      "read_verify_mib_s": 989.437,
+      "sha256_match": true
+    }
+  ],
+  "mysql": {
+    "status": "NOT_RUN_REAL_MYSQL",
+    "reason": "No dedicated disposable MySQL test database is configured for the requested site. The previously checked Site Handler key was bound to a different domain and its database capability was disabled. No mock/SQLite result is labelled as MySQL."
+  },
+  "full_site_workload": {
+    "status": "PARTIAL_SYNTHETIC_ONLY",
+    "scope": "CPU hashing + file create/read/hash + ZIP compression/extraction under Cloud Sandbox workers; excludes live Site Handler and MySQL."
+  }
+}
