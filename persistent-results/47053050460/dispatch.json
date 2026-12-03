@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "02821771415b726d65e59cf3f7a76676cb2a91e8",
+  "run_id": "47053050460",
+  "manifests": [
+    {
+      "path": "inbox/sandbox-max-audit-32workers-20261203-1020.json",
+      "name": "Maximum 32-worker dynamic sandbox stress test",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 660,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 0,
+  "finished": true
+}

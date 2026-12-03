@@ -1,0 +1,78 @@
+DYNAMIC_32_WORKER_REPORT={"worker_exit_code": 0, "tasks_expected": 32, "tasks_reported": 32, "workers_requested": 32, "max_simultaneous_tasks": 32, "counts": {"success": 32, "failed": 0, "timeout": 0}, "duration_seconds": 18.001}
+DYNAMIC_32_WORKER_STDOUT_TAIL=========================================================================
+CLOUD SANDBOX FUNCTIONAL WORKER START
+Tasks: 32 | workers: 32 | timeout: 300s
+Python: 3.12.10 | OS: win32
+========================================================================
+Coordinated process start gate: 1796280625.603 (Unix epoch)
+[START] dynamic-transform-02: Inline Python transform 2: read input file and write CSV/JSON | active=1/32
+[START] dynamic-transform-01: Inline Python transform 1: read input file and write CSV/JSON | active=2/32
+[START] dynamic-transform-03: Inline Python transform 3: read input file and write CSV/JSON | active=3/32
+[START] dynamic-transform-05: Inline Python transform 5: read input file and write CSV/JSON | active=4/32
+[START] dynamic-transform-04: Inline Python transform 4: read input file and write CSV/JSON | active=5/32
+[START] dynamic-transform-06: Inline Python transform 6: read input file and write CSV/JSON | active=6/32
+[START] dynamic-transform-07: Inline Python transform 7: read input file and write CSV/JSON | active=7/32
+[START] dynamic-transform-08: Inline Python transform 8: read input file and write CSV/JSON | active=8/32
+[START] dynamic-transform-09: Inline Python transform 9: read input file and write CSV/JSON | active=9/32
+[START] dynamic-transform-10: Inline Python transform 10: read input file and write CSV/JSON | active=10/32
+[START] dynamic-transform-11: Inline Python transform 11: read input file and write CSV/JSON | active=11/32
+[START] dynamic-transform-12: Inline Python transform 12: read input file and write CSV/JSON | active=12/32
+[START] dynamic-transform-14: Inline Python transform 14: read input file and write CSV/JSON | active=13/32
+[START] dynamic-transform-13: Inline Python transform 13: read input file and write CSV/JSON | active=14/32
+[START] dynamic-transform-16: Inline Python transform 16: read input file and write CSV/JSON | active=15/32
+[START] dynamic-transform-15: Inline Python transform 15: read input file and write CSV/JSON | active=16/32
+[START] dynamic-transform-17: Inline Python transform 17: read input file and write CSV/JSON | active=17/32
+[START] dynamic-transform-19: Inline Python transform 19: read input file and write CSV/JSON | active=18/32
+[START] dynamic-transform-18: Inline Python transform 18: read input file and write CSV/JSON | active=19/32
+[START] dynamic-transform-20: Inline Python transform 20: read input file and write CSV/JSON | active=20/32
+[START] dynamic-transform-21: Inline Python transform 21: read input file and write CSV/JSON | active=21/32
+[START] dynamic-transform-27: Inline Python transform 27: read input file and write CSV/JSON | active=22/32
+[START] dynamic-binary-input: Inline task reads a supplied base64 binary file | active=23/32
+[START] dynamic-chrome-five-tabs-b: Inline task launches Chrome and handles five tabs - session B | active=24/32
+[START] dynamic-http: Inline task performs a live HTTP request | active=25/32
+[START] dynamic-transform-26: Inline Python transform 26: read input file and write CSV/JSON | active=26/32
+[START] dynamic-transform-22: Inline Python transform 22: read input file and write CSV/JSON | active=27/32
+[START] dynamic-chrome-five-tabs-a: Inline task launches Chrome and handles five tabs - session A | active=28/32
+[START] dynamic-child-process: Inline task launches and collects a child Python process | active=29/32
+[START] dynamic-transform-23: Inline Python transform 23: read input file and write CSV/JSON | active=30/32
+[START] dynamic-transform-24: Inline Python transform 24: read input file and write CSV/JSON | active=31/32
+[START] dynamic-transform-25: Inline Python transform 25: read input file and write CSV/JSON | active=32/32
+[SUCCESS] dynamic-transform-15: 7.744s | exit=0
+[SUCCESS] dynamic-transform-01: 8.415s | exit=0
+[SUCCESS] dynamic-transform-07: 8.129s | exit=0
+[SUCCESS] dynamic-transform-24: 7.244s | exit=0
+[SUCCESS] dynamic-transform-13: 7.852s | exit=0
+[SUCCESS] dynamic-transform-19: 7.587s | exit=0
+[SUCCESS] dynamic-transform-17: 7.831s | exit=0
+[SUCCESS] dynamic-transform-10: 8.047s | exit=0
+[SUCCESS] dynamic-transform-14: 7.857s | exit=0
+[SUCCESS] dynamic-transform-18: 7.594s | exit=0
+[SUCCESS] dynamic-transform-03: 8.439s | exit=0
+[SUCCESS] dynamic-transform-27: 7.572s | exit=0
+[SUCCESS] dynamic-transform-12: 7.938s | exit=0
+[SUCCESS] dynamic-transform-09: 8.133s | exit=0
+[SUCCESS] dynamic-transform-16: 7.874s | exit=0
+[SUCCESS] dynamic-transform-11: 8.074s | exit=0
+[SUCCESS] dynamic-transform-08: 8.164s | exit=0
+[SUCCESS] dynamic-transform-02: 8.493s | exit=0
+[SUCCESS] dynamic-transform-04: 8.464s | exit=0
+[SUCCESS] dynamic-transform-05: 8.474s | exit=0
+[SUCCESS] dynamic-transform-26: 7.589s | exit=0
+[SUCCESS] dynamic-transform-22: 7.590s | exit=0
+[SUCCESS] dynamic-child-process: 7.367s | exit=0
+[SUCCESS] dynamic-transform-23: 7.350s | exit=0
+[SUCCESS] dynamic-transform-20: 7.628s | exit=0
+[SUCCESS] dynamic-transform-21: 7.628s | exit=0
+[SUCCESS] dynamic-transform-25: 7.129s | exit=0
+[SUCCESS] dynamic-binary-input: 7.569s | exit=0
+[SUCCESS] dynamic-transform-06: 8.488s | exit=0
+[SUCCESS] dynamic-http: 7.800s | exit=0
+[SUCCESS] dynamic-chrome-five-tabs-b: 17.082s | exit=0
+[SUCCESS] dynamic-chrome-five-tabs-a: 17.049s | exit=0
+========================================================================
+TOTAL: 18.001s | {'success': 32, 'failed': 0, 'timeout': 0} | max simultaneous=32
+SUMMARY: C:\Users\runneradmin\AppData\Local\Temp\cloud-sandbox-dynamic-32w-qmusy7b9\cloud-sandbox-output\summary.md
+CLOUD_SANDBOX_WORKER=SUCCESS
+========================================================================
+
+DYNAMIC_32_WORKER_STRESS=SUCCESS

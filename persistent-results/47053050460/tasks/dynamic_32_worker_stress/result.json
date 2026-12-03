@@ -1,0 +1,24 @@
+{
+  "id": "dynamic_32_worker_stress",
+  "name": "Run all 32 dynamic tasks concurrently at worker maximum",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 630,
+  "duration_seconds": 18.268,
+  "started_at_utc": "2026-12-03T06:50:19.413620+00:00",
+  "finished_at_utc": "2026-12-03T06:50:37.682837+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\cloud-sandbox-install-test\\cloud-sandbox-install-test\\cloud-sandbox-output\\tasks\\dynamic_32_worker_stress\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/dynamic_32_worker_stress/workspace",
+  "stdout": "tasks/dynamic_32_worker_stress/stdout.log",
+  "stderr": "tasks/dynamic_32_worker_stress/stderr.log",
+  "artifacts": [
+    "tasks/dynamic_32_worker_stress/artifacts/dynamic-32-workers-stress.json"
+  ],
+  "error": null
+}
